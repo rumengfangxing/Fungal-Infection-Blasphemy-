@@ -404,9 +404,9 @@ key_key.goety.lich.laugh:key.keyboard.k
 key_key.goety.activate_curio:key.keyboard.g
 key_key.goety.dismiss:key.keyboard.keypad.decimal
 key_keybind.invmove.toggleMove:key.keyboard.unknown
-soundCategory_master:0.2119205298013245
-soundCategory_music:0.7863849765258217
-soundCategory_record:0.0
+soundCategory_master:0.2582781456953642
+soundCategory_music:0.5
+soundCategory_record:0.5
 soundCategory_weather:1.0
 soundCategory_block:1.0
 soundCategory_hostile:1.0

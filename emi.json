@@ -35,7 +35,9 @@
     "item:goety_revelation:ice_charm",
     "item:fib_mod:bowl_block"
   ],
-  "craft_history": [],
+  "craft_history": [
+    "minecraft:blaze_powder"
+  ],
   "recipe_defaults": {
     "added": [],
     "tags": {},

@@ -71,4 +71,7 @@
 	enabled = true
 	#默认覆层主题预设 ID (如 civil_adventure:cyber_warning)
 	default_profile = "civil_adventure:cyber_warning"
+	#玩家走过时探明周围战争迷雾的半径（区块），4 = 9x9 区块探明范围
+	#Range: 1 ~ 16
+	scout_radius_chunks = 4
 
