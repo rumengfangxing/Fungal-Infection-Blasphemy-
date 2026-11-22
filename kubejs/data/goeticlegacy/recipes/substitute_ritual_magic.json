@@ -8,7 +8,7 @@
     "tag": "goeticlegacy:research_scrolls"
   },
   "craftType": "magic",
-  "research": "fib:soul_research",
+  "research": "soul_research",
   "soulCost": 32,
   "duration": 5,
   "ingredients": [

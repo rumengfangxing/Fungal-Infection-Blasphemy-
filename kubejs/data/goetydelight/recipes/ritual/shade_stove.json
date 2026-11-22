@@ -5,7 +5,7 @@
     "item": "farmersdelight:stove"
   },
   "craftType": "forge",
-  "research": "fib:forging_arts",
+  "research": "forging_arts",
   "soulCost": 10,
   "duration": 10,
   "ingredients": [

@@ -1,6 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "research": "fib:soul_research",
+  "research": "soul_research",
   "count": 1,
   "ingredient": {
     "item": "goety:jade_tiles"

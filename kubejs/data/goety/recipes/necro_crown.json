@@ -5,7 +5,7 @@
     "item": "goety:soul_emerald"
   },
   "craftType": "necroturgy",
-  "research": "fib:forging_arts",
+  "research": "forging_arts",
   "soulCost": 1,
   "duration": 10,
   "ingredients": [

@@ -21,7 +21,7 @@
     }
   },
   "craftType": "magic",
-  "research": "fib:soul_research",
+  "research": "soul_research",
   "soulCost": 100,
   "duration": 30,
   "enchantment": "goety_revelation:reality_piercer",

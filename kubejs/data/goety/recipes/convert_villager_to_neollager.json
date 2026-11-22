@@ -5,7 +5,7 @@
     "item": "goety:rampaging_axe"
   },
   "craftType": "magic",
-  "research": "fib:summoning",
+  "research": "summoning",
   "entity_to_convert": {
     "tag": "goety:villagers",
     "display_name": "entity.minecraft.villager"

@@ -5,7 +5,7 @@
     "item": "minecraft:bone"
   },
   "craftType": "culinary",
-  "research": "fib:summoning",
+  "research": "summoning",
   "entity_to_sacrifice": {
     "tag": "goetydelight:bone_lord",
     "display_name": "entity.goety.bone_lord"

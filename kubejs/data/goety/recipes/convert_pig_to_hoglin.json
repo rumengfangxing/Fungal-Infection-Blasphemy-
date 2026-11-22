@@ -5,7 +5,7 @@
     "item": "goety:savage_tooth"
   },
   "craftType": "adept_nether",
-  "research": "fib:summoning",
+  "research": "summoning",
   "entity_to_convert": {
     "tag": "goety:pigs",
     "display_name": "entity.minecraft.pig"

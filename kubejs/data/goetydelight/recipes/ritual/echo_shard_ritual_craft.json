@@ -5,7 +5,7 @@
         "item": "minecraft:echo_shard"
     },
     "craftType": "geoturgy",
-    "research": "fib:soul_research",
+    "research": "soul_research",
     "soulCost": 1250,
     "duration": 8,
     "ingredients": [

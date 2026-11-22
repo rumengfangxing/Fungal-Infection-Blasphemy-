@@ -5,7 +5,7 @@
     "item": "minecraft:trident"
   },
   "craftType": "culinary",
-  "research": "fib:advanced_soul_knowledge",
+  "research": "advanced_soul_knowledge",
   "entity_to_sacrifice": {
     "tag": "goetydelight:apostle",
     "display_name": "entity.goety.apostle"

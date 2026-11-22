@@ -5,7 +5,7 @@
     "item": "farmersdelight:cooking_pot"
   },
   "craftType": "culinary",
-  "research": "fib:summoning",
+  "research": "summoning",
   "entity_to_sacrifice": {
     "tag": "goetydelight:cow",
     "display_name": "entity.minecraft.cow"

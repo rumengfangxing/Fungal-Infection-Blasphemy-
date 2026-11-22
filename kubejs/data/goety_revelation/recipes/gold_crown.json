@@ -11,7 +11,7 @@
     "item": "irons_spellbooks:tarnished_helmet"
   },
   "craftType": "forge",
-  "research": "fib:forging_arts",
+  "research": "forging_arts",
   "soulCost": 200,
   "duration": 50,
   "ingredients": [

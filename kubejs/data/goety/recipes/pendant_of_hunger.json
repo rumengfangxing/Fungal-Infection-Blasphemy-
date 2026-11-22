@@ -5,7 +5,7 @@
     "item": "goety:hunger_core"
   },
   "craftType": "geoturgy",
-  "research": "fib:soul_research",
+  "research": "soul_research",
   "soulCost": 1,
   "duration": 10,
   "ingredients": [

@@ -5,7 +5,7 @@
     "item": "goety_revelation:haunted_whip_hilt"
   },
   "craftType": "master_forge",
-  "research": "fib:forging_arts",
+  "research": "forging_arts",
   "soulCost": 5,
   "duration": 15,
   "ingredients": [

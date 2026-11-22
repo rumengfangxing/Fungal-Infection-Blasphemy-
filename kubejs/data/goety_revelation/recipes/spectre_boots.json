@@ -5,7 +5,7 @@
     "item": "goety:black_iron_boots"
   },
   "craftType": "master_forge",
-  "research": "fib:forging_arts",
+  "research": "forging_arts",
   "soulCost": 5,
   "duration": 10,
   "ingredients": [

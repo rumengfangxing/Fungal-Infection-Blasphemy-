@@ -5,7 +5,7 @@
     "item": "goety:pale_steel_ingot"
   },
   "craftType": "geoturgy",
-  "research": "fib:forging_arts",
+  "research": "forging_arts",
   "soulCost": 10,
   "duration": 30,
   "ingredients": [

@@ -11,7 +11,7 @@
     "item": "goety:frost_staff"
   },
   "craftType": "frost",
-  "research": "fib:forging_arts",
+  "research": "forging_arts",
   "soulCost": 5,
   "duration": 10,
   "ingredients": [

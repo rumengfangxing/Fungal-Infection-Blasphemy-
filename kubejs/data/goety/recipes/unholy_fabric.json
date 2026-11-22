@@ -7,7 +7,7 @@
     "nbt": "{\"Pure\": 1b}"
   },
   "craftType": "expert_nether",
-  "research": "fib:soul_research",
+  "research": "soul_research",
   "soulCost": 5,
   "duration": 10,
   "ingredients": [

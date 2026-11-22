@@ -5,7 +5,7 @@
     "tag": "forge:bones"
   },
   "craftType": "necroturgy",
-  "research": "fib:summoning",
+  "research": "summoning",
   "entity_to_convert": {
     "tag": "forge:horses",
     "display_name": "entity.minecraft.horse"

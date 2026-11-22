@@ -5,7 +5,7 @@
     "item": "minecraft:bone"
   },
   "craftType": "culinary",
-  "research": "fib:soul_research",
+  "research": "soul_research",
   "entity_to_sacrifice": {
     "tag": "goetydelight:spider",
     "display_name": "entity.minecraft.spider"

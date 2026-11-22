@@ -29,18 +29,4 @@ ServerEvents.recipes(event => {
             C: Item.of('rsinfinitybooster:infinity_card', '{}')
         }
     )
-    event.shaped(
-        Item.of('darkaltarui:soul_remote_terminal'),
-        [
-            ' A ',
-            'BCB',
-            'BDB'
-        ],
-        {
-            D: Item.of('goety:spent_totem', '{}'),
-            B: Item.of('minecraft:echo_shard', '{}'),
-            A: Item.of('geodes:echo_cluster', '{}'),
-            C: Item.of('goety:soul_transfer', '{}')
-        }
-    )
 });

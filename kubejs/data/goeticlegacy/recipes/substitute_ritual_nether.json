@@ -8,7 +8,7 @@
     "tag": "goeticlegacy:research_scrolls"
   },
   "craftType": "expert_nether",
-  "research": "fib:soul_research",
+  "research": "soul_research",
   "soulCost": 64,
   "duration": 5,
   "ingredients": [

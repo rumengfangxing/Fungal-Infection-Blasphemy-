@@ -1,6 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
-  "research": "fib:soul_research",
+  "research": "soul_research",
   "pattern":
   [
     "rrr",

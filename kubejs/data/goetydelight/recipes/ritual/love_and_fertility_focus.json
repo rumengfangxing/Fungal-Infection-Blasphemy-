@@ -5,7 +5,7 @@
     "item": "goety:mystic_core"
   },
   "craftType": "magic",
-  "research": "fib:elemental_creation",
+  "research": "elemental_creation",
   "soulCost": 250,
   "duration": 10,
   "ingredients": [

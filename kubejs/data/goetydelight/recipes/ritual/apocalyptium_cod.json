@@ -12,7 +12,7 @@
     }
   },
   "craftType": "culinary",
-  "research": "fib:summoning",
+  "research": "summoning",
   "entity_to_sacrifice": {
     "tag": "goetydelight:apostle",
     "display_name": "entity.goety.apostle"

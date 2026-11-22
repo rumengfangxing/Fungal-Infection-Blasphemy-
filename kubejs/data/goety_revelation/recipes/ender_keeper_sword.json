@@ -5,7 +5,7 @@
     "item": "goety_revelation:broken_ender_keeper"
   },
   "craftType": "end",
-  "research": "fib:forging_arts",
+  "research": "forging_arts",
   "soulCost": 50,
   "duration": 32,
   "ingredients": [

@@ -5,7 +5,7 @@
         "item": "goety:dark_scroll"
     },
     "craftType": "magic",
-    "research": "fib:advanced_soul_knowledge",
+    "research": "advanced_soul_knowledge",
     "entity_to_summon": "goety:vizier",
     "soulCost": 233,
     "duration": 16,

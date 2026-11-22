@@ -5,7 +5,7 @@
     "item": "minecraft:stone_sword"
   },
   "craftType": "culinary",
-  "research": "fib:forging_arts",
+  "research": "forging_arts",
   "entity_to_sacrifice": {
     "tag": "goetydelight:apostle",
     "display_name": "entity.goety.apostle"

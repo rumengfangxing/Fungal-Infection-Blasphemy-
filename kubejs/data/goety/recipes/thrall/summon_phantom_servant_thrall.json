@@ -5,7 +5,7 @@
     "item": "minecraft:phantom_membrane"
   },
   "craftType": "necroturgy",
-  "research": "fib:summoning",
+  "research": "summoning",
   "entity_to_summon": "goety:phantom_servant",
   "soulCost": 5,
   "duration": 10,

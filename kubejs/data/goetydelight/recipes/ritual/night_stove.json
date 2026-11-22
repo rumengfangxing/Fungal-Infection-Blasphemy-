@@ -5,7 +5,7 @@
     "item": "goetydelight:shade_stove"
   },
   "craftType": "forge",
-  "research": "fib:forging_arts",
+  "research": "forging_arts",
   "soulCost": 100,
   "duration": 10,
   "ingredients": [

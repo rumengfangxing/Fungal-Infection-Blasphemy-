@@ -5,7 +5,7 @@
     "item": "goety:fire_blast_focus"
   },
   "craftType": "expert_nether",
-  "research": "fib:summoning",
+  "research": "summoning",
   "soulCost": 1,
   "duration": 10,
   "ingredients": [

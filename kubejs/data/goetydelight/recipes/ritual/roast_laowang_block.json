@@ -5,7 +5,7 @@
     "item": "goetydelight:ectoplasmic_melon_block"
   },
   "craftType": "culinary",
-  "research": "fib:summoning",
+  "research": "summoning",
   "entity_to_sacrifice": {
     "tag": "goetydelight:pig",
     "display_name": "entity.minecraft.pig"

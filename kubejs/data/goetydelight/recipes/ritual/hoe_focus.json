@@ -5,7 +5,7 @@
     "item": "goety:burrowing_focus"
   },
   "craftType": "forge",
-  "research": "fib:elemental_creation",
+  "research": "elemental_creation",
   "soulCost": 20,
   "duration": 10,
   "ingredients": [

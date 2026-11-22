@@ -5,7 +5,7 @@
     "item": "minecraft:bowl"
   },
   "craftType": "culinary",
-  "research": "fib:advanced_soul_knowledge",
+  "research": "advanced_soul_knowledge",
   "entity_to_sacrifice": {
     "tag": "goetydelight:ice_golem",
     "display_name": "entity.goety.ice_golem"

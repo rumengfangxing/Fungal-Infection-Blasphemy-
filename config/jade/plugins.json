@@ -81,6 +81,9 @@
     "doll_block": true,
     "doll_entity": true
   },
+  "rs_integration": {
+    "witch_cauldron": true
+  },
   "balm": {
     "jade": true
   },
