@@ -1,0 +1,7 @@
+#是否允许通过 /vse gui 指令打开 GUI。
+#false 时任何权限等级（含 OP 4）都无法通过指令打开。
+allowCommandGui = true
+#是否允许通过快捷键打开 GUI。
+#false 时任何权限等级（含 OP 4）都无法通过快捷键打开。
+allowKeybindGui = true
+

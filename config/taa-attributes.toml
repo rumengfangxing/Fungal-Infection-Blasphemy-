@@ -1,11 +1,11 @@
 
 ["枪械伤害计算设置"]
 	#枪械伤害计算模式
-	#MAX: 通用与特定取最大值
-	#ADDITIVE: 通用+特定-1
-	#MULTIPLICATIVE: 通用*特定
-	#Allowed Values: MAX, ADDITIVE, MULTIPLICATIVE
-	damageCalculationMode = "MAX"
+	#ONLY_SPECIFIC: 仅使用专属枪械伤害加成
+	#ONLY_GENERIC: 仅使用通用枪械伤害加成
+	#MULTIPLY: 通用伤害 × 专属伤害（默认）
+	#Allowed Values: ONLY_SPECIFIC, ONLY_GENERIC, MULTIPLY
+	damageCalculationMode = "MULTIPLY"
 
 ["暴击属性显示设置"]
 	#暴击率属性完整ID（格式：命名空间:属性名）

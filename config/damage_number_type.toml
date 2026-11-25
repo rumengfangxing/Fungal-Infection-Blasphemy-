@@ -71,6 +71,20 @@
 			format = ""
 			append = ""
 
+	[tag."goety:elemental"]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[tag."goety:elemental".icon]
+			item = ""
+			tex = ""
+
+		[tag."goety:elemental".format]
+			prepend = ""
+			format = ""
+			append = ""
+
 	[tag."minecraft:bypasses_enchantments"]
 		#Color of the damage number. [NO-VALUE] to use default color.
 		color = "#DC143C"
@@ -687,6 +701,20 @@
 			format = ""
 			append = ""
 
+	[tag."goety:soul"]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[tag."goety:soul".icon]
+			item = ""
+			tex = ""
+
+		[tag."goety:soul".format]
+			prepend = ""
+			format = ""
+			append = ""
+
 	[tag."goeticlegacy:not_ranged_attack"]
 		#Color of the damage number. [NO-VALUE] to use default color.
 		color = "[NO-VALUE]"
@@ -1073,6 +1101,20 @@
 				format = ""
 				append = ""
 
+		[type.goety.soul]
+			#Color of the damage number. [NO-VALUE] to use default color.
+			color = "[NO-VALUE]"
+			priority = 0
+
+			[type.goety.soul.icon]
+				item = ""
+				tex = ""
+
+			[type.goety.soul.format]
+				prepend = ""
+				format = ""
+				append = ""
+
 		[type.goety.iceBouquet]
 			#Color of the damage number. [NO-VALUE] to use default color.
 			color = "#00BFFF"
@@ -1157,6 +1199,20 @@
 				format = ""
 				append = ""
 
+		[type.goety.soulBurn]
+			#Color of the damage number. [NO-VALUE] to use default color.
+			color = "[NO-VALUE]"
+			priority = 0
+
+			[type.goety.soulBurn.icon]
+				item = ""
+				tex = ""
+
+			[type.goety.soulBurn.format]
+				prepend = ""
+				format = ""
+				append = ""
+
 		[type.goety.venom]
 			#Color of the damage number. [NO-VALUE] to use default color.
 			color = "#32CD32"
@@ -1195,6 +1251,20 @@
 				tex = ""
 
 			[type.goety.rot.format]
+				prepend = ""
+				format = ""
+				append = ""
+
+		[type.goety.indirectSoul]
+			#Color of the damage number. [NO-VALUE] to use default color.
+			color = "[NO-VALUE]"
+			priority = 0
+
+			[type.goety.indirectSoul.icon]
+				item = ""
+				tex = ""
+
+			[type.goety.indirectSoul.format]
 				prepend = ""
 				format = ""
 				append = ""
@@ -2828,6 +2898,22 @@
 			prepend = ""
 			format = ""
 			append = ""
+
+	[type.chokehold_execution]
+
+		[type.chokehold_execution.execution]
+			#Color of the damage number. [NO-VALUE] to use default color.
+			color = "[NO-VALUE]"
+			priority = 0
+
+			[type.chokehold_execution.execution.icon]
+				item = ""
+				tex = ""
+
+			[type.chokehold_execution.execution.format]
+				prepend = ""
+				format = ""
+				append = ""
 
 	[type.player]
 		#Color of the damage number. [NO-VALUE] to use default color.

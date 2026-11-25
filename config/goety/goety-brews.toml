@@ -273,6 +273,9 @@
 		#Strip Armor Soul Cost, Default: 100
 		#Range: > 1
 		stripArmorCost = 100
+		#Slimy Soul Cost, Default: 50
+		#Range: > 1
+		slimyCost = 50
 		#Exchange Soul Cost, Default: 25
 		#Range: > 1
 		exchangeCost = 25
@@ -390,30 +393,42 @@
 	#How much Capacity is given for second level, Default: 2
 	#Range: > 0
 	level2Capacity = 2
-	#How much Capacity is given for seventh level, Default: 8
+	#How much Capacity is given for eleventh level, Default: 12
 	#Range: > 0
-	level7Capacity = 8
+	level11Capacity = 12
 	#How much Capacity is given for first level, Default: 2
 	#Range: > 0
 	level1Capacity = 2
 	#How much Capacity is given for third level, Default: 2
 	#Range: > 0
 	level3Capacity = 2
-	#How much Capacity is given for sixth level, Default: 6
+	#How much Capacity is given for tenth level, Default: 10
 	#Range: > 0
-	level6Capacity = 8
+	level10Capacity = 10
 	#How much Capacity is given for ninth level, Default: 8
 	#Range: > 0
 	level9Capacity = 8
+	#How much Capacity is given for thirteenth level, Default: 16
+	#Range: > 0
+	level13Capacity = 16
 	#How much Capacity is given initially, Default: 1
 	#Range: > 1
 	initialCapacity = 4
-	#How much Capacity is given for fourth level, Default: 2
-	#Range: > 0
-	level4Capacity = 2
 	#How much Capacity is given for eighth level, Default: 8
 	#Range: > 0
 	level8Capacity = 8
+	#How much Capacity is given for seventh level, Default: 8
+	#Range: > 0
+	level7Capacity = 8
+	#How much Capacity is given for sixth level, Default: 6
+	#Range: > 0
+	level6Capacity = 8
+	#How much Capacity is given for fourth level, Default: 2
+	#Range: > 0
+	level4Capacity = 2
+	#How much Capacity is given for twelfth level, Default: 12
+	#Range: > 0
+	level12Capacity = 12
 	#How much Capacity is given for fifth level, Default: 4
 	#Range: > 0
 	level5Capacity = 4
@@ -523,6 +538,9 @@
 		#Raise Dead Extra Capacity, Default: 2
 		#Range: > 0
 		raiseDeadCapacity = 2
+		#Slimy Extra Capacity, Default: 2
+		#Range: > 0
+		slimyCapacity = 2
 		#Strip Armor Extra Capacity, Default: 2
 		#Range: > 0
 		stripArmorCapacity = 2

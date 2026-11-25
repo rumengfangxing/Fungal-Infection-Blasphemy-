@@ -68,3 +68,12 @@ kubejs/skill.md
 /config/goeticlegacy/blueprints
 /config/goeticlegacy/template-system
 /.dlc-manager/
+*.log
+hs_err_pid*
+*.jfr
+/tacz/tacz_default_gun/
+/tacz/.export-state.json
+config/collections_of_optimizations/warm-*.txt
+config/rs_integration_transfer_mode.txt
+config/tooltipoverhaul/*.bak
+config/tooltipoverhaul/*.defaults.json

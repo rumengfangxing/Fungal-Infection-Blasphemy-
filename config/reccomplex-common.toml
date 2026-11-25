@@ -37,6 +37,8 @@
 	#Maximum concurrent chunk worker callbacks allowed to perform RC worldgen planning. Extra callbacks skip RC planning until workers catch up.
 	#Range: 1 ~ 32
 	maxConcurrentPlanning = 4
+	#Exact dimension IDs blocked for new automatic RC generation. Editable structures may explicitly override this. Accepted work finishes; manual placement is unaffected.
+	dimensionBlacklist = []
 
 	[worldgen.activePlacement]
 		#Lets already-started loaded RC natural/village/script-child placements run several safe phased steps per tick so visible structures finish sooner. Disable to restore the older conservative active-placement pacing.

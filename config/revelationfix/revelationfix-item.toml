@@ -104,3 +104,32 @@
 	#Range: 0 ~ 128
 	maxDepth = 32
 
+["Bow of Revelation"]
+	#A list of mob effects excluded from the random effects added by Bow of Revelation arrows.
+	effectBlackList = ["goety:ender_flux"]
+	#If false, disables automatic fire, firing speed acceleration and barrage for Bow of Revelation. Manual release remains available.
+	autoFireEnabled = true
+	#The firing speed multiplier applied after each successfully fired Bow of Revelation arrow.
+	#Range: 1.0 ~ 32768.0
+	speedMultiplierPerArrow = 1.1
+	#The maximum firing speed multiplier of Bow of Revelation without the full Apollyon set.
+	#Range: 1.0 ~ 32768.0
+	normalSpeedLimit = 2.25
+	#The maximum firing speed multiplier of Bow of Revelation while wearing the full Apollyon set.
+	#Range: 1.0 ~ 32768.0
+	apollyonSetSpeedLimit = 3.5
+	#Whether Bow of Revelation barrage can be activated while automatic fire is enabled.
+	barrageEnabled = true
+	#The warmup time of Bow of Revelation barrage, in ticks. Set to 0 to skip the warmup.
+	#Range: 0 ~ 32768
+	barrageWarmupTicks = 40
+	#The duration of Bow of Revelation barrage, in ticks.
+	#Range: 1 ~ 32768
+	barrageDurationTicks = 300
+	#The cooldown after Bow of Revelation barrage ends, in ticks. Set to 0 for no cooldown.
+	#Range: 0 ~ 32768
+	barrageCooldownTicks = 1600
+	#The interval between Bow of Revelation barrage volleys, in ticks. Odamane still fires three arrows per volley.
+	#Range: 1 ~ 32768
+	barrageShotIntervalTicks = 1
+

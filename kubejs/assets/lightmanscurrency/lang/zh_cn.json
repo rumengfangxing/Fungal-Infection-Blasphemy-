@@ -1223,8 +1223,6 @@
   "enchantment.lightmanscurrency.coin_magnet.desc": "让你的钱包从更远的距离收集钱币。",
   "enchantment.lightmanscurrency.money_mending": "金钱修复",
   "enchantment.lightmanscurrency.money_mending.desc": "使用你装备的钱包中的钱币修复物品。",
-  "entity.minecraft.villager.banker": "银行家",
-  "entity.minecraft.villager.cashier": "收银员",
   "entity.minecraft.villager.lightmanscurrency.banker": "银行家",
   "entity.minecraft.villager.lightmanscurrency.cashier": "收银员",
   "gamerule.coinDropPercent": "死亡后掉落的钱包钱币百分比",

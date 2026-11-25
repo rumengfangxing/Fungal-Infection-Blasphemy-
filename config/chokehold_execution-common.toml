@@ -1,0 +1,145 @@
+
+#Trigger Conditions & Target Filtering
+[trigger]
+	#Allow executing other players from behind while sneaking.
+	enablePvpExecution = true
+	#Cooldown in ticks after whiffing or failing a grapple (default 40 = 2.0s).
+	#Range: 0 ~ 1200
+	cooldownTicks = 40
+	#Minimum foodLevel required in survival/adventure mode to initiate an execution.
+	#Range: 0 ~ 20
+	minFoodLevel = 6
+	#Food/saturation cost consumed when entering dash/grapple.
+	#Range: 0 ~ 20
+	foodCost = 2
+	#Maximum vertical distance in blocks between initiator and target.
+	#Range: 1.0 ~ 16.0
+	maxVerticalDiff = 4.0
+	#Minimum clamped horizontal execution range in blocks.
+	#Range: 1.0 ~ 10.0
+	minHorizontalRange = 2.5
+	#Base horizontal execution range scaled by player movement speed.
+	#Range: 1.0 ~ 10.0
+	baseHorizontalRange = 3.5
+	#Maximum clamped horizontal execution range in blocks.
+	#Range: 1.0 ~ 16.0
+	maxHorizontalRange = 5.0
+	#Rear blind-spot cone angle in degrees for PvP execution.
+	#Range: 10.0 ~ 180.0
+	pvpBackstabAngleDegrees = 120.0
+	#Require initiator to be sneaking when executing another player.
+	requireSneakForPvp = true
+	#Ticks since last hurt by initiator before an un-targeted mob can be executed.
+	#Range: 0 ~ 1200
+	aggroMemoryTicks = 100
+	#Minimum target/player bounding-box height ratio (exclusive lower bound).
+	#Range: 0.1 ~ 2.0
+	heightRatioMin = 0.7
+	#Maximum target/player bounding-box height ratio (exclusive upper bound).
+	#Range: 0.5 ~ 5.0
+	heightRatioMax = 1.85
+	#Allow executing any non-blacklisted monster/enemy Mob within the valid height ratio (enables out-of-the-box support for modded humanoid mobs such as Spore).
+	allowAllQualifiedMobs = true
+
+#State Machine Timings & Thresholds
+[state_machine]
+	#Minimum dash duration in ticks.
+	#Range: 1 ~ 40
+	dashMinTicks = 6
+	#Maximum dash duration in ticks.
+	#Range: 1 ~ 60
+	dashMaxTicks = 10
+	#Stagger duration in ticks when a dash whiffs.
+	#Range: 1 ~ 60
+	whiffedTicks = 12
+	#Movement speed reduction factor during WHIFFED state.
+	#Range: 0.0 ~ 0.95
+	whiffedSlowFactor = 0.6
+	#Target displacement threshold in blocks at dash end to count as whiffed.
+	#Range: 0.1 ~ 5.0
+	dashMissDistanceThreshold = 1.0
+	#Distance in blocks behind target where initiator is positioned during grapple.
+	#Range: 0.2 ~ 2.0
+	grappleOffsetDistance = 0.45
+	#Maximum allowed separation in blocks during grapple before forced abort.
+	#Range: 1.0 ~ 10.0
+	grappleMaxSeparation = 2.5
+	#Maximum grapple duration in ticks before forced timeout abort.
+	#Range: 40 ~ 6000
+	grappleTimeoutTicks = 600
+	#Total duration in ticks of the EXECUTING finisher animation.
+	#Range: 10 ~ 100
+	executingDurationTicks = 30
+	#Tick within EXECUTING when lethal settlement and finisher impact occur.
+	#Range: 1 ~ 100
+	executingHitTick = 16
+	#Single-hit damage ratio of initiator max health that immediately breaks grapple.
+	#Range: 0.05 ~ 1.0
+	externalHitInterruptRatio = 0.35
+	#Multiplier converting external hit damage into balance shift.
+	#Range: 0.0 ~ 50.0
+	externalHitBalanceMultiplier = 6.0
+
+#Combat Formulas & Balance
+[combat]
+	#Ticks per weakness/slowness debuff stack gained while grappling.
+	#Range: 1 ~ 100
+	debuffStackIntervalTicks = 8
+	#Maximum debuff stacks.
+	#Range: 1 ~ 60
+	maxDebuffStacks = 30
+	#Attack damage reduction per debuff stack.
+	#Range: 0.0 ~ 0.2
+	debuffAttackReductionPerStack = 0.025
+	#Maximum total attack damage reduction from debuff stacks.
+	#Range: 0.0 ~ 0.99
+	debuffAttackReductionMax = 0.75
+	#Movement speed reduction per debuff stack.
+	#Range: 0.0 ~ 0.2
+	debuffSpeedReductionPerStack = 0.03
+	#Maximum total movement speed reduction from debuff stacks.
+	#Range: 0.0 ~ 0.99
+	debuffSpeedReductionMax = 0.8
+	#Residual debuff duration in ticks after failed or cancelled grapple (default 80 = 4.0s).
+	#Range: 0 ~ 1200
+	debuffResidualTicks = 80
+	#Target max-health multiplier per debuff stack in progress formula.
+	#Range: 0.0 ~ 1.0
+	stackProgressHealthFactor = 0.042
+	#Initiator attack-damage multiplier per debuff stack in progress formula.
+	#Range: 0.0 ~ 5.0
+	stackProgressAttackFactor = 0.85
+	#Initiator attack-damage multiplier in progress formula.
+	#Range: 0.1 ~ 10.0
+	playerAttackPowerMultiplier = 1.75
+	#Base divisor in volume ratio term (progressVolumeBase + progressVolumeScale * R_vol).
+	#Range: 0.1 ~ 5.0
+	progressVolumeBase = 0.6
+	#Volume ratio scale in divisor term.
+	#Range: 0.0 ~ 5.0
+	progressVolumeScale = 0.4
+	#Minimum grapple duration in ticks before EXECUTING can trigger.
+	#Range: 0 ~ 200
+	minGrappleTicks = 38
+	#Base maximum balance threshold B_max.
+	#Range: 10.0 ~ 500.0
+	balanceBase = 50.0
+	#Initiator max-health multiplier added to B_max.
+	#Range: 0.0 ~ 20.0
+	balanceHealthMultiplier = 2.5
+	#Base per-tick balance drift caused by enemy struggle.
+	#Range: 0.1 ~ 20.0
+	enemyBaseDrift = 1.8
+	#Per-tick balance counter-force applied by initiator A/D input.
+	#Range: 0.1 ~ 20.0
+	playerControlForce = 3.2
+	#Minimum ticks between enemy struggle direction switches.
+	#Range: 5 ~ 200
+	enemyDirSwitchMinTicks = 15
+	#Maximum ticks between enemy struggle direction switches.
+	#Range: 5 ~ 200
+	enemyDirSwitchMaxTicks = 30
+	#Ticks in advance to warn client before enemy switches struggle direction.
+	#Range: 0 ~ 40
+	enemyDirWarningTicks = 5
+

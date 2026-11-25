@@ -21,3 +21,8 @@ requireKeyboardBatchConfirm = true
 #Show the developer scenario task entry and write local diagnostic logs.
 developerMode = false
 
+[diagnostics]
+	#RTS operation diagnostics. BASIC records bounded lifecycle events; VERBOSE keeps additional detail.
+	#Allowed Values: OFF, BASIC, VERBOSE
+	level = "BASIC"
+

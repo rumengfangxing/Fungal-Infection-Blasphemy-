@@ -45,46 +45,6 @@
 				#Range: > 0
 				spawn_rate = 1
 
-		[server.mobs.patriot]
-			#If 'true' disable frontal attack
-			"nullify a frontal attack" = true
-			#Set damage limit percentage (based on max health)
-			#Range: 0.01 ~ 1.0
-			"damage limit percentage" = 0.25
-
-			[server.mobs.patriot.attribute_config]
-				#Regulate mob health by this value
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"Health multiplier" = 5.0
-				#Regulate mob attack damage by this value
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"Attack multiplier" = 3.0
-
-			[server.mobs.patriot.partner_attribute_config]
-				#Regulate partner mob health by this value
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"Health multiplier" = 5.0
-				#Regulate partner mob attack damage by this value
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"Attack multiplier" = 3.0
-
-			[server.mobs.patriot.bossbar]
-				#Enable custom bossbar
-				"Enable or not" = true
-
-			[server.mobs.patriot.neutral_protection_config]
-				#Can take unsourced damage without an attack target
-				"can damage" = true
-				#How far of sourced damage can be ignored when there is no target to attack
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"can damage distance" = 16.0
-
-			#Regulate mob spawning
-			[server.mobs.patriot.spawn_config]
-				#Regulate spawn rate, 0 to disable spawning
-				#Range: > 0
-				spawn_rate = 1
-
 		[server.mobs.red]
 			#Set damage limit percentage (based on max health)
 			#Range: 0.01 ~ 1.0
@@ -128,82 +88,6 @@
 
 			#Regulate mob spawning
 			[server.mobs.burdenbeast.spawn_config]
-				#Regulate spawn rate, 0 to disable spawning
-				#Range: > 0
-				spawn_rate = 1
-
-		[server.mobs.frost_nova]
-			#Set damage limit percentage (based on max health)
-			#Range: 0.01 ~ 1.0
-			"damage limit percentage" = 0.25
-
-			[server.mobs.frost_nova.attribute_config]
-				#Regulate mob health by this value
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"Health multiplier" = 5.0
-				#Regulate mob attack damage by this value
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"Attack multiplier" = 3.0
-
-			[server.mobs.frost_nova.partner_attribute_config]
-				#Regulate partner mob health by this value
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"Health multiplier" = 5.0
-				#Regulate partner mob attack damage by this value
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"Attack multiplier" = 3.0
-
-			[server.mobs.frost_nova.neutral_protection_config]
-				#Can take unsourced damage without an attack target
-				"can damage" = true
-				#How far of sourced damage can be ignored when there is no target to attack
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"can damage distance" = 16.0
-
-			[server.mobs.frost_nova.bossbar]
-				#Enable custom bossbar
-				"Enable or not" = true
-
-			#Regulate mob spawning
-			[server.mobs.frost_nova.spawn_config]
-				#Regulate spawn rate, 0 to disable spawning
-				#Range: > 0
-				spawn_rate = 1
-
-		[server.mobs.rosmontis]
-			#Set damage limit percentage (based on max health)
-			#Range: 0.01 ~ 1.0
-			"damage limit percentage" = 0.25
-
-			[server.mobs.rosmontis.attribute_config]
-				#Regulate mob health by this value
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"Health multiplier" = 5.0
-				#Regulate mob attack damage by this value
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"Attack multiplier" = 3.0
-
-			[server.mobs.rosmontis.partner_attribute_config]
-				#Regulate partner mob health by this value
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"Health multiplier" = 5.0
-				#Regulate partner mob attack damage by this value
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"Attack multiplier" = 3.0
-
-			[server.mobs.rosmontis.neutral_protection_config]
-				#Can take unsourced damage without an attack target
-				"can damage" = true
-				#How far of sourced damage can be ignored when there is no target to attack
-				#Range: 0.0 ~ 1.7976931348623157E308
-				"can damage distance" = 16.0
-
-			[server.mobs.rosmontis.bossbar]
-				#Enable custom bossbar
-				"Enable or not" = true
-
-			#Regulate mob spawning
-			[server.mobs.rosmontis.spawn_config]
 				#Regulate spawn rate, 0 to disable spawning
 				#Range: > 0
 				spawn_rate = 1
@@ -264,6 +148,168 @@
 			[server.mobs.gravestone.bossbar]
 				#Enable custom bossbar
 				"Enable or not" = true
+
+		[server.mobs.snow_guerrilla_camp]
+
+			[server.mobs.snow_guerrilla_camp.frost_nova]
+				#Whether the entity should actively attack players
+				aggressiveToPlayer = false
+				#Set damage limit percentage (based on max health)
+				#Range: 0.01 ~ 1.0
+				"damage limit percentage" = 0.25
+
+				[server.mobs.snow_guerrilla_camp.frost_nova.attribute_config]
+					#Regulate mob health by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Health multiplier" = 5.0
+					#Regulate mob attack damage by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Attack multiplier" = 3.0
+
+				[server.mobs.snow_guerrilla_camp.frost_nova.partner_attribute_config]
+					#Regulate partner mob health by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Health multiplier" = 5.0
+					#Regulate partner mob attack damage by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Attack multiplier" = 3.0
+
+				[server.mobs.snow_guerrilla_camp.frost_nova.neutral_protection_config]
+					#Can take unsourced damage without an attack target
+					"can damage" = true
+					#How far of sourced damage can be ignored when there is no target to attack
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"can damage distance" = 16.0
+
+				[server.mobs.snow_guerrilla_camp.frost_nova.bossbar]
+					#Enable custom bossbar
+					"Enable or not" = true
+
+				#Regulate mob spawning
+				[server.mobs.snow_guerrilla_camp.frost_nova.spawn_config]
+					#Regulate spawn rate, 0 to disable spawning
+					#Range: > 0
+					spawn_rate = 1
+
+			[server.mobs.snow_guerrilla_camp.patriot]
+				#Whether the entity should actively attack players
+				aggressiveToPlayer = false
+				#If 'true' disable frontal attack
+				"nullify a frontal attack" = true
+				#Set damage limit percentage (based on max health)
+				#Range: 0.01 ~ 1.0
+				"damage limit percentage" = 0.25
+
+				[server.mobs.snow_guerrilla_camp.patriot.attribute_config]
+					#Regulate mob health by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Health multiplier" = 5.0
+					#Regulate mob attack damage by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Attack multiplier" = 3.0
+
+				[server.mobs.snow_guerrilla_camp.patriot.partner_attribute_config]
+					#Regulate partner mob health by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Health multiplier" = 5.0
+					#Regulate partner mob attack damage by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Attack multiplier" = 3.0
+
+				[server.mobs.snow_guerrilla_camp.patriot.bossbar]
+					#Enable custom bossbar
+					"Enable or not" = true
+
+				[server.mobs.snow_guerrilla_camp.patriot.neutral_protection_config]
+					#Can take unsourced damage without an attack target
+					"can damage" = true
+					#How far of sourced damage can be ignored when there is no target to attack
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"can damage distance" = 16.0
+
+				#Regulate mob spawning
+				[server.mobs.snow_guerrilla_camp.patriot.spawn_config]
+					#Regulate spawn rate, 0 to disable spawning
+					#Range: > 0
+					spawn_rate = 1
+
+			[server.mobs.snow_guerrilla_camp.yeti_ice_leaver]
+				#Whether the entity should actively attack players
+				aggressiveToPlayer = false
+
+				[server.mobs.snow_guerrilla_camp.yeti_ice_leaver.attribute_config]
+					#Regulate mob health by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Health multiplier" = 1.0
+					#Regulate mob attack damage by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Attack multiplier" = 1.0
+
+			[server.mobs.snow_guerrilla_camp.shield_guard]
+				#Whether the entity should actively attack players
+				aggressiveToPlayer = false
+
+				[server.mobs.snow_guerrilla_camp.shield_guard.attribute_config]
+					#Regulate mob health by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Health multiplier" = 1.0
+					#Regulate mob attack damage by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Attack multiplier" = 1.0
+
+		[server.mobs.rhodes_island_office]
+
+			[server.mobs.rhodes_island_office.rosmontis]
+				#Whether the entity should actively attack players
+				aggressiveToPlayer = false
+				#Set damage limit percentage (based on max health)
+				#Range: 0.01 ~ 1.0
+				"damage limit percentage" = 0.25
+
+				[server.mobs.rhodes_island_office.rosmontis.attribute_config]
+					#Regulate mob health by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Health multiplier" = 5.0
+					#Regulate mob attack damage by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Attack multiplier" = 3.0
+
+				[server.mobs.rhodes_island_office.rosmontis.partner_attribute_config]
+					#Regulate partner mob health by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Health multiplier" = 5.0
+					#Regulate partner mob attack damage by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Attack multiplier" = 3.0
+
+				[server.mobs.rhodes_island_office.rosmontis.neutral_protection_config]
+					#Can take unsourced damage without an attack target
+					"can damage" = true
+					#How far of sourced damage can be ignored when there is no target to attack
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"can damage distance" = 16.0
+
+				[server.mobs.rhodes_island_office.rosmontis.bossbar]
+					#Enable custom bossbar
+					"Enable or not" = true
+
+				#Regulate mob spawning
+				[server.mobs.rhodes_island_office.rosmontis.spawn_config]
+					#Regulate spawn rate, 0 to disable spawning
+					#Range: > 0
+					spawn_rate = 1
+
+			[server.mobs.rhodes_island_office.preparation_op]
+				#Whether the entity should actively attack players
+				aggressiveToPlayer = false
+
+				[server.mobs.rhodes_island_office.preparation_op.attribute_config]
+					#Regulate mob health by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Health multiplier" = 1.0
+					#Regulate mob attack damage by this value
+					#Range: 0.0 ~ 1.7976931348623157E308
+					"Attack multiplier" = 1.0
 
 	[server.tools]
 
@@ -374,4 +420,61 @@
 	[server.story_setting]
 		#Do you need to have seen rosmontis before you can summon she by the Preparation Op
 		"false represents being able to summon without seeing" = false
+
+	[server.mega_structure]
+		#Whether to generate custom biomes near mega structures
+		generate_custom_biome = true
+		#Whether to generate flattened terrain near mega structures
+		generate_flat_terrain = true
+		#Radius multiplier for flattened terrain near mega structures
+		#Range: 0 ~ 10
+		flat_terrain_radius_multiplier = 1
+		#Whether to restrict mob spawning near mega structures (by default only vanilla non-creeper mobs are allowed)
+		restrict_mob_spawning = true
+		#If true, blocks other structures and placed features from generating inside MegaStructure coreRadius.
+		preventOtherWorldgenInMegaCore = true
+		#Default mega-structure generation speed applied during manager initialization. Allowed values: normal, fast.
+		megaStructureGenerationSpeed = "normal"
+		#If true, natural MegaStructures can also be planned for worlds that already existed before this mod was added.
+		isgenerateStructureinexistworld = false
+
+		[server.mega_structure.structure_sankta_holy_city]
+			#If true, this mega structure will be generated.
+			generate = true
+
+		[server.mega_structure.structure_plain_rodes_office]
+			#If true, this mega structure will be generated.
+			generate = true
+			#If true, rosmontis will spawn in a place suitable for fighting locations and manual spawning is enabled(Only effective when dialogue is closed)
+			rosmontis_useArenaSpawnAndManualSpawn = false
+			#Cooldown in ticks for Rosmontis respawn. Default 600 (30 seconds).
+			#Range: > 1
+			rosmontisSpawnTimeCooldown = 600
+			#Cooldown in ticks for PreparationOp respawn. Default 12000 (600 seconds).
+			#Range: > 1
+			preparationOpSpawnTimeCooldown = 12000
+
+		[server.mega_structure.structure_snow_guerrilla_camp]
+			#If true, this mega structure will be generated.
+			generate = true
+			#If true, patriot will spawn in a place suitable for fighting locations and manual spawning is enabled(Only effective when dialogue is closed)
+			patriot_useArenaSpawnAndManualSpawn = false
+			#Cooldown in ticks for Patriot respawn. Default 600 (30 seconds).
+			#Range: > 1
+			PatriotSpawnTimeCooldown = 600
+			#If true, frost_nova will spawn in a place suitable for fighting locations and manual spawning is enabled(Only effective when dialogue is closed)
+			frost_nova_useArenaSpawnAndManualSpawn = false
+			#Cooldown in ticks for FrostNova respawn. Default 600 (30 seconds).
+			#Range: > 1
+			FrostNovaSpawnTimeCooldown = 600
+			#Cooldown in ticks for ShieldGuard respawn. Default 12000 (600 seconds).
+			#Range: > 1
+			ShieldGuardOpSpawnTimeCooldown = 12000
+			#Cooldown in ticks for YetiIceLeaver respawn. Default 12000 (600 seconds).
+			#Range: > 1
+			YetiIceLeaverSpawnTimeCooldown = 12000
+
+		[server.mega_structure.structure_snow_rodes_office]
+			#If true, this mega structure will be generated.
+			generate = true
 

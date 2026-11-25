@@ -117,3 +117,14 @@
 	#是否启用
 	enable = true
 
+#网络取货升级设置
+[NetworkRestockUpgrade]
+	#过滤槽数量
+	#Range: 1 ~ 100
+	filterSlots = 24
+	#每行显示的槽位数量
+	#Range: 1 ~ 6
+	slotsInRow = 4
+	#是否启用
+	enable = true
+

@@ -294,10 +294,11 @@
 	servantGuardingRange = 16
 	#Whether servants can apply harmful status effects to their owner/allies, Default: false
 	servantsHarmEffectApply = false
-	#Whether Redstone Monstrosity breaks leaves and certain blocks if mob griefing is enabled, Default: true
-	redstoneMonstrosityLeafBreak = true
 	#Servants, when on staying mode, will load chunks around it, Default: true
 	stayingServantChunkLoad = true
+	#How much Soul Energy is needed to create a Monstrosity, Default: 50000
+	#Range: > 0
+	monstrositySoulCost = 50000
 	#Servants, when on following mode, will load chunks around it, Default: true
 	followingServantChunkLoad = true
 	#Enable Redstone Cubes block detection mechanic, Default: true
@@ -306,6 +307,8 @@
 	mobSense = true
 	#Whether certain servants being ridden by other servants will not be controlled by their rider., Default: false
 	servantRideAutonomous = false
+	#Whether Monstrosities breaks leaves and certain blocks if mob griefing is enabled, Default: true
+	monstrosityLeafBreak = true
 	#Whether Servants or their owner are immune to attacks made by other servants that are summoned by the same owner, Default: true
 	servantsMasterImmune = true
 	#Whether Redstone Golems when summoned as hostile will convert into their hostile counterpart, Default: true

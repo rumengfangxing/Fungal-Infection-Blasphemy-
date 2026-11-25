@@ -22,6 +22,12 @@
 	LegendaryYummySauceCount = 16
 	#Does Latiao Mending work on items in armor slots? / “辣条修补”是否对护甲槽的物品生效
 	LatiaoMendingArmor = false
+	#Minimum Mushroom Crème count obtained after consuming Creamy Mushroom Latiao / 通过食用奶油蘑菇辣条获取鲜菇凝乳膏的最小数量
+	#Range: 0 ~ 127
+	MinMushroomCremeCount = 10
+	#Maximum Mushroom Crème count obtained after consuming Creamy Mushroom Latiao / 通过食用奶油蘑菇辣条获取鲜菇凝乳膏的最大数量
+	#Range: 1 ~ 128
+	MaxMushroomCremeCount = 20
 
 ["Drops Settings / 掉落物配置"]
 	#Allow the Warden to drop items from Latiao Craft 2 / 监守者是否会掉落本模组的物品
@@ -65,4 +71,8 @@
 	FoolsDayEnable = true
 	#Enable Mod's Anniversary Surprises / 是否开启模组周年庆彩蛋
 	ModsAnniversaryEnable = true
+
+["Underground Oil / 地沟油"]
+	#Does the Underground Oil apply the Nausea effect to entities that fall into it/ 地沟油是否会向陷入的生物施加反胃效果
+	EffectUndergroundOil = true
 

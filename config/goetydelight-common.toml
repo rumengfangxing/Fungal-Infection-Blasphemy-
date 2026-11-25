@@ -190,11 +190,6 @@
 		#物品黑名单列表
 		blacklistedItems = ["goetydelight:roasted_corpse_maggots", "goetydelight:corpse_maggot", "goetydelight:rotten_corpse_maggot_feast", "goetydelight:rotten_corpse_maggot_feast_block"]
 
-	[misc.skeletonEye]
-		#Whether to enable the skeleton red-eye effect
-		#是否启用骷髅红眼特效
-		enabled = true
-
 	[misc.playerModel]
 		#Player model scale settings (format: playerName=scale)
 		#玩家模型缩放设置

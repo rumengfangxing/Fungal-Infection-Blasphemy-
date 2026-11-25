@@ -711,7 +711,7 @@
 			#How much natural armor points Redstone Cubes have, Default: 0.0
 			#Range: 0.0 ~ 1.7976931348623157E308
 			redstoneCubeArmor = 0.0
-			#How much damage Redstone Monstrosities deals, Default: 21.0
+			#How much damage Redstone Monstrosities deals, Default: 25.0
 			#Range: 1.0 ~ 1.7976931348623157E308
 			redstoneMonstrosityDamage = 31.5
 			#How much Max Health Redstone Monstrosities have, Default: 600.0
@@ -916,6 +916,41 @@
 			#Range: 1.0 ~ 1.7976931348623157E308
 			carrionFlyHealth = 16.0
 
+		[Attributes."Summoned Mobs"."Grave Monstrosity"]
+			#How much Max Health Grave Monstrosities have, Default: 480.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			graveMonstrosityHealth = 480.0
+			#How much following/detection range Grave Monstrosities have, Default: 50.0
+			#Range: 1.0 ~ 2048.0
+			graveMonstrosityFollowRange = 50.0
+			#The maximum amount of damage an Grave Monstrosities can attain per hit, Default: 25.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			graveMonstrosityDamageCap = 25.0
+			#How much damage Grave Cubes deals, Default: 4.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			graveCubeDamage = 4.0
+			#How many blocks or distance away an attack can be from Grave Monstrosities to damage them, Default: 20.0
+			#Range: 6.0 ~ 1.7976931348623157E308
+			graveMonstrosityHurtRange = 20.0
+			#Grave Monstrosities attack HP percent damage, Default: 0.05
+			#Range: 0.0 ~ 1.0
+			graveMonstrosityHPPercentDamage = 0.05
+			#How much natural armor points Grave Cubes have, Default: 0.0
+			#Range: 0.0 ~ 1.7976931348623157E308
+			graveCubeArmor = 0.0
+			#How much natural armor points Grave Monstrosities have, Default: 0.0
+			#Range: 0.0 ~ 1.7976931348623157E308
+			graveMonstrosityArmor = 0.0
+			#How much damage Grave Monstrosities deals, Default: 16.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			graveMonstrosityDamage = 16.0
+			#How much Max Health Grave Cubes have, Default: 10.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			graveCubeHealth = 10.0
+			#How much following/detection range Grave Cubes have, Default: 16.0
+			#Range: 1.0 ~ 2048.0
+			graveCubeFollowRange = 16.0
+
 		[Attributes."Summoned Mobs"."Phantom Servant"]
 			#How much damage Phantom Servants deals initially, Default: 2.0
 			#Range: 1.0 ~ 1.7976931348623157E308
@@ -1038,6 +1073,23 @@
 			#Range: 0.0 ~ 1.7976931348623157E308
 			rattledServantArmor = 2.0
 
+		[Attributes."Summoned Mobs"."Enchanter Servant"]
+			#How much following/detection range Enchanter Servants have, Default: 12.0
+			#Range: 0.0 ~ 1.7976931348623157E308
+			enchanterServantFollowRange = 12.0
+			#How much damage Enchanter Servants deals, Default: 5.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			enchanterServantDamage = 5.0
+			#How much natural Armor Enchanter Servants have, Default: 0.0
+			#Range: 0.0 ~ 1.7976931348623157E308
+			enchanterServantArmor = 0.0
+			#How much Max Health Enchanter Servants have, Default: 20.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			enchanterServantHealth = 20.0
+			#How long the Enchanter can maintain enchantment in seconds, set to -1 to make it last forever, Default: 300
+			#Range: > -1
+			enchanterServantEnchantTime = 300
+
 		[Attributes."Summoned Mobs"."Blaze Servant"]
 			#How much melee damage Blaze Servants deals, Default: 6.0
 			#Range: 1.0 ~ 1.7976931348623157E308
@@ -1154,6 +1206,20 @@
 			#How much damage Ghast Servants' lavaballs deals, Default: 6.0
 			#Range: 1.0 ~ 1.7976931348623157E308
 			ghastServantDamage = 9.0
+
+		[Attributes."Summoned Mobs"."Flame Construct"]
+			#How much Max Health Flame Constructs have, Default: 35.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			flameConstructHealth = 35.0
+			#How much following/detection range Flame Constructs have, Default: 10.0
+			#Range: 1.0 ~ 2048.0
+			flameConstructFollowRange = 10.0
+			#How much natural armor points Flame Constructs have, Default: 0.0
+			#Range: 0.0 ~ 1.7976931348623157E308
+			flameConstructArmor = 0.0
+			#How much damage Flame Constructs deals, Default: 5.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			flameConstructDamage = 5.0
 
 		[Attributes."Summoned Mobs".Blastling]
 			#How much natural Armor Blastlings have, Default: 0.0

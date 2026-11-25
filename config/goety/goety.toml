@@ -1,16 +1,4 @@
 
-["Mod Compatibility"]
-	#If L_Ender's Cataclysm is installed, pouring Lava onto Void Fluid source blocks will turn it into Void Stones. Default: true
-	cataclysmVoidStone = true
-	#If Iron's Spells and Spellbooks is installed, certain robes provides Spell resistances. Default: true
-	robesIronResist = true
-	#If Iron's Spells and Spellbooks is installed, certain curios provides Spell buffs. Default: true
-	ironBuff = true
-	#If enabled, Ender Dragon's Fireballs will leave clouds that damages even undead and will not hit itself. Default: false
-	betterDragonFireball = false
-	#If there's a Block of Lapis Lazuli below, Lava interacting with water will generate Ominous Stone. Default: true
-	ominousStoneGenerator = true
-
 [Blocks]
 	#How many ticks until Void Frames returns back to Locked State after being used, Default: 24000
 	#Range: > 0
@@ -30,6 +18,9 @@
 	pithosRespawn = true
 	#Whether Sculk Grower continues to grow plants without Redstone if it still contains charges. Setting it to false will cause the Sculk Grower to slowly decay its charges, Default: true
 	sculkGrowerContinue = true
+	#How many seconds before Sealer needs to be powered with Soul Energy, Default: 60
+	#Range: > 0
+	sealerIntervalCost = 60
 	#Add mobs that Hook Bells don't work on. 
 	#To do so, enter the namespace ID of the mob, like "minecraft:zombie, minecraft:skeleton".
 	hookBellBlackList = []
@@ -62,6 +53,9 @@
 	crystalBallRespawn = true
 	#Whether Shrieking Obelisk can prevent or stop Raids, Default: true
 	ShriekObeliskRaid = true
+	#The amount of Soul Energy used to power the Sealer, Default: 1
+	#Range: > 0
+	sealerCost = 1
 	#Whether Shrieking Obelisk can prevent Pillager Patrols, Default: true
 	ShriekObeliskPatrol = true
 	#How much Charges is given to the Sculk Grower whenever it absorbs Soul Energy, Default: 100
@@ -187,7 +181,7 @@
 	starterBook = false
 	#Show the Ominous Charm Bad Omen amount in Gui, Default: true
 	ocGuiShow = true
-	#Entities part of a Player's Grimoire of Goodwill will not take most damage from said Player rather than just spells, Default: false
+	#Entities part of a Player's Grimoire of Goodwill will not take most damage from said Player rather than just spells, Default: true
 	goodwillNoDamage = false
 	#Show currently equipped focus on Wand/Staff in Gui, Default: true
 	focusGuiShow = true
@@ -206,6 +200,8 @@
 	arcaUndying = true
 	#Entities part of a Player's Grimoire of Goodwill will be protected by the Player's servants, Default: true
 	goodwillServantGuard = true
+	#Show how much soul energy is added or removed on the Soul Energy Bar, Default: true
+	showChange = true
 	#Vertical Position of where the Soul Energy Bar is located, Default: -5
 	#Range: > -2147483647
 	soulGuiVertical = -5
@@ -238,4 +234,18 @@
 	maxArcaSouls = 200000
 	#Allows player movement if Focus/Brew Wheel are open, Default: true
 	wheelGuiMovement = true
+
+["Mod Compat/Vanilla Changes"]
+	#If L_Ender's Cataclysm is installed, pouring Lava onto Void Fluid source blocks will turn it into Void Stones. Default: true
+	cataclysmVoidStone = true
+	#If Iron's Spells and Spellbooks is installed, certain robes provides Spell resistances. Default: true
+	robesIronResist = true
+	#If Iron's Spells and Spellbooks is installed, certain curios provides Spell buffs. Default: true
+	ironBuff = true
+	#If enabled, Ender Dragon's Fireballs will leave clouds that damages even undead and will not hit itself. Default: false
+	betterDragonFireball = false
+	#Change Soul Fire behavior to give Soul Burn effect instead of simply burning entities. Default: true
+	soulFireBurn = true
+	#If there's a Block of Lapis Lazuli below, Lava interacting with water will generate Ominous Stone. Default: true
+	ominousStoneGenerator = true
 

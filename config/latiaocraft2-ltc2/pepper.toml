@@ -49,6 +49,8 @@
 	#Count obtained by igniting a Wild Red Pepper with Gunpowder / 通过火药点燃野生红辣椒获取火爆辣椒的数量
 	#Range: 0 ~ 128
 	JalapenoCountWild = 4
+	#Enable the Gunpowder dispenser behavior / 是否允许启用火药的发射器行为
+	EnableGunpowderDispenserBehavior = true
 
 ["Wither Pepper / 凋灵辣椒"]
 	#Does the Wild Wither Pepper apply the Wither effect to nearby entities / 野生凋灵辣椒是否会向附近生物施加凋零效果

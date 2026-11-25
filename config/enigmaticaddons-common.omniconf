@@ -16,6 +16,9 @@
     # Whether or not Astral Spear should be enabled. [default: true, synchronized: yes]
     B:AstralSpearEnabled=true
 
+    # Whether or not Bottle of Penance should be enabled. [default: true, synchronized: yes]
+    B:BottleofPenanceEnabled=true
+
     # Whether or not Charm of Hell Blade should be enabled. [default: true, synchronized: yes]
     B:CharmofHellBladeEnabled=true
 
@@ -45,6 +48,9 @@
 
     # Whether or not False Justice should be enabled. [default: true, synchronized: yes]
     B:FalseJusticeEnabled=true
+
+    # Whether or not Flawless Forging Gem should be enabled. [default: true, synchronized: yes]
+    B:FlawlessForgingGemEnabled=true
 
     # Whether or not Forgers Gem should be enabled. [default: true, synchronized: yes]
     B:ForgersGemEnabled=true
@@ -117,6 +123,9 @@
 
     # Whether or not Ring of Ultimate Luxury should be enabled. [default: true, synchronized: yes]
     B:RingofUltimateLuxuryEnabled=true
+
+    # Whether or not Sacred Crystal should be enabled. [default: true, synchronized: yes]
+    B:SacredCrystalEnabled=true
 
     # Whether or not Sanguinary Hunting Handbook should be enabled. [default: true, synchronized: yes]
     B:SanguinaryHuntingHandbookEnabled=true

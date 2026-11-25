@@ -1,0 +1,13 @@
+
+#Client Camera & Visual Effects
+[client]
+	#Multiplier for camera trauma shake intensity (0.0 disables shake).
+	#Range: 0.0 ~ 2.0
+	cameraShakeIntensity = 1.0
+	#Enable dynamic Dutch-angle camera roll driven by grapple balance.
+	enableCameraRoll = true
+	#Enable dynamic FOV push and kick effects during dash, grapple, and finisher.
+	enableCameraFovEffects = true
+	#Enable 3-tick client-side visual hitstop on finisher impact.
+	enableFinisherHitstop = true
+
