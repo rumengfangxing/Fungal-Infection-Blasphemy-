@@ -1,0 +1,1705 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "minecraft:bread",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_beef",
+      "required": false
+    },
+    {
+      "id": "minecraft:beef",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_porkchop",
+      "required": false
+    },
+    {
+      "id": "minecraft:porkchop",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_chicken",
+      "required": false
+    },
+    {
+      "id": "minecraft:chicken",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_mutton",
+      "required": false
+    },
+    {
+      "id": "minecraft:mutton",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_rabbit",
+      "required": false
+    },
+    {
+      "id": "minecraft:rabbit",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_cod",
+      "required": false
+    },
+    {
+      "id": "minecraft:cod",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_salmon",
+      "required": false
+    },
+    {
+      "id": "minecraft:salmon",
+      "required": false
+    },
+    {
+      "id": "minecraft:tropical_fish",
+      "required": false
+    },
+    {
+      "id": "minecraft:baked_potato",
+      "required": false
+    },
+    {
+      "id": "minecraft:potato",
+      "required": false
+    },
+    {
+      "id": "minecraft:carrot",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_carrot",
+      "required": false
+    },
+    {
+      "id": "minecraft:beetroot",
+      "required": false
+    },
+    {
+      "id": "minecraft:dried_kelp",
+      "required": false
+    },
+    {
+      "id": "minecraft:beetroot_soup",
+      "required": false
+    },
+    {
+      "id": "minecraft:mushroom_stew",
+      "required": false
+    },
+    {
+      "id": "minecraft:rabbit_stew",
+      "required": false
+    },
+    {
+      "id": "minecraft:suspicious_stew",
+      "required": false
+    },
+    {
+      "id": "minecraft:apple",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_apple",
+      "required": false
+    },
+    {
+      "id": "minecraft:enchanted_golden_apple",
+      "required": false
+    },
+    {
+      "id": "minecraft:pumpkin_pie",
+      "required": false
+    },
+    {
+      "id": "minecraft:cake",
+      "required": false
+    },
+    {
+      "id": "minecraft:melon_slice",
+      "required": false
+    },
+    {
+      "id": "minecraft:sweet_berries",
+      "required": false
+    },
+    {
+      "id": "minecraft:glow_berries",
+      "required": false
+    },
+    {
+      "id": "minecraft:honey_bottle",
+      "required": false
+    },
+    {
+      "id": "minecraft:chorus_fruit",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bacon_and_eggs",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:baked_cod_stew",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:beef_stew",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cabbage_rolls",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chicken_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:dumplings",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fish_stew",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fried_rice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:hamburger",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:honey_glazed_ham",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:kelp_roll",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mushroom_rice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:noodle_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pasta_with_meatballs",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pasta_with_mutton_chop",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pumpkin_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:ratatouille",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:roast_chicken",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:shepherds_pie",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:squid_ink_pasta",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:steak_and_potatoes",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stuffed_potato",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stuffed_pumpkin",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:vegetable_noodles",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:vegetable_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bone_broth",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cod_roll",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:salmon_roll",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mutton_wrap",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:barbecue_stick",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bacon_sandwich",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chicken_sandwich",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:egg_sandwich",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fruit_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mixed_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:nether_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:gleaming_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:apple_cider",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:melon_juice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:hot_cocoa",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:glow_berry_custard",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:melon_popsicle",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cake_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:apple_pie_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chocolate_pie_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pumpkin_pie_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:sweet_berry_cheesecake_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:grilled_salmon",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_bacon",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_chicken_cuts",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_cod_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_mutton_chops",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_salmon_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_rice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fried_egg",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bacon",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chicken_cuts",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mutton_chops",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:beef_patty",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:ham",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:minced_beef",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cod_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:salmon_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cabbage",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:onion",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:tomato",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cabbage_leaf",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:wheat_dough",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:raw_pasta",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pumpkin_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:straw",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:dog_food",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:horse_feed",
+      "required": false
+    },
+    {
+      "id": "goetydelight:apollyon_cake",
+      "required": false
+    },
+    {
+      "id": "goetydelight:apollyon_cake_slice",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ascension_cod_stew",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ascension_lollipop",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ascension_mooncake",
+      "required": false
+    },
+    {
+      "id": "goetydelight:promotion_hard_candy",
+      "required": false
+    },
+    {
+      "id": "goetydelight:apocalyptium_popsicle",
+      "required": false
+    },
+    {
+      "id": "goetydelight:apocalyptium_cod",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ancient_enchanted_golden_apple",
+      "required": false
+    },
+    {
+      "id": "goetydelight:crystal_candy",
+      "required": false
+    },
+    {
+      "id": "goetydelight:dimensional_jell",
+      "required": false
+    },
+    {
+      "id": "goetydelight:lichs_chaos_stew",
+      "required": false
+    },
+    {
+      "id": "goetydelight:bone_lord_ash_rice",
+      "required": false
+    },
+    {
+      "id": "goetydelight:night_heart_pea_soup",
+      "required": false
+    },
+    {
+      "id": "goetydelight:unholy_communion",
+      "required": false
+    },
+    {
+      "id": "goetydelight:quietus_marrow",
+      "required": false
+    },
+    {
+      "id": "goetydelight:skull_shot",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ten_thousand_poison_feast",
+      "required": false
+    },
+    {
+      "id": "goetydelight:full_spider_feast",
+      "required": false
+    },
+    {
+      "id": "goetydelight:villagers_feast",
+      "required": false
+    },
+    {
+      "id": "goetydelight:bowl_of_snap_unholy_tripe",
+      "required": false
+    },
+    {
+      "id": "goetydelight:stuffed_tall_skull_rice",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ring_packed_void_gel_jelly",
+      "required": false
+    },
+    {
+      "id": "goetydelight:baklava",
+      "required": false
+    },
+    {
+      "id": "goetydelight:biscat",
+      "required": false
+    },
+    {
+      "id": "goetydelight:candy_fish",
+      "required": false
+    },
+    {
+      "id": "goetydelight:sauce_grilled_candy_fish",
+      "required": false
+    },
+    {
+      "id": "goetydelight:coldlemonleaf",
+      "required": false
+    },
+    {
+      "id": "goetydelight:crisp_biscuit",
+      "required": false
+    },
+    {
+      "id": "goetydelight:cry_sugar_pack",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ectoplasm_jelly",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ectoplasmic_melon",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ectoplasmic_melon_salad",
+      "required": false
+    },
+    {
+      "id": "goetydelight:frog_leg_sandwich",
+      "required": false
+    },
+    {
+      "id": "goetydelight:hidden_pancake",
+      "required": false
+    },
+    {
+      "id": "goetydelight:magic_quartz_cookie",
+      "required": false
+    },
+    {
+      "id": "goetydelight:menemen_with_bread",
+      "required": false
+    },
+    {
+      "id": "goetydelight:nether_style_fried_egg_sandwich",
+      "required": false
+    },
+    {
+      "id": "goetydelight:nether_wart_omelette",
+      "required": false
+    },
+    {
+      "id": "goetydelight:warped_wart_omelette",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ominous_ice_cream",
+      "required": false
+    },
+    {
+      "id": "goetydelight:polarice",
+      "required": false
+    },
+    {
+      "id": "goetydelight:quick_growing_seed_popcorn",
+      "required": false
+    },
+    {
+      "id": "goetydelight:royal_cake",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ruby_hard_candy",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ruby_syrup",
+      "required": false
+    },
+    {
+      "id": "goetydelight:shawarma",
+      "required": false
+    },
+    {
+      "id": "goetydelight:sunshine_sugar_bun",
+      "required": false
+    },
+    {
+      "id": "goetydelight:sweet_berry_pudding",
+      "required": false
+    },
+    {
+      "id": "goetydelight:taiyaki",
+      "required": false
+    },
+    {
+      "id": "goetydelight:thermal_pulse_pie",
+      "required": false
+    },
+    {
+      "id": "goetydelight:exotic_breakfast",
+      "required": false
+    },
+    {
+      "id": "goetydelight:onion_pork_chop_rice",
+      "required": false
+    },
+    {
+      "id": "goetydelight:jungle_salad",
+      "required": false
+    },
+    {
+      "id": "goetydelight:creamy_berry_fish_paste_dumpling_with_chocolate_sauce",
+      "required": false
+    },
+    {
+      "id": "goetydelight:blue_ectoplasmic_sundae",
+      "required": false
+    },
+    {
+      "id": "goetydelight:sundae_of_the_philosophers_potion",
+      "required": false
+    },
+    {
+      "id": "goetydelight:possible_holy_representative",
+      "required": false
+    },
+    {
+      "id": "goetydelight:unholy_sauce",
+      "required": false
+    },
+    {
+      "id": "goetydelight:boiling_blood_brew",
+      "required": false
+    },
+    {
+      "id": "goetydelight:grape_slush",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ominous_ramune",
+      "required": false
+    },
+    {
+      "id": "goetydelight:pure_drink",
+      "required": false
+    },
+    {
+      "id": "goetydelight:tainted_drink",
+      "required": false
+    },
+    {
+      "id": "goetydelight:raki",
+      "required": false
+    },
+    {
+      "id": "goetydelight:liquid_void_tea_drink",
+      "required": false
+    },
+    {
+      "id": "goetydelight:spider_egg_bubble_tea",
+      "required": false
+    },
+    {
+      "id": "goetydelight:spider_egg_bubble_tea_2",
+      "required": false
+    },
+    {
+      "id": "goetydelight:stone_sword_skewer",
+      "required": false
+    },
+    {
+      "id": "goetydelight:pi_pie",
+      "required": false
+    },
+    {
+      "id": "goetydelight:shark_gummy",
+      "required": false
+    },
+    {
+      "id": "goetydelight:doom_cookie",
+      "required": false
+    },
+    {
+      "id": "goetydelight:atonement_voucher_wraped_cod",
+      "required": false
+    },
+    {
+      "id": "goetydelight:forbidden_soup_bun",
+      "required": false
+    },
+    {
+      "id": "goetydelight:frenzied_fungus_pop_rocks",
+      "required": false
+    },
+    {
+      "id": "goetydelight:metamorphic_scent_fruit",
+      "required": false
+    },
+    {
+      "id": "goetydelight:false_proverbs",
+      "required": false
+    },
+    {
+      "id": "goetydelight:hao_zi",
+      "required": false
+    },
+    {
+      "id": "goetydelight:roast_hao_zi",
+      "required": false
+    },
+    {
+      "id": "goetydelight:flattened_hao_zi",
+      "required": false
+    },
+    {
+      "id": "goetydelight:corpse_maggot",
+      "required": false
+    },
+    {
+      "id": "goetydelight:roasted_corpse_maggots",
+      "required": false
+    },
+    {
+      "id": "goetydelight:rotten_corpse_maggot_feast",
+      "required": false
+    },
+    {
+      "id": "goetydelight:toxic_meal",
+      "required": false
+    },
+    {
+      "id": "goetydelight:rejected_dark_meat_soup",
+      "required": false
+    },
+    {
+      "id": "goetydelight:eternal_refusal_of_black_meat_soup",
+      "required": false
+    },
+    {
+      "id": "goetydelight:obsidian_thick_soup",
+      "required": false
+    },
+    {
+      "id": "goetydelight:bear_paw",
+      "required": false
+    },
+    {
+      "id": "goetydelight:braised_bear_paw",
+      "required": false
+    },
+    {
+      "id": "goetydelight:shark_fin",
+      "required": false
+    },
+    {
+      "id": "goetydelight:cooked_shark_fin",
+      "required": false
+    },
+    {
+      "id": "goetydelight:bream",
+      "required": false
+    },
+    {
+      "id": "goetydelight:cooked_bream",
+      "required": false
+    },
+    {
+      "id": "goetydelight:roast_needle",
+      "required": false
+    },
+    {
+      "id": "goetydelight:roast_spider_egg",
+      "required": false
+    },
+    {
+      "id": "goetydelight:poached_spider_egg",
+      "required": false
+    },
+    {
+      "id": "goetydelight:poached_nether_wart_egg",
+      "required": false
+    },
+    {
+      "id": "goetydelight:roast_laowang",
+      "required": false
+    },
+    {
+      "id": "goetydelight:roast_laowang_ear",
+      "required": false
+    },
+    {
+      "id": "goetydelight:roast_laowang_feet",
+      "required": false
+    },
+    {
+      "id": "goetydelight:roast_laowang_head",
+      "required": false
+    },
+    {
+      "id": "goetydelight:roast_laowang_leg",
+      "required": false
+    },
+    {
+      "id": "goetydelight:boat_plate",
+      "required": false
+    },
+    {
+      "id": "goetydelight:boat_stuffed_roasted_warden_body",
+      "required": false
+    },
+    {
+      "id": "goetydelight:boat_stuffed_roasted_warden_hand",
+      "required": false
+    },
+    {
+      "id": "goetydelight:boat_stuffed_roasted_warden_head",
+      "required": false
+    },
+    {
+      "id": "goetydelight:boat_stuffed_roasted_warden_leg",
+      "required": false
+    },
+    {
+      "id": "goetydelight:boat_stuffed_roasted_warden_soup",
+      "required": false
+    },
+    {
+      "id": "ltc2:latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_red_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_sweet_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_white_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_black_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_green_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_yellow_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_jalapeno_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_frost_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_sahara_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_jolokia_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_bloody_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_complained_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_umbrvol_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_endbond_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:underground_oil_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:cleanse_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_red_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_sweet_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_white_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_black_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_green_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_yellow_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_jalapeno_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_frost_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_sahara_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_jolokia_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_bloody_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_complained_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_umbrvol_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_pepper_endbond_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_underground_oil_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rare_cleanse_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_red_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_sweet_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_white_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_black_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_green_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_yellow_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_jalapeno_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_frost_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_sahara_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_jolokia_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_bloody_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_complained_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_umbrvol_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_pepper_endbond_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_underground_oil_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:superior_cleanse_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_red_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_sweet_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_white_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_black_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_green_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_yellow_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_jalapeno_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_frost_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_sahara_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_jolokia_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_bloody_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_complained_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_umbrvol_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_pepper_endbond_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_underground_oil_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:treasure_cleanse_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_red_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_sweet_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_white_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_black_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_green_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_yellow_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_jalapeno_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_frost_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_sahara_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_jolokia_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_bloody_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_complained_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_umbrvol_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_pepper_endbond_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_underground_oil_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:delicacy_cleanse_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:blaze_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:cinder_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:copper_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:diamond_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:netherite_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:enchanted_copper_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:enchanted_diamond_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:enchanted_netherite_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:enchanted_wither_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:wither_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:enchanter_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:farmers_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:evil_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:fiery_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:gingermeow_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:hotaurum_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:huaji_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:star_huaji_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:shiny_star_huaji_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:naga_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:plr_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:poseidon_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:soylatiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:rotbulb_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:sjkd_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:thmy_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:time_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:undying_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:wardenzola_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:xishenxudong_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:yeti_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:duplishape_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:chirencqr_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:cwqs_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:unprocessed_latiao",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_red",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_red_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_sweet",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_sweet_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_white",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_white_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_black",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_black_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_green",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_green_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_yellow",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_yellow_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_jalapeno",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_jalapeno_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_frost",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_frost_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_sahara",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_sahara_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_jolokia",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_jolokia_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_bloody",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_bloody_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_complained",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_complained_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_umbrvol",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_umbrvol_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_endbond",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_endbond_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_wither",
+      "required": false
+    },
+    {
+      "id": "ltc2:pepper_soul_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:cleanse_powder",
+      "required": false
+    },
+    {
+      "id": "ltc2:wheat_powder",
+      "required": false
+    },
+    {
+      "id": "spore:biomass_bacon",
+      "required": false
+    },
+    {
+      "id": "spore:brain_noodles",
+      "required": false
+    },
+    {
+      "id": "spore:decayed_limbs",
+      "required": false
+    },
+    {
+      "id": "spore:decayed_torso",
+      "required": false
+    },
+    {
+      "id": "spore:eldritch_sushi",
+      "required": false
+    },
+    {
+      "id": "spore:fiber_stew",
+      "required": false
+    },
+    {
+      "id": "spore:fleshy_ribs",
+      "required": false
+    },
+    {
+      "id": "spore:fried_wing_membrane",
+      "required": false
+    },
+    {
+      "id": "spore:fungal_burger",
+      "required": false
+    },
+    {
+      "id": "spore:fungal_sauce",
+      "required": false
+    },
+    {
+      "id": "spore:heart_kebab",
+      "required": false
+    },
+    {
+      "id": "spore:roasted_heart_kebab",
+      "required": false
+    },
+    {
+      "id": "spore:meaty_icecream",
+      "required": false
+    },
+    {
+      "id": "spore:organoid_soup",
+      "required": false
+    },
+    {
+      "id": "spore:roasted_tumor",
+      "required": false
+    },
+    {
+      "id": "spore:sausage",
+      "required": false
+    },
+    {
+      "id": "spore:slice_of_heartpie",
+      "required": false
+    },
+    {
+      "id": "spore:stuffed_abomination",
+      "required": false
+    },
+    {
+      "id": "spore:stuffed_torso",
+      "required": false
+    },
+    {
+      "id": "spore:tendon_gum",
+      "required": false
+    },
+    {
+      "id": "spore:vigil_eye_soup",
+      "required": false
+    },
+    {
+      "id": "spore:amalgamated_roast",
+      "required": false
+    },
+    {
+      "id": "biomancy:nutrient_bar",
+      "required": false
+    },
+    {
+      "id": "biomancy:nutrient_paste",
+      "required": false
+    },
+    {
+      "id": "biomancy:nutrients",
+      "required": false
+    },
+    {
+      "id": "biomancy:mob_marrow",
+      "required": false
+    },
+    {
+      "id": "biomancy:withered_mob_marrow",
+      "required": false
+    },
+    {
+      "id": "biofactory:nutrients_fluid_bottle",
+      "required": false
+    },
+    {
+      "id": "fib:fib_logo",
+      "required": false
+    },
+    {
+      "id": "fib:concentrated_biomass",
+      "required": false
+    },
+    {
+      "id": "fib:baguette_king",
+      "required": false
+    },
+    {
+      "id": "goety:spider_egg",
+      "required": false
+    },
+    {
+      "id": "goety:wartful_egg",
+      "required": false
+    },
+    {
+      "id": "goety:warped_wartful_egg",
+      "required": false
+    },
+    {
+      "id": "create:builders_tea",
+      "required": false
+    },
+    {
+      "id": "create:chocolate_glazed_berries",
+      "required": false
+    },
+    {
+      "id": "create:honeyed_apple",
+      "required": false
+    },
+    {
+      "id": "create:sweet_roll",
+      "required": false
+    },
+    {
+      "id": "createaddition:cake_base_baked",
+      "required": false
+    },
+    {
+      "id": "create_biotech:butter",
+      "required": false
+    },
+    {
+      "id": "create_biotech:super_butter",
+      "required": false
+    },
+    {
+      "id": "fib_mod:spring_and_autumn_intestines",
+      "required": false
+    },
+    {
+      "id": "fib_mod:canned_mushrooms",
+      "required": false
+    },
+    {
+      "id": "fib_mod:wild_dog_milk",
+      "required": false
+    },
+    {
+      "id": "ltc2:illage_sundae",
+      "required": false
+    },
+    {
+      "id": "ltc2:gelpitaya_lime_pudding",
+      "required": false
+    },
+    {
+      "id": "ltc2:sculk_mint_milk_green",
+      "required": false
+    },
+    {
+      "id": "ltc2:abpepper_mocha",
+      "required": false
+    },
+    {
+      "id": "ltc2:hotaurum_kwat_toast",
+      "required": false
+    },
+    {
+      "id": "ltc2:hotaurum_kwat_toast_slice",
+      "required": false
+    },
+    {
+      "id": "ltc2:sanguinary_doria",
+      "required": false
+    },
+    {
+      "id": "ltc2:mushroom_creme",
+      "required": false
+    },
+    {
+      "id": "ltc2:purifying_juice",
+      "required": false
+    },
+    {
+      "id": "ltc2:illage_lime",
+      "required": false
+    },
+    {
+      "id": "ltc2:sculk_mint",
+      "required": false
+    }
+  ]
+}

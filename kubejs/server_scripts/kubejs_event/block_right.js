@@ -86,7 +86,7 @@ const BLOCK_CONFIGS = [
         results: [
             { name: '成功',          weight: 75, breakBlock: true,  giveLoot: true,  effects: [],damage: 0, message: '§a✓ 一锤砸开！' },
             { name: '惩罚-破坏',     weight: 20, breakBlock: true,  giveLoot: false, effects: [], damage: 0, message: '§c砸得太重，东西全毁了。' },
-            { name: '惩罚-不破坏',   weight: 5, breakBlock: false, giveLoot: false, effects: [{id:'mining_fatigue',duration:10,amplifier:2}], damage: 1, message: '§c震得你手发麻...' }
+            { name: '惩罚-不破坏',   weight: 5, breakBlock: false, giveLoot: false, effects: [{id:'minecraft:mining_fatigue',duration:10,amplifier:2}], damage: 1, message: '§c震得你手发麻...' }
         ]
     },
     {
@@ -110,7 +110,7 @@ const BLOCK_CONFIGS = [
         results: [
             { name: '成功',          weight: 90, breakBlock: true,  giveLoot: true,  effects: [],damage: 0, message: '§a✓ 修剪成功！' },
             { name: '惩罚-破坏',     weight: 5, breakBlock: true,  giveLoot: false, effects: [], damage: 0, message: '§c剪坏了...。' },
-            { name: '惩罚-不破坏',   weight: 5, breakBlock: false, giveLoot: false, effects: [{id:'mining_fatigue',duration:10,amplifier:2}], damage: 6, message: '§c剪到手了,痛！' }
+            { name: '惩罚-不破坏',   weight: 5, breakBlock: false, giveLoot: false, effects: [{id:'minecraft:mining_fatigue',duration:10,amplifier:2}], damage: 6, message: '§c剪到手了,痛！' }
         ]
     },
 ////墙壁残躯
@@ -183,7 +183,7 @@ const BLOCK_CONFIGS = [
         results: [
             { name: '成功',          weight: 75, breakBlock: true,  giveLoot: true,  effects: [],damage: 0, message: '§a✓ 一锤砸开！' },
             { name: '惩罚-破坏',     weight: 20, breakBlock: true,  giveLoot: false, effects: [], damage: 0, message: '§c砸得太重，东西全毁了。' },
-            { name: '惩罚-不破坏',   weight: 5, breakBlock: false, giveLoot: false, effects: [{id:'mining_fatigue',duration:10,amplifier:2}], damage: 1, message: '§c震得你手发麻...' }
+            { name: '惩罚-不破坏',   weight: 5, breakBlock: false, giveLoot: false, effects: [{id:'minecraft:mining_fatigue',duration:10,amplifier:2}], damage: 1, message: '§c震得你手发麻...' }
         ]
     },
     {
@@ -207,7 +207,7 @@ const BLOCK_CONFIGS = [
         results: [
             { name: '成功',          weight: 90, breakBlock: true,  giveLoot: true,  effects: [],damage: 0, message: '§a✓ 修剪成功！' },
             { name: '惩罚-破坏',     weight: 5, breakBlock: true,  giveLoot: false, effects: [], damage: 0, message: '§c剪坏了...。' },
-            { name: '惩罚-不破坏',   weight: 5, breakBlock: false, giveLoot: false, effects: [{id:'mining_fatigue',duration:10,amplifier:2}], damage: 6, message: '§c剪到手了,痛！' }
+            { name: '惩罚-不破坏',   weight: 5, breakBlock: false, giveLoot: false, effects: [{id:'minecraft:mining_fatigue',duration:10,amplifier:2}], damage: 6, message: '§c剪到手了,痛！' }
         ]
     },
 ////冰冻残骸
@@ -256,7 +256,7 @@ const BLOCK_CONFIGS = [
         results: [
             { name: '成功',          weight: 75, breakBlock: true,  giveLoot: true,  effects: [],damage: 0, message: '§a✓ 一锤砸开！' },
             { name: '惩罚-破坏',     weight: 20, breakBlock: true,  giveLoot: false, effects: [], damage: 0, message: '§c砸得太重，东西全毁了。' },
-            { name: '惩罚-不破坏',   weight: 5, breakBlock: false, giveLoot: false, effects: [{id:'mining_fatigue',duration:10,amplifier:2}], damage: 1, message: '§c震得你手发麻...' }
+            { name: '惩罚-不破坏',   weight: 5, breakBlock: false, giveLoot: false, effects: [{id:'minecraft:mining_fatigue',duration:10,amplifier:2}], damage: 1, message: '§c震得你手发麻...' }
         ]
     },
     {
@@ -278,7 +278,7 @@ const BLOCK_CONFIGS = [
         text: "摸索中",
         replaceWith: null,
         results: [
-            { name: '惩罚',   weight: 100, breakBlock: false, giveLoot: false, effects: [{id:'mining_fatigue',duration:10,amplifier:2}], damage: 1, message: '§c太冷了,或许得换个工具(锤或锯)...' }
+            { name: '惩罚',   weight: 100, breakBlock: false, giveLoot: false, effects: [{id:'minecraft:mining_fatigue',duration:10,amplifier:2}], damage: 1, message: '§c太冷了,或许得换个工具(锤或锯)...' }
         ]
     }
 ]
@@ -487,6 +487,7 @@ PlayerEvents.tick(function(event) {
         delayCache[dk + '_exec'] = undefined
         delete delayCache[dk + '_rcKey']
         delete resolvedCache[rcKey]
+        restoreSlow(player)
         return
     }
 

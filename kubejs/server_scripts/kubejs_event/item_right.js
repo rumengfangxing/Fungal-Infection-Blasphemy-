@@ -12,14 +12,14 @@ const itemRightHandlers = {
 	// 万灵药
 	'goety:undeath_potion': function(event) {
 		const { player } = event
-		if (getFungifiedStage(attacker) == 0) return
+		if (getFungifiedStage(player) == 0) return
 		player.setStatusMessage(Text.translate('item.goety.undeath_potion.tip.failed'))
 		event.cancel()
 	},
 	// 真菌化道具
 	'fib:fungified_potion': function(event) {
 		const { player, item } = event
-		if (player.nbt?.ForgeCaps['goety:lichdom']?.lichdom == 1) {
+		if (player.nbt && player.nbt.ForgeCaps && player.nbt.ForgeCaps['goety:lichdom'] && player.nbt.ForgeCaps['goety:lichdom'].lichdom == 1) {
 			player.setStatusMessage(Text.translate('item.fib.fungified_potion.tip.failed.lichdom'))
 			return
 		}

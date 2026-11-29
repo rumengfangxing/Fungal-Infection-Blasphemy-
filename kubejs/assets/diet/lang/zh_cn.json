@@ -1,0 +1,8 @@
+{
+  "groups.diet.filling.name": "充实",
+  "groups.diet.filling.tooltip": "关联生命上限、护甲与极端环境温度抗性",
+  "groups.diet.nutrition.name": "营养",
+  "groups.diet.nutrition.tooltip": "关联生命百分比回复与受治疗效果",
+  "groups.diet.delicious.name": "美味",
+  "groups.diet.delicious.tooltip": "关联攻击力与暴击率"
+}

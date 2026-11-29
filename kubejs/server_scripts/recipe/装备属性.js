@@ -24,7 +24,7 @@ global.eqHelper = {
     legs: 'legendarysurvivaloverhaul:legs_resistance',
     feet: 'legendarysurvivaloverhaul:feet_resistance',
     heatTemp: 'legendarysurvivaloverhaul:heating_temperature',
-    surHeat: 'legendarysuruality:heat_resistance',
+    surHeat: 'legendarysurvivaloverhaul:heat_resistance',
     spellPow: 'goety_revelation:spell_power',
     spellMul: 'goety_revelation:spell_power_multiplier',
     castDur: 'goety_revelation:cast_duration',

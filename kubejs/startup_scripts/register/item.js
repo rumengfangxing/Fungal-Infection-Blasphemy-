@@ -57,11 +57,16 @@ StartupEvents.registry('item', event => {
 			.effect('minecraft:regeneration', 600, 1, 1) // 30s
 			.fastToEat()
 	})
+	// 浓缩生物质: 高营养压缩口粮
+	// 原为 hunger 30 / saturation 128 + saturation II 30分钟, 单次进食即可
+	// 永久满饱和, 严重挤压其他食物与饮食三围系统的价值, 故重平衡为
+	// 中等饱食 + 短时再生, 定位为"应急补给"而非"免饥饿神器"。
 	event.create('fib:concentrated_biomass').food(food => {
 		food
-			.hunger(30)
-			.saturation(128)
-			.effect('minecraft:saturation', 36000, 1, 1) // 30m
+			.hunger(12)
+			.saturation(1.0)
+			.effect('minecraft:regeneration', 200, 1, 1) // 10s 再生 I
+			.effect('minecraft:saturation', 200, 0, 1) // 10s 饱和 I
 			.fastToEat()
 	})
 	
