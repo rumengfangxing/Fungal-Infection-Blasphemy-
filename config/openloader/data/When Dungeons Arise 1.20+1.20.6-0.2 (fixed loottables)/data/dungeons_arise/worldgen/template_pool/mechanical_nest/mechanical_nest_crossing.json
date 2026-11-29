@@ -6,7 +6,7 @@
       "weight": 10,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_crossing_0",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -15,7 +15,7 @@
       "weight": 10,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_crossing_1",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -24,7 +24,7 @@
       "weight": 3,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_crossing_2",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -33,7 +33,7 @@
       "weight": 3,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_crossing_3",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -42,7 +42,7 @@
       "weight": 3,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_crossing_4",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -51,7 +51,7 @@
       "weight": 3,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_crossing_5",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -60,7 +60,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_crossing_6",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -69,7 +69,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_crossing_7",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -78,7 +78,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_crossing_8",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -87,7 +87,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_crossing_9",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -96,7 +96,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_crossing_10",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -105,7 +105,7 @@
       "weight": 8,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_bridge_3",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }

@@ -6,7 +6,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_spawner_0",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -15,7 +15,7 @@
       "weight": 2,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_spawner_1",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -24,7 +24,7 @@
       "weight": 2,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_spawner_2",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -33,7 +33,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_spawner_3",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -42,7 +42,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_spawner_4",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -51,7 +51,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_spawner_5",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -60,7 +60,7 @@
       "weight": 2,
       "element": {
         "location": "dungeons_arise:mechanical_nest/mechanical_nest_spawner_6",
-        "processors": "dungeons_arise:mechanical_nest_main",
+        "processors": "dungeons_arise:fib_infect_t3_mechanical",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }

@@ -6,7 +6,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:shiraz_palace/shiraz_palace_part_13",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t4",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }

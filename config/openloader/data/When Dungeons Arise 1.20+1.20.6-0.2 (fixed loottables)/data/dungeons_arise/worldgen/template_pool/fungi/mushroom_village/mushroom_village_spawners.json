@@ -6,7 +6,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mushroom_village/mushroom_village_piglin_brute_0",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t2",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -15,7 +15,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mushroom_village/mushroom_village_piglin_brute_1",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t2",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -24,7 +24,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mushroom_village/mushroom_village_piglin_brute_2",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t2",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -33,7 +33,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mushroom_village/mushroom_village_piglin_brute_3_mounted",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t2",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -42,7 +42,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mushroom_village/mushroom_village_piglin_crossbow_0",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t2",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -51,7 +51,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:mushroom_village/mushroom_village_piglin_crossbow_1_mounted",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t2",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }

@@ -6,7 +6,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:fishing_hut/fishing_hut_main",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "rigid",
         "element_type": "minecraft:legacy_single_pool_element"
       }

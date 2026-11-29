@@ -6,7 +6,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:bathhouse/bathhouse_base_0",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -15,7 +15,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:bathhouse/bathhouse_base_1",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -24,7 +24,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:bathhouse/bathhouse_base_2",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -33,7 +33,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:bathhouse/bathhouse_base_3",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -42,7 +42,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:bathhouse/bathhouse_base_4",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -51,7 +51,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:bathhouse/bathhouse_base_5",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }

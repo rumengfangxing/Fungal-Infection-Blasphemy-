@@ -1,21 +1,22 @@
 {
   "name": "civil_adventure.faction.fungal.name",
-  "color": "#7B1FA2",
-  "min_dominance_score": 10.0,
+  "color": "#7CB342",
+  "min_dominance_score": 32.0,
   "structures": [
-    "spore:biomass_tower",
-    "spore:cathedral",
+    "dungeons_arise:abandoned_temple",
+    "dungeons_arise:bathhouse",
+    "dungeons_arise:ceryneian_hind",
+    "dungeons_arise:fishing_hut",
+    "dungeons_arise:greenwood_pub",
+    "dungeons_arise:jungle_tree_house",
+    "dungeons_arise:lighthouse",
+    "dungeons_arise:merchant_campsite",
+    "dungeons_arise:small_prairie_house",
+    "dungeons_arise:wishing_well",
     "spore:cell",
-    "spore:celltower",
-    "spore:church",
-    "spore:hospital",
-    "spore:iceberg_mines",
-    "spore:lab",
     "spore:lodge",
-    "spore:mass_grave",
     "spore:military_camp",
-    "spore:mines",
-    "spore:prison"
+    "spore:mass_grave"
   ],
   "structure_base_score": 500.0,
   "entity_whitelist": {
@@ -368,51 +369,15 @@
     "attributes": [
       {
         "attribute": "minecraft:generic.attack_damage",
-        "amount": 0.25,
-        "operation": 2
-      },
-      {
-        "attribute": "minecraft:generic.armor",
-        "amount": 0.25,
-        "operation": 2
-      },
-      {
-        "attribute": "minecraft:generic.armor_toughness",
-        "amount": 0.25,
+        "amount": 0.1,
         "operation": 2
       },
       {
         "attribute": "minecraft:generic.max_health",
-        "amount": 0.35,
+        "amount": 0.1,
         "operation": 2
-      },
-      {
-        "attribute": "goety_revelation:resistance",
-        "amount": 0.2,
-        "operation": 0
       }
     ],
-    "effects": [
-      {
-        "effect": "fib:frost_resistance",
-        "duration": 600,
-        "amplifier": 2
-      },
-      {
-        "effect": "minecraft:jump_boost",
-        "duration": 300,
-        "amplifier": 1
-      },
-      {
-        "effect": "minecraft:regeneration",
-        "duration": 300,
-        "amplifier": 2
-      },
-      {
-        "effect": "attributeslib:vitality",
-        "duration": 300,
-        "amplifier": 2
-      }
-    ]
+    "effects": []
   }
 }

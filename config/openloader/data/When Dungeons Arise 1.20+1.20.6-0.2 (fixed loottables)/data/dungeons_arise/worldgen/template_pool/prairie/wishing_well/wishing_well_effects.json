@@ -6,7 +6,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:wishing_well/wishing_well_effect_0_speed",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -15,7 +15,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:wishing_well/wishing_well_effect_1_regen",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -24,7 +24,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:wishing_well/wishing_well_effect_2_wither",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -33,7 +33,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:wishing_well/wishing_well_effect_3_resistance",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -42,7 +42,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:wishing_well/wishing_well_effect_4_haste",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }

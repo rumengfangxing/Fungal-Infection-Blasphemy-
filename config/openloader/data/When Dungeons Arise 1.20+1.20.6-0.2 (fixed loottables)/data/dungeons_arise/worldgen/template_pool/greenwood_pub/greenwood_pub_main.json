@@ -6,7 +6,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:greenwood_pub/greenwood_pub_0",
-        "processors": "dungeons_arise:greenwood_pub_main",
+        "processors": "dungeons_arise:fib_infect_t1_greenwood_pub",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }

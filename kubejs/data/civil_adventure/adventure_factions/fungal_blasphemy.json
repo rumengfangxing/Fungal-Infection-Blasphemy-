@@ -1,0 +1,154 @@
+{
+  "name": "civil_adventure.faction.fungal_blasphemy.name",
+  "color": "#B71C1C",
+  "min_dominance_score": 50.0,
+  "structures": [
+    "dungeons_arise:keep_kayra",
+    "dungeons_arise:shiraz_palace",
+    "dungeons_arise:plague_asylum",
+    "dungeons_arise:infested_temple",
+    "spore:cathedral",
+    "spore:prison"
+  ],
+  "structure_base_score": 2500.0,
+  "entity_whitelist": {
+    "tags": [
+      "#civil_adventure:fungal_entities"
+    ],
+    "entities": [
+      "spore:bairn",
+      "spore:biobloob",
+      "spore:bloater",
+      "spore:braiomil",
+      "spore:braurei",
+      "spore:brot",
+      "spore:brute",
+      "spore:busser",
+      "spore:chemist",
+      "spore:claw",
+      "spore:conductor",
+      "spore:delusioner",
+      "spore:gargoyle",
+      "spore:gastgaber",
+      "spore:gazenbreacher",
+      "spore:gorgon",
+      "spore:griefer",
+      "spore:grober",
+      "spore:hevoker",
+      "spore:hevoker_arm",
+      "spore:hindenburg",
+      "spore:hivetumor",
+      "spore:hohlfresser",
+      "spore:hollen",
+      "spore:howitzer",
+      "spore:howler",
+      "spore:hvindicator",
+      "spore:inebriater",
+      "spore:inf_contruct",
+      "spore:inf_diseased_villager",
+      "spore:inf_drowned",
+      "spore:inf_evoker",
+      "spore:inf_hazmat",
+      "spore:inf_human",
+      "spore:inf_husk",
+      "spore:inf_pillager",
+      "spore:inf_player",
+      "spore:inf_villager",
+      "spore:inf_vindicator",
+      "spore:inf_wanderer",
+      "spore:inf_witch",
+      "spore:inquisitor",
+      "spore:jagd",
+      "spore:knight",
+      "spore:kraken",
+      "spore:lacerator",
+      "spore:leaper",
+      "spore:leviathan",
+      "spore:licker",
+      "spore:mephitic",
+      "spore:mound",
+      "spore:naiad",
+      "spore:orge",
+      "spore:plagued",
+      "spore:protector",
+      "spore:proto",
+      "spore:reaper",
+      "spore:reconstructor",
+      "spore:saugling",
+      "spore:scamper",
+      "spore:scavenger",
+      "spore:sieger",
+      "spore:slasher",
+      "spore:specter",
+      "spore:spitter",
+      "spore:stahl",
+      "spore:stalker",
+      "spore:thorn",
+      "spore:umarmed",
+      "spore:usurper",
+      "spore:vanguard",
+      "spore:verfall",
+      "spore:verfall_head",
+      "spore:verva",
+      "spore:vigil",
+      "spore:volatele",
+      "spore:wendigo"
+    ]
+  },
+  "blocks": [],
+  "tags": {
+    "is_tag": "civil_adventure:is_fungal_blasphemy",
+    "not_tag": "civil_adventure:not_fungal_blasphemy"
+  },
+  "dominant_buffs": {
+    "attributes": [
+      {
+        "attribute": "minecraft:generic.attack_damage",
+        "amount": 0.4,
+        "operation": 2
+      },
+      {
+        "attribute": "minecraft:generic.armor",
+        "amount": 0.35,
+        "operation": 2
+      },
+      {
+        "attribute": "minecraft:generic.armor_toughness",
+        "amount": 0.35,
+        "operation": 2
+      },
+      {
+        "attribute": "minecraft:generic.max_health",
+        "amount": 0.5,
+        "operation": 2
+      },
+      {
+        "attribute": "goety_revelation:resistance",
+        "amount": 0.3,
+        "operation": 0
+      }
+    ],
+    "effects": [
+      {
+        "effect": "fib:frost_resistance",
+        "duration": 600,
+        "amplifier": 2
+      },
+      {
+        "effect": "minecraft:regeneration",
+        "duration": 300,
+        "amplifier": 3
+      },
+      {
+        "effect": "attributeslib:vitality",
+        "duration": 300,
+        "amplifier": 3
+      }
+    ]
+  },
+  "dominance_broadcast": {
+    "title": "§4【该地区已易主】",
+    "slogan": "§c亵渎降临：该区域已落入【菌疫亵渎派系】控制之下",
+    "sound": "minecraft:entity.wither.spawn"
+  }
+}

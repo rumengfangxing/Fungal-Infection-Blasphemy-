@@ -6,7 +6,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:thornborn_towers/thornborn_towers_roof_0",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t3",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -15,7 +15,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:thornborn_towers/thornborn_towers_hanging_big_bottom",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t3",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -24,7 +24,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:thornborn_towers/thornborn_towers_hanging_big_top",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t3",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -33,7 +33,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:thornborn_towers/thornborn_towers_bridge_2_terminator",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t3",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -42,7 +42,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:thornborn_towers/thornborn_towers_hanging_bridge_1_small_terminator",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t3",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -51,7 +51,7 @@
       "weight": 4,
       "element": {
         "location": "dungeons_arise:thornborn_towers/thornborn_towers_hanging_bridge_2_medium_terminator",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t3",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }

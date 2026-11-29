@@ -7,8 +7,8 @@
   ],
   "placement": {
     "salt": 960752028,
-    "spacing": 63,
-    "separation": 26,
+    "spacing": 95,
+    "separation": 65,
     "type": "minecraft:random_spread",
     "exclusion_zone": {
       "chunk_count": 10,

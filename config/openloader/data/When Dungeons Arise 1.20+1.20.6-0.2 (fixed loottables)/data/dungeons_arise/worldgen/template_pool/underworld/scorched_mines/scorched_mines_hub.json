@@ -6,7 +6,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:scorched_mines/scorched_mines_hub_part_0",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t2",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -15,7 +15,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:scorched_mines/scorched_mines_hub_part_1",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t2",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -24,7 +24,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:scorched_mines/scorched_mines_hub_part_2",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t2",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -33,7 +33,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:scorched_mines/scorched_mines_hub_part_3",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t2",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }

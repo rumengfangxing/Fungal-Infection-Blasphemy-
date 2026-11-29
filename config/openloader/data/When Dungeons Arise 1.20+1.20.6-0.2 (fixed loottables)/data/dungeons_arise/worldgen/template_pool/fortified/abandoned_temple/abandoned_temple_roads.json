@@ -6,7 +6,7 @@
       "weight": 4,
       "element": {
         "location": "dungeons_arise:abandoned_temple/abandoned_road_0",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "terrain_matching",
         "element_type": "minecraft:single_pool_element"
       }
@@ -15,7 +15,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:abandoned_temple/abandoned_road_1",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "terrain_matching",
         "element_type": "minecraft:single_pool_element"
       }
@@ -24,7 +24,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:abandoned_temple/abandoned_road_entrance",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t1",
         "projection": "terrain_matching",
         "element_type": "minecraft:single_pool_element"
       }

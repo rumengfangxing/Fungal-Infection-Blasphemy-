@@ -6,7 +6,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:plague_asylum/plague_asylum_cell_normal_0",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t4",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -15,7 +15,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:plague_asylum/plague_asylum_cell_normal_1",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t4",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -24,7 +24,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:plague_asylum/plague_asylum_cell_normal_2",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t4",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -33,7 +33,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:plague_asylum/plague_asylum_cell_normal_3",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t4",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -42,7 +42,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:plague_asylum/plague_asylum_cell_normal_4",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t4",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -51,7 +51,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:plague_asylum/plague_asylum_cell_normal_5",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t4",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -60,7 +60,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:plague_asylum/plague_asylum_cell_normal_6",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t4",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -69,7 +69,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:plague_asylum/plague_asylum_cell_security_0",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t4",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -78,7 +78,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:plague_asylum/plague_asylum_cell_security_1",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t4",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -87,7 +87,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:plague_asylum/plague_asylum_cell_security_2",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t4",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -96,7 +96,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:plague_asylum/plague_asylum_cell_security_3",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t4",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
@@ -105,7 +105,7 @@
       "weight": 1,
       "element": {
         "location": "dungeons_arise:plague_asylum/plague_asylum_cell_security_4",
-        "processors": "minecraft:empty",
+        "processors": "dungeons_arise:fib_infect_t4",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
