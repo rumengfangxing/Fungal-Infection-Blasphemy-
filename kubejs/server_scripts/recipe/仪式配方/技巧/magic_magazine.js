@@ -6,7 +6,7 @@ ServerEvents.recipes(event => {
             "item": "enigmaticlegacy:thicc_scroll"
         },
         "craftType": "magic",
-        "research": "fib:soul_research",
+        "research": "forging_arts",
         "soulCost": 3000,
         "duration": 10,
         "ingredients": [

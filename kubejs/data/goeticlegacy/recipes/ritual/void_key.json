@@ -5,11 +5,13 @@
     "item": "minecraft:blaze_rod"
   },
   "craftType": "end",
-  "research": "soul_research",
+  "research": "stars",
   "soulCost": 10,
   "duration": 10,
   "ingredients": [
-    { "item": "goety:void_echo" }
+    {
+      "item": "goety:void_echo"
+    }
   ],
   "result": {
     "item": "goety:void_key",

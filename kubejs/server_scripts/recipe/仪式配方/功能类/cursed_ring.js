@@ -6,7 +6,6 @@ ServerEvents.recipes(event => {
             "item": "enigmaticlegacy:cursed_stone"
         },
         "craftType": "star",
-        "research":"forbidden",  //该条用于前置（阅读禁书卷轴）
         "soulCost": 10000,  //每秒灵魂消耗
         "duration": 10,  //持续时间
         "ingredients": [

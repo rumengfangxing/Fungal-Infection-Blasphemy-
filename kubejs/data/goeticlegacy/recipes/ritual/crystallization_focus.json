@@ -1,0 +1,29 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:iron_hide_focus"
+  },
+  "craftType": "geoturgy",
+  "research": "elemental_creation",
+  "duration": 30,
+  "soulCost": 15,
+  "ingredients": [
+    {
+      "tag": "goeticlegacy:ritual_deepslate"
+    },
+    {
+      "item": "minecraft:amethyst_block"
+    },
+    {
+      "item": "goeticlegacy:geomancy_core"
+    },
+    {
+      "item": "goeticlegacy:geomancy_core"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:crystallization_focus",
+    "count": 1
+  }
+}

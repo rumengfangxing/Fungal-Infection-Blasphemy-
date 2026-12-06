@@ -1,12 +1,324 @@
 {
+	autofocus_id: "4F1B000500000001"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "circle"
 	filename: "52A27E23FEBA1075"
 	group: "3940671EEBB12B1A"
-	icon: "lightmanscurrency:trading_core"
+	icon: "lightmanscurrency:atm_card"
 	id: "52A27E23FEBA1075"
-	order_index: 3
+	order_index: 4
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "4F1B000500000001"
+			x: -7.5d
+			y: 0.0d
+			title: "&6废土筹码 · 货币入门"
+			subtitle: "以 Lightman 货币体系重启交换秩序"
+			icon: "lightmanscurrency:atm_card"
+			description: [ "末世之中，枪炮能赢得战斗，但贸易与后勤才能赢得战争。", "- 熟悉本包的货币分级、钱包与 ATM 银行卡系统，把冗余战利品转化为流通资本。", "", "{\"text\":\"🔗 直达玩法指南 · 玩转经济（42 节点全教程）\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3D8CE0333D7EE683\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达玩法指南 · 玩转经济（42 节点全教程）\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000021"
+					item: "lightmanscurrency:atm_card"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000032"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000500000002"
+			x: -5.0d
+			y: -1.5d
+			title: "贸易终端与自动商铺"
+			subtitle: "打造全天候跨维物流网络"
+			icon: "lightmanscurrency:item_trader_interface"
+			description: [ "部署贸易机、收银机与&6物品交易接口（item_trader_interface）&r，将机械动力产线与商业库存直连！", "", "{\"text\":\"🔗 查看《玩转经济》成为银行家\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6BF6E5C80A3EB609\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《玩转经济》成为银行家\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000022"
+					item: "lightmanscurrency:item_trader_interface"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000033"
+					type: "xp"
+					xp: 45
+				}
+			]
+			dependencies: [ "4F1B000500000001" ]
+			shape: "gear"
+		}
+		{
+			id: "4F1B000500000009"
+			x: -5.0d
+			y: 1.5d
+			title: "&a风味餐饮 · 料理商行"
+			subtitle: "将手艺/料理乐事高星菜肴变成硬通货"
+			icon: "farmersdelight:skillet"
+			description: [ "本包的食物大一统体系让高星复合料理（提升 Diet 三围与 LSO 抗寒/抗热）在联机和探险中极具价值。", "- 搭建自动化农场与厨锅/煎锅产线，为整支队伍或活城行商供应顶级干粮！", "", "{\"text\":\"🔗 查阅《百科 · 饮食三围与风味烹饪》\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 饮食三围与风味烹饪》\"}}" ]
+			tasks: [
+				{
+					id: "4F1B330100000001"
+					title: "建立稳定餐饮补给线"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000034"
+					type: "xp"
+					xp: 35
+				}
+			]
+			dependencies: [ "4F1B000500000001" ]
+		}
+		{
+			id: "4F1B000500000003"
+			x: -2.5d
+			y: 0.0d
+			title: "&b极寒活城商路"
+			subtitle: "联络人类行商，打通跨维度补给"
+			icon: "fib:frozen_key"
+			description: [ "持冰封之钥进入极寒活城，与 Civillis 庇护下的人类行商建立高价值物资交换。", "- 提示：高阶&4《该隐》&r玩家会被人类活城排斥，若队伍里有专职【经营者】居中周旋，全队后勤将如虎添翼！", "", "{\"text\":\"🔗 返回主线 · 极寒稀疏活城\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000003\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 极寒稀疏活城\"}}", "{\"text\":\"🔗 查阅《生态 · 文礼与行商生态》\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000003\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《生态 · 文礼与行商生态》\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000023"
+					item: "fib:frozen_key"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000035"
+					type: "xp"
+					xp: 55
+				}
+			]
+			dependencies: [ "4F1B000500000002", "4F1B000500000009" ]
+			min_required_dependencies: 1
+		}
+		{
+			id: "4F1B000500000010"
+			x: 0.0d
+			y: -2.5d
+			title: "&e遗物收藏 · 别乱撕宝藏袋！"
+			subtitle: "把完整遗物交给真正懂行的人"
+			icon: "minecraft:emerald"
+			description: [ "你在废土探险中缴获的&e亡灵大军宝藏袋（undead_army_treasure_bag）&r等战利品，与其急着拆开，不如完整留存交给有意收藏的商人换取稀有筹码！" ]
+			tasks: [
+				{
+					id: "4F1B330200000001"
+					title: "记住遗物完整交易技巧"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000036"
+					type: "xp"
+					xp: 35
+				}
+			]
+			dependencies: [ "4F1B000500000003" ]
+			optional: true
+		}
+		{
+			id: "4F1B000500000011"
+			x: 0.0d
+			y: 2.5d
+			title: "&a文明扩张 · 城镇中心"
+			subtitle: "以 Civillis 文明体系凝聚商贸重镇"
+			icon: "civil:civil_detector"
+			description: [ "结合文明检测器、刷怪祭坛控制与城镇中心建设，把你的交易枢纽升级为高安全等级活城！", "", "{\"text\":\"🔗 直达玩法指南 · 文礼城镇中心\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"178E3EB62F91B671\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达玩法指南 · 文礼城镇中心\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000024"
+					item: "civil:civil_detector"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000037"
+					type: "xp"
+					xp: 55
+				}
+			]
+			dependencies: [ "4F1B000500000003" ]
+			shape: "rsquare"
+		}
+		{
+			id: "4F1B000500000004"
+			x: 2.5d
+			y: 0.0d
+			title: "&6&l个人定义 · 经营者"
+			subtitle: "以筹码与交易终端联通整片废土"
+			icon: "lightmanscurrency:cash_register"
+			description: [ "&6【个人定义里程碑 · 激活「经营者」维度】", "本任务为&e个人任务&r！建立跨维贸易网络与稳定金融循环，即在你的档案中点亮&6【经营者】&r。", "", "{\"text\":\"🔗 查看我的实时六维档案\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B090100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看我的实时六维档案\"}}", "{\"text\":\"🔗 前往《构筑》强化城镇防线\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《构筑》强化城镇防线\"}}" ]
+			tasks: [
+				{
+					id: "4F1B330300000001"
+					title: "我已建立废土商业网络"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000038"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "4F1B270000000003"
+					auto: "enabled"
+					command: "/gamestage add @p fib_dim_merchant"
+					elevate_perms: true
+					silent: true
+					title: "激活个人维度：经营者"
+					type: "command"
+				}
+			]
+			dependencies: [ "4F1B000500000003" ]
+			shape: "octagon"
+			size: 1.5d
+		}
+		{
+			id: "4F1B000500000005"
+			x: 5.0d
+			y: -1.5d
+			title: "军工与弹药外贸"
+			subtitle: "向队友与废土佣兵批量供给弹药与模组"
+			icon: "fib:t2_equipment_module"
+			description: [ "打通硝石火药、黄铜弹壳与 T1/T2装备组件供应链，让前线佣兵再无弹药焦虑。", "", "{\"text\":\"🔗 前往《佣兵》查看弹药与模组产线\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》查看弹药与模组产线\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000025"
+					item: "fib:t2_equipment_module"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000039"
+					type: "xp"
+					xp: 75
+				}
+			]
+			dependencies: [ "4F1B000500000004" ]
+			shape: "gear"
+		}
+		{
+			id: "4F1B000500000006"
+			x: 5.0d
+			y: 1.5d
+			title: "&d暗网黑市 · 古卷流通"
+			subtitle: "交易 T3–T4 稀缺大世界古卷"
+			icon: "fib:old_world_relic_scroll"
+			description: [ "第 3 层 7 张消耗品大世界古卷极其珍贵。擅长经营的商人可通过高价收购、地牢委托与黑市调配，帮全队补齐卡关古卷！", "", "{\"text\":\"🔗 查阅全 21 张卷轴与古卷出处\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅全 21 张卷轴与古卷出处\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000026"
+					item: "fib:old_world_relic_scroll"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000003A"
+					type: "xp"
+					xp: 95
+				}
+			]
+			dependencies: [ "4F1B000500000004" ]
+			shape: "diamond"
+		}
+		{
+			id: "4F1B000500000007"
+			x: 7.5d
+			y: -1.5d
+			title: "秩序重建 · 市政方碑与商贸核心"
+			subtitle: "竖起废土市政方碑，统合文礼商路与旅客生态"
+			icon: "civil_adventure:town_hall_monolith"
+			description: [ "立起&6市政方碑（civil_adventure:town_hall_monolith）&r，正式宣告你的聚落迈入自治商贸时代！", "- 配合&b冒险区压制核心（adventure_suppressor）&r与&e旅客欢呼信物（traveler_token）&r打造繁荣的雇佣与贸易中心。", "- &7（注：探索废土收集休战协议仍可在后期合成稀有信物，本节点先以实装完整模型的市政方碑作为阶段凭证。）" ]
+			tasks: [
+				{
+					id: "4F1B220000000027"
+					item: "civil_adventure:town_hall_monolith"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000003B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			dependencies: [ "4F1B000500000005" ]
+			shape: "hexagon"
+		}
+		{
+			id: "4F1B000500000008"
+			x: 7.5d
+			y: 1.5d
+			title: "&6无名酒馆 · 灰色中立港"
+			subtitle: "连该隐也能交易的边缘情报站"
+			icon: "minecraft:lantern"
+			description: [ "即便队友步入三阶《该隐》遭到活城排斥，废土边缘的灰色商路与无名酒馆仍留着一丝交易缝隙。", "", "{\"text\":\"🔗 查看《该隐》双重排斥破局指南\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000010\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《该隐》双重排斥破局指南\"}}" ]
+			tasks: [
+				{
+					id: "4F1B330400000001"
+					title: "打通废土灰色情报网络"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000003C"
+					type: "xp"
+					xp: 85
+				}
+			]
+			dependencies: [ "4F1B000500000006" ]
+		}
+		{
+			id: "4F1B000500000012"
+			x: 10.0d
+			y: 0.0d
+			title: "&6&l废土商王 · 跨维财阀"
+			subtitle: "以财富托举终末清算"
+			icon: "minecraft:gold_block"
+			description: [ "你的资本网已横跨主世界死城、极寒活城与炼狱前哨。带着满仓顶级补给迈向第五幕终局！", "", "{\"text\":\"🔗 返回主线 · 第五幕终末清算\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 第五幕终末清算\"}}" ]
+			tasks: [
+				{
+					id: "4F1B330500000001"
+					title: "我的商路已覆盖全废土"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000003D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			dependencies: [ "4F1B000500000007", "4F1B000500000008" ]
+			shape: "hexagon"
+			size: 1.3d
+			min_required_dependencies: 1
+		}
+	]
 	title: "经营"
 }

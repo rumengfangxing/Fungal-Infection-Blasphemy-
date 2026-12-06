@@ -1,0 +1,296 @@
+{
+	autofocus_id: "4F1B090100000001"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4F1B000900000001"
+	group: "21B93F40B013EE45"
+	icon: "minecraft:writable_book"
+	id: "4F1B000900000001"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"你的当前角色原型："
+				"&e{\"translate\":\"quest_enhance.player_persistent_data\",\"with\":[\"key:fib_archetype_name\",\"i18n:false\"]}&r"
+				""
+				"所属去处：&b{\"translate\":\"quest_enhance.player_persistent_data\",\"with\":[\"key:fib_archetype_group\",\"i18n:false\"]}&r"
+				"判词：&7「{\"translate\":\"quest_enhance.player_persistent_data\",\"with\":[\"key:fib_archetype_desc\",\"i18n:false\"]}」&r"
+				""
+				"&8聊天栏输入 /fib_dim 可实时刷新并打印已点亮的维度列表。&r"
+				""
+				"{\"text\":\"🔗 返回五幕主线 · 灾变纪年\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回五幕主线 · 灾变纪年\"}}"
+				"{\"text\":\"🔗 前往终末清算结算页\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往终末清算结算页\"}}"
+			]
+			icon: "minecraft:writable_book"
+			id: "4F1B090100000001"
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "随时查询当前角色原型与判词"
+			tasks: [
+				{
+					id: "4F1B091000000001"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&6你的实时六维档案"
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			description: [
+				"&a【第一组 · 人类社会内】&r（学者 / 佣兵 / 构筑者）"
+				"——有围墙，有名字，有人等你回来。"
+				""
+				"&d【第二组 · 边界之上】&r（禁忌学者 / 经营者 / &4该隐&r）"
+				"——不被地图收录，无名之人的酒馆，没有回来，只有经过。"
+				""
+				"&c【唯一硬约束】&r：想点亮&4该隐&r，必须先点亮&5禁忌学者&r（其余 5 维可自由任意组合，构成数学完备的 47 种合法原型）。"
+				""
+				"{\"text\":\"🔗 查看主线 · 越界抉择节点\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000018\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看主线 · 越界抉择节点\"}}"
+				"{\"text\":\"🔗 前往《魔法》禁忌学者红线\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》禁忌学者红线\"}}"
+			]
+			icon: "enigmaticlegacy:cursed_ring"
+			id: "4F1B090100000002"
+			shape: "rsquare"
+			size: 1.4d
+			subtitle: "所有维度皆可共存，唯独该隐绑定禁忌"
+			tasks: [
+				{
+					id: "4F1B091000000002"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "两大去处与唯一硬约束"
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			description: [ "主轴：Create 机械动力产线、科学研究卷轴、医疗温控与精密工程。", "", "所属去处：第一组 · 人类社会内。", "", "{\"text\":\"🔗 直达《科学》学者里程碑\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000200000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《科学》学者里程碑\"}}" ]
+			icon: "fib:scientific_scroll"
+			id: "4F1B090200000001"
+			shape: "circle"
+			subtitle: "个人 Stage: fib_dim_scholar"
+			tasks: [
+				{
+					id: "4F1B091100000001"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&b学者（科学）"
+			x: -7.5d
+			y: 0.5d
+		}
+		{
+			description: [ "主轴：Goety 仪式、21 张研究卷轴推导与古卷收集；研读「意识接管」后解锁《&4该隐》章节。", "", "所属去处：第二组 · 边界之上。", "", "{\"text\":\"🔗 直达《魔法》禁忌学者里程碑\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《魔法》禁忌学者里程碑\"}}" ]
+			icon: "fib:consciousness_takeover_scroll"
+			id: "4F1B090200000002"
+			shape: "circle"
+			subtitle: "个人 Stage: fib_dim_forbidden"
+			tasks: [
+				{
+					id: "4F1B091100000002"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&d禁忌学者（魔法）"
+			x: -4.5d
+			y: 0.5d
+		}
+		{
+			description: [ "主轴：Civillis 文明区扩建、太阳能/RTG 电力、温控基建与空间交通。", "", "所属去处：第一组 · 人类社会内。", "", "{\"text\":\"🔗 直达《构筑》构筑者里程碑\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《构筑》构筑者里程碑\"}}" ]
+			icon: "fib_mod:vault_gate"
+			id: "4F1B090200000003"
+			shape: "circle"
+			subtitle: "个人 Stage: fib_dim_builder"
+			tasks: [
+				{
+					id: "4F1B091100000003"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&a构筑者（构筑）"
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			description: [ "主轴：货币金融、自动贸易终端、古卷/禁书倒卖与无名酒馆跨界流通。", "", "所属去处：第二组 · 边界之上。", "", "{\"text\":\"🔗 直达《经营》经营者里程碑\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《经营》经营者里程碑\"}}" ]
+			icon: "lightmanscurrency:trading_core"
+			id: "4F1B090200000004"
+			shape: "circle"
+			subtitle: "个人 Stage: fib_dim_merchant"
+			tasks: [
+				{
+					id: "4F1B091100000004"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&6经营者（经营）"
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			description: [ "主轴：战术枪械与近战、锻造之艺、T0–T4 地牢突击与斩首原生主脑。", "", "所属去处：第一组 · 人类社会内。", "", "{\"text\":\"🔗 直达《佣兵》佣兵里程碑\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《佣兵》佣兵里程碑\"}}" ]
+			icon: "minecraft:blade_pottery_sherd"
+			id: "4F1B090200000005"
+			shape: "circle"
+			subtitle: "个人 Stage: fib_dim_mercenary"
+			tasks: [
+				{
+					id: "4F1B091100000005"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&c佣兵（佣兵）"
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			description: [ "主轴：0–5 阶真菌异变、战斗生物质虹吸、生物器官联动与双重排斥破局。", "", "所属去处：第二组 · 边界之上（强绑定禁忌学者）。", "", "{\"text\":\"🔗 直达《该隐》一阶里程碑\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《该隐》一阶里程碑\"}}" ]
+			icon: "fib:fungified_potion"
+			id: "4F1B090200000006"
+			shape: "circle"
+			subtitle: "个人 Stage: fib_dim_cain"
+			tasks: [
+				{
+					id: "4F1B091100000006"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&c该隐（真菌化）"
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			description: [
+				"&e【1 维原型 · 5 种】&r"
+				"- 学者 → &f研究员&r（你研究世界，获得理解。你被需要。）"
+				"- 禁忌学者 → &5异端修士&r（你触碰不该碰的东西，社会开始疏远你。）"
+				"- 佣兵 → &c赏金猎人&r（以暴力与战术在废土换取下一天的呼吸。）"
+				"- 经营者 → &6行商&r（在崩塌的秩序间靠信息差与筹码游走。）"
+				"- 构筑者 → &a工程师&r（在反复倾覆的废墟上重新竖起围墙。）"
+				"{@pagebreak}"
+				"&e【2 维原型 · 11 种】&r"
+				"- 学者+禁忌 → 边界科学家 ｜ 学者+佣兵 → 战地研究员"
+				"- 学者+经营 → 科技贩子 ｜ 学者+构筑 → 应用工程师"
+				"- 禁忌+佣兵 → 秘猎者 ｜ 禁忌+经营 → 古物商"
+				"- 禁忌+构筑 → 神秘建筑师 ｜ 禁忌+该隐 → &4深渊回响者&r"
+				"- 佣兵+经营 → 武装商人 ｜ 佣兵+构筑 → 前哨开拓者"
+				"- 经营+构筑 → 定居点管理者"
+			]
+			icon: "minecraft:book"
+			id: "4F1B090300000001"
+			shape: "rsquare"
+			subtitle: "完整原型索引"
+			tasks: [
+				{
+					id: "4F1B091200000001"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "原型图鉴 · 卷一（1–2 维 · 16 种）"
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&e【3 维原型 · 原案 10 种】&r"
+				"- 学者+禁忌+佣兵 → 秘猎研究员 ｜ 学者+禁忌+经营 → 禁书商人"
+				"- 学者+禁忌+构筑 → 范式颠覆者 ｜ &a学者+佣兵+构筑 → 文明火种守护者&r"
+				"- 学者+经营+构筑 → 重建规划师 ｜ 佣兵+经营+构筑 → 边陲军阀"
+				"- 学者+禁忌+该隐 → &4堕落学者&r ｜ 禁忌+佣兵+该隐 → &4被诅咒的狂战士&r"
+				"- 禁忌+经营+该隐 → &4灰色信使&r ｜ 禁忌+构筑+该隐 → &4边境守望者&r"
+				"{@pagebreak}"
+				"&e【3 维完备补齐 · 4 种】&r"
+				"- 学者+佣兵+经营 → 军火掮客（以技术、武力与渠道做废土生意）"
+				"- 禁忌+佣兵+经营 → 黑市猎魔人（左手接禁忌委托，右手销赃换命）"
+				"- 禁忌+佣兵+构筑 → 秘境筑垒者（以禁忌防线与火力死守孤垒）"
+				"- 禁忌+经营+构筑 → 灰域大亨（在地图之外建起只认筹码的据点）"
+			]
+			icon: "minecraft:book"
+			id: "4F1B090300000002"
+			shape: "rsquare"
+			subtitle: "完整原型索引"
+			tasks: [
+				{
+					id: "4F1B091200000002"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "原型图鉴 · 卷二（3 维 · 14 种）"
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&e【4 维原型 · 人类与跨界】&r"
+				"- 学者+禁忌+佣兵+经营 → 深渊商人"
+				"- 学者+禁忌+佣兵+构筑 → 秘卫工程师"
+				"- 学者+佣兵+经营+构筑 → &a废土领袖&r"
+				"- 学者+禁忌+经营+构筑 → 禁区总策划"
+				"- 禁忌+佣兵+经营+构筑 → 荒原暗王"
+				"{@pagebreak}"
+				"&e【4 维原型 · 含该隐线】&r"
+				"- 学者+禁忌+佣兵+该隐 → 深渊猎手"
+				"- 学者+禁忌+经营+该隐 → 被诅咒的古物商"
+				"- 学者+禁忌+构筑+该隐 → 被驱逐的建筑师"
+				"- 禁忌+佣兵+经营+该隐 → 不可归类者"
+				"- 禁忌+佣兵+构筑+该隐 → 边境之王"
+				"- 禁忌+经营+构筑+该隐 → 异界基建狂"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "4F1B090300000003"
+			shape: "rsquare"
+			subtitle: "完整原型索引"
+			tasks: [
+				{
+					id: "4F1B091200000003"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "原型图鉴 · 卷三（4 维 · 11 种）"
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&e【5 维终局原型 · 5 种】&r"
+				"- 除该隐外全满 → &a完整之人&r（最接近全能的人类，但拒绝成为该隐。）"
+				"- 除构筑外全满 → 无旗者（游离于一切归属之外。）"
+				"- 除经营外全满 → 被放逐的建造者（你建造的一切都不属于你。）"
+				"- 除佣兵外全满 → 异界规划师（为两边做规划，两边都不知道你在做什么。）"
+				"- 除学者外全满 → 异端领主（放弃理性研究，凭血肉与铁腕统御边界。）"
+				"{@pagebreak}"
+				"&6【6 维终极唯一原型】&r"
+				"- 六维全满（mask = 63）→ &6&l临界之魂&r"
+				"  「全部拥有。不在任何一侧——你本身就是边界。」"
+			]
+			icon: "minecraft:nether_star"
+			id: "4F1B090300000004"
+			shape: "rsquare"
+			subtitle: "完整原型索引"
+			tasks: [
+				{
+					id: "4F1B091200000004"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "原型图鉴 · 卷四（5–6 维终局 · 6 种）"
+			x: 4.5d
+			y: 3.0d
+		}
+	]
+	title: "百科 · 六维与47原型"
+}

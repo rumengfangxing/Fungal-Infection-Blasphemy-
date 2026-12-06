@@ -5,7 +5,7 @@
     "item": "goety:flame_capture"
   },
   "craftType": "forge",
-  "research": "soul_research",
+  "research": "magic_tools",
   "soulCost": 10,
   "duration": 10,
   "ingredients": [

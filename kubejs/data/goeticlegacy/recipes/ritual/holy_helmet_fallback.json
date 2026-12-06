@@ -14,18 +14,34 @@
     "item": "goety:dark_helmet"
   },
   "craftType": "forge",
-  "research": "forging_arts",
+  "research": "ancient_god_forging_fragment",
   "soulCost": 50,
   "duration": 30,
   "ingredients": [
-    { "item": "goety:void_shard" },
-    { "item": "goety:void_shard" },
-    { "item": "minecraft:gold_ingot" },
-    { "item": "goety:magic_fabric" },
-    { "item": "goety:magic_fabric" },
-    { "item": "goety:mystic_core" },
-    { "item": "goety:mystic_core" },
-    { "item": "goety:spirit_fabric" }
+    {
+      "item": "goety:void_shard"
+    },
+    {
+      "item": "goety:void_shard"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "goety:magic_fabric"
+    },
+    {
+      "item": "goety:magic_fabric"
+    },
+    {
+      "item": "goety:mystic_core"
+    },
+    {
+      "item": "goety:mystic_core"
+    },
+    {
+      "item": "goety:spirit_fabric"
+    }
   ],
   "result": {
     "item": "goeticlegacy:holy_helmet"

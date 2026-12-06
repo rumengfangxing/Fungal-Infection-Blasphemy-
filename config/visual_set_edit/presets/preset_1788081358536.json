@@ -14,17 +14,17 @@
           "variableType": "HEALTH_PERCENT",
           "formulaType": "LINEAR",
           "coefficients": [
-            3.0E-4,
+            1.5E-4,
             0.0
           ],
           "base": 2.0,
-          "clipMinX": 34.0,
+          "clipMinX": 50.0,
           "clipMaxX": NaN,
           "uniqueId": "c22c0f76-a697-4d95-8561-c2eccd992b77",
           "sourceAttributeId": "",
           "scoreboardObjective": "",
           "type": "dynamic_attribute",
-          "customDisplayText": "满血时带有3%百分比回血效果,生命值越少百分比回血越少,直到血量低至34%时不再百分比回血",
+          "customDisplayText": "生命值≥50%时获得最高1.5%的百分比自然回复,血量越低回复越弱",
           "customColor": "#F8005C",
           "showPointer": true
         },
@@ -34,8 +34,8 @@
           "variableType": "HEALTH_PERCENT",
           "formulaType": "LINEAR",
           "coefficients": [
-            -0.01,
-            0.5
+            -0.003,
+            0.15
           ],
           "base": 2.0,
           "clipMinX": NaN,
@@ -44,7 +44,7 @@
           "sourceAttributeId": "",
           "scoreboardObjective": "",
           "type": "dynamic_attribute",
-          "customDisplayText": "生命值低于50%时,血量越低减伤越高,最高50%",
+          "customDisplayText": "生命值≤50%时血量越低减伤越高,最高提供15%伤害抗性",
           "customColor": "#C0C0C0",
           "showPointer": true
         }
@@ -67,21 +67,21 @@
       "effects": [
         {
           "attributeId": "attributeslib:arrow_damage",
-          "operation": "MULTIPLY_TOTAL",
+          "operation": "MULTIPLY_BASE",
           "variableType": "KILL_COUNT_SINCE_EQUIP",
           "formulaType": "LINEAR",
           "coefficients": [
             1.0E-4,
-            0.3
+            0.1
           ],
           "base": 2.0,
           "clipMinX": NaN,
-          "clipMaxX": NaN,
+          "clipMaxX": 3000.0,
           "uniqueId": "9aa4fc77-c7b6-48c0-a94b-34fb97a1ac78",
           "sourceAttributeId": "",
           "scoreboardObjective": "",
           "type": "dynamic_attribute",
-          "customDisplayText": "初始拥有30%弹射物伤害加成,承载的杀孽至多可使加成提升至200%",
+          "customDisplayText": "初始提供10%弹射物伤害加成,随击杀数逐步成长至封顶40%",
           "customColor": "#F8005C",
           "showPointer": true
         }
@@ -104,15 +104,28 @@
       "effects": [
         {
           "target": "ATTACK_TARGET",
-          "mobEffectId": "goety:illague",
-          "amplifier": 4,
-          "durationSeconds": 10,
+          "mobEffectId": "minecraft:wither",
+          "amplifier": 0,
+          "durationSeconds": 5,
           "showParticles": true,
-          "cooldownSeconds": 0,
+          "cooldownSeconds": 4,
           "uniqueId": "ebc7aa5f-321c-450c-be1f-eceef1c8e8c6",
           "type": "potion",
-          "customDisplayText": "你的攻击携带致命的瘟疫",
+          "customDisplayText": "攻击目标每4秒可附加5秒凋零 I",
           "customColor": "#F8005C",
+          "showPointer": true
+        },
+        {
+          "target": "ATTACK_TARGET",
+          "mobEffectId": "attributeslib:grievous",
+          "amplifier": 0,
+          "durationSeconds": 5,
+          "showParticles": true,
+          "cooldownSeconds": 4,
+          "uniqueId": "63b81f20-6947-4a83-94da-513f8e2e61d1",
+          "type": "potion",
+          "customDisplayText": "攻击目标附加5秒重伤 I(抑制目标治疗)",
+          "customColor": "#C0C0C0",
           "showPointer": true
         }
       ],
@@ -136,13 +149,23 @@
           "target": "ATTACK_TARGET",
           "mobEffectId": "torchesbecomesunlight:collapsal",
           "amplifier": 0,
-          "durationSeconds": 5,
+          "durationSeconds": 2,
           "showParticles": true,
-          "cooldownSeconds": 30,
+          "cooldownSeconds": 15,
           "uniqueId": "df3f5c8a-97e1-4c93-8b2e-4475affd94c4",
           "type": "potion",
-          "customDisplayText": "至深的黑暗每30秒可以帮你裹挟住目标一段时间",
+          "customDisplayText": "至深的黑暗每15秒可短暂束缚目标2秒",
           "customColor": "#F8005C",
+          "showPointer": true
+        },
+        {
+          "attributeId": "betterstealth:stealth",
+          "operation": "ADDITION",
+          "amount": 0.15,
+          "uniqueId": "91d0e8c2-11a7-42b0-b97d-194d5b19b2a4",
+          "type": "attribute",
+          "customDisplayText": "+15% 潜行隐蔽",
+          "customColor": "#C0C0C0",
           "showPointer": true
         }
       ],
@@ -166,33 +189,12 @@
           "target": "ATTACK_TARGET",
           "mobEffectId": "minecraft:darkness",
           "amplifier": 0,
-          "durationSeconds": 10,
+          "durationSeconds": 4,
           "showParticles": true,
-          "cooldownSeconds": 0,
+          "cooldownSeconds": 6,
           "uniqueId": "5ba93008-05b7-440f-9080-4ef4523cf494",
           "type": "potion",
-          "customDisplayText": "你的攻击会掠去目标的感官",
-          "customColor": "#F8005C",
-          "showPointer": true
-        },
-        {
-          "activateCommands": [
-            "effect give @e[distance\u003d8] goety:nyctophobia 30 5"
-          ],
-          "mode": "IMPULSE",
-          "repeatIntervalSeconds": 0,
-          "uniqueId": "7b882b18-dbbe-464b-9f74-8a5a7181d356",
-          "trigger": "ACTIVATE",
-          "commands": [
-            "effect give @e[distance\u003d8] goety:nyctophobia 30 5"
-          ],
-          "probability": 1.0,
-          "targetFilter": {
-            "entityTags": []
-          },
-          "cooldownSeconds": 5,
-          "type": "command",
-          "customDisplayText": "周围的生物都会陷入对黑暗的恐惧之中",
+          "customDisplayText": "攻击每6秒可使目标陷入4秒黑暗",
           "customColor": "#F8005C",
           "showPointer": true
         },
@@ -205,9 +207,22 @@
           "cooldownSeconds": 0,
           "uniqueId": "38eb0033-d7dd-49e5-8e7d-42fa9c16fa4c",
           "type": "potion",
-          "customDisplayText": "你不会惧怕黑暗",
+          "customDisplayText": "免疫夜恐与黑暗效果",
           "customColor": "gold",
           "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "minecraft:darkness",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "44d75b12-88cf-42d1-86c7-0913d76d09c1",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "gold",
+          "showPointer": false
         }
       ],
       "additionalConditions": [
@@ -227,16 +242,26 @@
       "slotConditions": [],
       "effects": [
         {
-          "target": "SELF",
+          "target": "ATTACK_TARGET",
           "mobEffectId": "goety:wane",
-          "amplifier": 4,
-          "durationSeconds": 10,
+          "amplifier": 0,
+          "durationSeconds": 5,
           "showParticles": true,
-          "cooldownSeconds": 0,
+          "cooldownSeconds": 5,
           "uniqueId": "e7ff4abb-dc4e-4d01-a135-919055a27e23",
           "type": "potion",
-          "customDisplayText": "你的攻击会附带强效的衰弱效果",
+          "customDisplayText": "攻击每5秒附加5秒衰弱 I",
           "customColor": "#F8005C",
+          "showPointer": true
+        },
+        {
+          "attributeId": "goety_revelation:spell_power",
+          "operation": "ADDITION",
+          "amount": 0.15,
+          "uniqueId": "c17e9f11-43ea-4091-a2aa-3df7d4131c4f",
+          "type": "attribute",
+          "customDisplayText": "+15% 法术强度",
+          "customColor": "#C0C0C0",
           "showPointer": true
         }
       ],
@@ -259,14 +284,24 @@
         {
           "target": "SELF",
           "mobEffectId": "goety:fiery_aura",
-          "amplifier": 29,
+          "amplifier": 0,
           "durationSeconds": -1,
           "showParticles": true,
           "cooldownSeconds": 0,
           "uniqueId": "4ba4cfe1-0539-44f3-ba0a-76169251e369",
           "type": "potion",
-          "customDisplayText": "炽热的气场从你周身荡开",
+          "customDisplayText": "常驻炽热气场 I",
           "customColor": "#F8005C",
+          "showPointer": true
+        },
+        {
+          "attributeId": "legendarysurvivaloverhaul:cold_resistance",
+          "operation": "ADDITION",
+          "amount": 1.5,
+          "uniqueId": "e17740be-09e1-4c9a-9002-7721b567f3a2",
+          "type": "attribute",
+          "customDisplayText": "+1.5 抗寒值(极寒环境保温)",
+          "customColor": "#C0C0C0",
           "showPointer": true
         }
       ],
@@ -289,14 +324,24 @@
         {
           "target": "ATTACK_TARGET",
           "mobEffectId": "goety:soul_hunger",
-          "amplifier": 2,
-          "durationSeconds": 10,
+          "amplifier": 0,
+          "durationSeconds": 5,
           "showParticles": true,
-          "cooldownSeconds": 0,
+          "cooldownSeconds": 5,
           "uniqueId": "a2e13805-5013-42b3-a32c-b6c8863f7c48",
           "type": "potion",
-          "customDisplayText": "你的攻击将吞噬目标的灵魂",
+          "customDisplayText": "攻击每5秒附加5秒灵魂饥渴 I",
           "customColor": "#F8005C",
+          "showPointer": true
+        },
+        {
+          "attributeId": "goety_revelation:soul_stealing",
+          "operation": "ADDITION",
+          "amount": 0.15,
+          "uniqueId": "7b2a9d41-6b7c-4f25-83de-5d7fa4570b33",
+          "type": "attribute",
+          "customDisplayText": "+15% 灵魂窃取",
+          "customColor": "#C0C0C0",
           "showPointer": true
         }
       ],
@@ -319,14 +364,24 @@
         {
           "target": "SELF",
           "mobEffectId": "goety:frosty_aura",
-          "amplifier": 19,
+          "amplifier": 0,
           "durationSeconds": -1,
           "showParticles": true,
           "cooldownSeconds": 0,
           "uniqueId": "1fb8ae35-35a0-4a9d-b263-e8c95f2ee1e3",
           "type": "potion",
-          "customDisplayText": "极寒的气场从你周身向外荡开",
+          "customDisplayText": "常驻极寒气场 I",
           "customColor": "#F8005C",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:cold_damage",
+          "operation": "ADDITION",
+          "amount": 3.0,
+          "uniqueId": "a9e4e440-e1aa-4550-a9de-033fa4a82a10",
+          "type": "attribute",
+          "customDisplayText": "+3.0 冰霜附加伤害",
+          "customColor": "#C0C0C0",
           "showPointer": true
         }
       ],
@@ -349,14 +404,24 @@
         {
           "target": "ATTACK_TARGET",
           "mobEffectId": "goety:arrowmantic",
-          "amplifier": 4,
-          "durationSeconds": 20,
+          "amplifier": 1,
+          "durationSeconds": 10,
           "showParticles": true,
-          "cooldownSeconds": 0,
+          "cooldownSeconds": 10,
           "uniqueId": "aa8dda3a-2ff6-4204-93ad-083ec5b489a0",
           "type": "potion",
-          "customDisplayText": "一旦命中目标,此后你的箭矢几乎箭无虚发",
+          "customDisplayText": "命中后10秒内箭矢追踪目标(10秒冷却)",
           "customColor": "#F8005C",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:draw_speed",
+          "operation": "ADDITION",
+          "amount": 0.15,
+          "uniqueId": "83a34be7-14e5-4f4b-b8ae-1cfbb2092348",
+          "type": "attribute",
+          "customDisplayText": "+15% 拉弓速度",
+          "customColor": "#C0C0C0",
           "showPointer": true
         }
       ],
@@ -379,14 +444,24 @@
         {
           "target": "SELF",
           "mobEffectId": "goety:deflective",
-          "amplifier": 49,
+          "amplifier": 0,
           "durationSeconds": -1,
           "showParticles": true,
           "cooldownSeconds": 0,
           "uniqueId": "472b918a-700f-4f6a-9a54-dd26cb49af47",
           "type": "potion",
-          "customDisplayText": "亵渎荣耀之名的箭矢将被原路弹回",
+          "customDisplayText": "常驻偏转护盾 I(一定概率弹开低威胁投射物)",
           "customColor": "#F8005C",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.armor_toughness",
+          "operation": "ADDITION",
+          "amount": 2.0,
+          "uniqueId": "f4c1a0f9-4ef0-4673-a1e8-e97c1e76db18",
+          "type": "attribute",
+          "customDisplayText": "+2.0 盔甲韧性",
+          "customColor": "#C0C0C0",
           "showPointer": true
         }
       ],
@@ -410,13 +485,23 @@
           "target": "ATTACK_TARGET",
           "mobEffectId": "goety:cursed",
           "amplifier": 0,
-          "durationSeconds": 20,
+          "durationSeconds": 6,
           "showParticles": true,
-          "cooldownSeconds": 0,
+          "cooldownSeconds": 6,
           "uniqueId": "8df861ac-785b-4de5-bab0-d4b95a55d922",
           "type": "potion",
-          "customDisplayText": "你的攻击将裹挟致命的诅咒",
+          "customDisplayText": "攻击每6秒可附加6秒诅咒",
           "customColor": "#F8005C",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:crit_damage",
+          "operation": "ADDITION",
+          "amount": 0.2,
+          "uniqueId": "a13224ff-74fc-486b-b4f2-28cb88e25c79",
+          "type": "attribute",
+          "customDisplayText": "+20% 暴击伤害",
+          "customColor": "#C0C0C0",
           "showPointer": true
         }
       ],

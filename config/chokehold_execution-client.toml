@@ -10,4 +10,10 @@
 	enableCameraFovEffects = true
 	#Enable 3-tick client-side visual hitstop on finisher impact.
 	enableFinisherHitstop = true
+	#Show a keybind prompt below the crosshair when an execution target is ready.
+	enableExecutePrompt = true
+	#Show a diamond lock-on marker on the best executable target.
+	enableExecuteTargetMarker = true
+	#Show a brief ActionBar reason when pressing the execute key cannot trigger.
+	enableExecuteFailHint = true
 

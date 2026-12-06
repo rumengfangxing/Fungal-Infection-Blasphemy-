@@ -1,0 +1,40 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goeticlegacy:cursed_metal_lantern"
+  },
+  "craftType": "necroturgy",
+  "soulCost": 15,
+  "duration": 20,
+  "research": "advanced_soul_knowledge",
+  "ingredients": [
+    {
+      "item": "goety:dark_ingot"
+    },
+    {
+      "item": "goety:necrotic_gold_candlestick"
+    },
+    {
+      "item": "goety:haunted_glass"
+    },
+    {
+      "item": "goety:arca"
+    },
+    {
+      "item": "goety:dark_ingot"
+    },
+    {
+      "item": "goety:dark_ingot"
+    },
+    {
+      "item": "goety:magic_emerald"
+    },
+    {
+      "item": "goety:soul_emerald"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:dark_alloy_lantern"
+  }
+}

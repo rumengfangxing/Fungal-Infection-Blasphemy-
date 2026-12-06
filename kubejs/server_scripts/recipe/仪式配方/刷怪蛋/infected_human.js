@@ -6,7 +6,7 @@ ServerEvents.recipes(event => {
             "item": "spore:living_core"
         },
         "craftType": "infect",
-        "research": "fib:soul_research",
+        "research": "neural_invasion",
         "soulCost": 100,
         "duration": 10,
         "ingredients": [

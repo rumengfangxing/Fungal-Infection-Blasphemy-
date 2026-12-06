@@ -5,7 +5,7 @@
     "item": "minecraft:iron_axe"
   },
   "craftType": "forge",
-  "research": "soul_research",
+  "research": "forging_arts",
   "soulCost": 1,
   "duration": 10,
   "ingredients": [

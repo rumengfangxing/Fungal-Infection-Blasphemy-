@@ -56,18 +56,17 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"&4当你选择踏上亵渎之道时，神已经注意到了你，向你降下了七种诅咒"
-				"但是，降下诅咒的同时，你附带上了神性。而这个章节，将引你走上救赎"
-			]
+			description: [ "&4当你选择踏上亵渎之道时，神已经注意到了你，向你降下了七种诅咒", "但是，降下诅咒的同时，你附带上了神性。而这个章节，将引你走上救赎" ]
 			icon: {
 				Count: 1
 				id: "enigmaticlegacy:cursed_ring"
 				tag: {
-					Enchantments: [{
-						id: "minecraft:protection"
-						lvl: 4s
-					}]
+					Enchantments: [
+						{
+							id: "minecraft:protection"
+							lvl: 4s
+						}
+					]
 					RepairCost: 1
 				}
 			}
@@ -84,21 +83,19 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "6683A1464B36BD22"
-				title: "亵渎之罪"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6683A1464B36BD22"
+					title: "亵渎之罪"
+					type: "checkmark"
+				}
+			]
 			x: -6.5d
 			y: 1.5d
 		}
 		{
-			dependencies: ["1E204F8EFA1B384A"]
-			description: [
-				"在主世界的&9地牢&r宝箱中获取（&9要塞&r、&9地牢&r、&9废弃矿井等&r）"
-				""
-				"也可由&e大地之心碎片&r*&b8&r合成"
-			]
+			dependencies: [ "1E204F8EFA1B384A" ]
+			description: [ "在主世界的&9地牢&r宝箱中获取（&9要塞&r、&9地牢&r、&9废弃矿井等&r）", "", "也可由&e大地之心碎片&r*&b8&r合成" ]
 			id: "3A706552C079C1BE"
 			rewards: [
 				{
@@ -117,36 +114,40 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "5D930F3A82AB82B0"
-				item: {
-					Count: 1
-					id: "enigmaticlegacy:earth_heart"
-					tag: {
-						isTainted: 1b
+			tasks: [
+				{
+					id: "5D930F3A82AB82B0"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:earth_heart"
+						tag: {
+							isTainted: 1b
+						}
 					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			x: -3.5d
 			y: 1.5d
 		}
 		{
-			dependencies: ["1E204F8EFA1B384A"]
-			description: ["前往&9下界&r"]
+			dependencies: [ "1E204F8EFA1B384A" ]
+			description: [ "前往&9下界&r" ]
 			id: "001F38B7CCAE5369"
-			tasks: [{
-				dimension: "minecraft:the_nether"
-				id: "22A8BDE7A760A03F"
-				title: "&c下界"
-				type: "dimension"
-			}]
+			tasks: [
+				{
+					dimension: "minecraft:the_nether"
+					id: "22A8BDE7A760A03F"
+					title: "&c下界"
+					type: "dimension"
+				}
+			]
 			x: -5.5d
 			y: -0.5d
 		}
 		{
-			dependencies: ["001F38B7CCAE5369"]
-			description: ["在&9下界&r的宝箱中获得"]
+			dependencies: [ "001F38B7CCAE5369" ]
+			description: [ "在&9下界&r的宝箱中获得" ]
 			id: "5A9CA3E52DF33EBD"
 			rewards: [
 				{
@@ -160,17 +161,19 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "37250F191262E77C"
-				item: "enigmaticaddons:ichor_droplet"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "37250F191262E77C"
+					item: "enigmaticaddons:ichor_droplet"
+					type: "item"
+				}
+			]
 			x: -3.5d
 			y: -1.5d
 		}
 		{
-			dependencies: ["001F38B7CCAE5369"]
-			description: [""]
+			dependencies: [ "001F38B7CCAE5369" ]
+			description: [ "" ]
 			id: "409324332E938DAF"
 			rewards: [
 				{
@@ -184,18 +187,20 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				advancement: "minecraft:nether/summon_wither"
-				criterion: ""
-				id: "606D6F4CED482647"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "minecraft:nether/summon_wither"
+					criterion: ""
+					id: "606D6F4CED482647"
+					type: "advancement"
+				}
+			]
 			x: -4.5d
 			y: -0.5d
 		}
 		{
-			dependencies: ["1E204F8EFA1B384A"]
-			description: ["前往&9末地&r"]
+			dependencies: [ "1E204F8EFA1B384A" ]
+			description: [ "前往&9末地&r" ]
 			id: "1AA618B212673547"
 			rewards: [
 				{
@@ -209,23 +214,21 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				dimension: "minecraft:the_end"
-				icon: "minecraft:end_portal_frame"
-				id: "220FBE685597EC07"
-				title: "&d末地"
-				type: "dimension"
-			}]
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					icon: "minecraft:end_portal_frame"
+					id: "220FBE685597EC07"
+					title: "&d末地"
+					type: "dimension"
+				}
+			]
 			x: -5.5d
 			y: 3.0d
 		}
 		{
-			dependencies: ["1AA618B212673547"]
-			description: [
-				"获得&e星尘&r"
-				""
-				"在&9末地城&r的箱子里获取"
-			]
+			dependencies: [ "1AA618B212673547" ]
+			description: [ "获得&e星尘&r", "", "在&9末地城&r的箱子里获取" ]
 			hide_dependency_lines: true
 			id: "484C334096DC8BB0"
 			rewards: [
@@ -245,22 +248,20 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				advancement: "enigmaticlegacy:main/astral_dust"
-				criterion: ""
-				id: "4EBCAF122C76D3E7"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "enigmaticlegacy:main/astral_dust"
+					criterion: ""
+					id: "4EBCAF122C76D3E7"
+					type: "advancement"
+				}
+			]
 			x: -2.0d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"6F2808BDE3E3FD40"
-				"5A9CA3E52DF33EBD"
-				"3A706552C079C1BE"
-			]
-			description: ["&e大地之心&r+&e恶魂之泪&r+&e灵液滴&r*&b2&r+&e萤石粉&r*&b2&r+&e恶魂之泪&r合成"]
+			dependencies: [ "6F2808BDE3E3FD40", "5A9CA3E52DF33EBD", "3A706552C079C1BE" ]
+			description: [ "&e大地之心&r+&e恶魂之泪&r+&e灵液滴&r*&b2&r+&e萤石粉&r*&b2&r+&e恶魂之泪&r合成" ]
 			hide_dependency_lines: true
 			id: "1DDA11CFFA680429"
 			rewards: [
@@ -280,20 +281,19 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "32B7168AC1E76E8F"
-				item: "enigmaticaddons:pure_heart"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "32B7168AC1E76E8F"
+					item: "enigmaticaddons:pure_heart"
+					type: "item"
+				}
+			]
 			x: -2.0d
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"484C334096DC8BB0"
-				"6F2808BDE3E3FD40"
-			]
-			description: ["&e星尘&r*&b4&r+&e海洋之心&r+&e下界之星&r+&e烈焰粉&r*&b2&r+&e末影之眼&r合成"]
+			dependencies: [ "484C334096DC8BB0", "6F2808BDE3E3FD40" ]
+			description: [ "&e星尘&r*&b4&r+&e海洋之心&r+&e下界之星&r+&e烈焰粉&r*&b2&r+&e末影之眼&r合成" ]
 			hide_dependency_lines: true
 			id: "047A29F7541FDFE3"
 			rewards: [
@@ -313,31 +313,23 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "6A34BB5DC2B652E3"
-				item: {
-					Count: 1
-					id: "enigmaticlegacy:cosmic_heart"
-					tag: { }
+			tasks: [
+				{
+					id: "6A34BB5DC2B652E3"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:cosmic_heart"
+						tag: { }
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			x: -2.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"484C334096DC8BB0"
-				"047A29F7541FDFE3"
-				"1DDA11CFFA680429"
-				"488D619AEC70E17A"
-			]
-			description: [
-				"在&9背包&r中携带该物品&c死亡&r，你所佩戴的&c七咒之戒&r将会转变为&6救赎之戒&r。"
-				""
-				"&e寰宇之心&r+&e纯净之心&r*&b3&r+&e邪恶之石&r+&e星尘&r*&b4&r合成"
-				"&c若你身负极限诅咒(极限模式)，需寻求雷霆之力涤除杂质（将神圣之石丢在地上，使用雷霆轰击即可）&r"
-			]
+			dependencies: [ "484C334096DC8BB0", "047A29F7541FDFE3", "1DDA11CFFA680429", "488D619AEC70E17A" ]
+			description: [ "在&9背包&r中携带该物品&c死亡&r，你所佩戴的&c七咒之戒&r将会转变为&6救赎之戒&r。", "", "&e寰宇之心&r+&e纯净之心&r*&b3&r+&e邪恶之石&r+&e星尘&r*&b4&r合成", "&c若你身负极限诅咒(极限模式)，需寻求雷霆之力涤除杂质（将神圣之石丢在地上，使用雷霆轰击即可）&r" ]
 			id: "6FBDD1B86198FA94"
 			rewards: [
 				{
@@ -352,20 +344,19 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				id: "07ACC5D2DAA3C1A8"
-				item: "enigmaticaddons:bless_stone"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "07ACC5D2DAA3C1A8"
+					item: "enigmaticaddons:bless_stone"
+					type: "item"
+				}
+			]
 			x: -1.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["6FBDD1B86198FA94"]
-			description: [
-				"不要同时戴！不要同时戴！"
-				"会变得不幸"
-			]
+			dependencies: [ "6FBDD1B86198FA94" ]
+			description: [ "不要同时戴！不要同时戴！", "会变得不幸" ]
 			id: "1980502AB09D99A2"
 			rewards: [
 				{
@@ -380,22 +371,20 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				advancement: "enigmaticaddons:main/bless_ring"
-				criterion: ""
-				id: "22DB269BCF11C61D"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "enigmaticaddons:main/bless_ring"
+					criterion: ""
+					id: "22DB269BCF11C61D"
+					type: "advancement"
+				}
+			]
 			x: 0.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["3A706552C079C1BE"]
-			description: [
-				"&e扭曲之心&r"
-				""
-				"&e大地之心&r+&e烈焰粉&r*&b2&r+&e恶魂之泪&r+&e红石粉&r*&b2&r+&e末影之眼&r合成"
-			]
+			dependencies: [ "3A706552C079C1BE" ]
+			description: [ "&e扭曲之心&r", "", "&e大地之心&r+&e烈焰粉&r*&b2&r+&e恶魂之泪&r+&e红石粉&r*&b2&r+&e末影之眼&r合成" ]
 			id: "703A434E5D813D3D"
 			rewards: [
 				{
@@ -414,21 +403,20 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				advancement: "enigmaticlegacy:main/twisted_heart"
-				criterion: ""
-				id: "4C032D238573B415"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "enigmaticlegacy:main/twisted_heart"
+					criterion: ""
+					id: "4C032D238573B415"
+					type: "advancement"
+				}
+			]
 			x: -3.5d
 			y: 2.5d
 		}
 		{
-			dependencies: ["409324332E938DAF"]
-			description: [
-				"承受&c诅咒&r的情况下击败&b凋灵&r掉落&b1-4&r个"
-				"8个为一组"
-			]
+			dependencies: [ "409324332E938DAF" ]
+			description: [ "承受&c诅咒&r的情况下击败&b凋灵&r掉落&b1-4&r个", "8个为一组" ]
 			id: "7E0CEA10B4189644"
 			rewards: [
 				{
@@ -447,16 +435,18 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "13621C826D5FB3DA"
-				item: "enigmaticlegacy:evil_essence"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "13621C826D5FB3DA"
+					item: "enigmaticlegacy:evil_essence"
+					type: "item"
+				}
+			]
 			x: -3.5d
 			y: 0.5d
 		}
 		{
-			dependencies: ["409324332E938DAF"]
+			dependencies: [ "409324332E938DAF" ]
 			id: "6F2808BDE3E3FD40"
 			rewards: [
 				{
@@ -470,20 +460,19 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "560F3DF1DD36DCF2"
-				item: "minecraft:nether_star"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "560F3DF1DD36DCF2"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
 			x: -3.5d
 			y: -0.5d
 		}
 		{
-			dependencies: [
-				"703A434E5D813D3D"
-				"7E0CEA10B4189644"
-			]
-			description: ["&e海晶砂砾&r*&b2&r+&e邪恶精粹&r*&b2&r+&e熔岩桶&r*&b2&r+&e石头&r+&e下界之星&r+&e扭曲之心&r合成"]
+			dependencies: [ "703A434E5D813D3D", "7E0CEA10B4189644" ]
+			description: [ "&e海晶砂砾&r*&b2&r+&e邪恶精粹&r*&b2&r+&e熔岩桶&r*&b2&r+&e石头&r+&e下界之星&r+&e扭曲之心&r合成" ]
 			hide_dependency_lines: true
 			id: "488D619AEC70E17A"
 			rewards: [
@@ -503,48 +492,56 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "593A3E55A90A5F3C"
-				item: "enigmaticlegacy:cursed_stone"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "593A3E55A90A5F3C"
+					item: "enigmaticlegacy:cursed_stone"
+					type: "item"
+				}
+			]
 			x: -2.0d
 			y: 2.0d
 		}
 		{
-			dependencies: ["56A8DBCAD360212D"]
-			description: ["这条路线将带你彻底摆脱&c七咒之戒&r的&c诅咒&r"]
+			dependencies: [ "56A8DBCAD360212D" ]
+			description: [ "这条路线将带你彻底摆脱&c七咒之戒&r的&c诅咒&r" ]
 			hide_until_deps_complete: true
 			id: "1E204F8EFA1B384A"
-			tasks: [{
-				id: "4CFC1B3F730B0EF9"
-				title: "&c修正你的诅咒"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4CFC1B3F730B0EF9"
+					title: "&c修正你的诅咒"
+					type: "checkmark"
+				}
+			]
 			x: -5.5d
 			y: 1.5d
 		}
 		{
-			dependencies: ["56A8DBCAD360212D"]
-			description: ["通过&e饰品&r和&e道具&r削弱你的诅咒"]
+			dependencies: [ "56A8DBCAD360212D" ]
+			description: [ "通过&e饰品&r和&e道具&r削弱你的诅咒" ]
 			hide_until_deps_complete: true
 			id: "17BD7318B5494048"
-			rewards: [{
-				id: "604FBF483A333119"
-				item: "enigmaticaddons:antique_bag"
-				team_reward: false
-				type: "item"
-			}]
-			tasks: [{
-				id: "6E4C7DCF1A4A70BC"
-				title: "&c削弱你的诅咒"
-				type: "checkmark"
-			}]
+			rewards: [
+				{
+					id: "604FBF483A333119"
+					item: "enigmaticaddons:antique_bag"
+					team_reward: false
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6E4C7DCF1A4A70BC"
+					title: "&c削弱你的诅咒"
+					type: "checkmark"
+				}
+			]
 			x: -7.5d
 			y: 1.5d
 		}
 		{
-			dependencies: ["18558FDD2A0A1DEA"]
+			dependencies: [ "18558FDD2A0A1DEA" ]
 			id: "2C2765FBBB354C4B"
 			rewards: [
 				{
@@ -558,16 +555,18 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "2373BCE8D0DB1240"
-				item: "enigmaticlegacy:animal_guidebook"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2373BCE8D0DB1240"
+					item: "enigmaticlegacy:animal_guidebook"
+					type: "item"
+				}
+			]
 			x: -9.5d
 			y: 1.0d
 		}
 		{
-			dependencies: ["2C2765FBBB354C4B"]
+			dependencies: [ "2C2765FBBB354C4B" ]
 			id: "7812C8F2E8C92D97"
 			rewards: [
 				{
@@ -581,16 +580,18 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "451370BFFE94D6E6"
-				item: "enigmaticaddons:ode_to_living"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "451370BFFE94D6E6"
+					item: "enigmaticaddons:ode_to_living"
+					type: "item"
+				}
+			]
 			x: -10.5d
 			y: 1.0d
 		}
 		{
-			dependencies: ["40043F9CE3EF7747"]
+			dependencies: [ "40043F9CE3EF7747" ]
 			id: "349B3EE01FC31E9D"
 			rewards: [
 				{
@@ -604,17 +605,19 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "263A1415BF675045"
-				item: "enigmaticaddons:earth_promise"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "263A1415BF675045"
+					item: "enigmaticaddons:earth_promise"
+					type: "item"
+				}
+			]
 			x: -9.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["4DC72E9846C3E8A3"]
-			description: ["以另一种方式削弱&6第四诅咒&r"]
+			dependencies: [ "4DC72E9846C3E8A3" ]
+			description: [ "以另一种方式削弱&6第四诅咒&r" ]
 			id: "7ABC9EB66437888D"
 			rewards: [
 				{
@@ -628,16 +631,18 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "3714EA03CAC01995"
-				item: "enigmaticaddons:false_justice"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "3714EA03CAC01995"
+					item: "enigmaticaddons:false_justice"
+					type: "item"
+				}
+			]
 			x: -9.5d
 			y: 2.0d
 		}
 		{
-			dependencies: ["4DC72E9846C3E8A3"]
+			dependencies: [ "4DC72E9846C3E8A3" ]
 			id: "44223DCADAD8EE3A"
 			rewards: [
 				{
@@ -651,16 +656,18 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "36BCE8D974C7A67E"
-				item: "enigmaticlegacy:the_twist"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "36BCE8D974C7A67E"
+					item: "enigmaticlegacy:the_twist"
+					type: "item"
+				}
+			]
 			x: -11.5d
 			y: 2.0d
 		}
 		{
-			dependencies: ["4DC72E9846C3E8A3"]
+			dependencies: [ "4DC72E9846C3E8A3" ]
 			id: "0A75D2986E5B0EB1"
 			rewards: [
 				{
@@ -674,16 +681,18 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "4CDECD6356F08F12"
-				item: "enigmaticaddons:the_bless"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4CDECD6356F08F12"
+					item: "enigmaticaddons:the_bless"
+					type: "item"
+				}
+			]
 			x: -10.5d
 			y: 2.0d
 		}
 		{
-			dependencies: ["44223DCADAD8EE3A"]
+			dependencies: [ "44223DCADAD8EE3A" ]
 			id: "5827BA4F1BB007CA"
 			rewards: [
 				{
@@ -697,64 +706,74 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "08BA9E6E289B26FD"
-				item: "enigmaticlegacy:the_infinitum"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "08BA9E6E289B26FD"
+					item: "enigmaticlegacy:the_infinitum"
+					type: "item"
+				}
+			]
 			x: -12.5d
 			y: 2.0d
 		}
 		{
-			dependencies: ["17BD7318B5494048"]
+			dependencies: [ "17BD7318B5494048" ]
 			hide_until_deps_complete: true
 			id: "40043F9CE3EF7747"
-			tasks: [{
-				id: "18996488FFFED3FB"
-				title: "&b第一诅咒"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "18996488FFFED3FB"
+					title: "&b第一诅咒"
+					type: "checkmark"
+				}
+			]
 			x: -8.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["17BD7318B5494048"]
+			dependencies: [ "17BD7318B5494048" ]
 			hide_until_deps_complete: true
 			id: "18558FDD2A0A1DEA"
-			tasks: [{
-				id: "267FE5F0FF522877"
-				title: "&b第二诅咒"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "267FE5F0FF522877"
+					title: "&b第二诅咒"
+					type: "checkmark"
+				}
+			]
 			x: -8.5d
 			y: 1.0d
 		}
 		{
-			dependencies: ["17BD7318B5494048"]
+			dependencies: [ "17BD7318B5494048" ]
 			hide_until_deps_complete: true
 			id: "4DC72E9846C3E8A3"
-			tasks: [{
-				id: "65D31765311F7FDF"
-				title: "&b第四诅咒"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "65D31765311F7FDF"
+					title: "&b第四诅咒"
+					type: "checkmark"
+				}
+			]
 			x: -8.5d
 			y: 2.0d
 		}
 		{
-			dependencies: ["17BD7318B5494048"]
+			dependencies: [ "17BD7318B5494048" ]
 			hide_until_deps_complete: true
 			id: "260B3B34DD6F24BA"
-			tasks: [{
-				id: "6B0D7F7FC6F7F41C"
-				title: "&b第五诅咒"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6B0D7F7FC6F7F41C"
+					title: "&b第五诅咒"
+					type: "checkmark"
+				}
+			]
 			x: -8.5d
 			y: 3.0d
 		}
 		{
-			dependencies: ["0420324C9C3EA0A0"]
+			dependencies: [ "0420324C9C3EA0A0" ]
 			id: "6EE470A921840FC3"
 			rewards: [
 				{
@@ -768,16 +787,18 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "254F60F315B66EA2"
-				item: "enigmaticaddons:scorched_charm"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "254F60F315B66EA2"
+					item: "enigmaticaddons:scorched_charm"
+					type: "item"
+				}
+			]
 			x: -11.5d
 			y: 3.0d
 		}
 		{
-			dependencies: ["260B3B34DD6F24BA"]
+			dependencies: [ "260B3B34DD6F24BA" ]
 			id: "0C9A027BF9ACFE9A"
 			rewards: [
 				{
@@ -791,22 +812,24 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "0B86DF9F7D44DC79"
-				item: {
-					Count: 1
-					id: "enigmaticlegacy:infernal_shield"
-					tag: {
-						Damage: 0
+			tasks: [
+				{
+					id: "0B86DF9F7D44DC79"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:infernal_shield"
+						tag: {
+							Damage: 0
+						}
 					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			x: -9.5d
 			y: 3.0d
 		}
 		{
-			dependencies: ["260B3B34DD6F24BA"]
+			dependencies: [ "260B3B34DD6F24BA" ]
 			id: "0420324C9C3EA0A0"
 			rewards: [
 				{
@@ -820,14 +843,16 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "62F6F102FDE4FC10"
-				item: "enigmaticlegacy:blazing_core"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "62F6F102FDE4FC10"
+					item: "enigmaticlegacy:blazing_core"
+					type: "item"
+				}
+			]
 			x: -10.5d
 			y: 3.0d
 		}
 	]
-	title: "•&e救赎"
+	title: "救赎"
 }

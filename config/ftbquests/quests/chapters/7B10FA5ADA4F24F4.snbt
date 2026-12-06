@@ -1,11 +1,273 @@
 {
+	autofocus_id: "4F1B0D0100000001"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "7B10FA5ADA4F24F4"
 	group: "79300EFB8D8A68FC"
+	icon: "minecraft:nether_star"
 	id: "7B10FA5ADA4F24F4"
 	order_index: 0
 	quest_links: [ ]
-	quests: [ ]
-	title: "成就"
+	quests: [
+		{
+			description: [ "第一组完整形态：有围墙，有名字，有人等你回来。" ]
+			icon: "fib_mod:vault_gate"
+			id: "4F1B0D0100000001"
+			rewards: [
+				{
+					id: "4F1B0D2000000001"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "同时点亮：学者 + 佣兵 + 构筑者"
+			tasks: [
+				{
+					id: "4F1B0D1000000001"
+					stage: "fib_dim_scholar"
+					title: "已点亮：学者"
+					type: "gamestage"
+				}
+				{
+					id: "4F1B0D1000000002"
+					stage: "fib_dim_mercenary"
+					title: "已点亮：佣兵"
+					type: "gamestage"
+				}
+				{
+					id: "4F1B0D1000000003"
+					stage: "fib_dim_builder"
+					title: "已点亮：构筑者"
+					type: "gamestage"
+				}
+			]
+			title: "&a文明火种守护者"
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			description: [ "最纯粹的堕落形态——主动拥抱血肉与禁忌知识。" ]
+			icon: "fib:fungified_potion"
+			id: "4F1B0D0100000002"
+			rewards: [
+				{
+					id: "4F1B0D2000000002"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "同时点亮：禁忌学者 + 该隐"
+			tasks: [
+				{
+					id: "4F1B0D1000000004"
+					stage: "fib_dim_forbidden"
+					title: "已点亮：禁忌学者"
+					type: "gamestage"
+				}
+				{
+					id: "4F1B0D1000000005"
+					stage: "fib_dim_cain"
+					title: "已点亮：该隐"
+					type: "gamestage"
+				}
+			]
+			title: "&c深渊回响者"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			description: [ "最接近全能的人类，但始终拒绝成为该隐。" ]
+			icon: "fib:human_glory_scroll"
+			id: "4F1B0D0100000003"
+			rewards: [
+				{
+					id: "4F1B0D2000000003"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "octagon"
+			size: 1.4d
+			subtitle: "除该隐外点亮全部 5 个人类与世俗维度"
+			tasks: [
+				{
+					id: "4F1B0D1000000006"
+					stage: "fib_dim_scholar"
+					title: "已点亮：学者"
+					type: "gamestage"
+				}
+				{
+					id: "4F1B0D1000000007"
+					stage: "fib_dim_forbidden"
+					title: "已点亮：禁忌学者"
+					type: "gamestage"
+				}
+				{
+					id: "4F1B0D1000000008"
+					stage: "fib_dim_mercenary"
+					title: "已点亮：佣兵"
+					type: "gamestage"
+				}
+				{
+					id: "4F1B0D1000000009"
+					stage: "fib_dim_merchant"
+					title: "已点亮：经营者"
+					type: "gamestage"
+				}
+				{
+					id: "4F1B0D100000000A"
+					stage: "fib_dim_builder"
+					title: "已点亮：构筑者"
+					type: "gamestage"
+				}
+			]
+			title: "&e完整之人"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [ "全部拥有。不在任何一侧——你本身就是边界。" ]
+			icon: "minecraft:nether_star"
+			id: "4F1B0D0100000004"
+			rewards: [
+				{
+					id: "4F1B0D2000000004"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "六维全满（mask = 63）"
+			tasks: [
+				{
+					id: "4F1B0D100000000B"
+					stage: "fib_dim_scholar"
+					title: "已点亮：学者"
+					type: "gamestage"
+				}
+				{
+					id: "4F1B0D100000000C"
+					stage: "fib_dim_forbidden"
+					title: "已点亮：禁忌学者"
+					type: "gamestage"
+				}
+				{
+					id: "4F1B0D100000000D"
+					stage: "fib_dim_mercenary"
+					title: "已点亮：佣兵"
+					type: "gamestage"
+				}
+				{
+					id: "4F1B0D100000000E"
+					stage: "fib_dim_merchant"
+					title: "已点亮：经营者"
+					type: "gamestage"
+				}
+				{
+					id: "4F1B0D100000000F"
+					stage: "fib_dim_builder"
+					title: "已点亮：构筑者"
+					type: "gamestage"
+				}
+				{
+					id: "4F1B0D1000000010"
+					stage: "fib_dim_cain"
+					title: "已点亮：该隐"
+					type: "gamestage"
+				}
+			]
+			title: "&6&l临界之魂"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			description: [ "走遍四维与 T0–T4 地牢，集齐七张珍稀古卷。" ]
+			icon: "fib:apocalypse_scroll"
+			id: "4F1B0D0100000005"
+			rewards: [
+				{
+					id: "4F1B0D2000000005"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "diamond"
+			subtitle: "集齐全部 7 张大世界消耗型古卷"
+			tasks: [
+				{
+					id: "4F1B0D1000000011"
+					item: "fib:old_world_relic_scroll"
+					type: "item"
+				}
+				{
+					id: "4F1B0D1000000012"
+					item: "fib:ancient_god_forging_fragment_scroll"
+					type: "item"
+				}
+				{
+					id: "4F1B0D1000000013"
+					item: "fib:purgatory_scroll"
+					type: "item"
+				}
+				{
+					id: "4F1B0D1000000014"
+					item: "fib:demon_gate_scroll"
+					type: "item"
+				}
+				{
+					id: "4F1B0D1000000015"
+					item: "fib:absolute_evil_scroll"
+					type: "item"
+				}
+				{
+					id: "4F1B0D1000000016"
+					item: "fib:stars_scroll"
+					type: "item"
+				}
+				{
+					id: "4F1B0D1000000017"
+					item: "fib:apocalypse_scroll"
+					type: "item"
+				}
+			]
+			title: "大世界古卷收藏家"
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			description: [ "在一次旅途中同时触碰人类文明与边界融合的终极理念。" ]
+			icon: "fib:love_machine_flesh_scroll"
+			id: "4F1B0D0100000006"
+			rewards: [
+				{
+					id: "4F1B0D2000000006"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "diamond"
+			subtitle: "同时握住人之光辉与爱、机械、血肉"
+			tasks: [
+				{
+					id: "4F1B0D1000000018"
+					item: "fib:human_glory_scroll"
+					type: "item"
+				}
+				{
+					id: "4F1B0D1000000019"
+					item: "fib:love_machine_flesh_scroll"
+					type: "item"
+				}
+			]
+			title: "双终局见证者"
+			x: 5.0d
+			y: 1.5d
+		}
+	]
+	title: "成就里程碑"
 }

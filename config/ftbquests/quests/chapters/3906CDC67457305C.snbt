@@ -1,12 +1,365 @@
 {
+	autofocus_id: "4F1B000600000001"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "circle"
 	filename: "3906CDC67457305C"
 	group: "3940671EEBB12B1A"
-	icon: "minecraft:blade_pottery_sherd"
+	icon: "fib:c4_explosive"
 	id: "3906CDC67457305C"
-	order_index: 4
+	order_index: 5
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "4F1B000600000001"
+			x: -7.5d
+			y: 0.0d
+			title: "&c废土起手 · 硝石与火药"
+			subtitle: "机械磨砂岩产硝石，告别弹药荒"
+			icon: "fib:saltpeter"
+			description: [ "热兵器是人类对抗畸变体最直接的语言，但火药不能靠苦力怕碰运气：", "- 用机械动力&e石磨&r或&e粉碎轮&r处理砂岩稳定产出&7硝石粉（fib:saltpeter）&r。", "- 2×硝石 + 糖 + 3×木炭在搅拌器里即可批量制取 6×火药！", "", "{\"text\":\"🔗 返回主线 · 工程师工作台\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000011\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 工程师工作台\"}}", "{\"text\":\"🔗 前往《科学》机械动力入门\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7AC4F35B01AA1153\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《科学》机械动力入门\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000028"
+					item: "fib:saltpeter"
+					type: "item"
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000003E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000600000009"
+			x: -5.0d
+			y: -1.5d
+			title: "&6机械动力 · 弹药流水线"
+			subtitle: "湿润火药 → 烟熏精密火药 → 铜弹头 / 黄铜弹壳"
+			icon: "fib:pressed_powder"
+			description: [ "本包为 TACZ 弹药搭建了极具工业爽感的机械动力产线：", "1. 水 + 火药 + 木炭搅拌 → &7湿润火药（fib:moist_gunpowder）&r → 烟熏烤干得&e精密火药（fib:gunpowder）&r → 压块得&6压制火药&r。", "2. 铜粒动力切割 → 16×&7弹头&r；黄铜粒动力切割 → &7标准/小型/狙击弹壳&r；水+纸+蜜脾+红染料 → &7霰弹纸筒&r。", "", "{\"text\":\"🔗 查阅《夺命利器》T0–T1 轻武装百科\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0C0100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《夺命利器》T0–T1 轻武装百科\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000029"
+					item: "fib:pressed_powder"
+					type: "item"
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000003F"
+					type: "xp"
+					xp: 45
+				}
+			]
+			dependencies: [ "4F1B000600000001" ]
+			shape: "gear"
+		}
+		{
+			id: "4F1B000600000010"
+			x: -5.0d
+			y: 1.5d
+			title: "&c战术破点 · 凝固汽油与 C4"
+			subtitle: "火攻清巢与高爆破防（烈焰人也爱吃）"
+			icon: "fib:c4_explosive"
+			description: [ "面对密集尸潮与厚重菌巢，单靠点射远远不够：", "- &6凝固汽油块（fib:napalm_lump）&r：汽油 + 乙醇 + 粘液球 + 烈焰粉加热压块。", "- &cC4炸药（fib:c4_explosive）&r：烈焰粉 + 粘液球 + 压制火药 + 2×高能火药 + 生物柴油加热搅拌。", "- 小彩蛋：这两种高能军工品还能喂给烈焰人燃烧室提供极致火力！" ]
+			tasks: [
+				{
+					id: "4F1B22000000002A"
+					item: "fib:c4_explosive"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000040"
+					type: "xp"
+					xp: 50
+				}
+			]
+			dependencies: [ "4F1B000600000001" ]
+			shape: "diamond"
+		}
+		{
+			id: "4F1B000600000002"
+			x: -2.5d
+			y: 0.0d
+			title: "&e护甲模组 · T1 到 T2 晋升"
+			subtitle: "防寒、防感染与部位血量全面加固"
+			icon: "fib:t2_equipment_module"
+			description: [ "在工程台完成 T1 → T2 护甲模组进阶，大幅提升 LSO 部位抗性与综合防护。", "- &c再次提醒&r：模组可与任意状态对应护甲组装，请务必确认后再合，避免重复组装浪费！", "", "{\"text\":\"🔗 前往主线 · 极寒防寒整备\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000014\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往主线 · 极寒防寒整备\"}}" ]
+			tasks: [
+				{
+					id: "4F1B22000000002B"
+					item: "fib:t2_equipment_module"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000041"
+					type: "xp"
+					xp: 55
+				}
+			]
+			dependencies: [ "4F1B000600000009", "4F1B000600000010" ]
+			shape: "rsquare"
+			min_required_dependencies: 1
+		}
+		{
+			id: "4F1B000600000012"
+			x: 0.0d
+			y: -2.5d
+			title: "&6技巧饰品 · 枪 / 弓 / 通用"
+			subtitle: "穿戴 Curios 技巧槽实现输出质变"
+			icon: "fib:skill_shooter_experience"
+			description: [ "不要忽视 `curios:skill` 槽位！一枚对症的技巧饰品顶得上半套神装：", "- &c枪械系&r：射手经验（全能手感）、魔导弹匣（+100%弹匣 +75%穿甲）、爆头 / 死神之眼（极限狙杀）。", "- &a弓系&r：重弓、强力射击、速射连发。", "- &6通用系&r：穿甲（+12护甲穿透 +50%碎甲）、暴击（+80%暴率）+ 暴虐（+75%暴伤 + 重伤II）、灵巧（潜行跨步）。", "", "{\"text\":\"🔗 直达《夺命利器》15 枚技巧饰品全鉴\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0C0100000008\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《夺命利器》15 枚技巧饰品全鉴\"}}" ]
+			tasks: [
+				{
+					id: "4F1B340100000001"
+					title: "了解技巧饰品搭配方案"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000042"
+					type: "xp"
+					xp: 50
+				}
+			]
+			dependencies: [ "4F1B000600000002" ]
+			shape: "diamond"
+		}
+		{
+			id: "4F1B000600000011"
+			x: 0.0d
+			y: 2.5d
+			title: "&d五大专精 · T3 护甲定型"
+			subtitle: "重甲 / 特战 / 生化 / 回响 / 航空任选其一"
+			icon: "fib:spec_equipment_module"
+			description: [ "按你的战斗风格任选一条 T3 专精组件定型：", "- 冲锋硬抗选&7重甲（h_a）&r，枪战游走选&c特战（spec）&r，菌区长驻选&2生化（bio）&r，高空地牢选&b航空（avi）&r。", "", "{\"text\":\"🔗 查阅《夺命利器》专精模组详情\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0C0100000005\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《夺命利器》专精模组详情\"}}" ]
+			tasks: [
+				{
+					id: "4F1B340200000001"
+					title: "规划我的 T3 专精护甲"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000043"
+					type: "xp"
+					xp: 60
+				}
+			]
+			dependencies: [ "4F1B000600000002" ]
+			shape: "gear"
+		}
+		{
+			id: "4F1B000600000004"
+			x: 2.5d
+			y: 0.0d
+			title: "&c&l个人定义 · 佣兵"
+			subtitle: "以火力与钢铁为废土杀出血路"
+			icon: "fib:skill_pierce"
+			description: [ "&c【个人定义里程碑 · 激活「佣兵」维度】", "本任务为&e个人任务&r！配齐弹药产线、T2+ 护甲模组与核心战斗技巧饰品，正式在角色档案中激活&c【佣兵】&r。", "", "{\"text\":\"🔗 查看我的实时六维档案\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B090100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看我的实时六维档案\"}}", "{\"text\":\"🔗 查阅《世界与39地牢》挑选悬赏目标\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《世界与39地牢》挑选悬赏目标\"}}" ]
+			tasks: [
+				{
+					id: "4F1B340300000001"
+					title: "全副武装，准备承接高危悬赏"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000044"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "4F1B270000000004"
+					auto: "enabled"
+					command: "/gamestage add @p fib_dim_mercenary"
+					elevate_perms: true
+					silent: true
+					title: "激活个人维度：佣兵"
+					type: "command"
+				}
+			]
+			dependencies: [ "4F1B000600000002" ]
+			shape: "octagon"
+			size: 1.5d
+		}
+		{
+			id: "4F1B000600000005"
+			x: 5.0d
+			y: -1.5d
+			title: "T2–T3 菌染地牢清剿"
+			subtitle: "击破虚空刷怪笼，收割稀缺古卷"
+			icon: "minecraft:netherite_sword"
+			description: [ "深入中重度菌染地牢（40%–80% 感染度），优先点杀高威胁寄染体与&5虚空刷怪笼&r，带回第 3 层大世界古卷。", "", "{\"text\":\"🔗 查阅 T2–T3 地牢清单与掉落\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅 T2–T3 地牢清单与掉落\"}}" ]
+			tasks: [
+				{
+					id: "4F1B340400000001"
+					title: "完成至少一座 T2+ 菌染地牢清剿"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000045"
+					type: "xp"
+					xp: 85
+				}
+			]
+			dependencies: [ "4F1B000600000004" ]
+			shape: "diamond"
+		}
+		{
+			id: "4F1B000600000006"
+			x: 5.0d
+			y: 1.5d
+			title: "&e特殊神兵 · 医疗与时间控场"
+			subtitle: "生命活性注射器 / 时光之剑 / 大王法棍"
+			icon: "enigmaticaddons:disaster_sword"
+			description: [
+				"废土不止冷冰冰的步枪，还有三件极具战术价值的特色神兵："
+				"- &a生命活性注射器（life_active_syringe）&r：攻击赋予目标生命恢复20（30s）与活力迸发10（20s），联机救队友神技。"
+				"- &b时光之剑（time_sword）&r：右键使 16 格内所有生物时间流速降至 1/4（30s 后回收），Boss 战顶级控场！"
+				"- &6大王法棍（baguette_king）&r：+1 攻击距离，右键可食用获 30s 饱和与 5 级护佑。"
+				""
+				"&b【实战军火与避坑（深度调研补录）】"
+				"- &c灾难恶剑（enigmaticaddons:disaster_sword）&r：右键 1 秒精准弹反，弹反近战触发 2 秒爆发横扫，弹反弹射物可回射混沌弹！"
+				"- &eLR Tactical 战术医疗&r：破门推荐&b闪光盾（flash_shield）&r + 烟雾弹/M67；深潜死城常备&aSurv12 野战手术包&r。"
+				"- &6哨戒动力臂&r：通电前务必配合&e拉特兰火控台&r与&e跨境追缉许可&r设好目标过滤，避免误伤女仆与文礼 NPC！"
+				"- &d火把化作阳光&r：遭遇爱国者、霜星或“皇帝的利刃”追猎者前，务必备齐减伤饰品与充足弹药。"
+			]
+			tasks: [
+				{
+					id: "4F1B340500000001"
+					title: "了解三大战术神兵用途"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000046"
+					type: "xp"
+					xp: 65
+				}
+			]
+			dependencies: [ "4F1B000600000004" ]
+			optional: true
+		}
+		{
+			id: "4F1B000600000007"
+			x: 7.5d
+			y: 0.0d
+			title: "&c&l斩首行动 · 原生主脑"
+			subtitle: "亲手终结菌群中枢扩张（计入结算史诗节点）"
+			icon: "spore:brain_remnants"
+			description: [ "找到并彻底击破&4原生主脑（Proto Hivemind）&r，阻止菌潮吞没整片大陆！", "- 建议携带：魔导弹匣 + 穿甲/暴虐技巧饰品 + 高燃/高爆弹药 + 医疗针。", "- 本节点计入&6旅程结算页&r「[斩首]」史诗评语！", "", "{\"text\":\"🔗 返回主线 · 第四幕斩首原生主脑\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000020\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 第四幕斩首原生主脑\"}}", "{\"text\":\"🔗 查看《寄染图鉴》灾厄级造物弱点\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"60FE505BE02A63F4\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《寄染图鉴》灾厄级造物弱点\"}}" ]
+			tasks: [
+				{
+					id: "4F1B22000000002C"
+					item: "spore:brain_remnants"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000047"
+					type: "xp"
+					xp: 160
+				}
+			]
+			dependencies: [ "4F1B000600000005" ]
+			shape: "octagon"
+			size: 1.5d
+		}
+		{
+			id: "4F1B000600000008"
+			x: 10.0d
+			y: -1.5d
+			title: "&cT4 终极禁区 · 极危远征"
+			subtitle: "挑战 80%–90% 感染度的终局核心地牢"
+			icon: "fib:apocalypse_scroll"
+			description: [ "向天体船、瘟疫避难所、莫诺斯塔等 T4 终局地牢发起远征，夺取《天启》古卷与终末遗物！", "", "{\"text\":\"🔗 查阅 T4 极危地牢完整清单\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅 T4 极危地牢完整清单\"}}" ]
+			tasks: [
+				{
+					id: "4F1B340600000001"
+					title: "征服至少一座 T4 极危地牢"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000048"
+					type: "xp"
+					xp: 150
+				}
+			]
+			dependencies: [ "4F1B000600000007" ]
+			shape: "diamond"
+		}
+		{
+			id: "4F1B000600000013"
+			x: 10.0d
+			y: 1.5d
+			title: "&6无冕兵王 · 终末清算"
+			subtitle: "带着满身硝烟步入第五幕终局"
+			icon: "fib:the_end_key"
+			description: [ "从死城里的一把硝石火药，到斩首主脑、踏平 T4 禁区——你的弹壳铺满了整片废土。", "", "{\"text\":\"🔗 返回主线 · 第五幕终末清算\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 第五幕终末清算\"}}" ]
+			tasks: [
+				{
+					id: "4F1B340700000001"
+					title: "奔赴第五幕终局清算"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000049"
+					type: "xp"
+					xp: 150
+				}
+			]
+			dependencies: [ "4F1B000600000007" ]
+			shape: "hexagon"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000600000014"
+			x: -2.5d
+			y: -2.5d
+			title: "&a生化突变彩蛋 · 0 型模组"
+			subtitle: "极小概率诞生的发光生化组件"
+			icon: "fib:bio_equipment_module_0"
+			description: [ "打造&2生化装备组件（fib:bio_equipment_module）&r时，存在极小概率突变出带附魔光效的&d生化组件 0 型（bio_equipment_module_0）&r！", "- 若有幸刷出，请务必单独珍藏并装配到毕业护甲上。" ]
+			tasks: [
+				{
+					id: "4F1B22000000002D"
+					item: "fib:bio_equipment_module_0"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000004A"
+					type: "xp"
+					xp: 90
+				}
+			]
+			dependencies: [ "4F1B000600000002" ]
+			optional: true
+		}
+	]
 	title: "佣兵"
 }

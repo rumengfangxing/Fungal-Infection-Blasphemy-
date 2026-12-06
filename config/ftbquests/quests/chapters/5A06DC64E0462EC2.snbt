@@ -1,4 +1,5 @@
 {
+	autofocus_id: "4F1B0C0100000001"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "5A06DC64E0462EC2"
@@ -11,8 +12,163 @@
 		}
 	}
 	id: "5A06DC64E0462EC2"
-	order_index: 2
+	order_index: 5
 	quest_links: [ ]
-	quests: [ ]
-	title: "&6夺命利器"
+	quests: [
+		{
+			description: [ "- 开局初始建筑与死城军械箱可获 `tacz` 现代枪械与 `lrtactical` 战术近战武器。", "- 适合应对前期街道零星感染体与 T0/T1 级地牢；配合潜行处决模组可无伤秒杀落单目标。", "{\"text\":\"🔗 前往《佣兵》机械弹药流水线\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》机械弹药流水线\"}}" ]
+			icon: {
+				Count: 1
+				id: "lrtactical:melee"
+				tag: {
+					Damage: 0
+					MeleeWeaponId: "lrtactical:baseball_bat"
+				}
+			}
+			id: "4F1B0C0100000001"
+			shape: "circle"
+			subtitle: "军械与装备分级"
+			tasks: [
+				{
+					id: "4F1B0C1000000001"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "T0–T1 · 现代轻武装与战术近战"
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			description: [ "- 研读&c锻造之艺卷轴&r后，可通过锻造仪式打造暴击、穿透、重弓、暴虐与魔导弹匣等技巧饰品。", "- 同时开放基础诅咒金属武器与黑暗护甲组装（`t3.js` 黑暗套）。" ]
+			icon: "fib:forging_arts_scroll"
+			id: "4F1B0C0100000002"
+			shape: "rsquare"
+			subtitle: "军械与装备分级"
+			tasks: [
+				{
+					id: "4F1B0C1000000002"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "T2 · 锻造之艺与技巧饰品"
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			description: [ "- 取得&6古神锻造残章&r与&b回响装备组件&r后，可强化组装：", "  • 神经蚀刻暗影法师套（`goety_revelation:spider_darkmage_*`）", "  • 渊魄暗影法师套（`goety_revelation:spectre_darkmage_*`）", "  • 圣洁重甲套（`goeticlegacy:holy_*`）" ]
+			icon: "fib:echo_equipment_module"
+			id: "4F1B0C0100000003"
+			shape: "gear"
+			subtitle: "军械与装备分级"
+			tasks: [
+				{
+					id: "4F1B0C1000000003"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "T3 · 回响模组与大师锻造套装"
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			description: [ "- 取得&6天启古卷&r与天启锭后，解锁全包顶阶装备组装：", "  • 天启重甲套（`goety_revelation:apocalyptium_*`）", "  • 末影守望者之剑、永恒之枪（`gungnir`）等终末神兵。", "{\"text\":\"🔗 前往《魔法》天启重甲仪式\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000014\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》天启重甲仪式\"}}" ]
+			icon: "goety_revelation:apocalyptium_ingot"
+			id: "4F1B0C0100000004"
+			shape: "octagon"
+			subtitle: "军械与装备分级"
+			tasks: [
+				{
+					id: "4F1B0C1000000004"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "T4 · 天启神装与终末神器"
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			description: [ "- 产自 T4 菌染核心箱（`fungal/endgame`），衔接&d《爱，机械，血肉》&r与 `lsobodymod` 顶阶生物接口。", "- 为该隐路线与混合流派提供高额生物质协同与抗性特化。" ]
+			icon: "fib:bio_equipment_module"
+			id: "4F1B0C0100000005"
+			shape: "hexagon"
+			subtitle: "军械与装备分级"
+			tasks: [
+				{
+					id: "4F1B0C1000000005"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "生化融合 · 生物装备组件"
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			description: [ "- 从基础风霜雷火（`elemental_magic`）到高阶闪现/斩杀/吸血/撕裂（`advanced_soul_knowledge`），", "  魔法路线可与任意枪械/护甲混搭，构成「秘猎者」「秘猎研究员」等跨维流派。" ]
+			icon: "fib:elemental_magic_scroll"
+			id: "4F1B0C0100000006"
+			shape: "rsquare"
+			subtitle: "军械与装备分级"
+			tasks: [
+				{
+					id: "4F1B0C1000000006"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "诡厄聚晶与元素魔导军械"
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			description: [ "- 面对失控的原生主脑扩张与大规模菌潮，构筑者与学者可联手部署防爆工事、自动哨戒与核威慑核心（`FIB_MOD` Nuke）。", "- &7提醒：核爆区对凡人致命，但 4–5 阶该隐可承受低中度辐射。&r" ]
+			icon: "fib_mod:vault_gate"
+			id: "4F1B0C0100000007"
+			shape: "diamond"
+			subtitle: "军械与装备分级"
+			tasks: [
+				{
+					id: "4F1B0C1000000007"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "战略威慑与极端防线"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			id: "4F1B0C0100000008"
+			x: 4.5d
+			y: 1.5d
+			title: "&e全 15 枚 Curios 技巧饰品全鉴"
+			subtitle: "弓 / 枪 / 巫 / 通用战四大流派毕业词条"
+			icon: "fib:skill_magic_magazine"
+			description: [
+				"全部佩戴于 `curios:skill` 槽位（悬停物品按 &6Shift&r 也可随时查具体数值）："
+				"&a【弓系 3 枚】&r重弓（+100%伤/速，拉弓-50%）、强力射击（+30%伤/速）、连射（+75%拉弓+自动连射）。"
+				"&c【枪械 4 枚】&r爆头（+100%爆头）、射手经验（全能-30%后坐/换弹/开镜+30%射速射程移速）、魔导弹匣（+100%弹容+75%穿甲+50%伤速）、死神之眼（-50%开镜+200%爆头）。"
+				"{@pagebreak}"
+				"&5【巫术 4 枚】&r节魂（灵魂三项+20%）、迅捷（缩冷却提施法）、强效（+50%射程+30%倍率）、禁咒（核爆级法强范围，吟唱+50%）。"
+				"&6【通用战 4 枚】&r暴击（+80%暴率）、暴虐（+75%暴伤+重伤II）、穿甲（+12甲穿/+8保穿+50%碎甲碎防）、灵巧（潜行/跨步/移速）。"
+				""
+				"{\"text\":\"🔗 前往《佣兵》战斗饰品搭配\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000012\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》战斗饰品搭配\"}}"
+				"{\"text\":\"🔗 前往《魔法》巫术饰品搭配\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000011\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》巫术饰品搭配\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B360100000001"
+					title: "收藏 15 枚技巧饰品图鉴"
+					type: "checkmark"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+		}
+	]
+	title: "图鉴 · 夺命利器"
 }

@@ -1,0 +1,29 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:cursed_cage"
+  },
+  "craftType": "geoturgy",
+  "research": "reality_creation",
+  "soulCost": 15,
+  "duration": 30,
+  "ingredients": [
+    {
+      "item": "goeticlegacy:geomancy_core"
+    },
+    {
+      "item": "goeticlegacy:geomancy_core"
+    },
+    {
+      "item": "minecraft:budding_amethyst"
+    },
+    {
+      "item": "goety:animation_core"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:statue_core",
+    "count": 1
+  }
+}

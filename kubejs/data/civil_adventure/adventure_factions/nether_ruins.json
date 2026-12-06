@@ -1,0 +1,70 @@
+{
+  "name": "civil_adventure.faction.nether_ruins.name",
+  "color": "#FF5722",
+  "min_dominance_score": 35.0,
+  "structures": [
+    "fibstructure:nether_ancient_sanctum",
+    "cityworld:nether_ruin_district"
+  ],
+  "structure_base_score": 1500.0,
+  "entity_whitelist": {
+    "tags": [
+      "#minecraft:raiders"
+    ],
+    "entities": [
+      "goety:heretic",
+      "goety:warlock",
+      "goety:wraith",
+      "goety:border_wraith",
+      "goety:reaper",
+      "goety:hellhound",
+      "goety:inferno",
+      "goety:malghast",
+      "goety:wither_necromancer",
+      "minecraft:wither_skeleton",
+      "minecraft:blaze",
+      "minecraft:piglin_brute",
+      "minecraft:magma_cube"
+    ]
+  },
+  "blocks": [
+    {
+      "block": "goety:cobbled_ominous_stone",
+      "weight": 2.0
+    },
+    {
+      "block": "goety:chiseled_ominous_stone_bricks",
+      "weight": 2.0
+    },
+    {
+      "block": "goety:chiseled_siltstone_bricks",
+      "weight": 2.0
+    },
+    {
+      "block": "goety:braced_crag_tile_pillar",
+      "weight": 2.5
+    },
+    {
+      "block": "fib_mod:ruined_obsidian_pillar",
+      "weight": 3.0
+    },
+    {
+      "block": "fib_mod:ancient_bronze_brazier",
+      "weight": 3.0
+    }
+  ],
+  "tags": {
+    "is_tag": "civil_adventure:is_nether_ruins",
+    "not_tag": "civil_adventure:not_nether_ruins"
+  },
+  "dominant_buffs": {
+    "attributes": [
+      {
+        "attribute": "minecraft:generic.attack_damage",
+        "amount": 0.15,
+        "operation": 2
+      }
+    ],
+    "effects": []
+  }
+}

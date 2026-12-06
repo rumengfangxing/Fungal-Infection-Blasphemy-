@@ -5,7 +5,7 @@
     "item": "minecraft:campfire"
   },
   "craftType": "forge",
-  "research": "soul_research",
+  "research": "magic_tools",
   "soulCost": 5,
   "duration": 30,
   "ingredients": [

@@ -5,14 +5,22 @@
     "item": "goeticlegacy:jade_amulet"
   },
   "craftType": "necroturgy",
-  "research": "soul_research",
+  "research": "balance",
   "soulCost": 5,
   "duration": 20,
   "ingredients": [
-    { "item": "goety:shadow_essence" },
-    { "item": "goety:cursed_ingot" },
-    { "item": "goety:dark_ingot" },
-    { "item": "goety:grave_dust" }
+    {
+      "item": "goety:shadow_essence"
+    },
+    {
+      "item": "goety:cursed_ingot"
+    },
+    {
+      "item": "goety:dark_ingot"
+    },
+    {
+      "item": "goety:grave_dust"
+    }
   ],
   "result": {
     "item": "goeticlegacy:umbra_jade"

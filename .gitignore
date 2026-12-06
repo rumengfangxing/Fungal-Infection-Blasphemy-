@@ -77,3 +77,4 @@ config/collections_of_optimizations/warm-*.txt
 config/rs_integration_transfer_mode.txt
 config/tooltipoverhaul/*.bak
 config/tooltipoverhaul/*.defaults.json
+/docs

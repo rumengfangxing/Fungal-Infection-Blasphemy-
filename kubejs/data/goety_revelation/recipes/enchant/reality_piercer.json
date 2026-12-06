@@ -6,8 +6,8 @@
       "item": "minecraft:book"
     },
     {
-      "type" : "goety_revelation:enchantment",
-      "enchantment" : "goety_revelation:reality_piercer",
+      "type": "goety_revelation:enchantment",
+      "enchantment": "goety_revelation:reality_piercer",
       "level": {
         "min": 0,
         "max": 2
@@ -21,7 +21,7 @@
     }
   },
   "craftType": "magic",
-  "research": "soul_research",
+  "research": "reality_creation",
   "soulCost": 100,
   "duration": 30,
   "enchantment": "goety_revelation:reality_piercer",

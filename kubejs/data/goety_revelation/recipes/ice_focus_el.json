@@ -11,7 +11,7 @@
     "item": "enigmaticaddons:forgotten_ice"
   },
   "craftType": "frost",
-  "research": "soul_research",
+  "research": "elemental_magic",
   "soulCost": 99,
   "duration": 9,
   "ingredients": [

@@ -1,0 +1,40 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:wild_staff"
+  },
+  "craftType": "overgrown",
+  "soulCost": 50,
+  "duration": 40,
+  "research": "elemental_creation",
+  "ingredients": [
+    {
+      "item": "goety:infernal_tome"
+    },
+    {
+      "item": "goety:magic_emerald"
+    },
+    {
+      "item": "goety:soul_emerald"
+    },
+    {
+      "item": "goety:witch_pole"
+    },
+    {
+      "item": "goety:overgrown_roots"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "tag": "minecraft:flowers"
+    },
+    {
+      "tag": "minecraft:leaves"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:wild_biome_staff"
+  }
+}

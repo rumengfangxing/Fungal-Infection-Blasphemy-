@@ -1,12 +1,409 @@
 {
+	autofocus_id: "4F1B000300000001"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "circle"
 	filename: "05201497D7077C91"
 	group: "3940671EEBB12B1A"
-	icon: "fib:hex_essence"
+	icon: "goety:dark_altar"
 	id: "05201497D7077C91"
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "4F1B000300000001"
+			x: -7.5d
+			y: 0.0d
+			title: "&d灵魂初醒 · 黑暗祭坛"
+			subtitle: "诅咒之笼供能 · 踏入诡厄仪轨之门"
+			icon: "goety:dark_altar"
+			description: [ "在死城废墟与地牢深处游荡的亡魂蕴含着改写物理法则的能量。", "- 搭建&5黑暗祭坛（goety:dark_altar）&r，在正下方紧贴放置&5诅咒之笼（goety:cursed_cage）&r并塞入灵魂图腾供能。", "- 周围 8 格内摆放若干基座用于放置仪式材料。", "", "{\"text\":\"🔗 返回主线 · 初触仪轨\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000012\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 初触仪轨\"}}", "{\"text\":\"🔗 查阅《百科 · 仪式与卷轴》四大祭坛\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B081000000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 仪式与卷轴》四大祭坛\"}}" ]
+			tasks: [
+				{
+					id: "4F1B22000000000B"
+					item: "goety:dark_altar"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000018"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000300000002"
+			x: -5.0d
+			y: -2.5d
+			title: "初等灵魂知识"
+			subtitle: "一切卷轴与四大维度钥匙的总前置"
+			icon: "fib:soul_research_scroll"
+			description: [ "在黑暗祭坛 32 格内放一座&e讲台（minecraft:lectern）&r激活 `research` 识文解字仪式，推导并研读&6初等灵魂知识&r。", "- 第 1 层基础卷轴均为&a不消耗品&r，可放心借给队友或留档！", "", "{\"text\":\"🔗 前往主线 · 铸造冰封之钥\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000013\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往主线 · 铸造冰封之钥\"}}" ]
+			tasks: [
+				{
+					id: "4F1B22000000000C"
+					item: "fib:soul_research_scroll"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000019"
+					type: "xp"
+					xp: 35
+				}
+			]
+			dependencies: [ "4F1B000300000001" ]
+		}
+		{
+			id: "4F1B000300000009"
+			x: -5.0d
+			y: 2.5d
+			title: "&d四大自定义祭坛实操"
+			subtitle: "research / basic / infect / star 全一览"
+			icon: "goety:cursed_cage"
+			description: [
+				"本包通过 KubeJS 新增了 4 种专属仪式祭坛条件（均在祭坛 32 格半径内生效）："
+				"1. &bresearch（识文解字）&r：1×讲台（lectern）— 推导基础与桥梁卷轴。"
+				"2. &7basic（基础仪式）&r：1×诅咒之笼（cursed_cage）。"
+				"3. &4infect（菌染仪式）&r：2×脑骸 + 1×孢子醉饮机 + 1×前哨监视者 + 4×颅骨汤 + 3×心脏块 + 3×大脑块。"
+				"4. &estar（星辰仪式）&r：12×袋装星尘 + 16×机械动力经验块。"
+				""
+				"{\"text\":\"🔗 直达《百科 · 祭坛》逐条核对\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B081000000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《百科 · 祭坛》逐条核对\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B310100000001"
+					title: "记下四大自定义祭坛结构"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000001A"
+					type: "xp"
+					xp: 35
+				}
+			]
+			dependencies: [ "4F1B000300000001" ]
+			shape: "rsquare"
+		}
+		{
+			id: "4F1B000300000003"
+			x: -2.5d
+			y: 0.0d
+			title: "进阶灵魂知识与分支"
+			subtitle: "解锁锻造之艺、唤魔、天平与元素魔导"
+			icon: "fib:advanced_soul_knowledge_scroll"
+			description: [
+				"研读《进阶灵魂知识》后，你可以按喜好分叉至 8 张第 1 层基础卷轴："
+				"- 偏战斗与装备：选《锻造之艺》《元素魔导》《唤魔》。"
+				"- 偏科研与越界：选《科学研究》《天平》《魔法工具》。"
+				""
+				"{\"text\":\"🔗 查阅全部 21 张卷轴完整前置树\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B082000000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅全部 21 张卷轴完整前置树\"}}"
+				""
+				"&d【诡厄遗物神器提效】&r制作&5暗夜立方（goeticlegacy:night_cube）&r可嵌入术石/典籍/卷轴触发跨模组被动；用&d塑虚之球（prefab_building_tool）&r可直接一键预览部署复杂仪式大厅！"
+			]
+			tasks: [
+				{
+					id: "4F1B22000000000D"
+					item: "fib:advanced_soul_knowledge_scroll"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000001B"
+					type: "xp"
+					xp: 45
+				}
+			]
+			dependencies: [ "4F1B000300000002" ]
+		}
+		{
+			id: "4F1B000300000010"
+			x: -2.5d
+			y: -2.5d
+			title: "&d生命精华与咒法催化"
+			subtitle: "活化与魔法高阶仪式核心耗材"
+			icon: "fib:essenceoflife"
+			description: [ "中后期众多神器与禁忌仪式需要两件高阶催化核心：", "- &d生命精华（fib:essenceoflife）&r：活化仪式（animation），激活物为下界之星，材料 2×孢子生物质 + 金苹果 + 灵魂粉尘，并献祭 1 名村民。", "- &5邪术催化剂（fib:hex_catalyst）&r：魔法仪式（magic），激活物为贤者之石，材料 4×虚空蔓延核 + 献祭村民（3000 灵魂/s）。", "", "&c【启示录重要避坑】&r佩戴&e晋升之环&r会免疫除夜视外的几乎所有药水（含正面增益），切勿浪费昂贵药剂；另提醒整合包切勿混装 BadOptimizations 以防使徒无敌 Bug。" ]
+			tasks: [
+				{
+					id: "4F1B22000000000E"
+					item: "fib:essenceoflife"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000001C"
+					type: "xp"
+					xp: 55
+				}
+			]
+			dependencies: [ "4F1B000300000003" ]
+		}
+		{
+			id: "4F1B000300000011"
+			x: -2.5d
+			y: 2.5d
+			title: "&d巫术四枚技巧饰品"
+			subtitle: "节魂 / 迅捷施法 / 强效 / 禁咒搭配指南"
+			icon: "fib:skill_economize"
+			description: [
+				"法爷战力质变的关键在于 Curios `skill` 槽位的 4 枚专属巫术技巧饰品："
+				"- &a节魂（skill_economize）&r：灵魂获取/减免/窃取全 +20%，日常刷图必备。"
+				"- &b迅捷（skill_expediency）&r：大幅缩短冷却与施法节奏。"
+				"- &d强效（skill_potent）&r：稳健提升射程 +50%、法强与倍率。"
+				"- &4禁咒（skill_forbidden_spell）&r：法强/半径/射程核爆级暴涨，代价是吟唱变慢 50%！"
+				""
+				"{\"text\":\"🔗 查看全 15 枚技巧饰品完整数值\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0C0100000008\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看全 15 枚技巧饰品完整数值\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B310200000001"
+					title: "了解巫术技巧饰品流派"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000001D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			dependencies: [ "4F1B000300000003" ]
+			shape: "diamond"
+		}
+		{
+			id: "4F1B000300000004"
+			x: 0.0d
+			y: -1.5d
+			title: "现实创生与神经入侵"
+			subtitle: "踏上第 2 层越界桥梁卷轴"
+			icon: "fib:neural_invasion_scroll"
+			description: [ "将科学、天平与灵魂知识融合，你开始触碰「创造生命」与「入侵神经」的伦理边界。", "- 《现实创生》与《神经入侵》既可在讲台推导，也可在 &bT2 菌染地牢&r战利品箱中直接发掘。" ]
+			tasks: [
+				{
+					id: "4F1B22000000000F"
+					item: "fib:neural_invasion_scroll"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000001E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			dependencies: [ "4F1B000300000003" ]
+		}
+		{
+			id: "4F1B000300000005"
+			x: 0.0d
+			y: 1.5d
+			title: "元素创生与大世界古卷"
+			subtitle: "召唤元素造物，开启 T3–T4 古卷搜集"
+			icon: "fib:elemental_creation_scroll"
+			description: [ "合并《唤魔》与《元素魔导》即可推导《元素创生》，它是解锁《炼狱》与《星辰》古卷的关键跳板。", "- 注意：第 3 层 7 张大世界古卷均为&c阅读即消耗品&r，切勿在未读前置卷轴前误耗！", "", "{\"text\":\"🔗 查阅 T3–T4 地牢古卷掉落位置\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅 T3–T4 地牢古卷掉落位置\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000010"
+					item: "fib:elemental_creation_scroll"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000001F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			dependencies: [ "4F1B000300000003" ]
+		}
+		{
+			id: "4F1B000300000006"
+			x: 2.5d
+			y: -1.5d
+			title: "&d&l个人定义 · 禁忌学者"
+			subtitle: "研读《意识接管》，解锁《该隐》章节的唯一钥匙"
+			icon: "fib:consciousness_takeover_scroll"
+			description: [
+				"&5【个人定义里程碑 · 激活「禁忌学者」维度】"
+				"本任务为&e个人任务&r！研读&5《深度研究：意识接管》&r即刻激活&5【禁忌学者】&r个人维度，并在任务书侧栏为你解锁隐藏章节&4《该隐》&r！"
+				"{@pagebreak}"
+				"&c【重要分叉提醒】"
+				"- 成为【禁忌学者】本身&a不会&r让你失去人类阵营身份；只有当你真正饮下《菌染静脉注射试剂》踏入《该隐》时，才算跨入第二组终局。"
+				"- 若你准备走&5巫妖路线&r，请务必先看右侧「巫妖 × 真菌互斥警告」！"
+				"{@pagebreak}"
+				"&b【关联跳转】"
+				"{\"text\":\"🔗 开启隐藏章节 · 《该隐》菌染祭坛\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000011\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：开启隐藏章节 · 《该隐》菌染祭坛\"}}"
+				"{\"text\":\"🔗 查看我的实时六维档案\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B090100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看我的实时六维档案\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B220000000011"
+					item: "fib:consciousness_takeover_scroll"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000020"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "4F1B270000000001"
+					auto: "enabled"
+					command: "/gamestage add @p fib_dim_forbidden"
+					elevate_perms: true
+					silent: true
+					title: "激活个人维度：禁忌学者"
+					type: "command"
+				}
+			]
+			dependencies: [ "4F1B000300000004" ]
+			shape: "octagon"
+			size: 1.5d
+		}
+		{
+			id: "4F1B000300000012"
+			x: 2.5d
+			y: -4.0d
+			title: "&c互斥铁律 · 巫妖与该隐"
+			subtitle: "两条极端进化路不可共存！"
+			icon: "goety:undeath_potion"
+			description: [ "黑暗秘典的&5巫妖转化&r与本包的&4真菌化（该隐）&r在底层严格互斥：", "- 巫妖状态下&c无法&r启用真菌化，真菌化状态下也&c无法&r成为巫妖。", "- 巫妖的 Diet 饮食三围上限锁定在 &e50%&r，而真菌化【该隐】的 Diet 上限可随阶数拔高至 &a200%&r。", "- 但注意：《万灵药（goety:undeath_potion）》仍是炼制《菌染静脉注射试剂》的仪式材料之一！", "", "{\"text\":\"🔗 对比查阅《生态 · 该隐收敛面板》\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000005\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：对比查阅《生态 · 该隐收敛面板》\"}}" ]
+			tasks: [
+				{
+					id: "4F1B310300000001"
+					title: "已牢记巫妖与真菌化互斥"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000021"
+					type: "xp"
+					xp: 25
+				}
+			]
+			dependencies: [ "4F1B000300000006" ]
+			shape: "rsquare"
+			optional: true
+		}
+		{
+			id: "4F1B000300000007"
+			x: 2.5d
+			y: 1.5d
+			title: "&6古卷寻踪 · 星辰与炼狱"
+			subtitle: "在 T3–T4 禁区发掘失落权柄"
+			icon: "fib:stars_scroll"
+			description: [ "集齐第 3 层消耗品大世界古卷（《星辰》《炼狱》《旧世遗藏》《古神锻造残章》《极恶》《恶魔门扉》），为终局仪轨与天启神装铺路。", "", "{\"text\":\"🔗 查阅全部 7 张古卷前置与出处\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B083000000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅全部 7 张古卷前置与出处\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000012"
+					item: "fib:stars_scroll"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000022"
+					type: "xp"
+					xp: 90
+				}
+			]
+			dependencies: [ "4F1B000300000005" ]
+			shape: "diamond"
+		}
+		{
+			id: "4F1B000300000008"
+			x: 5.0d
+			y: 0.0d
+			title: "&c末世古卷 · 天启预言"
+			subtitle: "极恶 + 恶魔门扉 + 炼狱三卷合流"
+			icon: "fib:apocalypse_scroll"
+			description: [ "《古卷：天启》仅在 T4 极危地牢极罕见掉落，记载了毁灭与重塑世界的最后真相。", "- 研读后可迈向右侧&4天启重甲仪式装配&r，或配合星辰祭坛迈向终局！" ]
+			tasks: [
+				{
+					id: "4F1B220000000013"
+					item: "fib:apocalypse_scroll"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000023"
+					type: "xp"
+					xp: 120
+				}
+			]
+			dependencies: [ "4F1B000300000006", "4F1B000300000007" ]
+			shape: "hexagon"
+			size: 1.3d
+			min_required_dependencies: 1
+		}
+		{
+			id: "4F1B000300000014"
+			x: 7.5d
+			y: -1.5d
+			title: "&c天启重甲 · 终阶仪式装配"
+			subtitle: "极高护甲 + 温控 + 32% 灵魂全效增幅"
+			icon: "goety_revelation:apocalyptium_chestplate"
+			description: [ "本包对 `goety_revelation:apocalyptium_*` 天启四件套做了深度仪式装配魔改：", "- 兼具顶尖护甲、韧性、击退抗性、LSO 双温抗性与部位抗性，外加高额法强、冷却、灵魂节流/窃取加成。", "- 是法爷与双修学者挑战终局 T4 地牢与原生主脑的毕业圣装！", "", "{\"text\":\"🔗 查阅《夺命利器》T4 终末神装百科\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0C0100000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《夺命利器》T4 终末神装百科\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000014"
+					item: "goety_revelation:apocalyptium_chestplate"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000024"
+					type: "xp"
+					xp: 150
+				}
+			]
+			dependencies: [ "4F1B000300000008" ]
+			shape: "octagon"
+			size: 1.4d
+		}
+		{
+			id: "4F1B000300000013"
+			x: 7.5d
+			y: 1.5d
+			title: "&e星辰圣物 · 神圣之石"
+			subtitle: "星辰祭坛 10000 灵魂/s · 救赎与彻底净化"
+			icon: "enigmaticaddons:bless_stone"
+			description: [ "在第五幕星辰祭坛（12×袋装星尘 + 16×经验块）中，以&e原初魔方（primeval_cube）&r为激活物，献上 1×破碎光环 + 3×飞升光环（10000 灵魂/s × 10s），即可铸就&e神圣之石&r。", "- 既通向《救赎》终局，也是《该隐》玩家洗净菌染、重返人类社会的最高阶圣物！", "", "{\"text\":\"🔗 直达《玩法指南 · 救赎》\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6FBDD1B86198FA94\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《玩法指南 · 救赎》\"}}", "{\"text\":\"🔗 查看《该隐》彻底净化支线\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000008\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《该隐》彻底净化支线\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000015"
+					item: "enigmaticaddons:bless_stone"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000025"
+					type: "xp"
+					xp: 150
+				}
+			]
+			dependencies: [ "4F1B000300000008" ]
+			shape: "hexagon"
+			size: 1.3d
+		}
+	]
 	title: "魔法"
 }

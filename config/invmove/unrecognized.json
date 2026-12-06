@@ -181,7 +181,11 @@
     "civil_adventure.client.gui.TravelerScreen": true,
     "com.illusivesoulworks.diet.client.screen.DietScreen": true,
     "com.pockyl.diegesis.impl.client.focus.FocusScreen": true,
-    "misanthropy.brute_force_culling_revived.gui.ConfigScreen": true
+    "misanthropy.brute_force_culling_revived.gui.ConfigScreen": true,
+    "com.lsobodymod.client.screen.PlayerLimbsScreen": true,
+    "it.hurts.sskirillss.relics.client.screen.description.RelicDescriptionScreen": true,
+    "io.homo.superresolution.common.gui.MaterialConfigScreen": true,
+    "com.questclusters.client.gui.LeaderboardScreen": true
   },
   "hideBackground": {
     "top.theillusivec4.curios.client.gui.CuriosScreenV2": true,
@@ -296,6 +300,8 @@
     "com.fib.fib.gui.container.screen.GrapplingHookScreen": true,
     "civil_adventure.client.gui.TownHallScreen": true,
     "civil_adventure.client.gui.TravelerScreen": true,
-    "com.illusivesoulworks.diet.client.screen.DietScreen": true
+    "com.illusivesoulworks.diet.client.screen.DietScreen": true,
+    "com.lsobodymod.client.screen.PlayerLimbsScreen": true,
+    "it.hurts.sskirillss.relics.client.screen.description.RelicDescriptionScreen": true
   }
 }

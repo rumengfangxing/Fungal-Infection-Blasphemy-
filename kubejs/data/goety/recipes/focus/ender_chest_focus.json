@@ -5,7 +5,7 @@
     "item": "goety:empty_focus"
   },
   "craftType": "magic",
-  "research": "soul_research",
+  "research": "magic_tools",
   "soulCost": 1,
   "duration": 10,
   "ingredients": [

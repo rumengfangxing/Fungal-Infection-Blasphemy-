@@ -8,35 +8,35 @@
 	id: "39B089F5A9D4C6F4"
 	images: [
 		{
-			height: 3.0d
+			height: 2.5d
 			id: "01DA09126FBFA5A3"
 			image: "enigmaticlegacy:item/enigmatic_eye_dormant"
 			rotation: 0.0d
-			width: 3.0d
+			width: 2.5d
 			x: 0.0d
-			y: -4.0d
+			y: -3.5d
 		}
 		{
 			dependency: "215D3703A213D335"
-			height: 3.0d
+			height: 2.5d
 			id: "3587238218E6702A"
 			image: "enigmaticlegacy:item/enigmatic_eye"
 			order: 5
 			rotation: 0.0d
-			width: 3.0d
+			width: 2.5d
 			x: 0.0d
-			y: -4.0d
+			y: -3.5d
 		}
 		{
 			dependency: "23EF250B8502B51E"
-			height: 10.0d
+			height: 6.0d
 			id: "0EC0F1826A6CFA76"
 			image: "goetydelight:item/false_proverbs"
 			order: 1
 			rotation: 135.0d
-			width: 10.0d
+			width: 6.0d
 			x: 0.0d
-			y: 2.0d
+			y: 2.5d
 		}
 	]
 	order_index: 0
@@ -50,6 +50,17 @@
 				"我不认为你比他们更优秀"
 				""
 				"做出选择吧,是&b自由&r,还是让&e我帮你把握方向&r"
+				"{@pagebreak}"
+				"&6【新手三步存活速览】"
+				"1. &e前 10 天是黄金窗口期&r：第十日正午原生主脑才正式苏醒，请抓紧建据点、攒装备与干粮。"
+				"2. &b悬停物品按 Shift&r：本包核心卷轴、钥匙、模组与工作台都内置了详细指引 Tooltip。"
+				"3. &a随时点蓝字跳转&r：任务描述里带 🔗 的链接可直接跨章节跳转，无需手动翻目录。"
+				""
+				"{\"text\":\"🔗 前往五幕主线 · 灾变纪年\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"打开《灾变纪年》第一幕入口\"}}"
+				"{\"text\":\"🔗 前往荒野生存与出行\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"1279707426A5CEAB\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"打开《荒野生存与出行》基础探索与载具\"}}"
+				""
+				"&c【七咒 99.5% 红线】&r若计划走神秘遗物终局或满配救赎路线，请务必&e开局第一天就戴上七咒之戒&r（要求佩戴占比 ≥99.5%）。"
+				"&b【遗物小贴士】&r本包 Relics 0.8.0 已移除研究台，直接悬停遗物打开内置面板即可消耗经验升级与洗词条！"
 			]
 			icon: {
 				Count: 1
@@ -64,27 +75,31 @@
 				}
 			}
 			id: "215D3703A213D335"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "367FCCA909D3E458"
-				table_id: 1469343899369008503L
-				team_reward: false
-				type: "choice"
-			}]
-			shape: "none"
-			size: 3.0d
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "367FCCA909D3E458"
+					table_id: 1469343899369008503L
+					team_reward: false
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
 			subtitle: "&m依旧文青病"
-			tasks: [{
-				id: "7D7619675F8FD3AD"
-				title: "点击勾选以开启您的旅程"
-				type: "checkmark"
-			}]
-			title: "&4欢迎,受难者"
+			tasks: [
+				{
+					id: "7D7619675F8FD3AD"
+					title: "点击勾选以开启您的旅程"
+					type: "checkmark"
+				}
+			]
+			title: "&c欢迎,受难者"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["215D3703A213D335"]
+			dependencies: [ "215D3703A213D335" ]
 			description: [
 				"在&e一层&r的&e大厅&r中,有你&e用得到的物资&r"
 				"如果你在&b如何进入建筑&r这一问题上犯了难"
@@ -136,10 +151,11 @@
 			]
 			title: "初始建筑"
 			x: -3.0d
-			y: -2.5d
+			y: 0.0d
+			shape: "rsquare"
 		}
 		{
-			dependencies: ["57D3706321DFAAE6"]
+			dependencies: [ "57D3706321DFAAE6" ]
 			description: [
 				"如果你足够细心的话"
 				"你可能会注意到你身上有"
@@ -156,23 +172,29 @@
 			hide_until_deps_complete: true
 			icon: "minecraft:cherry_sapling"
 			id: "59ED3CACCCE1E932"
-			tasks: [{
-				id: "53B08769CFC399C0"
-				title: "点击勾选以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "53B08769CFC399C0"
+					title: "点击勾选以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "明确情况"
 			x: -6.0d
 			y: 0.0d
+			shape: "circle"
 		}
 		{
-			dependencies: ["215D3703A213D335"]
+			dependencies: [ "215D3703A213D335" ]
 			description: [
 				"&c感染生物&r,&c感染环境&r"
 				"&4诅咒&r"
 				"&a饥饿&r,&b严寒&r,&6酷热&r"
 				"敌对你的一切生物"
 				"&4&m不怀好意的玩家&r&r"
+				""
+				"{\"text\":\"🔗 直达玩法指南 · 致命威胁\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4A9008353B1A2BCD\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"了解感染生物与孢子环境机制\"}}"
+				"{\"text\":\"🔗 直达图鉴 · 寄染生物\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3ED059FC7DD31728\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"查看寄染生物弱点与演化图鉴\"}}"
 			]
 			hide_until_deps_complete: true
 			icon: {
@@ -183,17 +205,20 @@
 				}
 			}
 			id: "7D329D54348FA118"
-			tasks: [{
-				id: "518F5AFC14307BD0"
-				title: "点击勾选以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "518F5AFC14307BD0"
+					title: "点击勾选以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "你将面对什么？"
 			x: 3.0d
-			y: -2.5d
+			y: 0.0d
+			shape: "rsquare"
 		}
 		{
-			dependencies: ["7D329D54348FA118"]
+			dependencies: [ "7D329D54348FA118" ]
 			description: [
 				"你是一位受咒的半神"
 				"你有充足的行动力去改造眼前发生的一切"
@@ -207,64 +232,262 @@
 				""
 				"希望这三瓶药水能在&e绝境之中&r帮到你"
 				"或是让你在迷茫不敢向前时,给予你&e踏出第一步&r的勇气"
+				""
+				"{\"text\":\"🔗 查阅 47 种六维角色原型\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B090100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"查看你当前的六维档案与原型图鉴\"}}"
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:player_head"
 			id: "526688B9DD496C7E"
-			rewards: [{
-				count: 3
-				id: "3E46C75D35267E95"
-				item: {
-					Count: 1
-					id: "minecraft:potion"
-					tag: {
-						Potion: "minecraft:long_invisibility"
+			rewards: [
+				{
+					count: 3
+					id: "3E46C75D35267E95"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_invisibility"
+						}
 					}
+					team_reward: false
+					type: "item"
 				}
-				team_reward: false
-				type: "item"
-			}]
-			tasks: [{
-				id: "12CDE686CD3801CD"
-				title: "点击勾选以完成任务"
-				type: "checkmark"
-			}]
+			]
+			tasks: [
+				{
+					id: "12CDE686CD3801CD"
+					title: "点击勾选以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "你能做什么？"
-			x: 5.5d
+			x: 6.0d
 			y: 0.0d
+			shape: "circle"
 		}
 		{
-			dependencies: [
-				"526688B9DD496C7E"
-				"59ED3CACCCE1E932"
-			]
-			description: [
-				"用你的手里的枪或者是刀"
-				""
-				"&c&l去面对,去撕碎&r&r"
-				""
-				"&8(考虑到开局环境的复杂性,本章节不起前置作用,仅为前言)&r"
-				"{\"text\":\"点击跳转下一章\",\"color\":\"aqua\",\"underlined\":true,\"bold\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"1279707426A5CEAB\"}}"
-			]
-			hide_dependency_lines: true
+			dependencies: [ "526688B9DD496C7E", "59ED3CACCCE1E932" ]
+			description: [ "用你的手里的枪或者是刀", "", "&c&l去面对,去撕碎&r&r", "", "&8(考虑到开局环境的复杂性,本章节不起前置作用,仅为前言)&r", "{\"text\":\"点击跳转下一章\",\"color\":\"aqua\",\"underlined\":true,\"bold\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"1279707426A5CEAB\"}}" ]
+			hide_dependency_lines: false
 			hide_until_deps_complete: true
 			icon: "spore:inf_diseased_villager_spawnegg"
 			id: "23EF250B8502B51E"
-			rewards: [{
-				id: "7728137F021F0C0B"
-				item: "enigmaticlegacy:soul_compass"
-				team_reward: false
-				type: "item"
-			}]
-			tasks: [{
-				advancement: "spore:inf_mobs"
-				criterion: ""
-				id: "7483A2FC19E0A9D8"
-				type: "advancement"
-			}]
+			rewards: [
+				{
+					id: "7728137F021F0C0B"
+					item: "enigmaticlegacy:soul_compass"
+					team_reward: false
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "spore:inf_mobs"
+					criterion: ""
+					id: "7483A2FC19E0A9D8"
+					type: "advancement"
+				}
+			]
 			title: "试着去面对吧"
 			x: 0.0d
-			y: 3.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.4d
+		}
+		{
+			dependencies: [ "23EF250B8502B51E" ]
+			description: [
+				"在《真菌感染：亵渎》中，&e主线《灾变纪年》&r记录世界如何滑向终末，而&6六大个人维度&r定义你是谁。"
+				"你可以专注单一路线，也可以自由兼修组合出 &b47 种独特角色原型&r，最终在第五幕结算页写下你的专属判词。"
+				""
+				"&c唯一硬约束：&r若要踏入&4【该隐】&r真菌化路线，必须先在《魔法》线完成&5【禁忌学者】&r（研读《意识接管》）。"
+				"{@pagebreak}"
+				"&6【一键直达主线与六大维度】"
+				"{\"text\":\"🔗 ★ 五幕主线 · 灾变纪年（推荐先看）\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：★ 五幕主线 · 灾变纪年（推荐先看）\"}}"
+				"{\"text\":\"🔗 ◈ 科学（学者 · 机械动力与生化）\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2279A6A6151917F2\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：◈ 科学（学者 · 机械动力与生化）\"}}"
+				"{\"text\":\"🔗 ◈ 魔法（禁忌学者 · 仪轨与卷轴）\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：◈ 魔法（禁忌学者 · 仪轨与卷轴）\"}}"
+				"{\"text\":\"🔗 ◈ 构筑（构筑者 · CDU防线与城镇）\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：◈ 构筑（构筑者 · CDU防线与城镇）\"}}"
+				"{\"text\":\"🔗 ◈ 经营（经营者 · 银行商路与文礼）\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：◈ 经营（经营者 · 银行商路与文礼）\"}}"
+				"{\"text\":\"🔗 ◈ 佣兵（佣兵 · 军工弹药与主脑斩首）\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：◈ 佣兵（佣兵 · 军工弹药与主脑斩首）\"}}"
+				"{\"text\":\"🔗 ◈ 实时六维档案 & 47 原型百科\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B090100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：◈ 实时六维档案 & 47 原型百科\"}}"
+			]
+			icon: "minecraft:clock"
+			id: "4F1B001000000001"
+			rewards: [
+				{
+					id: "4F1B001200000001"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "世界不会替你站队，由你自己写下结局"
+			tasks: [
+				{
+					id: "4F1B001100000001"
+					title: "理解六维体系并启程"
+					type: "checkmark"
+				}
+			]
+			title: "&6六维启示 · 选择你的去处"
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			id: "4F1B001000000003"
+			x: -6.0d
+			y: -2.5d
+			title: "&b生存必修 · 体温与部位血量"
+			subtitle: "LSO 口渴已关闭 · 专注冷暖与护甲部位"
+			icon: "minecraft:campfire"
+			description: [
+				"本包搭载&b传说生存（LSO）&r并进行了针对性精简："
+				"- &a口渴系统已关闭&r，无需焦虑喝水，但保留了&e冷暖体温&r与&c头/胸/腿/脚部位血量&r。"
+				"- 头部或躯干归零会直接致命；探索死城前务必随身携带绷带/医疗物品。"
+				"{@pagebreak}"
+				"&6【极寒与高温应对】"
+				"- 后期进入&b极寒活城&r会面临刺骨严寒，请提前用羊毛/内衬/热食提升抗寒（cold_resistance）。"
+				"- 进入&c下界炼狱&r则需注意散热食物与抗热词条（heat_resistance）。"
+				"- 护甲模组附带部位抗性与温度抗性，组装时务必看清装备面板！"
+				""
+				"{\"text\":\"🔗 深入阅读 · LSO 躯体与 12 处生物接口百科\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：深入阅读 · LSO 躯体与 12 处生物接口百科\"}}"
+				"{\"text\":\"🔗 查看极寒维度整备主线\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000014\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看极寒维度整备主线\"}}"
+				""
+				"&b【LSO 温控进阶】&r温度计可直接戴进 Curios 槽常驻 HUD；用&e缝纫机&r为盔甲缝入&d高级恒温针线包（thermal_coat_3）&r可自动防寒防暑，室内加热炉/冰桶会自动识别封闭房间扩大覆盖。"
+			]
+			tasks: [
+				{
+					id: "4F1B300100000001"
+					title: "了解体温与部位血量"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000001"
+					type: "xp"
+					xp: 15
+				}
+			]
+			dependencies: [ "59ED3CACCCE1E932" ]
+			shape: "rsquare"
+		}
+		{
+			id: "4F1B001000000004"
+			x: -3.0d
+			y: -2.5d
+			title: "&a生存必修 · 饮食三围与风味烹饪"
+			subtitle: "手艺乐事 × 料理乐事 × Diet 三维加成"
+			icon: "farmersdelight:cooking_pot"
+			description: [
+				"本包实装了深度整合的&a食物大一统系统&r："
+				"- &eDiet 三维&r简化为&b充实（Filling）&r、&a营养（Nutrition）&r、&6美味（Delicious）&r，默认 50%：&b充实&r关联生命上限/护甲/极端温度抗性，&a营养&r关联生命百分比回复/受治疗效果，&6美味&r关联攻击力/暴击率。"
+				"- &c重要规则：&r饱食度满格（>=20）时进食&c不会&r涨 Diet，不要满血满饱硬塞食物！"
+				"{@pagebreak}"
+				"&6【厨具交互秘诀】"
+				"- 农夫乐事的&e厨锅 / 砧板 / 煎锅 / 炉灶&r右键进入 3D 手工烹饪交互（可手摇加速并拿星级加成）。"
+				"- 若想用原版快捷界面，&b潜行（Shift）+ 右键&r即可无缝回退！"
+				"- &a浓缩生物质&r定位为应急口粮，日常拉高三围请多尝试料理乐事的复合菜肴。"
+				""
+				"{\"text\":\"🔗 深入阅读 · 饮食三围与风味烹饪百科\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：深入阅读 · 饮食三围与风味烹饪百科\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B300200000001"
+					title: "掌握饮食三围规则"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000002"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "4F1B260000000001"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+			]
+			dependencies: [ "57D3706321DFAAE6" ]
+			shape: "rsquare"
+		}
+		{
+			id: "4F1B001000000005"
+			x: 3.0d
+			y: -2.5d
+			title: "&6核心工作站 · 工程师台与实验台"
+			subtitle: "打通军工、护甲模组与生化的两大基石"
+			icon: "fib_mod:engineer_workbench"
+			description: [
+				"很多新手在 JEI 里看到酷炫的护甲模组与生化器具却不知从何下手——答案就是这两张核心工作台："
+				"1. &6工程师工作台（fib_mod:engineer_workbench）&r：动力扳手 + 安山桌布 + 合成蓝图 + 农夫乐事橱柜 + 2×安山脚手架。"
+				"2. &b科学家实验台（fib_mod:scientists_experimental_platform）&r：孢子培养箱 + 安山桌布 + 孢子注射器 + 孢子橱柜 + 孢子容器 + 安山脚手架。"
+				"{@pagebreak}"
+				"&6【上手顺序建议】"
+				"- 前十天先出&6工程师工作台&r + 基础机械动力（石磨磨砂岩拿硝石、压块做火药与 T1 护甲模组）。"
+				"- 站稳脚跟后再搭建&b科学家实验台&r，推进生化繁殖、注射器样本提取与高端专精模组。"
+				""
+				"{\"text\":\"🔗 前往主线 · 建立首个工程据点\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000011\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往主线 · 建立首个工程据点\"}}"
+				"{\"text\":\"🔗 前往《科学》机械动力入门\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7AC4F35B01AA1153\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《科学》机械动力入门\"}}"
+				"{\"text\":\"🔗 前往《构筑》据点防线\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《构筑》据点防线\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B300300000001"
+					title: "记下两大核心工作站"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000003"
+					type: "xp"
+					xp: 20
+				}
+			]
+			dependencies: [ "7D329D54348FA118" ]
+			shape: "gear"
+		}
+		{
+			id: "4F1B001000000006"
+			x: 6.0d
+			y: -2.5d
+			title: "&c十日死线 · 主脑苏醒预警"
+			subtitle: "第十日正午后，废土规则彻底改写"
+			icon: "spore:scanner"
+			description: [
+				"你开局的前十天看似平静，其实是在与时间赛跑："
+				"- &c第 10 日正午&r，雏型蜂巢思维（菌主 / Proto Hivemind）正式苏醒，边缘菌染节点（fungal_edge_node）开始沿死城与荒野向外扩张。"
+				"- 务必在第十日前准备好&e孢子扫描仪（spore:scanner）&r、避难据点、基础枪械/近战武装与防感染物资。"
+				"{@pagebreak}"
+				"&6【前十日黄金行动清单】"
+				"1. Day 1–3：利用出生点城市避让区先砍树、挖矿、备齐厨具与基础铁装。"
+				"2. Day 4–7：轻装潜入死城外围楼宇搜刮蓝图、弹药、食物与机械零件（切忌深夜滞留高楼深处）。"
+				"3. Day 8–10：造好工程师工作台、孢子扫描仪与黑暗祭坛雏形，准备踏入第二幕极寒活城！"
+				""
+				"{\"text\":\"🔗 直达《荒野生存》十日窗口期详情\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《荒野生存》十日窗口期详情\"}}"
+				"{\"text\":\"🔗 直达《灾变纪年》第十日主线节点\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《灾变纪年》第十日主线节点\"}}"
+				"{\"text\":\"🔗 查看《致命威胁》菌染环境机制\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4A9008353B1A2BCD\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《致命威胁》菌染环境机制\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B300400000001"
+					title: "做好十日备战准备"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000004"
+					type: "xp"
+					xp: 20
+				}
+			]
+			dependencies: [ "526688B9DD496C7E" ]
+			shape: "diamond"
 		}
 	]
 	title: "降临之初"

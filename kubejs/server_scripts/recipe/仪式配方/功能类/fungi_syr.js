@@ -5,8 +5,8 @@ ServerEvents.recipes(event => {
         "activation_item": {
             "item": "spore:syringe"
         },
-        "craftType": "animation",
-        "research":"forbidden",  //该条用于前置（阅读禁书卷轴）
+        "craftType": "infect",
+        "research":"consciousness_takeover",  //该条用于前置（阅读禁书卷轴）
         "entity_to_sacrifice":{
             "tag":"goety:villagers",       //请替换实体tag
             "display_name":"entity.minecraft.villager"  //请替换实体ID

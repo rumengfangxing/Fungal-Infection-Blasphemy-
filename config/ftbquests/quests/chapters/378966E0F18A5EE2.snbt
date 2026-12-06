@@ -10,13 +10,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"本章节将指引并辅助你外出"
-				""
-				"无论你是&c流浪在外&r,还是&c外出探险&r"
-				""
-				"探索本章节都能为您&e提供切实的帮助&r"
-			]
+			description: [ "本章节将指引并辅助你外出", "", "无论你是&c流浪在外&r,还是&c外出探险&r", "", "探索本章节都能为您&e提供切实的帮助&r" ]
 			icon: "minecraft:minecart"
 			id: "1279707426A5CEAB"
 			rewards: [
@@ -35,20 +29,21 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				id: "09CC6084DF836E6C"
-				title: "点击勾选以开启章节"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "09CC6084DF836E6C"
+					title: "点击勾选以开启章节"
+					type: "checkmark"
+				}
+			]
 			title: "荒野"
 			x: 0.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.4d
 		}
 		{
-			dependencies: [
-				"1279707426A5CEAB"
-				"4A6688F841FFDAEF"
-			]
+			dependencies: [ "1279707426A5CEAB", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
 				"&e不会彻底改变&r你的&e游玩途径&r"
@@ -62,27 +57,29 @@
 			hide_until_deps_complete: true
 			icon: "minecraft:player_head"
 			id: "69846DD61FDD1028"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2AD40FD70EFBE57D"
-				table_id: 5454852096222496813L
-				team_reward: false
-				type: "choice"
-			}]
-			tasks: [{
-				id: "7AABB7C58A30BC71"
-				title: "点击勾选以完成任务"
-				type: "checkmark"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2AD40FD70EFBE57D"
+					table_id: 5454852096222496813L
+					team_reward: false
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "7AABB7C58A30BC71"
+					title: "点击勾选以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "职业选择"
-			x: 2.0d
-			y: -1.5d
+			x: 2.5d
+			y: -2.5d
+			shape: "rsquare"
 		}
 		{
-			dependencies: [
-				"1279707426A5CEAB"
-				"4A6688F841FFDAEF"
-			]
+			dependencies: [ "1279707426A5CEAB", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
 				"本任务的奖励将为您提供一次"
@@ -125,29 +122,31 @@
 			hide_until_deps_complete: true
 			icon: "waystones:warp_scroll"
 			id: "3FD7C21940CFA0DB"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "0F5D5D6572768B25"
-				table_id: 4925529484297598251L
-				team_reward: false
-				title: "自选空降位点"
-				type: "choice"
-			}]
-			tasks: [{
-				id: "36E90696658365C0"
-				title: "点击勾选以完成任务"
-				type: "checkmark"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0F5D5D6572768B25"
+					table_id: 4925529484297598251L
+					team_reward: false
+					title: "自选空降位点"
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "36E90696658365C0"
+					title: "点击勾选以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "传送"
-			x: -2.0d
-			y: -1.5d
+			x: 5.5d
+			y: -2.5d
+			shape: "rsquare"
 		}
 		{
 			can_repeat: true
-			dependencies: [
-				"3FD7C21940CFA0DB"
-				"4A6688F841FFDAEF"
-			]
+			dependencies: [ "3FD7C21940CFA0DB", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
 				"感谢罗德岛给予的支持"
@@ -163,46 +162,40 @@
 			hide_until_deps_complete: true
 			icon: "torchesbecomesunlight:rhodes_island_eye"
 			id: "79288EB2564382F7"
-			rewards: [{
-				auto: "enabled"
-				icon: "torchesbecomesunlight:rhodes_island_eye"
-				id: "7BEC7F4D2406DF45"
-				tags: [
-					"tp_struct"
-					"torchesbecomesunlight"
-					"rhode_island_office"
-				]
-				team_reward: true
-				title: "前往最近的罗德岛给事处"
-				type: "custom"
-			}]
-			shape: "none"
-			size: 3.0d
-			tasks: [{
-				consume_items: true
-				count: 5L
-				id: "71B268C16E8E2D63"
-				item: { Count: 5, id: "lightmanscurrency:coin_gold" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					auto: "enabled"
+					icon: "torchesbecomesunlight:rhodes_island_eye"
+					id: "7BEC7F4D2406DF45"
+					tags: [ "tp_struct", "torchesbecomesunlight", "rhode_island_office" ]
+					team_reward: true
+					title: "前往最近的罗德岛给事处"
+					type: "custom"
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [
+				{
+					consume_items: true
+					count: 5L
+					id: "71B268C16E8E2D63"
+					item: {
+						Count: 5
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
 			title: "前往最近的罗德岛给事处"
-			x: -6.0d
-			y: -1.5d
+			x: 8.5d
+			y: -2.5d
 		}
 		{
-			dependencies: [
-				"1279707426A5CEAB"
-				"4A6688F841FFDAEF"
-			]
+			dependencies: [ "0899FD63A2E65625", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
-			description: [
-				"文明探测器:&6手持右键&r使用,扫描周围&2文明区范围&r。同时输出&c周围地块感染情况&r,方便展开探测和清理工作"
-				""
-				"探险家指南针:&6定位&n指定名称的&r&6结构&r"
-				""
-				"自然指南针:&6定位&n指定名称的&r&6群系&r"
-			]
-			hide_dependency_lines: true
+			description: [ "文明探测器:&6手持右键&r使用,扫描周围&2文明区范围&r。同时输出&c周围地块感染情况&r,方便展开探测和清理工作", "", "探险家指南针:&6定位&n指定名称的&r&6结构&r", "", "自然指南针:&6定位&n指定名称的&r&6群系&r" ]
+			hide_dependency_lines: false
 			hide_until_deps_complete: true
 			icon: {
 				Count: 1
@@ -265,14 +258,12 @@
 				}
 			]
 			title: "探索必备工具"
-			x: 3.0d
-			y: 1.5d
+			x: 5.5d
+			y: 0.0d
+			shape: "rsquare"
 		}
 		{
-			dependencies: [
-				"1279707426A5CEAB"
-				"4A6688F841FFDAEF"
-			]
+			dependencies: [ "1279707426A5CEAB", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
 				"我将向您介绍几样主要的出行工具"
@@ -287,7 +278,7 @@
 				""
 				"5直接徒步或者飞行"
 			]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			hide_until_deps_complete: true
 			icon: "immersive_aircraft:airship"
 			id: "51F4FA253AEABBCD"
@@ -307,20 +298,21 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "6E43AAE656FFE4D3"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6E43AAE656FFE4D3"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "代步工具"
-			x: -3.0d
-			y: 1.5d
+			x: 2.5d
+			y: 2.5d
+			shape: "rsquare"
+			size: 1.2d
 		}
 		{
-			dependencies: [
-				"51F4FA253AEABBCD"
-				"4A6688F841FFDAEF"
-			]
+			dependencies: [ "51F4FA253AEABBCD", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
 				"优点:沉浸感强"
@@ -443,21 +435,14 @@
 				}
 			]
 			title: "陆地载具"
-			x: -4.5d
-			y: 2.5d
+			x: 0.0d
+			y: 4.5d
+			shape: "gear"
 		}
 		{
-			dependencies: [
-				"51F4FA253AEABBCD"
-				"4A6688F841FFDAEF"
-			]
+			dependencies: [ "51F4FA253AEABBCD", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
-			description: [
-				"优点:夯,无需多言"
-				""
-				"缺点:烧燃料或者饥饿值,制作较为复杂"
-				"&8(任务需求的飞机可能是最好做的了)&r"
-			]
+			description: [ "优点:夯,无需多言", "", "缺点:烧燃料或者饥饿值,制作较为复杂", "&8(任务需求的飞机可能是最好做的了)&r" ]
 			hide_until_deps_complete: true
 			id: "3AF89EBC8A3DE824"
 			rewards: [
@@ -476,20 +461,20 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "07EA4A1683D53D3D"
-				item: "immersive_aircraft:gyrodyne"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "07EA4A1683D53D3D"
+					item: "immersive_aircraft:gyrodyne"
+					type: "item"
+				}
+			]
 			title: "飞行载具"
-			x: -3.5d
-			y: 2.5d
+			x: 2.5d
+			y: 4.5d
+			shape: "gear"
 		}
 		{
-			dependencies: [
-				"51F4FA253AEABBCD"
-				"4A6688F841FFDAEF"
-			]
+			dependencies: [ "51F4FA253AEABBCD", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
 				"优点:夯,无需多言"
@@ -518,27 +503,22 @@
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "39F3925A06AA3149"
-				item: "goety:launch_focus"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "39F3925A06AA3149"
+					item: "goety:launch_focus"
+					type: "item"
+				}
+			]
 			title: "位移类聚晶"
-			x: -2.5d
-			y: 2.5d
+			x: 5.0d
+			y: 4.5d
+			shape: "circle"
 		}
 		{
-			dependencies: [
-				"51F4FA253AEABBCD"
-				"4A6688F841FFDAEF"
-			]
+			dependencies: [ "51F4FA253AEABBCD", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
-			description: [
-				"优点:夯,无需多言"
-				""
-				"缺点:飞行较慢，需要恶魂，且恶魂容易死亡"
-				"（一定要给家里的哨戒臂加一个恶魂白名单）"
-			]
+			description: [ "优点:夯,无需多言", "", "缺点:飞行较慢，需要恶魂，且恶魂容易死亡", "（一定要给家里的哨戒臂加一个恶魂白名单）" ]
 			hide_until_deps_complete: true
 			icon: "create_biotech:ghast_helm"
 			id: "73256E0663CD13F0"
@@ -576,20 +556,14 @@
 				}
 			]
 			title: "机械动力-飞行载具"
-			x: -1.5d
-			y: 3.5d
+			x: 7.5d
+			y: 4.5d
+			shape: "gear"
 		}
 		{
-			dependencies: [
-				"1279707426A5CEAB"
-				"4A6688F841FFDAEF"
-			]
+			dependencies: [ "1279707426A5CEAB", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
-			description: [
-				"&6手持便携终端右键&r打开界面,把&6磁盘塞在右上角槽位&r就可以使用了"
-				""
-				"背上背包正式开始&m逃亡&r探险之旅吧"
-			]
+			description: [ "&6手持便携终端右键&r打开界面,把&6磁盘塞在右上角槽位&r就可以使用了", "", "背上背包正式开始&m逃亡&r探险之旅吧" ]
 			hide_until_deps_complete: true
 			icon: {
 				Count: 1
@@ -617,14 +591,13 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: 3.5d
+			x: 2.5d
+			y: 0.0d
+			shape: "circle"
+			title: "便携存储终端"
 		}
 		{
-			dependencies: [
-				"51F4FA253AEABBCD"
-				"4A6688F841FFDAEF"
-			]
+			dependencies: [ "51F4FA253AEABBCD", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
 				"优点:美观"
@@ -699,9 +672,85 @@
 				}
 			]
 			title: "机械动力"
-			x: -1.5d
-			y: 2.5d
+			x: 10.0d
+			y: 4.5d
+			shape: "gear"
+		}
+		{
+			dependencies: [ "6B3C7C86BDB80F2D", "4A6688F841FFDAEF" ]
+			description: [
+				"&c关键世界机制提示：&r"
+				"1. &e第 1~9 天&r是安全的准备窗口，出生点半径 190 格为荒野缓冲带。"
+				"2. &4第 10 天正午（12000 tick）&r，一只原生主脑（Proto）会在远离出生点的荒野苏醒，并每 3 分钟铺设菌缘节点扩张菌域。"
+				"3. 优先沿着断电死城的&b沥青路网&r转移，利用 Civillis 文明建筑建立安全据点，并先挑&a T0/T1 级地牢&r发育。"
+				""
+				"&7详见图鉴百科《世界与 39 地牢》。&r"
+				"{@pagebreak}"
+				"&6【关联指引跳转】"
+				"{\"text\":\"🔗 进入五幕主线 · 灾变纪年\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：进入五幕主线 · 灾变纪年\"}}"
+				"{\"text\":\"🔗 查看《世界与39地牢》主世界死城档案\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《世界与39地牢》主世界死城档案\"}}"
+				"{\"text\":\"🔗 查看《寄染生物》图鉴\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3ED059FC7DD31728\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《寄染生物》图鉴\"}}"
+			]
+			icon: "spore:scanner"
+			id: "4F1B001000000002"
+			rewards: [
+				{
+					id: "4F1B001400000001"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "在第十日主脑降临前站稳脚跟"
+			tasks: [
+				{
+					id: "4F1B001300000001"
+					title: "知晓十日窗口期机制"
+					type: "checkmark"
+				}
+			]
+			title: "&e十日窗口期 · 生存法则"
+			x: 8.5d
+			y: 0.0d
+			dependency_requirement: "one_completed"
+		}
+		{
+			id: "4F1B001000000007"
+			x: 11.5d
+			y: 0.0d
+			title: "&7死城搜刮与避坑法则"
+			subtitle: "出生点避让机制 · 废墟高收益点位"
+			icon: "minecraft:spyglass"
+			description: [
+				"主世界由 &bCityWorld 断电死城废墟&r与荒野交错构成："
+				"- 出生点周边已配置&a城市避让保护&r，方便你安全度过头两天。"
+				"- 进入死城楼宇搜刮时，优先留意&e工业厂房、超市货架、地下停车场与楼顶物资箱&r，能省下大量前期采矿时间。"
+				"{@pagebreak}"
+				"&c【新手三大避坑】"
+				"1. 连锁挖矿（FTB Ultimine）已对番茄藤等易误触植物做防呆，但挖死城承重结构仍需留神塌方与摔落。"
+				"2. 看到菌丝覆膜或奇怪生物组织时，先拿&e孢子扫描仪&r侦测，别空手硬闯地下室。"
+				"3. 背包里拿到的&6亡灵大军宝藏袋&r先别急着撕开——有人愿意高价收藏完整遗物！"
+				""
+				"{\"text\":\"🔗 前往主线 · 第一幕废墟苏醒\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往主线 · 第一幕废墟苏醒\"}}"
+				"{\"text\":\"🔗 前往《经营》了解遗物变现\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《经营》了解遗物变现\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B300500000001"
+					title: "掌握死城搜刮法则"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000005"
+					type: "xp"
+					xp: 20
+				}
+			]
+			dependencies: [ "4F1B001000000002" ]
 		}
 	]
-	title: "&8荒野"
+	title: "荒野生存与出行"
 }

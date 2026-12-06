@@ -1,0 +1,203 @@
+{
+  "features": {
+    "includeRoads": true,
+    "includeRoundabouts": true,
+    "includeSewers": true,
+    "includeCisterns": true,
+    "includeBasements": true,
+    "includeMines": true,
+    "includeBunkers": true,
+    "includeBuildings": true,
+    "includeHouses": true,
+    "includeFarms": true,
+    "includeMunicipalities": true,
+    "includeIndustrialSectors": true,
+    "includeAirborneStructures": true,
+    "includeBuildingInteriors": true,
+    "includeSchematics": false,
+    "includeNamedRoads": true
+  },
+  "terrain": {
+    "includeCaves": true,
+    "includeLavaFields": true,
+    "includeSeas": true,
+    "includeMountains": true,
+    "includeOres": true,
+    "includeBones": true,
+    "includeFires": true,
+    "includeAbovegroundFluids": true,
+    "includeUndergroundFluids": true,
+    "includeWorkingLights": true,
+    "includeDecayedRoads": false,
+    "includeDecayedBuildings": false,
+    "includeDecayedNature": false,
+    "oddsOfPristineBuilding": 1.0E-4,
+    "windingCaves": false,
+    "largeCaverns": false
+  },
+  "overgrowth": {
+    "enabled": false,
+    "intensity": 1.0,
+    "capVines": false
+  },
+  "shops": {
+    "enabled": false,
+    "malls": true,
+    "oddsOfAtmInCivic": 0.3333333333333333,
+    "oddsOfAtmInShops": 0.125,
+    "oddsOfAtmInMalls": 0.2,
+    "bankPlazaRadius": 2
+  },
+  "decay": {
+    "buildingIntensity": 1.0,
+    "roadIntensity": 1.0,
+    "oddsOfDecayFire": 0.2,
+    "oddsOfPristineRoad": 0.0
+  },
+  "spawns": {
+    "spawnBeings": 0.5,
+    "spawnBaddies": 0.047619047619047616,
+    "spawnAnimals": 0.6666666666666666,
+    "spawnVagrants": 0.2,
+    "nameVillagers": true,
+    "showVillagersNames": true,
+    "wildAnimals": true,
+    "cityAnimals": false
+  },
+  "treasures": {
+    "treasuresInMines": true,
+    "spawnersInMines": true,
+    "treasuresInBunkers": true,
+    "spawnersInBunkers": true,
+    "treasuresInSewers": true,
+    "spawnersInSewers": true,
+    "treasuresInBuildings": true,
+    "oddsOfTreasureInMines": 0.5,
+    "oddsOfTreasureInBunkers": 0.5,
+    "oddsOfTreasureInSewers": 0.5,
+    "oddsOfTreasureInBuildings": 0.5,
+    "oddsOfAlcoveInMines": 0.5,
+    "oddsOfFinds": 0.07692307692307693
+  },
+  "world": {
+    "treeStyle": "NORMAL",
+    "spawnTrees": 0.5,
+    "subSurfaceStyle": "LAND",
+    "ruralnessLevel": 0.0,
+    "maxBuildingFloors": 20,
+    "broadcastSpecialPlaces": false,
+    "announcedLandmarks": [
+      "airship",
+      "saucer",
+      "vault",
+      "zoo",
+      "biodome",
+      "hospital",
+      "schematic",
+      "mall",
+      "pokecenter",
+      "gym"
+    ],
+    "useModdedBiomes": true,
+    "wildDecoration": "BOTH",
+    "climateWarmth": 0.25,
+    "biomeScale": 1.5,
+    "moddedBiomeShare": 0.35,
+    "packPreset": "minecraft:normal",
+    "moddedBiomeGrain": 64
+  },
+  "radius": {
+    "centerPointOfChunkRadiusX": 0,
+    "centerPointOfChunkRadiusZ": 0,
+    "constructChunkRadius": 1875000,
+    "roadChunkRadius": 1875000,
+    "cityChunkRadius": 1875000,
+    "buildOutsideRadius": false,
+    "minInbetweenChunkDistanceOfCities": 0
+  },
+  "naming": {
+    "villagerGivenNames": [],
+    "villagerSurnames": [],
+    "streetTerms": [],
+    "streetPrefixes": [],
+    "streetStarts": [],
+    "streetEnds": [],
+    "streetSuffixes": [],
+    "fossilPrefixes": [],
+    "fossilSuffixes": [],
+    "professionNames": [],
+    "append": false,
+    "placeNames": [],
+    "placeStarts": [],
+    "placeEnds": [],
+    "placeFormat": "{name}",
+    "districtSize": 4
+  },
+  "mobs": {
+    "goodies": [],
+    "baddies": [],
+    "animals": [],
+    "seaAnimals": [],
+    "vagrants": [],
+    "sewers": [],
+    "mine": [],
+    "bunker": [],
+    "waterPit": [],
+    "lavaPit": [],
+    "append": false
+  },
+  "caves": {
+    "structureCarveHalo": 10,
+    "structureCarveHaloUp": 6,
+    "surfaceMargin": 8
+  },
+  "subways": {
+    "enabled": true,
+    "spawners": true
+  },
+  "structures": {
+    "allow": [],
+    "deny": []
+  },
+  "cities": {
+    "vanillaTerrain": false,
+    "spacing": 2048,
+    "districts": 3,
+    "districtsVariance": 1,
+    "levelRange": 40,
+    "maxWater": 0.35,
+    "minNear": 0.75,
+    "rivers": true
+  },
+  "roads": {
+    "driveOnLeft": false,
+    "speedLimitUrban": 50,
+    "speedLimitRural": 30,
+    "oddsOfSpeedRepeat": 0.125,
+    "skybridges": false,
+    "oddsOfSkybridge": 0.3333333333333333,
+    "skybridgeMinFloors": 6,
+    "oddsOfStreetRope": 0.3333333333333333,
+    "wildBridges": true,
+    "wildBridgeDepth": 8,
+    "wildBridgeSpan": 48,
+    "oddsOfWildBridge": 0.5,
+    "wildBridgeRegion": 32,
+    "vehicles": {
+      "enabled": true,
+      "carParkVehicles": 1,
+      "oddsOfParkedVehicle": 0.5,
+      "streetVehicles": 1,
+      "oddsOfStreetVehicle": 0.5,
+      "fuel": 1000,
+      "fuelMin": 0
+    },
+    "carParks": {
+      "enabled": true,
+      "oddsOfSurface": 0.014705882352941176,
+      "oddsOfMultiStorey": 0.014705882352941176,
+      "minLevels": 2,
+      "maxLevels": 4
+    }
+  }
+}

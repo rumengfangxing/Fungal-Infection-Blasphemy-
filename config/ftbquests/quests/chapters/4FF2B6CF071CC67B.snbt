@@ -13,7 +13,7 @@
 	images: [
 		{
 			height: 2.0d
-			hover: ["村民结构"]
+			hover: [ "村民结构" ]
 			id: "7317AE6067168E39"
 			image: "ftbchunks:textures/faces/minecraft/villager.png"
 			rotation: 0.0d
@@ -23,7 +23,7 @@
 		}
 		{
 			height: 2.0d
-			hover: ["灾厄结构"]
+			hover: [ "灾厄结构" ]
 			id: "24193DA21349AA8F"
 			image: "ftbchunks:textures/faces/minecraft/pillager.png"
 			rotation: 0.0d
@@ -33,7 +33,7 @@
 		}
 		{
 			height: 2.0d
-			hover: ["探索结构"]
+			hover: [ "探索结构" ]
 			id: "5CF62C908B382BC0"
 			image: "goety:block/animator_side"
 			rotation: 0.0d
@@ -43,7 +43,7 @@
 		}
 		{
 			height: 2.0d
-			hover: ["巫法结构"]
+			hover: [ "巫法结构" ]
 			id: "0CC49D2F097BDA04"
 			image: "minecraft:block/soul_campfire_log_lit"
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		}
 		{
 			height: 2.0d
-			hover: ["下界结构"]
+			hover: [ "下界结构" ]
 			id: "1B03E72D7FF7A53A"
 			image: "minecraft:block/nether_portal"
 			rotation: 0.0d
@@ -63,7 +63,7 @@
 		}
 		{
 			height: 2.0d
-			hover: ["末地结构"]
+			hover: [ "末地结构" ]
 			id: "24FA1E322C982472"
 			image: "minecraft:block/end_portal_frame_top"
 			rotation: 0.0d
@@ -73,7 +73,7 @@
 		}
 		{
 			height: 2.0d
-			hover: ["人类结构"]
+			hover: [ "人类结构" ]
 			id: "7810C867D93AC886"
 			image: "refinedstorage:block/controller/cutouts/light_blue"
 			rotation: 0.0d
@@ -83,7 +83,7 @@
 		}
 		{
 			height: 2.0d
-			hover: ["神迹"]
+			hover: [ "神迹" ]
 			id: "7618E6783D8B31C8"
 			image: "goetydelight:textures/mob_effect/the_pale_messenger.png"
 			rotation: 0.0d
@@ -93,7 +93,7 @@
 		}
 		{
 			height: 2.0d
-			hover: ["感染"]
+			hover: [ "感染" ]
 			id: "566C79087DB138B6"
 			image: "spore:block/fleshy_fungus"
 			rotation: 0.0d
@@ -102,19 +102,21 @@
 			y: 12.5d
 		}
 	]
-	order_index: 0
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
 			id: "0DE12211AB78A420"
 			size: 1.5d
-			tasks: [{
-				icon: "minecraft:emerald"
-				id: "7D17D3B3AFF6CCDE"
-				structure: "#minecraft:village"
-				title: "访问村庄"
-				type: "structure"
-			}]
+			tasks: [
+				{
+					icon: "minecraft:emerald"
+					id: "7D17D3B3AFF6CCDE"
+					structure: "#minecraft:village"
+					title: "访问村庄"
+					type: "structure"
+				}
+			]
 			title: "村庄"
 			x: -4.5d
 			y: -8.0d
@@ -122,20 +124,24 @@
 		{
 			id: "11F9D0BB5871DABF"
 			invisible: true
-			rewards: [{
-				id: "1FFB0CC3C9BBCBCF"
-				item: "lightmanscurrency:coin_emerald"
-				type: "item"
-			}]
-			tasks: [{
-				id: "5565061A14EF1FEF"
-				title: "被你发现了awa!"
-				type: "checkmark"
-			}]
+			rewards: [
+				{
+					id: "1FFB0CC3C9BBCBCF"
+					item: "lightmanscurrency:coin_emerald"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5565061A14EF1FEF"
+					title: "被你发现了awa!"
+					type: "checkmark"
+				}
+			]
 			title: "你怎么发现这里的？？？"
 			x: 3.0d
 			y: -4.0d
 		}
 	]
-	title: "探索"
+	title: "图鉴 · 探索与彩蛋"
 }

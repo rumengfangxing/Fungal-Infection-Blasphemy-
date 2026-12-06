@@ -1,0 +1,28 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goeticlegacy:nether_scrow"
+  },
+  "craftType": "expert_nether",
+  "soulCost": 66,
+  "duration": 66,
+  "ingredients": [
+    {
+      "item": "goety:unholy_fabric"
+    },
+    {
+      "item": "goety:unholy_fabric"
+    },
+    {
+      "item": "goety:focus_bag"
+    },
+    {
+      "item": "goety:empty_focus"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:unholy_scrow"
+  },
+  "research": "purgatory"
+}

@@ -6,7 +6,7 @@ ItemEvents.foodEaten(event => {
 	const count = countPlayerEquippedCurios(player, 'blood')
 	if (count == 0) return
 	
-	addLivingEffect(player, 'spore:symbiosis', count * 3, 15 * 60 * 20)
+	addLivingEffect(player, 'spore:symbiosis', Math.min(3, count), 5 * 60 * 20)
 })
 
 

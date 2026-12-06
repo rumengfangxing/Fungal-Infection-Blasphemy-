@@ -1,0 +1,29 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goeticlegacy:crystallization_focus"
+  },
+  "craftType": "geoturgy",
+  "research": "elemental_creation",
+  "duration": 30,
+  "soulCost": 15,
+  "ingredients": [
+    {
+      "tag": "goeticlegacy:ritual_deepslate"
+    },
+    {
+      "item": "minecraft:budding_amethyst"
+    },
+    {
+      "item": "goety:animation_core"
+    },
+    {
+      "item": "goety:animation_core"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:crystal_spirit_focus",
+    "count": 1
+  }
+}

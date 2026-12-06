@@ -1,0 +1,489 @@
+{
+	autofocus_id: "4F1B081000000001"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4F1B000800000001"
+	group: "21B93F40B013EE45"
+	icon: "fib:soul_research_scroll"
+	id: "4F1B000800000001"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&e[自定义仪式类型：research]&r"
+				"核心用途：以黑皮书或前置卷轴为激活物，推导出全部 12 张基础与桥梁研究卷轴。"
+				""
+				"前置要求：查阅黑皮书确认祭坛结构（讲台/书架类研究布局），消耗低量灵魂即可推演。"
+				""
+				"{\"text\":\"🔗 前往《魔法》四大自定义祭坛实操\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》四大自定义祭坛实操\"}}"
+				"{\"text\":\"🔗 前往《灾变纪年》初触仪轨\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000012\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《灾变纪年》初触仪轨\"}}"
+			]
+			icon: "fib:soul_research_scroll"
+			id: "4F1B081000000001"
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "第一/二层基础与桥梁卷轴推导"
+			tasks: [
+				{
+					id: "4F1B081100000001"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "research · 识文解字祭坛"
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			description: [ "&e[自定义仪式类型：basic]&r", "核心用途：用于承接前期不需要复杂高阶建筑的轻量过渡仪式与基础工具转化。" ]
+			icon: "goety:arca"
+			id: "4F1B081000000002"
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "前期轻量法器与过渡配方"
+			tasks: [
+				{
+					id: "4F1B081100000002"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "basic · 基础仪式祭坛"
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			description: [ "&4[自定义仪式类型：infect]&r", "核心用途：专用于炼制&4菌染静脉注射试剂（fib:fungified_potion）&r、主脑残骸与感染生物质仪式。", "环境要求：需搭配孢子生物质/大脑残骸/嗜血核心类祭坛结构。", "", "{\"text\":\"🔗 前往《该隐》菌染祭坛筹备\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000011\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》菌染祭坛筹备\"}}" ]
+			icon: "fib:fungified_potion"
+			id: "4F1B081000000003"
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "该隐转化与孢子血肉禁忌仪轨"
+			tasks: [
+				{
+					id: "4F1B081100000003"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "infect · 菌染仪式祭坛"
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			description: [ "&6[自定义仪式类型：star]&r", "核心用途：专用于&e救赎之石（bless_stone）&r、&c七咒之戒&r与&e人之光辉&r等终局星辰仪轨。", "灵魂消耗极高（通常需提前准备满载灵魂方舟与充足灵魂储备）。", "", "{\"text\":\"🔗 前往主线 · 第五幕星辰祭坛\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000005\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往主线 · 第五幕星辰祭坛\"}}", "{\"text\":\"🔗 查看《神圣之石》星辰配方\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000013\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《神圣之石》星辰配方\"}}" ]
+			icon: "enigmaticaddons:bless_stone"
+			id: "4F1B081000000004"
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "救赎之石、七咒核心与人类终局仪轨"
+			tasks: [
+				{
+					id: "4F1B081100000004"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "star · 星辰仪式祭坛"
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			description: [
+				"&b【第一层 · 基础研究】&r  卷轴：`fib:soul_research_scroll`"
+				"&e前置研究&r：无前置"
+				"&a消耗属性&r：不消耗（可反复阅读）"
+				"&a获取方式&r：识文解字仪式（`research`）稳定推导"
+				""
+				"&f核心解锁范围&r：基础灵魂仪式、附魔书、主界之钥（overworld_key）"
+				""
+				"{\"text\":\"🔗 前往《魔法》灵魂初醒\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》灵魂初醒\"}}"
+			]
+			icon: "fib:soul_research_scroll"
+			id: "4F1B082000000001"
+			shape: "circle"
+			subtitle: "ID: soul_research"
+			tasks: [
+				{
+					id: "4F1B082100000001"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "初级灵魂知识"
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			description: [ "&b【第一层 · 基础研究】&r  卷轴：`fib:scientific_scroll`", "&e前置研究&r：无前置", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：识文解字仪式（`research`）稳定推导", "", "&f核心解锁范围&r：科研实验台、T2 复合科技、与 Create 学者线同步" ]
+			icon: "fib:scientific_scroll"
+			id: "4F1B082000000002"
+			shape: "circle"
+			subtitle: "ID: scientific"
+			tasks: [
+				{
+					id: "4F1B082100000002"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "科学研究"
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			description: [ "&b【第一层 · 基础研究】&r  卷轴：`fib:forging_arts_scroll`", "&e前置研究&r：无前置", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：识文解字仪式（`research`）稳定推导", "", "&f核心解锁范围&r：战术技巧饰品、基础锻造武器与黑暗套装备组装" ]
+			icon: "fib:forging_arts_scroll"
+			id: "4F1B082000000003"
+			shape: "circle"
+			subtitle: "ID: forging_arts"
+			tasks: [
+				{
+					id: "4F1B082100000003"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "锻造之艺"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			description: [ "&b【第一层 · 基础研究】&r  卷轴：`fib:magic_tools_scroll`", "&e前置研究&r：前置：初级灵魂", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：识文解字仪式（`research`）稳定推导", "", "&f核心解锁范围&r：灵魂方舟、灵魂修补、吸魂器、聚晶包与实用位移聚晶" ]
+			icon: "fib:magic_tools_scroll"
+			id: "4F1B082000000004"
+			shape: "circle"
+			subtitle: "ID: magic_tools"
+			tasks: [
+				{
+					id: "4F1B082100000004"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "魔法工具"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			description: [ "&b【第一层 · 基础研究】&r  卷轴：`fib:summoning_scroll`", "&e前置研究&r：前置：初级灵魂", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：识文解字仪式（`research`）稳定推导", "", "&f核心解锁范围&r：常规仆从召唤与基础刷怪蛋仪式" ]
+			icon: "fib:summoning_scroll"
+			id: "4F1B082000000005"
+			shape: "circle"
+			subtitle: "ID: summoning"
+			tasks: [
+				{
+					id: "4F1B082100000005"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "唤魔"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			description: [ "&b【第一层 · 基础研究】&r  卷轴：`fib:elemental_magic_scroll`", "&e前置研究&r：前置：初级灵魂", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：识文解字仪式（`research`）稳定推导", "", "&f核心解锁范围&r：元素聚晶与第三幕钥匙【冰封之钥】" ]
+			icon: "fib:elemental_magic_scroll"
+			id: "4F1B082000000006"
+			shape: "circle"
+			subtitle: "ID: elemental_magic"
+			tasks: [
+				{
+					id: "4F1B082100000006"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "元素魔导"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			description: [ "&b【第一层 · 基础研究】&r  卷轴：`fib:advanced_soul_knowledge_scroll`", "&e前置研究&r：前置：初级灵魂", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：识文解字仪式（`research`）稳定推导", "", "&f核心解锁范围&r：高阶灵魂聚晶、灵魂胚胎与越界桥梁枢纽" ]
+			icon: "fib:advanced_soul_knowledge_scroll"
+			id: "4F1B082000000007"
+			shape: "circle"
+			subtitle: "ID: advanced_soul_knowledge"
+			tasks: [
+				{
+					id: "4F1B082100000007"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "进阶灵魂知识"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			description: [ "&b【第一层 · 基础研究】&r  卷轴：`fib:elemental_creation_scroll`", "&e前置研究&r：前置：元素魔导", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：识文解字仪式（`research`）稳定推导", "", "&f核心解锁范围&r：水晶/经验/青金石/石英母岩与自然生物转化" ]
+			icon: "fib:elemental_creation_scroll"
+			id: "4F1B082000000008"
+			shape: "circle"
+			subtitle: "ID: elemental_creation"
+			tasks: [
+				{
+					id: "4F1B082100000008"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "元素创生"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			description: [ "&d【第二层 · 越界桥梁】&r  卷轴：`fib:balance_scroll`", "&e前置研究&r：前置：进阶灵魂", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：高阶识文解字推导，或 T2 菌染地牢箱子低概率直出", "", "&f核心解锁范围&r：贤者之石、阴阳玉、天启等价锚点（经营/构筑中阶）" ]
+			icon: "fib:balance_scroll"
+			id: "4F1B083000000001"
+			shape: "rsquare"
+			subtitle: "ID: balance"
+			tasks: [
+				{
+					id: "4F1B083100000001"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "天平"
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			description: [ "&d【第二层 · 越界桥梁】&r  卷轴：`fib:reality_creation_scroll`", "&e前置研究&r：前置：天平 + 元素创生", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：高阶识文解字推导，或 T2 菌染地牢箱子低概率直出", "", "&f核心解锁范围&r：永恒路石、替代仪式、绿宝石/回响母岩（构筑高阶）" ]
+			icon: "fib:reality_creation_scroll"
+			id: "4F1B083000000002"
+			shape: "rsquare"
+			subtitle: "ID: reality_creation"
+			tasks: [
+				{
+					id: "4F1B083100000002"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "现实创生"
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			description: [ "&d【第二层 · 越界桥梁】&r  卷轴：`fib:neural_invasion_scroll`", "&e前置研究&r：前置：进阶灵魂", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：高阶识文解字推导，或 T2 菌染地牢箱子低概率直出", "", "&f核心解锁范围&r：生物质解析、生命精华与孢子神经前驱（T2 菌染掉落）" ]
+			icon: "fib:neural_invasion_scroll"
+			id: "4F1B083000000003"
+			shape: "rsquare"
+			subtitle: "ID: neural_invasion"
+			tasks: [
+				{
+					id: "4F1B083100000003"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "神经入侵"
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"&d【第二层 · 越界桥梁】&r  卷轴：`fib:consciousness_takeover_scroll`"
+				"&e前置研究&r：前置：神经入侵"
+				"&a消耗属性&r：不消耗（可反复阅读）"
+				"&a获取方式&r：高阶识文解字推导，或 T2 菌染地牢箱子低概率直出"
+				""
+				"&f核心解锁范围&r：【菌染仪式】菌染静脉注射试剂、主脑残骸 → 解锁《&4该隐》"
+				""
+				"{\"text\":\"🔗 前往《魔法》激活禁忌学者\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》激活禁忌学者\"}}"
+			]
+			icon: "fib:consciousness_takeover_scroll"
+			id: "4F1B083000000004"
+			shape: "rsquare"
+			subtitle: "ID: consciousness_takeover"
+			tasks: [
+				{
+					id: "4F1B083100000004"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "意识接管"
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			description: [ "&6【第三层 · 大世界古卷】&r  卷轴：`fib:old_world_relic_scroll`", "&e前置研究&r：前置：科学研究", "&c消耗属性&r：一次性消耗品（禁止识文解字凭空合成）", "&b主要投放来源&r：死城金库 / T0 舰队 / 极寒活城（亦可在黑市流通）", "", "&f核心解锁范围&r：旧世回响、地脉核心与特种军火" ]
+			icon: "fib:old_world_relic_scroll"
+			id: "4F1B084000000001"
+			shape: "diamond"
+			subtitle: "古卷 · old_world_relic"
+			tasks: [
+				{
+					id: "4F1B084100000001"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&6旧世遗藏"
+			x: -6.0d
+			y: 5.0d
+		}
+		{
+			description: [ "&6【第三层 · 大世界古卷】&r  卷轴：`fib:ancient_god_forging_fragment_scroll`", "&e前置研究&r：前置：锻造 + 进阶灵魂", "&c消耗属性&r：一次性消耗品（禁止识文解字凭空合成）", "&b主要投放来源&r：T3 铸造厂 / 机械巢穴（亦可在黑市流通）", "", "&f核心解锁范围&r：20 份大师锻造暗影套、圣洁重甲与神兵" ]
+			icon: "fib:ancient_god_forging_fragment_scroll"
+			id: "4F1B084000000002"
+			shape: "diamond"
+			subtitle: "古卷 · ancient_god_forging_fragment"
+			tasks: [
+				{
+					id: "4F1B084100000002"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&6古神锻造残章"
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			description: [ "&6【第三层 · 大世界古卷】&r  卷轴：`fib:purgatory_scroll`", "&e前置研究&r：前置：进阶灵魂", "&c消耗属性&r：一次性消耗品（禁止识文解字凭空合成）", "&b主要投放来源&r：T2/T3 据点 / 极寒仆从镇（亦可在黑市流通）", "", "&f核心解锁范围&r：第四幕【下界之钥】、地狱典籍与下界专家仪式" ]
+			icon: "fib:purgatory_scroll"
+			id: "4F1B084000000003"
+			shape: "diamond"
+			subtitle: "古卷 · purgatory"
+			tasks: [
+				{
+					id: "4F1B084100000003"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&6炼狱"
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			description: [ "&6【第三层 · 大世界古卷】&r  卷轴：`fib:demon_gate_scroll`", "&e前置研究&r：前置：炼狱 + 唤魔", "&c消耗属性&r：一次性消耗品（禁止识文解字凭空合成）", "&b主要投放来源&r：下界远古废墟（亦可在黑市流通）", "", "&f核心解锁范围&r：6 份安息日 Boss 召唤（使徒/亚巴顿）与高阶恶魔" ]
+			icon: "fib:demon_gate_scroll"
+			id: "4F1B084000000004"
+			shape: "diamond"
+			subtitle: "古卷 · demon_gate"
+			tasks: [
+				{
+					id: "4F1B084100000004"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&6恶魔门扉"
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			description: [ "&6【第三层 · 大世界古卷】&r  卷轴：`fib:absolute_evil_scroll`", "&e前置研究&r：前置：炼狱 + 意识接管", "&c消耗属性&r：一次性消耗品（禁止识文解字凭空合成）", "&b主要投放来源&r：T4 瘟疫疯人院 / 染菌神庙（亦可在黑市流通）", "", "&f核心解锁范围&r：七咒之戒核心、禁忌碎片与深层堕落仪轨" ]
+			icon: "fib:absolute_evil_scroll"
+			id: "4F1B084000000005"
+			shape: "diamond"
+			subtitle: "古卷 · absolute_evil"
+			tasks: [
+				{
+					id: "4F1B084100000005"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&6极恶"
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			description: [ "&6【第三层 · 大世界古卷】&r  卷轴：`fib:stars_scroll`", "&e前置研究&r：前置：现实创生", "&c消耗属性&r：一次性消耗品（禁止识文解字凭空合成）", "&b主要投放来源&r：下界废墟核心 / T4 地牢（亦可在黑市流通）", "", "&f核心解锁范围&r：第五幕【末地之钥】、救赎之石与虚空神兵" ]
+			icon: "fib:stars_scroll"
+			id: "4F1B084000000006"
+			shape: "diamond"
+			subtitle: "古卷 · stars"
+			tasks: [
+				{
+					id: "4F1B084100000006"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&6星辰"
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			description: [ "&6【第三层 · 大世界古卷】&r  卷轴：`fib:apocalypse_scroll`", "&e前置研究&r：前置：星辰 + 极恶", "&c消耗属性&r：一次性消耗品（禁止识文解字凭空合成）", "&b主要投放来源&r：末地 / T4 终局核心（亦可在黑市流通）", "", "&f核心解锁范围&r：终末谜题、天启套装（apocalyptium）与龙蛋仪式" ]
+			icon: "fib:apocalypse_scroll"
+			id: "4F1B084000000007"
+			shape: "diamond"
+			subtitle: "古卷 · apocalypse"
+			tasks: [
+				{
+					id: "4F1B084100000007"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&6天启"
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"&d【第四层 · 终极理念新卷】&r  卷轴：`fib:human_glory_scroll`"
+				"&e前置研究&r：前置：旧世遗藏 + 星辰"
+				"&c消耗属性&r：一次性消耗品"
+				"&b主要投放来源&r：极寒活城终局 / T4 精英箱"
+				""
+				"&f核心解锁范围&r：人类终极文明/核威慑核心、高成本彻底净化手术与人类终局仪式"
+				""
+				"{\"text\":\"🔗 前往《构筑》点亮人之光辉\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《构筑》点亮人之光辉\"}}"
+			]
+			icon: "fib:human_glory_scroll"
+			id: "4F1B085000000001"
+			shape: "octagon"
+			size: 1.4d
+			subtitle: "第一组 · 人类社会内终局卷"
+			tasks: [
+				{
+					id: "4F1B085100000001"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&d人之光辉"
+			x: -2.5d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&d【第四层 · 终极理念新卷】&r  卷轴：`fib:love_machine_flesh_scroll`"
+				"&e前置研究&r：前置：意识接管 + 古神锻造残章"
+				"&c消耗属性&r：一次性消耗品"
+				"&b主要投放来源&r：T4 终局核心 × 机械巢穴 / 无名酒馆"
+				""
+				"&f核心解锁范围&r：生化装备组件、仿生伪装/稳定剂、顶阶机械×血肉混装与 5 阶该隐终局"
+				""
+				"{\"text\":\"🔗 前往《该隐》迈向无界融合\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》迈向无界融合\"}}"
+			]
+			icon: "fib:love_machine_flesh_scroll"
+			id: "4F1B085000000002"
+			shape: "octagon"
+			size: 1.4d
+			subtitle: "第二组 · 边界之上终局卷"
+			tasks: [
+				{
+					id: "4F1B085100000002"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&d爱，机械，血肉"
+			x: 2.5d
+			y: 7.5d
+		}
+	]
+	title: "百科 · 仪式与卷轴"
+}

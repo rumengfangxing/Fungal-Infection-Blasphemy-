@@ -1,0 +1,29 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goeticlegacy:gale_charge"
+  },
+  "craftType": "sky",
+  "soulCost": 15,
+  "duration": 5,
+  "research": "elemental_magic",
+  "ingredients": [
+    {
+      "item": "goety:wind_core"
+    },
+    {
+      "item": "goety:wind_core"
+    },
+    {
+      "item": "goety:jade"
+    },
+    {
+      "item": "goety:jade"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:gale_charge",
+    "count": 4
+  }
+}

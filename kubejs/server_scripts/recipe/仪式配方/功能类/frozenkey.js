@@ -6,7 +6,7 @@ ServerEvents.recipes(event => {
             "item": "enigmaticlegacy:the_acknowledgment"
         },
         "craftType": "frost",
-        "research": "fib:soul_research",
+        "research": "elemental_magic",
         "soulCost": 8,
         "duration": 30,
         "ingredients": [

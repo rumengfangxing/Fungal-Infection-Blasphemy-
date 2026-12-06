@@ -6,7 +6,7 @@ ServerEvents.recipes(event => {
             "item": "enigmaticlegacy:the_acknowledgment"
         },
         "craftType": "geoturgy",
-        "research": "fib:soul_research",
+        "research": "soul_research",
         "soulCost": 8,
         "duration": 30,
         "ingredients": [

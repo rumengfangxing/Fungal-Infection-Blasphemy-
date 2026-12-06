@@ -8,3 +8,21 @@
 	#是否启用维度裂缝的粒子与光效
 	enableCrackVisuals = true
 
+[WorldGen]
+	#是否在新建存档首次开服时生成开局初始结构 (fibstructure:beginning_room)，默认为 true
+	enableBeginningRoom = true
+	#是否在超平坦世界类型中生成开局初始结构，默认为 false
+	enableBeginningRoomInFlat = false
+
+[SpawnProtection]
+	#主世界以 (0,0) 区块为中心拦截敌对/感染结构生成的半径（区块，16 = 256 格），0 表示关闭
+	#Range: 0 ~ 64
+	spawnSafeRadiusChunks = 16
+	#主世界出生点安全区内禁止生成的结构命名空间列表
+	blockedStructureNamespaces = ["spore", "biomancy", "dungeons_arise"]
+	#是否拦截主世界出生点安全区内的 spore:* 自然刷怪（不影响指令召唤与刷怪蛋）
+	blockSporeNaturalSpawn = true
+	#主世界出生点安全区拦截 spore:* 自然刷怪的水平半径（格）
+	#Range: 0 ~ 1024
+	spawnSafeMobRadiusBlocks = 200
+

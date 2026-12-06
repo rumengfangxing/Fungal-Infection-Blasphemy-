@@ -5,7 +5,7 @@
     "item": "goety_revelation:ascension_halo"
   },
   "craftType": "sabbath",
-  "research": "summoning",
+  "research": "demon_gate",
   "entity_to_summon": "revelationfix:apostle_servant",
   "soulCost": 500,
   "duration": 10,

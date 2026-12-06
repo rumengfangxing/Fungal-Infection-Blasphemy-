@@ -1,0 +1,105 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "spore:proto",
+      "required": false
+    },
+    {
+      "id": "spore:sieger",
+      "required": false
+    },
+    {
+      "id": "spore:gazenbreacher",
+      "required": false
+    },
+    {
+      "id": "spore:hindenburg",
+      "required": false
+    },
+    {
+      "id": "spore:howitzer",
+      "required": false
+    },
+    {
+      "id": "spore:hohlfresser",
+      "required": false
+    },
+    {
+      "id": "spore:kraken",
+      "required": false
+    },
+    {
+      "id": "spore:leviathan",
+      "required": false
+    },
+    {
+      "id": "spore:usurper",
+      "required": false
+    },
+    {
+      "id": "spore:vigil",
+      "required": false
+    },
+    {
+      "id": "spore:braurei",
+      "required": false
+    },
+    {
+      "id": "spore:mound",
+      "required": false
+    },
+    {
+      "id": "spore:umarmed",
+      "required": false
+    },
+    {
+      "id": "spore:gargoyle",
+      "required": false
+    },
+    {
+      "id": "spore:gorgon",
+      "required": false
+    },
+    {
+      "id": "spore:nuclea",
+      "required": false
+    },
+    {
+      "id": "spore:stahl",
+      "required": false
+    },
+    {
+      "id": "spore:cathedral",
+      "required": false
+    },
+    {
+      "id": "spore:reconstructor",
+      "required": false
+    },
+    {
+      "id": "spore:conductor",
+      "required": false
+    },
+    {
+      "id": "spore:hivetumor",
+      "required": false
+    },
+    {
+      "id": "spore:grober",
+      "required": false
+    },
+    {
+      "id": "spore:hollen",
+      "required": false
+    },
+    {
+      "id": "spore:verfall",
+      "required": false
+    },
+    {
+      "id": "spore:bairn",
+      "required": false
+    }
+  ]
+}

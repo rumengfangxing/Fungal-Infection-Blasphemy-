@@ -69,6 +69,9 @@
   "ltc2": {
     "latiao_oven": true
   },
+  "ftbquests": {
+    "barrier": true
+  },
   "jade": {
     "coordinates.rel": false,
     "distance": false,

@@ -1,18 +1,372 @@
 {
+	autofocus_id: "4F1B000700000011"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "circle"
 	filename: "00FE3FAF138A7E5A"
 	group: "3940671EEBB12B1A"
-	icon: {
-		Count: 1
-		id: "goety:void_eye"
-		tag: {
-			Damage: 0
-		}
-	}
+	icon: "fib:fungified_potion"
 	id: "00FE3FAF138A7E5A"
-	order_index: 5
+	order_index: 6
 	quest_links: [ ]
-	quests: [ ]
-	title: "&4该隐"
+	quests: [
+		{
+			id: "4F1B000700000011"
+			x: -7.5d
+			y: 0.0d
+			title: "&c筹备一 · 菌染祭坛搭建"
+			subtitle: "32 格内集齐 6 类菌群脏器结构方块"
+			icon: "spore:brain_remnants"
+			description: [
+				"你能看到这一章，说明你已研读《意识接管》成为&5【禁忌学者】&r。"
+				"炼制《菌染静脉注射试剂》需先在黑暗祭坛 32 格半径内搭齐&4菌染仪式（infect）&r祭坛："
+				"- &42×脑骸（spore:brain_remnants）&r + &41×孢子醉饮机（spore:zoaholic）&r"
+				"- &41×前哨监视者（spore:outpost_watcher）&r + &44×颅骨汤（spore:skull_soup）&r"
+				"- &43×心脏块（spore:heart_block）&r + &43×大脑块（spore:cerebrum_block）&r"
+				"{@pagebreak}"
+				"&b【关联跳转】"
+				"{\"text\":\"🔗 查阅《百科 · 祭坛》菌染祭坛详情\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B081000000003\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 祭坛》菌染祭坛详情\"}}"
+				"{\"text\":\"🔗 查看下方 · 采集五支变异注射器\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000012\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看下方 · 采集五支变异注射器\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B22000000002E"
+					item: "spore:brain_remnants"
+					type: "item"
+					count: 2L
+				}
+				{
+					id: "4F1B22000000002F"
+					item: "spore:zoaholic"
+					type: "item"
+				}
+				{
+					id: "4F1B220000000030"
+					item: "spore:outpost_watcher"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000004B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000700000012"
+			x: -7.5d
+			y: 2.5d
+			title: "&c筹备二 · 变异注射器采集"
+			subtitle: "空孢子注射器 + 各类变异样本 + 万灵药"
+			icon: "spore:syringe"
+			description: [ "炼制《菌染静脉注射试剂》以&d空孢子注射器（spore:syringe）&r为激活物，并需要多支变异注射器（焦黑 / 溺亡 / 强化 / 腐烂等）与一瓶&5万灵药（goety:undeath_potion）&r，同时献祭 1 名村民（1000 灵魂/s × 10s）。", "- &c先自检互斥&r：确认自己&c不是巫妖&r！巫妖与真菌化严格互斥。" ]
+			tasks: [
+				{
+					id: "4F1B220000000031"
+					item: "spore:syringe"
+					type: "item"
+				}
+				{
+					id: "4F1B220000000032"
+					item: "goety:undeath_potion"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000004C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			dependencies: [ "4F1B000700000011" ]
+		}
+		{
+			id: "4F1B000700000001"
+			x: -5.0d
+			y: 0.0d
+			title: "&c炼制 · 菌染静脉注射试剂"
+			subtitle: "非人非菌，从你站在中间开始"
+			icon: "fib:fungified_potion"
+			description: [ "在菌染祭坛完成仪式，将《菌染静脉注射试剂（fib:fungified_potion）》握在手中。", "- &c最后确认&r：一旦饮下，你将告别纯粹的人类身份，进入机制驱动的 1→5 阶收敛演化体系（死亡会触发菌核回溯，且对冰冻伤害承受 3 倍易伤！）。", "", "{\"text\":\"🔗 饮前必读 · 该隐 0–5 阶收敛数值总表\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000005\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：饮前必读 · 该隐 0–5 阶收敛数值总表\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000033"
+					item: "fib:fungified_potion"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000004D"
+					type: "xp"
+					xp: 75
+				}
+			]
+			dependencies: [ "4F1B000700000011", "4F1B000700000012" ]
+			shape: "hexagon"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000700000002"
+			x: -2.5d
+			y: 0.0d
+			title: "&c&l个人定义 · 一阶该隐"
+			subtitle: "饮下菌染静脉注射试剂，成为行走的异端"
+			icon: "spore:biomass"
+			description: [ "&4【个人定义里程碑 · 激活「该隐」维度】", "本任务为&e个人任务&r！饮下菌染静脉注射试剂踏入一阶（+20 HP / 40 生物质上限 / Diet 上限 125%），正式激活&4【该隐】&r个人维度，跨入第二组终局！", "", "{\"text\":\"🔗 查看我的实时 47 原型身份变化\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B090100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看我的实时 47 原型身份变化\"}}", "{\"text\":\"🔗 查阅《百科 · 动态生物质经济》\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 动态生物质经济》\"}}" ]
+			tasks: [
+				{
+					id: "4F1B350100000001"
+					title: "我已饮下菌染静脉注射试剂并踏入一阶"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000004E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4F1B270000000005"
+					auto: "enabled"
+					command: "/gamestage add @p fib_dim_cain"
+					elevate_perms: true
+					silent: true
+					title: "激活个人维度：该隐"
+					type: "command"
+				}
+			]
+			dependencies: [ "4F1B000700000001" ]
+			shape: "octagon"
+			size: 1.5d
+		}
+		{
+			id: "4F1B000700000003"
+			x: 0.0d
+			y: 0.0d
+			title: "&a二阶 · 生物质循环"
+			subtitle: "管理三获四耗 · 善用浓缩生物质口粮"
+			icon: "fib:concentrated_biomass"
+			description: [
+				"二阶开始（+40 HP / 120 生物质上限），你必须像管理弹药一样管理生物质："
+				"- 充盈时持续获得饱和与恢复；&c枯竭时将无法被治疗并急速掉血！&r"
+				"- 善用&a浓缩生物质（fib:concentrated_biomass）&r作为探险与激战时的应急补给。"
+				""
+				"{\"text\":\"🔗 查阅《百科 · 动态生物质三获四耗》\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 动态生物质三获四耗》\"}}"
+				""
+				"&a【血肉与孢子实战密技】"
+				"- &e孢子空注射器&r：背包中拿空注射器右键已变异孢子装备即可直接剥离负面变异！"
+				"- &c血肉重铸原初摇篮&r：前期最省生命能量源是&a滨菊谜之炖菜（40/碗）&r；&c中途千万别挖掉摇篮&r，否则已献祭物品会永久销毁！"
+				"- &b血肉工厂联动&r：可用 Create 铜管直接把营养液泵进分解体/生物锻造台，告别手塞营养膏。"
+			]
+			tasks: [
+				{
+					id: "4F1B220000000034"
+					item: "fib:concentrated_biomass"
+					type: "item"
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000004F"
+					type: "xp"
+					xp: 75
+				}
+			]
+			dependencies: [ "4F1B000700000002" ]
+		}
+		{
+			id: "4F1B000700000009"
+			x: 0.0d
+			y: -2.5d
+			title: "&a生物接口协同（12 槽位）"
+			subtitle: "通过 IBiomassBridge 直接为 LSO 生物器官供能"
+			icon: "biomancy:bio_forge"
+			description: [ "你的真菌之躯可随阶数逐步开放 &a1 → 2 → 4 → 6 → 9 → 12 处 LSO 生物器官接口&r，并经 `IBiomassBridge` 以体内生物质驱动强力生物义体！", "", "{\"text\":\"🔗 查阅《百科 · LSO 躯体与 12 接口》\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · LSO 躯体与 12 接口》\"}}" ]
+			tasks: [
+				{
+					id: "4F1B350200000001"
+					title: "了解生物接口协同供能机制"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000050"
+					type: "xp"
+					xp: 65
+				}
+			]
+			dependencies: [ "4F1B000700000003" ]
+			shape: "gear"
+		}
+		{
+			id: "4F1B000700000004"
+			x: 2.5d
+			y: 0.0d
+			title: "&c三阶 · 同化与失格"
+			subtitle: "+70 HP · 320 生物质 · 触发「双重排斥」"
+			icon: "spore:biomass_block"
+			description: [ "突破三阶后，你的战力发生质变，但世界对你的态度彻底逆转：", "- &b人类侧排斥&r：极寒活城与人类行商（Traveler）不再接纳你。", "- &4菌群侧排斥&r：普通低阶孢子（`#fib:fungal_lesser`）暂不主动咬你，但所有高阶/灾厄级菌体（`#fib:fungal_apex_hostiles`）视你为篡位异端！", "- &3极寒致命弱点&r：承受 &b3 倍冰冻伤害且限伤失效&r，进入极寒维度务必全副防寒！", "", "{\"text\":\"🔗 深入阅读 · 双重排斥与 3× 冰冻百科\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：深入阅读 · 双重排斥与 3× 冰冻百科\"}}" ]
+			tasks: [
+				{
+					id: "4F1B350300000001"
+					title: "突破真菌化三阶"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000051"
+					type: "xp"
+					xp: 95
+				}
+			]
+			dependencies: [ "4F1B000700000003" ]
+			shape: "rsquare"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000700000010"
+			x: 2.5d
+			y: 2.5d
+			title: "&6双重排斥破局指南"
+			subtitle: "仿生伪装 / 无名酒馆 / 经营队友中转"
+			icon: "fib:bio_equipment_module"
+			description: [ "三阶后被人类活城拒之门外？有三条破局之道：", "1. 装备&2生化专精护甲模组&r或仿生伪装手段掩盖异化体征。", "2. 借助废土边缘的&6无名酒馆&r灰色渠道，或由队伍中的【经营者】代为采购人类物资。", "3. 彻底拥抱自给自足的机械与生化循环！", "", "{\"text\":\"🔗 前往《经营》无名酒馆灰色商路\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000008\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《经营》无名酒馆灰色商路\"}}" ]
+			tasks: [
+				{
+					id: "4F1B350400000001"
+					title: "掌握双重排斥应对策略"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000052"
+					type: "xp"
+					xp: 60
+				}
+			]
+			dependencies: [ "4F1B000700000004" ]
+		}
+		{
+			id: "4F1B000700000005"
+			x: 5.0d
+			y: 0.0d
+			title: "&c四阶 · 母体菌网"
+			subtitle: "+110 HP · 800 生物质 · 低中度核辐射耐受"
+			icon: "spore:blomfung"
+			description: [ "迈入四阶，你的肉体已具备低中度核辐射耐受与极高 Diet 上限（175%），能深入最危险的 T3–T4 菌巢与下界废墟。", "- 但切记：任何一次轻敌导致的死亡都会触发菌核回溯惩罚，随时留足生物质冗余！" ]
+			tasks: [
+				{
+					id: "4F1B350500000001"
+					title: "突破真菌化四阶"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000053"
+					type: "xp"
+					xp: 120
+				}
+			]
+			dependencies: [ "4F1B000700000004" ]
+			shape: "diamond"
+		}
+		{
+			id: "4F1B000700000006"
+			x: 7.5d
+			y: 0.0d
+			title: "&c&l五阶 · 亵渎（篡位主脑）"
+			subtitle: "+160 HP · 2000 生物质 · 缓冲甲与菌核替死"
+			icon: "goety:void_eye"
+			description: [ "你站上了生命的另一极——&4五阶【亵渎】&r！", "- 收敛面板拉满：+160 额外生命、2000 生物质容量、200% Diet 上限、12 处全生物接口亲和。", "- 激活&4生物质缓冲甲&r与&4菌核替死&r机制，成为与原生主脑分庭抗礼的篡位之王！", "- 本节点计入&6旅程结算页&r「[亵渎]」顶级史诗评语。", "", "{\"text\":\"🔗 返回主线 · 终末清算结算页\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 终末清算结算页\"}}" ]
+			tasks: [
+				{
+					id: "4F1B350600000001"
+					title: "成就五阶「亵渎」之躯"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000054"
+					type: "xp"
+					xp: 200
+				}
+			]
+			dependencies: [ "4F1B000700000005" ]
+			shape: "octagon"
+			size: 1.5d
+		}
+		{
+			id: "4F1B000700000007"
+			x: 10.0d
+			y: 0.0d
+			title: "&d&l新卷 · 爱，机械，血肉"
+			subtitle: "第二组终局：超越人类与菌群的无界融合"
+			icon: "fib:love_machine_flesh_scroll"
+			description: [ "研读第 4 层终极新卷&d《新卷：爱，机械，血肉》&r（前置：意识接管 + 旧世遗藏 + 魔法工具）。", "- 爱会让被爱之物生出血肉——你将机械秩序、人类记忆与菌群演化融为全新的无界形态！", "", "{\"text\":\"🔗 前往《成就》深渊回响者\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0D0100000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《成就》深渊回响者\"}}", "{\"text\":\"🔗 返回主线 · 终末清算结算页\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 终末清算结算页\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000035"
+					item: "fib:love_machine_flesh_scroll"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000055"
+					type: "xp"
+					xp: 220
+				}
+			]
+			dependencies: [ "4F1B000700000006" ]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "4F1B000700000008"
+			x: 5.0d
+			y: 2.5d
+			title: "&a高成本回头路 · 彻底净化"
+			subtitle: "卸除生物接口 × 星辰神圣之石，重返人类社会"
+			icon: "enigmaticaddons:bless_stone"
+			description: [
+				"若你在三阶之后决定放弃该隐之躯、回归人类社会，本包保留了一条高成本但绝对可靠的回头路："
+				"1. 卸除身上全部 LSO 生物器官接口。"
+				"2. 在第五幕星辰祭坛铸造&e神圣之石（enigmaticaddons:bless_stone）&r完成彻底净化仪式。"
+				"3. 归零后自动撤销&4【该隐】&r维度，恢复极寒活城与人类行商接纳！"
+				""
+				"{\"text\":\"🔗 查阅《百科 · 死亡回溯与净化手术》\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000008\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 死亡回溯与净化手术》\"}}"
+				"{\"text\":\"🔗 查看《魔法》神圣之石星辰祭坛配方\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000013\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《魔法》神圣之石星辰祭坛配方\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B220000000036"
+					item: "enigmaticaddons:bless_stone"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000056"
+					type: "xp"
+					xp: 120
+				}
+			]
+			dependencies: [ "4F1B000700000004" ]
+			shape: "rsquare"
+			optional: true
+		}
+	]
+	title: "该隐"
 }

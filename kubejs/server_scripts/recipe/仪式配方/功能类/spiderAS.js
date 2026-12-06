@@ -6,7 +6,7 @@ ServerEvents.recipes(event => {
             "item": "create_biotech:bionic_mechanism"
         },
         "craftType": "animation",
-        "research": "fib:soul_research",
+        "research": "summoning",
         "entity_to_sacrifice":{
             "tag": "goety:spiders",
             "display_name": "entity.minecraft.spider"

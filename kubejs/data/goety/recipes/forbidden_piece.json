@@ -5,7 +5,7 @@
     "item": "minecraft:paper"
   },
   "craftType": "necroturgy",
-  "research": "soul_research",
+  "research": "absolute_evil",
   "soulCost": 5,
   "duration": 10,
   "ingredients": [

@@ -64,7 +64,7 @@
 			click: "command:ponder"
 			dependency: "52EC79AB825467F3"
 			height: 3.0d
-			hover: ["点击进入思索目录"]
+			hover: [ "点击进入思索目录" ]
 			id: "5A1CC874B703AC3E"
 			image: "goety:block/pine_bookshelf"
 			rotation: 0.0d
@@ -76,7 +76,7 @@
 			click: "command:ponder index"
 			dependency: "52EC79AB825467F3"
 			height: 3.0d
-			hover: ["点击查看所有思索"]
+			hover: [ "点击查看所有思索" ]
 			id: "229E17EC740BD126"
 			image: "goety:block/windswept_bookshelf"
 			rotation: 0.0d
@@ -85,7 +85,7 @@
 			y: 15.0d
 		}
 	]
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -108,13 +108,15 @@
 				}
 			}
 			id: "2279A6A6151917F2"
-			rewards: [{
-				id: "4BDACDBB11E03EAD"
-				table_id: 1739313601983776999L
-				team_reward: false
-				title: "初始科技补给"
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "4BDACDBB11E03EAD"
+					table_id: 1739313601983776999L
+					team_reward: false
+					title: "初始科技补给"
+					type: "random"
+				}
+			]
 			subtitle: "&l从使用工具开始"
 			tasks: [
 				{
@@ -148,71 +150,75 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["2279A6A6151917F2"]
+			dependencies: [ "2279A6A6151917F2" ]
 			dependency_requirement: "one_completed"
-			description: ["&6俺寻思机器是这样动的&r"]
+			description: [ "&6俺寻思机器是这样动的&r" ]
 			hide_until_deps_complete: true
 			icon: "minecraft:observer"
 			id: "7AC4F35B01AA1153"
 			subtitle: "&m他奶奶的,物理还在追我"
-			tasks: [{
-				id: "3CC50B0E0F7C7D95"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3CC50B0E0F7C7D95"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "机械"
 			x: 4.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["2279A6A6151917F2"]
-			description: ["&6危险行为,仅供游戏演绎需要,请勿在现实中模仿&r"]
+			dependencies: [ "2279A6A6151917F2" ]
+			description: [ "&6危险行为,仅供游戏演绎需要,请勿在现实中模仿&r" ]
 			hide_until_deps_complete: true
 			icon: "biomancy:insomnia_cure"
 			id: "35017792B97B491C"
 			subtitle: "&m我的天哪化学生"
-			tasks: [{
-				id: "71D3BC39AADA5FB1"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "71D3BC39AADA5FB1"
+					type: "checkmark"
+				}
+			]
 			title: "生化"
 			x: -4.0d
 			y: -1.5d
 		}
 		{
-			dependencies: ["7AC4F35B01AA1153"]
+			dependencies: [ "7AC4F35B01AA1153" ]
 			dependency_requirement: "one_completed"
 			hide_until_deps_complete: true
 			id: "5C0D7E4A4FBA3418"
-			rewards: [{
-				id: "23602F9CB0432E12"
-				table_id: 1739313601983776999L
-				title: "初阶科技补给"
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "23602F9CB0432E12"
+					table_id: 1739313601983776999L
+					title: "初阶科技补给"
+					type: "random"
+				}
+			]
 			subtitle: "别问我为什么不是箱子,用木桶是基本素养"
-			tasks: [{
-				block: "minecraft:barrel"
-				block_type: 0
-				checkItem: false
-				id: "195486312FF0B70C"
-				isItemInteraction: false
-				title: "使用木桶"
-				type: "questsadditions:use"
-				value: 1L
-			}]
+			tasks: [
+				{
+					block: "minecraft:barrel"
+					block_type: 0
+					checkItem: false
+					id: "195486312FF0B70C"
+					isItemInteraction: false
+					title: "使用木桶"
+					type: "questsadditions:use"
+					value: 1L
+				}
+			]
 			title: "模块:仓储"
 			x: 0.5d
 			y: 3.5d
 		}
 		{
-			dependencies: ["7AC4F35B01AA1153"]
+			dependencies: [ "7AC4F35B01AA1153" ]
 			dependency_requirement: "one_completed"
-			description: [
-				"&6鼠标移到物品上,按[W]开始思索"
-				"&r"
-				"多想多用就行了"
-			]
+			description: [ "&6鼠标移到物品上,按[W]开始思索", "&r", "多想多用就行了" ]
 			hide_until_deps_complete: true
 			id: "52EC79AB825467F3"
 			rewards: [
@@ -241,31 +247,31 @@
 				}
 			]
 			subtitle: "我不多教,材料给你了直接放下上手实践"
-			tasks: [{
-				id: "4CA51B0E44C0B0ED"
-				item: "create:andesite_alloy"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4CA51B0E44C0B0ED"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+			]
 			title: "初识动力"
 			x: 6.5d
 			y: 3.0d
 		}
 		{
-			dependencies: ["52EC79AB825467F3"]
+			dependencies: [ "52EC79AB825467F3" ]
 			dependency_requirement: "one_completed"
-			description: [
-				"&6最简单的动力来源&r"
-				"只需要不停的"
-				"堆叠堆叠堆叠堆叠....."
-			]
+			description: [ "&6最简单的动力来源&r", "只需要不停的", "堆叠堆叠堆叠堆叠....." ]
 			icon: "create:large_water_wheel"
 			id: "5BA81106D05138B6"
-			rewards: [{
-				count: 2
-				id: "699926C81CA63EBC"
-				item: "minecraft:water_bucket"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "699926C81CA63EBC"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+			]
 			subtitle: "水车仙人"
 			tasks: [
 				{
@@ -284,54 +290,59 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["52EC79AB825467F3"]
+			dependencies: [ "52EC79AB825467F3" ]
 			dependency_requirement: "one_completed"
-			description: [
-				"可能比水车高级一点?"
-				"不过对羊毛需求有点大"
-			]
+			description: [ "可能比水车高级一点?", "不过对羊毛需求有点大" ]
 			id: "0D4AF4FA7937BA88"
-			rewards: [{
-				count: 8
-				id: "1CB6CEE52408B75E"
-				item: "create:white_sail"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 8
+					id: "1CB6CEE52408B75E"
+					item: "create:white_sail"
+					type: "item"
+				}
+			]
 			subtitle: "风车仙人"
-			tasks: [{
-				id: "791113403A5F8640"
-				item: "create:windmill_bearing"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "791113403A5F8640"
+					item: "create:windmill_bearing"
+					type: "item"
+				}
+			]
 			title: "风车动力"
 			x: 8.5d
 			y: 1.5d
 		}
 		{
-			dependencies: ["52EC79AB825467F3"]
+			dependencies: [ "52EC79AB825467F3" ]
 			dependency_requirement: "one_completed"
-			description: ["你这家伙,宁愿饿死也要用曲柄产生动力吗"]
+			description: [ "你这家伙,宁愿饿死也要用曲柄产生动力吗" ]
 			id: "32755A0FF7104637"
 			invisible: true
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "061FFB14621B69A2"
-				table_id: 1739313601983776999L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "061FFB14621B69A2"
+					table_id: 1739313601983776999L
+					type: "random"
+				}
+			]
 			subtitle: "&mGal动力里不是这样的"
-			tasks: [{
-				advancement: "create:hand_crank_000"
-				criterion: ""
-				id: "7B4BD140DC36224B"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "create:hand_crank_000"
+					criterion: ""
+					id: "7B4BD140DC36224B"
+					type: "advancement"
+				}
+			]
 			title: "曲柄仙人"
 			x: 8.5d
 			y: 4.5d
 		}
 		{
-			dependencies: ["32755A0FF7104637"]
+			dependencies: [ "32755A0FF7104637" ]
 			dependency_requirement: "all_started"
 			description: [
 				"通常为了追求更高的效率,我们会选择大齿轮带动小齿轮提高转速"
@@ -351,33 +362,30 @@
 			hide_until_deps_visible: true
 			icon: "immersive_aircraft:industrial_gears"
 			id: "08AB74D752821BBD"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "1EF220517B8F573E"
-				table_id: 1739313601983776999L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1EF220517B8F573E"
+					table_id: 1739313601983776999L
+					type: "random"
+				}
+			]
 			subtitle: "&m四两拨千斤"
-			tasks: [{
-				id: "4784F8D9909F85C1"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4784F8D9909F85C1"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "邪教:齿轮减速"
 			x: 7.5d
 			y: 4.5d
 		}
 		{
-			dependencies: [
-				"5BA81106D05138B6"
-				"32755A0FF7104637"
-				"0D4AF4FA7937BA88"
-			]
+			dependencies: [ "5BA81106D05138B6", "32755A0FF7104637", "0D4AF4FA7937BA88" ]
 			dependency_requirement: "one_completed"
-			description: [
-				"如何制作安山机壳?"
-				"&6手持安山合金右键&n去皮&r&6原木&r"
-			]
+			description: [ "如何制作安山机壳?", "&6手持安山合金右键&n去皮&r&6原木&r" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "410B27941DF07BCD"
@@ -398,163 +406,172 @@
 			shape: "none"
 			size: 3.0d
 			subtitle: "&m科技界迎来大变"
-			tasks: [{
-				advancement: "create:andesite_casing"
-				criterion: ""
-				id: "667B860C13830BD7"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "create:andesite_casing"
+					criterion: ""
+					id: "667B860C13830BD7"
+					type: "advancement"
+				}
+			]
 			x: 12.0d
 			y: -1.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_until_deps_complete: true
 			id: "7986C1904B0AA1E8"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "70D32E526A2D8CF5"
-				table_id: 1739313601983776999L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "70D32E526A2D8CF5"
+					table_id: 1739313601983776999L
+					type: "random"
+				}
+			]
 			subtitle: "机械动力不得不品的一环"
-			tasks: [{
-				id: "55ACE8ABD7BF32B3"
-				item: "create:mechanical_press"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "55ACE8ABD7BF32B3"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+			]
 			x: 13.5d
 			y: 1.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
-			description: [
-				"左手处理物,右手工程锤"
-				""
-				"无需动力冲压机"
-			]
+			dependencies: [ "410B27941DF07BCD" ]
+			description: [ "左手处理物,右手工程锤", "", "无需动力冲压机" ]
 			id: "62083478D610B5B9"
 			invisible: true
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "7B26354B70AAC115"
-				table_id: 1739313601983776999L
-				type: "random"
-			}]
-			subtitle: "让你逃到课了"
-			tasks: [{
-				id: "011BFF30DBC68C3F"
-				item: {
-					Count: 1
-					id: "createdieselgenerators:hammer"
-					tag: {
-						Damage: 0
-					}
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7B26354B70AAC115"
+					table_id: 1739313601983776999L
+					type: "random"
 				}
-				type: "item"
-			}]
+			]
+			subtitle: "让你逃到课了"
+			tasks: [
+				{
+					id: "011BFF30DBC68C3F"
+					item: {
+						Count: 1
+						id: "createdieselgenerators:hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
 			x: 15.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["5FED0CC326E5167E"]
+			dependencies: [ "5FED0CC326E5167E" ]
 			dependency_requirement: "one_completed"
 			hide_until_deps_complete: true
 			id: "24EEFE5FFD067646"
 			subtitle: "黄铜时代的基石"
-			tasks: [{
-				id: "14BBDDDAF0CA4BB0"
-				item: "create:brass_ingot"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "14BBDDDAF0CA4BB0"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+			]
 			x: 22.0d
 			y: 2.0d
 		}
 		{
 			dependency_requirement: "one_completed"
-			description: [
-				"如何制作铜机壳?"
-				"&6手持铜锭右键&n去皮&r&6原木&r"
-			]
+			description: [ "如何制作铜机壳?", "&6手持铜锭右键&n去皮&r&6原木&r" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "5A4EFBD2DE5A446B"
 			shape: "none"
 			size: 3.0d
 			subtitle: "流体科技"
-			tasks: [{
-				advancement: "create:copper_casing"
-				criterion: ""
-				id: "679BC507710C2DC1"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "create:copper_casing"
+					criterion: ""
+					id: "679BC507710C2DC1"
+					type: "advancement"
+				}
+			]
 			x: 13.5d
 			y: -4.5d
 		}
 		{
-			dependencies: ["24EEFE5FFD067646"]
+			dependencies: [ "24EEFE5FFD067646" ]
 			dependency_requirement: "one_completed"
-			description: [
-				"如何制作黄铜机壳?"
-				"&6手持黄铜锭右键&n去皮&r&6原木&r"
-			]
+			description: [ "如何制作黄铜机壳?", "&6手持黄铜锭右键&n去皮&r&6原木&r" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "7C7FD098BF68F77D"
 			shape: "none"
 			size: 3.0d
 			subtitle: "高级原件"
-			tasks: [{
-				advancement: "create:brass_casing"
-				criterion: ""
-				id: "443BC210E3DA5B29"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "create:brass_casing"
+					criterion: ""
+					id: "443BC210E3DA5B29"
+					type: "advancement"
+				}
+			]
 			x: 25.25d
 			y: 2.0357142857142705d
 		}
 		{
-			dependencies: ["7B549B769BCD29F3"]
+			dependencies: [ "7B549B769BCD29F3" ]
 			dependency_requirement: "one_completed"
-			description: ["查看&6&n空的&r&6烈焰人燃烧室&r的思索"]
+			description: [ "查看&6&n空的&r&6烈焰人燃烧室&r的思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "create:blaze_burner"
 			id: "5FED0CC326E5167E"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "130D5C674F2D9DE4"
-				table_id: 1739313601983776999L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "130D5C674F2D9DE4"
+					table_id: 1739313601983776999L
+					type: "random"
+				}
+			]
 			subtitle: "接触热源"
-			tasks: [{
-				id: "1DE6E7235F52ED35"
-				item: "create:blaze_burner"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1DE6E7235F52ED35"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+			]
 			title: "烈焰人燃烧室"
 			x: 20.5d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"7986C1904B0AA1E8"
-				"62083478D610B5B9"
-			]
+			dependencies: [ "7986C1904B0AA1E8", "62083478D610B5B9" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_until_deps_complete: true
 			icon: "create:mechanical_mixer"
 			id: "2993DA5A25C8D14F"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "4E6716DEFECC7F0E"
-				table_id: 1739313601983776999L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4E6716DEFECC7F0E"
+					table_id: 1739313601983776999L
+					type: "random"
+				}
+			]
 			subtitle: "机械动力不得不品的一环"
 			tasks: [
 				{
@@ -573,18 +590,9 @@
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"5BA81106D05138B6"
-				"32755A0FF7104637"
-				"0D4AF4FA7937BA88"
-			]
+			dependencies: [ "5BA81106D05138B6", "32755A0FF7104637", "0D4AF4FA7937BA88" ]
 			dependency_requirement: "one_completed"
-			description: [
-				"右侧的任务将会展示各个时代可用的传动/物流元件"
-				""
-				"根据复杂程度"
-				"从左到右,从上到下"
-			]
+			description: [ "右侧的任务将会展示各个时代可用的传动/物流元件", "", "根据复杂程度", "从左到右,从上到下" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "create_connected:six_way_gearbox"
@@ -592,23 +600,21 @@
 			shape: "none"
 			size: 3.0d
 			subtitle: "大连接时代"
-			tasks: [{
-				id: "2A86A6BA9B417318"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2A86A6BA9B417318"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "传动"
 			x: 7.5d
 			y: 9.0d
 		}
 		{
-			dependencies: [
-				"5BA81106D05138B6"
-				"32755A0FF7104637"
-				"0D4AF4FA7937BA88"
-			]
+			dependencies: [ "5BA81106D05138B6", "32755A0FF7104637", "0D4AF4FA7937BA88" ]
 			dependency_requirement: "one_completed"
-			description: ["右侧任务将会展示各时代可被连接在结构上的元件"]
+			description: [ "右侧任务将会展示各时代可被连接在结构上的元件" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "create:contraption_controls"
@@ -616,256 +622,260 @@
 			shape: "none"
 			size: 3.0d
 			subtitle: "让方块动起来!"
-			tasks: [{
-				id: "6A17C7017661BBC6"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6A17C7017661BBC6"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "结构作业"
 			x: 7.5d
 			y: 17.5d
 		}
 		{
-			dependencies: [
-				"7986C1904B0AA1E8"
-				"62083478D610B5B9"
-			]
+			dependencies: [ "7986C1904B0AA1E8", "62083478D610B5B9" ]
 			dependency_requirement: "one_completed"
-			description: [
-				"在该方块后方接入应力"
-				"会向方块正前方的方块输出FE"
-				""
-				"预计2048应力(5个大水车的总产力量/有16个风帆的风车的总产力量)"
-				"可以供给一套RS设备使用(只能使用外部存储面板,发电量不足以供给磁盘)"
-			]
+			description: [ "在该方块后方接入应力", "会向方块正前方的方块输出FE", "", "预计2048应力(5个大水车的总产力量/有16个风帆的风车的总产力量)", "可以供给一套RS设备使用(只能使用外部存储面板,发电量不足以供给磁盘)" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "create_simple_generator:stress_generator"
 			id: "4CB923D28D4DA984"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "27C3CBB6B9AFE097"
-				table_id: 1739313601983776999L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "27C3CBB6B9AFE097"
+					table_id: 1739313601983776999L
+					type: "random"
+				}
+			]
 			subtitle: "权宜之计"
-			tasks: [{
-				id: "6E8BC5BFC4635AF9"
-				item: "create_simple_generator:stress_generator"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6E8BC5BFC4635AF9"
+					item: "create_simple_generator:stress_generator"
+					type: "item"
+				}
+			]
 			title: "应力发电机"
 			x: 10.0d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"7986C1904B0AA1E8"
-				"62083478D610B5B9"
-			]
+			dependencies: [ "7986C1904B0AA1E8", "62083478D610B5B9" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "6A88F6F553731ED3"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "12777AF913A52A4B"
-				table_id: 1739313601983776999L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "12777AF913A52A4B"
+					table_id: 1739313601983776999L
+					type: "random"
+				}
+			]
 			subtitle: "粒子加工,用完再也不想用熔炉了"
-			tasks: [{
-				id: "118A9CA602A5DE03"
-				item: "create:encased_fan"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "118A9CA602A5DE03"
+					item: "create:encased_fan"
+					type: "item"
+				}
+			]
 			x: 12.0d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"7986C1904B0AA1E8"
-				"62083478D610B5B9"
-			]
+			dependencies: [ "7986C1904B0AA1E8", "62083478D610B5B9" ]
 			dependency_requirement: "one_completed"
-			description: ["送头饰栏位是对工程师的奖励"]
+			description: [ "送头饰栏位是对工程师的奖励" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "71CADC5CC079CFA8"
-			rewards: [{
-				command: "/curios add head @s 1"
-				elevate_perms: true
-				icon: "artifacts:cowboy_hat"
-				id: "58167C5140BE95A0"
-				silent: true
-				title: "获得一个头饰栏位"
-				type: "command"
-			}]
+			rewards: [
+				{
+					command: "/curios add head @s 1"
+					elevate_perms: true
+					icon: "artifacts:cowboy_hat"
+					id: "58167C5140BE95A0"
+					silent: true
+					title: "获得一个头饰栏位"
+					type: "command"
+				}
+			]
 			subtitle: "戴上开智(没夸张成分)"
-			tasks: [{
-				id: "64C13AF0CA01108E"
-				item: "create:goggles"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "64C13AF0CA01108E"
+					item: "create:goggles"
+					type: "item"
+				}
+			]
 			x: 12.0d
 			y: 5.0d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "242FEC42CC4FF961"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "7AAD14CD3CF36F35"
-				table_id: 1739313601983776999L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7AAD14CD3CF36F35"
+					table_id: 1739313601983776999L
+					type: "random"
+				}
+			]
 			subtitle: "比人工处理强一点"
-			tasks: [{
-				id: "089EAB3ABB8ECC21"
-				item: "create:millstone"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "089EAB3ABB8ECC21"
+					item: "create:millstone"
+					type: "item"
+				}
+			]
 			x: 11.0d
 			y: 6.0d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "3011A21530833931"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "033A882B803B2F2A"
-				table_id: 1739313601983776999L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "033A882B803B2F2A"
+					table_id: 1739313601983776999L
+					type: "random"
+				}
+			]
 			subtitle: "美观且实用的物品展示台"
-			tasks: [{
-				id: "4BA3DF00BE7BEFBA"
-				item: "create:depot"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4BA3DF00BE7BEFBA"
+					item: "create:depot"
+					type: "item"
+				}
+			]
 			x: 13.0d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"7986C1904B0AA1E8"
-				"62083478D610B5B9"
-			]
+			dependencies: [ "7986C1904B0AA1E8", "62083478D610B5B9" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "66882D6C2CAA6F8D"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "7A2CD69D1AF2A363"
-				table_id: 1739313601983776999L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7A2CD69D1AF2A363"
+					table_id: 1739313601983776999L
+					type: "random"
+				}
+			]
 			subtitle: "将锭轧成棍,将板轧成线"
-			tasks: [{
-				id: "5B64EC54D0180685"
-				item: "createaddition:rolling_mill"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "5B64EC54D0180685"
+					item: "createaddition:rolling_mill"
+					type: "item"
+				}
+			]
 			x: 14.0d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"5BA81106D05138B6"
-				"32755A0FF7104637"
-				"0D4AF4FA7937BA88"
-			]
+			dependencies: [ "5BA81106D05138B6", "32755A0FF7104637", "0D4AF4FA7937BA88" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "31C11F085352B818"
-			rewards: [{
-				count: 4
-				id: "69098D25F18B3852"
-				item: "create:shaft"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "69098D25F18B3852"
+					item: "create:shaft"
+					type: "item"
+				}
+			]
 			subtitle: "直线传动"
-			tasks: [{
-				id: "7187B773B87F7D74"
-				item: "create:shaft"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "7187B773B87F7D74"
+					item: "create:shaft"
+					type: "item"
+				}
+			]
 			x: 10.5d
 			y: 9.0d
 		}
 		{
-			dependencies: [
-				"5BA81106D05138B6"
-				"32755A0FF7104637"
-				"0D4AF4FA7937BA88"
-			]
+			dependencies: [ "5BA81106D05138B6", "32755A0FF7104637", "0D4AF4FA7937BA88" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "3DEE0D3F2F855159"
-			rewards: [{
-				count: 4
-				id: "463C22EEF76CB74A"
-				item: "create:cogwheel"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "463C22EEF76CB74A"
+					item: "create:cogwheel"
+					type: "item"
+				}
+			]
 			subtitle: "轴向与转向"
-			tasks: [{
-				id: "49298661C017EF46"
-				item: "create:cogwheel"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "49298661C017EF46"
+					item: "create:cogwheel"
+					type: "item"
+				}
+			]
 			x: 11.5d
 			y: 9.0d
 		}
 		{
-			dependencies: [
-				"5BA81106D05138B6"
-				"32755A0FF7104637"
-				"0D4AF4FA7937BA88"
-			]
+			dependencies: [ "5BA81106D05138B6", "32755A0FF7104637", "0D4AF4FA7937BA88" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "646794FE5E6F032F"
-			rewards: [{
-				count: 4
-				id: "7EC94FE9122146E5"
-				item: "create:large_cogwheel"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "7EC94FE9122146E5"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+			]
 			subtitle: "与小齿轮耦合调整转速"
-			tasks: [{
-				id: "05C902A03C3BCA4E"
-				item: "create:large_cogwheel"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "05C902A03C3BCA4E"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+			]
 			x: 12.5d
 			y: 9.0d
 		}
 		{
-			dependencies: [
-				"5BA81106D05138B6"
-				"32755A0FF7104637"
-				"0D4AF4FA7937BA88"
-			]
+			dependencies: [ "5BA81106D05138B6", "32755A0FF7104637", "0D4AF4FA7937BA88" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "create_connected:crank_wheel"
@@ -906,12 +916,7 @@
 			y: 9.0d
 		}
 		{
-			dependencies: [
-				"31C11F085352B818"
-				"4A147C9B6F869D7D"
-				"646794FE5E6F032F"
-				"3DEE0D3F2F855159"
-			]
+			dependencies: [ "31C11F085352B818", "4A147C9B6F869D7D", "646794FE5E6F032F", "3DEE0D3F2F855159" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
@@ -938,51 +943,59 @@
 			]
 			shape: "none"
 			size: 2.0d
-			tasks: [{
-				id: "1E7691A52A47A9F4"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1E7691A52A47A9F4"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "节点:基础传动"
 			x: 17.0d
 			y: 9.0d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "0553A422D0A10586"
-			rewards: [{
-				count: 4
-				id: "054CC93E76AA4AFC"
-				item: "create:encased_chain_drive"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "054CC93E76AA4AFC"
+					item: "create:encased_chain_drive"
+					type: "item"
+				}
+			]
 			subtitle: "保持转向一致同时延长传动距离"
-			tasks: [{
-				id: "63D8B1BAD551CD50"
-				item: "create:encased_chain_drive"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "63D8B1BAD551CD50"
+					item: "create:encased_chain_drive"
+					type: "item"
+				}
+			]
 			x: 10.5d
 			y: 10.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "create:gearbox"
 			id: "53278B98C2A34F5A"
-			rewards: [{
-				count: 4
-				id: "7837092408453824"
-				item: "create:gearbox"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "7837092408453824"
+					item: "create:gearbox"
+					type: "item"
+				}
+			]
 			subtitle: "直角转弯"
 			tasks: [
 				{
@@ -1000,19 +1013,21 @@
 			y: 10.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "create_connected:parallel_gearbox"
 			id: "411E1565B2A45B54"
-			rewards: [{
-				count: 4
-				id: "763B405999AB868D"
-				item: "create_connected:parallel_gearbox"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "763B405999AB868D"
+					item: "create_connected:parallel_gearbox"
+					type: "item"
+				}
+			]
 			subtitle: "同向平行偏移+直角转弯"
 			tasks: [
 				{
@@ -1030,31 +1045,35 @@
 			y: 10.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "70F3215FF54F3FD4"
-			rewards: [{
-				count: 4
-				id: "09F61CFD41F66A0F"
-				item: "create_connected:encased_chain_cogwheel"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "09F61CFD41F66A0F"
+					item: "create_connected:encased_chain_cogwheel"
+					type: "item"
+				}
+			]
 			subtitle: "兼具齿轮功能的链式传动箱"
-			tasks: [{
-				id: "19EDA55BE40930B7"
-				item: "create_connected:encased_chain_cogwheel"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "19EDA55BE40930B7"
+					item: "create_connected:encased_chain_cogwheel"
+					type: "item"
+				}
+			]
 			x: 12.5d
 			y: 10.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "create:chain_conveyor"
@@ -1090,68 +1109,80 @@
 			y: 11.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "29406662DCC3C07B"
-			rewards: [{
-				count: 4
-				id: "7614A5014EDD2AE9"
-				item: "create:belt_connector"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "7614A5014EDD2AE9"
+					item: "create:belt_connector"
+					type: "item"
+				}
+			]
 			subtitle: "直线方向点对点连接"
-			tasks: [{
-				id: "3E22DC1FA3301027"
-				item: "create:belt_connector"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "3E22DC1FA3301027"
+					item: "create:belt_connector"
+					type: "item"
+				}
+			]
 			x: 11.5d
 			y: 11.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "35D1A43B5CACD843"
-			rewards: [{
-				count: 4
-				id: "2EE80A44AE160827"
-				item: "create_biotech:universal_joint"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "2EE80A44AE160827"
+					item: "create_biotech:universal_joint"
+					type: "item"
+				}
+			]
 			subtitle: "短距离点对点传动"
-			tasks: [{
-				id: "34F7B3E5F33D5DB7"
-				item: "create_biotech:universal_joint"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "34F7B3E5F33D5DB7"
+					item: "create_biotech:universal_joint"
+					type: "item"
+				}
+			]
 			x: 13.5d
 			y: 11.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "44772CFB2AE9C4F9"
-			rewards: [{
-				count: 4
-				id: "03FD971790EEA130"
-				item: "create_connected:cross_connector"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "03FD971790EEA130"
+					item: "create_connected:cross_connector"
+					type: "item"
+				}
+			]
 			subtitle: "交叉传动,各线独立"
-			tasks: [{
-				id: "4B4F775E4C7CD945"
-				item: "create_connected:cross_connector"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4B4F775E4C7CD945"
+					item: "create_connected:cross_connector"
+					type: "item"
+				}
+			]
 			x: 10.5d
 			y: 11.5d
 		}
@@ -1192,51 +1223,59 @@
 			]
 			shape: "none"
 			size: 2.0d
-			tasks: [{
-				id: "046A5714640E98AE"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "046A5714640E98AE"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "节点:转向与连接"
 			x: 17.0d
 			y: 11.0d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "6F83BD64477A29A7"
-			rewards: [{
-				count: 4
-				id: "01DF8D51AF8E1FC4"
-				item: "create:adjustable_chain_gearshift"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "01DF8D51AF8E1FC4"
+					item: "create:adjustable_chain_gearshift"
+					type: "item"
+				}
+			]
 			subtitle: "更简单可控的变速"
-			tasks: [{
-				id: "7980B49AE5F32150"
-				item: "create:adjustable_chain_gearshift"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "7980B49AE5F32150"
+					item: "create:adjustable_chain_gearshift"
+					type: "item"
+				}
+			]
 			x: 13.5d
 			y: 13.0d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "create:gearshift"
 			id: "6A8D38652639865D"
-			rewards: [{
-				count: 4
-				id: "4674232F2BD33EF9"
-				item: "create:gearshift"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "4674232F2BD33EF9"
+					item: "create:gearshift"
+					type: "item"
+				}
+			]
 			subtitle: "直接控制转向"
 			tasks: [
 				{
@@ -1254,85 +1293,99 @@
 			y: 13.0d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "1E7E268DBB9C2230"
-			rewards: [{
-				count: 4
-				id: "5A500A5915139A6E"
-				item: "create:redstone_link"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "5A500A5915139A6E"
+					item: "create:redstone_link"
+					type: "item"
+				}
+			]
 			subtitle: "红石无线网"
-			tasks: [{
-				id: "3FDF2DB461EA6E21"
-				item: "create:redstone_link"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "3FDF2DB461EA6E21"
+					item: "create:redstone_link"
+					type: "item"
+				}
+			]
 			x: 10.5d
 			y: 13.0d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "6B228F0A30D5157C"
-			rewards: [{
-				count: 4
-				id: "610EB64D84BF40C2"
-				item: "create:linked_controller"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "610EB64D84BF40C2"
+					item: "create:linked_controller"
+					type: "item"
+				}
+			]
 			subtitle: "遥控器"
-			tasks: [{
-				id: "0B3DC2BFF5648348"
-				item: "create:linked_controller"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0B3DC2BFF5648348"
+					item: "create:linked_controller"
+					type: "item"
+				}
+			]
 			x: 11.5d
 			y: 13.0d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "0B7F785BB633BDDA"
-			rewards: [{
-				count: 4
-				id: "745CFBED4211493C"
-				item: "create_connected:linked_transmitter"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "745CFBED4211493C"
+					item: "create_connected:linked_transmitter"
+					type: "item"
+				}
+			]
 			subtitle: "比直接使用信号终端发信好点"
-			tasks: [{
-				id: "6F87DE158DD46598"
-				item: "create_connected:linked_transmitter"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6F87DE158DD46598"
+					item: "create_connected:linked_transmitter"
+					type: "item"
+				}
+			]
 			x: 12.5d
 			y: 13.0d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "create_connected:six_way_gearbox"
 			id: "064527EB34466EC1"
-			rewards: [{
-				count: 4
-				id: "7FA1DA6E7C6219E3"
-				item: "create_connected:six_way_gearbox"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "7FA1DA6E7C6219E3"
+					item: "create_connected:six_way_gearbox"
+					type: "item"
+				}
+			]
 			subtitle: "六面连接"
 			tasks: [
 				{
@@ -1350,40 +1403,46 @@
 			y: 10.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: [""]
+			description: [ "" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "2FA1029473F352C4"
-			rewards: [{
-				count: 4
-				id: "0F07937BEB7BF2C4"
-				item: "create_connected:shear_pin"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "0F07937BEB7BF2C4"
+					item: "create_connected:shear_pin"
+					type: "item"
+				}
+			]
 			subtitle: "一次性熔断保护器"
-			tasks: [{
-				id: "23EEF9A9610E4BC4"
-				item: "create_connected:shear_pin"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "23EEF9A9610E4BC4"
+					item: "create_connected:shear_pin"
+					type: "item"
+				}
+			]
 			x: 10.5d
 			y: 14.5d
 		}
 		{
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "create:pulse_timer"
 			id: "5F2F9664F70C8430"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "3A7CAD2BDCD2ADC1"
-				table_id: 1739313601983776999L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3A7CAD2BDCD2ADC1"
+					table_id: 1739313601983776999L
+					type: "random"
+				}
+			]
 			subtitle: "脉冲,如此简单"
 			tasks: [
 				{
@@ -1412,13 +1471,7 @@
 			y: 6.5d
 		}
 		{
-			dependencies: [
-				"6B228F0A30D5157C"
-				"6F83BD64477A29A7"
-				"6A8D38652639865D"
-				"0B7F785BB633BDDA"
-				"1E7E268DBB9C2230"
-			]
+			dependencies: [ "6B228F0A30D5157C", "6F83BD64477A29A7", "6A8D38652639865D", "0B7F785BB633BDDA", "1E7E268DBB9C2230" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
@@ -1445,29 +1498,33 @@
 			]
 			shape: "none"
 			size: 2.0d
-			tasks: [{
-				id: "4A7E521142EBBB45"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4A7E521142EBBB45"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "节点:信号与调节"
 			x: 17.0d
 			y: 13.0d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "create:clutch"
 			id: "52785CE2C035D3B6"
-			rewards: [{
-				count: 4
-				id: "41B5DAD98BFF8341"
-				item: "create_connected:inverted_clutch"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "41B5DAD98BFF8341"
+					item: "create_connected:inverted_clutch"
+					type: "item"
+				}
+			]
 			subtitle: "主动断开传动"
 			tasks: [
 				{
@@ -1485,128 +1542,150 @@
 			y: 14.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: [""]
+			description: [ "" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "6767646EE5927C6A"
-			rewards: [{
-				count: 4
-				id: "202FF5BBEF98ED10"
-				item: "create_connected:overstress_clutch"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "202FF5BBEF98ED10"
+					item: "create_connected:overstress_clutch"
+					type: "item"
+				}
+			]
 			subtitle: "应力过载保护器"
-			tasks: [{
-				id: "56CCA686986D582A"
-				item: "create_connected:overstress_clutch"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "56CCA686986D582A"
+					item: "create_connected:overstress_clutch"
+					type: "item"
+				}
+			]
 			x: 12.5d
 			y: 14.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "222A8875EA937E9B"
-			rewards: [{
-				count: 4
-				id: "03D25425F5CA7844"
-				item: "create_biotech:slime_clutch"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "03D25425F5CA7844"
+					item: "create_biotech:slime_clutch"
+					type: "item"
+				}
+			]
 			subtitle: "会自动重启的应力过载保护器"
-			tasks: [{
-				id: "0F5D0828371EE3F4"
-				item: "create_biotech:slime_clutch"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0F5D0828371EE3F4"
+					item: "create_biotech:slime_clutch"
+					type: "item"
+				}
+			]
 			x: 13.5d
 			y: 14.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "110CE831F2DF236A"
-			rewards: [{
-				count: 4
-				id: "2617AC3A3EF68112"
-				item: "create_biotech:bone_ratchet"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "2617AC3A3EF68112"
+					item: "create_biotech:bone_ratchet"
+					type: "item"
+				}
+			]
 			subtitle: "转向不符直接卡停整个网络"
-			tasks: [{
-				id: "0AC2D24C460BD3ED"
-				item: "create_biotech:bone_ratchet"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0AC2D24C460BD3ED"
+					item: "create_biotech:bone_ratchet"
+					type: "item"
+				}
+			]
 			x: 13.5d
 			y: 15.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: [""]
+			description: [ "" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "73B5D5186BDF904C"
-			rewards: [{
-				count: 4
-				id: "7874918DDCB5C699"
-				item: "create_connected:freewheel_clutch"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "7874918DDCB5C699"
+					item: "create_connected:freewheel_clutch"
+					type: "item"
+				}
+			]
 			subtitle: "匹配转向的离合器"
-			tasks: [{
-				id: "0D06CC769C8D53A0"
-				item: "create_connected:freewheel_clutch"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0D06CC769C8D53A0"
+					item: "create_connected:freewheel_clutch"
+					type: "item"
+				}
+			]
 			x: 11.5d
 			y: 15.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: [""]
+			description: [ "" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "45844C10072B31B1"
-			rewards: [{
-				count: 4
-				id: "383BC59E1CEAC3F3"
-				item: "create_connected:centrifugal_clutch"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "383BC59E1CEAC3F3"
+					item: "create_connected:centrifugal_clutch"
+					type: "item"
+				}
+			]
 			subtitle: "匹配转速的离合器"
-			tasks: [{
-				id: "10A9A3C306F4A498"
-				item: "create_connected:centrifugal_clutch"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "10A9A3C306F4A498"
+					item: "create_connected:centrifugal_clutch"
+					type: "item"
+				}
+			]
 			x: 12.5d
 			y: 15.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "7AED47C7D2E41A52"
 			subtitle: "通入应力转动结构，可以作为其他结构的子结构，作为子结构时会保持自身转盘垂直方向不变"
-			tasks: [{
-				id: "24FC33E0C4719E2C"
-				item: "create:mechanical_bearing"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "24FC33E0C4719E2C"
+					item: "create:mechanical_bearing"
+					type: "item"
+				}
+			]
 			x: 10.5d
 			y: 17.5d
 		}
@@ -1646,19 +1725,21 @@
 			]
 			shape: "none"
 			size: 2.0d
-			tasks: [{
-				id: "49EC38008384CC75"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "49EC38008384CC75"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "节点:应力网络限制与保护"
 			x: 17.0d
 			y: 15.0d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "create:mechanical_piston"
@@ -1680,172 +1761,194 @@
 			y: 17.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "08CF30271B74A565"
 			subtitle: "通入红石信号组装矿车"
-			tasks: [{
-				id: "744A044B58205195"
-				item: "create:cart_assembler"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "744A044B58205195"
+					item: "create:cart_assembler"
+					type: "item"
+				}
+			]
 			x: 11.5d
 			y: 17.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "1F430E4BF1960BC0"
 			subtitle: "吊起/放下平台"
-			tasks: [{
-				id: "204BB655C742DC9D"
-				item: "create:rope_pulley"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "204BB655C742DC9D"
+					item: "create:rope_pulley"
+					type: "item"
+				}
+			]
 			x: 14.5d
 			y: 17.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "7B8DECD5FD01FAE9"
 			subtitle: "粘连平台一起移动"
-			tasks: [{
-				id: "58EB83608059D724"
-				item: "create:gantry_carriage"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "58EB83608059D724"
+					item: "create:gantry_carriage"
+					type: "item"
+				}
+			]
 			x: 15.5d
 			y: 17.5d
 		}
 		{
-			dependencies: ["2993DA5A25C8D14F"]
+			dependencies: [ "2993DA5A25C8D14F" ]
 			dependency_requirement: "one_completed"
-			description: ["查看&6&n空的&r&6烈焰人燃烧室&r的思索"]
+			description: [ "查看&6&n空的&r&6烈焰人燃烧室&r的思索" ]
 			hide_until_deps_complete: true
 			icon: "create:empty_blaze_burner"
 			id: "7B549B769BCD29F3"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "6D41666E3886F53D"
-				table_id: 1739313601983776999L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6D41666E3886F53D"
+					table_id: 1739313601983776999L
+					type: "random"
+				}
+			]
 			subtitle: "接触热源"
-			tasks: [{
-				id: "65ED9C25B3CFC69D"
-				item: "create:empty_blaze_burner"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "65ED9C25B3CFC69D"
+					item: "create:empty_blaze_burner"
+					type: "item"
+				}
+			]
 			x: 17.5d
 			y: 2.0d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "1B0D5513C4FCC631"
 			shape: "none"
 			size: 1.5d
 			subtitle: "粘连结构的核心道具"
-			tasks: [{
-				id: "14755C115A979132"
-				item: {
-					Count: 1
-					id: "create:super_glue"
-					tag: {
-						Damage: 0
+			tasks: [
+				{
+					id: "14755C115A979132"
+					item: {
+						Count: 1
+						id: "create:super_glue"
+						tag: {
+							Damage: 0
+						}
 					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			x: 9.0d
 			y: 19.0d
 		}
 		{
-			dependencies: ["7C7FD098BF68F77D"]
+			dependencies: [ "7C7FD098BF68F77D" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "28A959EF0EF6DF51"
 			shape: "none"
 			size: 1.5d
 			subtitle: "将连片的粘连区视为一个整体,便于一键移除"
-			tasks: [{
-				id: "6F8FEEA9FC8FCD28"
-				item: {
-					Count: 1
-					id: "create_biotech:smart_super_glue"
-					tag: {
-						Damage: 0
+			tasks: [
+				{
+					id: "6F8FEEA9FC8FCD28"
+					item: {
+						Count: 1
+						id: "create_biotech:smart_super_glue"
+						tag: {
+							Damage: 0
+						}
 					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			x: 9.0d
 			y: 20.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: [""]
+			description: [ "" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "3608050A64ECF517"
-			rewards: [{
-				count: 4
-				id: "695222C9A4F44A21"
-				item: "create_connected:brake"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "695222C9A4F44A21"
+					item: "create_connected:brake"
+					type: "item"
+				}
+			]
 			subtitle: "主动过载应力网络"
-			tasks: [{
-				icon: "create_connected:brake"
-				id: "1D2572C87E70AE47"
-				item: "create_connected:brake"
-				type: "item"
-			}]
+			tasks: [
+				{
+					icon: "create_connected:brake"
+					id: "1D2572C87E70AE47"
+					item: "create_connected:brake"
+					type: "item"
+				}
+			]
 			x: 10.5d
 			y: 15.5d
 		}
 		{
-			dependencies: ["7C7FD098BF68F77D"]
+			dependencies: [ "7C7FD098BF68F77D" ]
 			dependency_requirement: "one_completed"
 			id: "390A27842DDC90C0"
-			tasks: [{
-				id: "717544C163D536AE"
-				item: "create:smart_chute"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "717544C163D536AE"
+					item: "create:smart_chute"
+					type: "item"
+				}
+			]
 			x: 24.5d
 			y: 4.5d
 		}
 		{
-			dependencies: ["7C7FD098BF68F77D"]
+			dependencies: [ "7C7FD098BF68F77D" ]
 			dependency_requirement: "one_completed"
 			id: "621B360478291202"
-			tasks: [{
-				id: "0730ABC853B28F68"
-				item: "create:content_observer"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0730ABC853B28F68"
+					item: "create:content_observer"
+					type: "item"
+				}
+			]
 			x: 26.0d
 			y: 4.5d
 		}
 		{
-			dependencies: ["7C7FD098BF68F77D"]
+			dependencies: [ "7C7FD098BF68F77D" ]
 			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: "create_connected:brass_gearbox"
@@ -1866,173 +1969,199 @@
 			y: 10.5d
 		}
 		{
-			dependencies: ["7C7FD098BF68F77D"]
+			dependencies: [ "7C7FD098BF68F77D" ]
 			id: "5501607BA4FFC3F3"
 			subtitle: "神之手"
-			tasks: [{
-				id: "4933BEC316792DDE"
-				item: "create:deployer"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4933BEC316792DDE"
+					item: "create:deployer"
+					type: "item"
+				}
+			]
 			x: 23.0d
 			y: 4.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "28C332C3ADAA1DF7"
 			subtitle: "风车轴承连接的动态结构也可以工作"
-			tasks: [{
-				id: "1215B69FDEF0CE37"
-				item: "create:windmill_bearing"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1215B69FDEF0CE37"
+					item: "create:windmill_bearing"
+					type: "item"
+				}
+			]
 			x: 16.5d
 			y: 17.5d
 		}
 		{
-			dependencies: ["410B27941DF07BCD"]
+			dependencies: [ "410B27941DF07BCD" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "7186C8BCF9654546"
 			subtitle: "热气球上的组件是可以工作的,可能有显示问题"
-			tasks: [{
-				id: "02D9659F38BA0A59"
-				item: "create_biotech:ghast_hot_air_balloon_assembly_station"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "02D9659F38BA0A59"
+					item: "create_biotech:ghast_hot_air_balloon_assembly_station"
+					type: "item"
+				}
+			]
 			x: 12.5d
 			y: 17.5d
 		}
 		{
-			dependencies: ["7C7FD098BF68F77D"]
+			dependencies: [ "7C7FD098BF68F77D" ]
 			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			id: "01DD86F9675431CF"
 			subtitle: "将网络的应力传递给另一个网络"
-			tasks: [{
-				id: "59C569B2C4CF2818"
-				item: "create_connected:kinetic_bridge"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "59C569B2C4CF2818"
+					item: "create_connected:kinetic_bridge"
+					type: "item"
+				}
+			]
 			x: 18.5d
 			y: 14.5d
 		}
 		{
-			dependencies: ["7C7FD098BF68F77D"]
+			dependencies: [ "7C7FD098BF68F77D" ]
 			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			id: "2F390C8BDBFD9F33"
-			tasks: [{
-				id: "1B8F747F3D0740FD"
-				item: "create:rotation_speed_controller"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1B8F747F3D0740FD"
+					item: "create:rotation_speed_controller"
+					type: "item"
+				}
+			]
 			x: 18.5d
 			y: 13.0d
 		}
 		{
 			dependency_requirement: "one_completed"
 			id: "439DBFE4FB670440"
-			tasks: [{
-				id: "61ADB38951E4FFB9"
-				item: "create:rose_quartz"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "61ADB38951E4FFB9"
+					item: "create:rose_quartz"
+					type: "item"
+				}
+			]
 			x: 23.5d
 			y: 9.0d
 		}
 		{
-			dependencies: ["439DBFE4FB670440"]
+			dependencies: [ "439DBFE4FB670440" ]
 			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			id: "1F1E5338759974F3"
-			tasks: [{
-				id: "6DC6D18DFC5E861E"
-				item: "create:polished_rose_quartz"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6DC6D18DFC5E861E"
+					item: "create:polished_rose_quartz"
+					type: "item"
+				}
+			]
 			x: 27.5d
 			y: 9.0d
 		}
 		{
-			dependencies: ["7C7FD098BF68F77D"]
+			dependencies: [ "7C7FD098BF68F77D" ]
 			dependency_requirement: "one_completed"
 			id: "685906E28C3973F1"
-			tasks: [{
-				id: "63DFAF5E02048D61"
-				item: "create:mechanical_arm"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "63DFAF5E02048D61"
+					item: "create:mechanical_arm"
+					type: "item"
+				}
+			]
 			x: 27.5d
 			y: 4.5d
 		}
 		{
-			dependencies: ["7C7FD098BF68F77D"]
+			dependencies: [ "7C7FD098BF68F77D" ]
 			dependency_requirement: "one_completed"
 			id: "360A294BC2033BFA"
-			tasks: [{
-				id: "5893488404DC9A5D"
-				item: "create:mechanical_crafter"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "5893488404DC9A5D"
+					item: "create:mechanical_crafter"
+					type: "item"
+				}
+			]
 			x: 28.5d
 			y: 4.5d
 		}
 		{
-			dependencies: ["7C7FD098BF68F77D"]
+			dependencies: [ "7C7FD098BF68F77D" ]
 			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			id: "2CCF87E2079464CF"
-			tasks: [{
-				id: "0E633131E5B5A0E8"
-				item: "create:sequenced_gearshift"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0E633131E5B5A0E8"
+					item: "create:sequenced_gearshift"
+					type: "item"
+				}
+			]
 			x: 19.5d
 			y: 13.0d
 		}
 		{
-			dependencies: ["1F1E5338759974F3"]
+			dependencies: [ "1F1E5338759974F3" ]
 			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			id: "719F6CF95A52D6D6"
-			tasks: [{
-				id: "4A3A5F9EFA47C8E0"
-				item: "create:electron_tube"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4A3A5F9EFA47C8E0"
+					item: "create:electron_tube"
+					type: "item"
+				}
+			]
 			x: 29.0d
 			y: 9.0d
 		}
 		{
-			dependencies: ["7C7FD098BF68F77D"]
+			dependencies: [ "7C7FD098BF68F77D" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			id: "5E18106639726D5A"
 			subtitle: "需预设升降点位的绳索滑轮,常用于电梯"
-			tasks: [{
-				id: "36DAE65CECD95521"
-				item: "create:elevator_pulley"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "36DAE65CECD95521"
+					item: "create:elevator_pulley"
+					type: "item"
+				}
+			]
 			x: 18.5d
 			y: 17.5d
 		}
 		{
 			dependency_requirement: "one_completed"
 			id: "4F752D5C30D1DCD8"
-			tasks: [{
-				id: "7D957531F0D6F696"
-				item: "create:precision_mechanism"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "7D957531F0D6F696"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+			]
 			x: 27.5d
 			y: 11.5d
 		}
@@ -2063,11 +2192,13 @@
 			]
 			shape: "none"
 			size: 2.0d
-			tasks: [{
-				id: "4D921EBD3147C420"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4D921EBD3147C420"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "输入与输出"
 			x: -3.0d
 			y: 5.0d
@@ -2135,11 +2266,13 @@
 			]
 			shape: "none"
 			size: 2.0d
-			tasks: [{
-				id: "203BB95012112F51"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "203BB95012112F51"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "传输"
 			x: -3.0d
 			y: 7.0d
@@ -2164,11 +2297,13 @@
 		}
 		{
 			id: "2B9E4E9EF1E9367B"
-			tasks: [{
-				id: "01F6F5B8DEB109CA"
-				item: "create:item_hatch"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "01F6F5B8DEB109CA"
+					item: "create:item_hatch"
+					type: "item"
+				}
+			]
 			x: 0.5d
 			y: 5.0d
 		}
@@ -2222,42 +2357,50 @@
 			]
 			shape: "none"
 			size: 2.0d
-			tasks: [{
-				id: "132A0A4C55275E4C"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "132A0A4C55275E4C"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "仓储管理"
 			x: -3.0d
 			y: 9.0d
 		}
 		{
 			id: "64DF1BE010A52747"
-			tasks: [{
-				id: "74D7B69314BADA33"
-				item: "create:weighted_ejector"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "74D7B69314BADA33"
+					item: "create:weighted_ejector"
+					type: "item"
+				}
+			]
 			x: -0.5d
 			y: 7.0d
 		}
 		{
 			id: "5617E243807EE4C6"
-			tasks: [{
-				id: "5D21BC77DC92494D"
-				item: "create:stockpile_switch"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "5D21BC77DC92494D"
+					item: "create:stockpile_switch"
+					type: "item"
+				}
+			]
 			x: -1.5d
 			y: 9.0d
 		}
 		{
 			id: "069C7A71B410AF5E"
-			tasks: [{
-				id: "02AA061E84983CA9"
-				item: "create:content_observer"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "02AA061E84983CA9"
+					item: "create:content_observer"
+					type: "item"
+				}
+			]
 			x: -0.5d
 			y: 9.0d
 		}
@@ -2281,11 +2424,13 @@
 		}
 		{
 			id: "6C39DB4065988439"
-			tasks: [{
-				id: "26EB61625F100FB2"
-				item: "create:chain_conveyor"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "26EB61625F100FB2"
+					item: "create:chain_conveyor"
+					type: "item"
+				}
+			]
 			x: 0.5d
 			y: 7.0d
 		}
@@ -2308,20 +2453,73 @@
 			y: 7.0d
 		}
 		{
-			dependencies: ["7C7FD098BF68F77D"]
+			dependencies: [ "7C7FD098BF68F77D" ]
 			dependency_requirement: "one_completed"
-			description: ["使用方法按[W]开始思索"]
+			description: [ "使用方法按[W]开始思索" ]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "7C797DBFE2759C68"
 			subtitle: "动态结构制作钟表,轻而易举啊"
-			tasks: [{
-				id: "4D85DCA672294C41"
-				item: "create:clockwork_bearing"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4D85DCA672294C41"
+					item: "create:clockwork_bearing"
+					type: "item"
+				}
+			]
 			x: 19.5d
 			y: 17.5d
+		}
+		{
+			dependencies: [ "2279A6A6151917F2" ]
+			description: [
+				"&b【个人定义里程碑 · 激活「学者」维度】"
+				"本任务为&e个人任务&r（队伍内每人独立判定）。完成机械动力与《论：以科学体系重构黑魔法》的研读，即在你的角色档案中点亮&b【学者】&r。"
+				"{@pagebreak}"
+				"&6【学者路线核心协同】"
+				"- 机械动力石磨/粉碎砂岩 → 硝石火药产线，直接供养《佣兵》弹药与 C4。"
+				"- 液氨液化 + 动力合成冷却单元 → 支撑《构筑》核心 CDU 低温防菌圈。"
+				"- 搅拌营养液 + 科学家实验台 → 批量繁殖孢子脑骸、突变纤维与器官膜！"
+				"{@pagebreak}"
+				"&b【关联跳转】"
+				"{\"text\":\"🔗 返回主线 · 第三幕 CDU 工业防线\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000016\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 第三幕 CDU 工业防线\"}}"
+				"{\"text\":\"🔗 查看我的实时六维档案\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B090100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看我的实时六维档案\"}}"
+				"{\"text\":\"🔗 查阅《百科 · 卷轴》科学研究分支\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B082000000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 卷轴》科学研究分支\"}}"
+			]
+			icon: "fib:scientific_scroll"
+			id: "4F1B000200000001"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "4F1B020300000001"
+					stage: "fib_dim_scholar"
+					title: "点亮维度：学者"
+					type: "gamestage"
+				}
+				{
+					id: "4F1B020400000001"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "【个人定义里程碑】点亮六维中的「学者」维度"
+			tasks: [
+				{
+					id: "4F1B020100000001"
+					item: "fib:scientific_scroll"
+					type: "item"
+				}
+				{
+					id: "4F1B020200000001"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+			]
+			title: "&b真理求索 · 学者"
+			x: 0.0d
+			y: -3.5d
 		}
 	]
 	title: "科学"

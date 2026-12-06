@@ -7,15 +7,17 @@
 	group: "7C3CC28B4F4C38EC"
 	icon: "minecraft:command_block"
 	id: "0711EE96038FBD44"
-	images: [{
-		height: 1.0d
-		id: "361ECC444C524758"
-		image: "minecraft:block/command_block_back"
-		rotation: 0.0d
-		width: 1.0d
-		x: -3.5d
-		y: -3.0d
-	}]
+	images: [
+		{
+			height: 1.0d
+			id: "361ECC444C524758"
+			image: "minecraft:block/command_block_back"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: -3.0d
+		}
+	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -40,13 +42,16 @@
 					type: "command"
 				}
 			]
-			tasks: [{
-				id: "78F77A42B7151810"
-				title: "清理掉落物"
-				type: "checkmark"
-			}]
-			x: -2.0d
-			y: 0.0d
+			tasks: [
+				{
+					id: "78F77A42B7151810"
+					title: "清理掉落物"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+			shape: "circle"
 		}
 		{
 			can_repeat: true
@@ -75,13 +80,16 @@
 					type: "command"
 				}
 			]
-			tasks: [{
-				id: "763E920C1E476379"
-				title: "杀死自己"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 0.0d
+			tasks: [
+				{
+					id: "763E920C1E476379"
+					title: "杀死自己"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+			shape: "circle"
 		}
 		{
 			can_repeat: true
@@ -103,14 +111,17 @@
 					type: "command"
 				}
 			]
-			tasks: [{
-				id: "398E314C5E2DC5D4"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "398E314C5E2DC5D4"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "调整死亡掉落规则"
-			x: -2.0d
-			y: -3.0d
+			x: -3.0d
+			y: -1.5d
+			shape: "rsquare"
 		}
 		{
 			can_repeat: true
@@ -132,16 +143,19 @@
 					type: "command"
 				}
 			]
-			tasks: [{
-				consume_items: true
-				count: 4L
-				id: "65A2A6D1B9F32FA3"
-				item: "lightmanscurrency:coin_emerald"
-				type: "item"
-			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "65A2A6D1B9F32FA3"
+					item: "lightmanscurrency:coin_emerald"
+					type: "item"
+				}
+			]
 			title: "召唤一道雷击"
-			x: -2.0d
-			y: 2.0d
+			x: -3.0d
+			y: 1.5d
+			shape: "diamond"
 		}
 		{
 			can_repeat: true
@@ -163,14 +177,17 @@
 					type: "command"
 				}
 			]
-			tasks: [{
-				id: "301CEACB44AF54A5"
-				title: "点击以完成任务"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "301CEACB44AF54A5"
+					title: "点击以完成任务"
+					type: "checkmark"
+				}
+			]
 			title: "开关幻翼生成"
 			x: 0.0d
-			y: -3.0d
+			y: -1.5d
+			shape: "rsquare"
 		}
 		{
 			icon: "enigmaticlegacy:soul_crystal"
@@ -191,65 +208,82 @@
 					type: "command"
 				}
 			]
-			tasks: [{
-				id: "03EFA3DC17DCC2A8"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "03EFA3DC17DCC2A8"
+					type: "checkmark"
+				}
+			]
 			title: "清理散落的灵魂水晶"
-			x: 2.0d
-			y: 0.0d
+			x: 0.0d
+			y: 1.5d
+			shape: "circle"
 		}
 		{
-			description: ["原地向上瞬移150格，可以用于快速来到地狱基岩顶(别摔死了）"]
+			description: [ "原地向上瞬移150格，可以用于快速来到地狱基岩顶(别摔死了）" ]
 			icon: "minecraft:feather"
 			id: "4EFF6131F4C28C7B"
-			rewards: [{
-				auto: "enabled"
-				command: "/tp @p ~ ~150 ~"
-				elevate_perms: true
-				id: "107C6656872BC07F"
-				team_reward: true
-				type: "command"
-			}]
-			tasks: [{
-				id: "64732C62E51519E1"
-				item: "goety:void_bottle"
-				type: "item"
-			}]
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/tp @p ~ ~150 ~"
+					elevate_perms: true
+					id: "107C6656872BC07F"
+					team_reward: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "64732C62E51519E1"
+					item: "goety:void_bottle"
+					type: "item"
+				}
+			]
 			title: "祝我破鼎！"
-			x: 4.0d
-			y: 0.0d
+			x: 3.0d
+			y: 1.5d
+			shape: "diamond"
 		}
 		{
-			description: ["暴力破解终末谜题"]
+			description: [ "暴力破解终末谜题" ]
 			icon: "goety_revelation:puzzle_item"
 			id: "0B49E27588C7653A"
-			rewards: [{
-				auto: "enabled"
-				command: "/goety revelation solvePuzzle @p"
-				elevate_perms: true
-				icon: "goety_revelation:puzzle_item"
-				id: "7BA12BFC51AA759A"
-				type: "command"
-			}]
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/goety revelation solvePuzzle @p"
+					elevate_perms: true
+					icon: "goety_revelation:puzzle_item"
+					id: "7BA12BFC51AA759A"
+					type: "command"
+				}
+			]
 			tasks: [
 				{
 					count: 5L
 					id: "714ED52DBD5AB997"
-					item: { Count: 5, id: "lightmanscurrency:coin_netherite" }
+					item: {
+						Count: 5
+						id: "lightmanscurrency:coin_netherite"
+					}
 					type: "item"
 				}
 				{
 					count: 3L
 					id: "047264FE53B098C9"
-					item: { Count: 3, id: "goety_revelation:ascension_halo" }
+					item: {
+						Count: 3
+						id: "goety_revelation:ascension_halo"
+					}
 					type: "item"
 				}
 			]
 			title: "暴力破解终末谜题"
-			x: 0.0d
-			y: 2.0d
+			x: 6.0d
+			y: 1.5d
+			shape: "hexagon"
 		}
 	]
-	title: "控制台"
+	title: "实用控制台"
 }

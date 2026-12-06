@@ -1,0 +1,28 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:dark_sword"
+  },
+  "craftType": "nihil",
+  "soulCost": 5,
+  "duration": 15,
+  "ingredients": [
+    {
+      "item": "goety:void_echo"
+    },
+    {
+      "item": "goeticlegacy:nihil_bottle"
+    },
+    {
+      "item": "goeticlegacy:nihil_bottle"
+    },
+    {
+      "item": "goeticlegacy:nihil_bottle"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:nihil_sword"
+  },
+  "research": "stars"
+}

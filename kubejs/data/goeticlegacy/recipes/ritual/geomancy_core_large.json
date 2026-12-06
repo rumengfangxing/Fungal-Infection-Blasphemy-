@@ -5,15 +5,25 @@
     "item": "goety:empty_focus"
   },
   "craftType": "geoturgy",
-  "research": "soul_research",
+  "research": "old_world_relic",
   "soulCost": 50,
   "duration": 40,
   "ingredients": [
-    { "item": "minecraft:budding_amethyst" },
-    { "item": "minecraft:budding_amethyst" },
-    { "item": "minecraft:quartz_block" },
-    { "item": "minecraft:redstone_block" },
-    { "item": "minecraft:diamond_block" }
+    {
+      "item": "minecraft:budding_amethyst"
+    },
+    {
+      "item": "minecraft:budding_amethyst"
+    },
+    {
+      "item": "minecraft:quartz_block"
+    },
+    {
+      "item": "minecraft:redstone_block"
+    },
+    {
+      "item": "minecraft:diamond_block"
+    }
   ],
   "result": {
     "item": "goeticlegacy:geomancy_core",

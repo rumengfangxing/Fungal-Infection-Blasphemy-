@@ -125,39 +125,6 @@
               "count": 2.0
             }
           ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "lightmanscurrency:coin_diamond",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": 1.0
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "lightmanscurrency:coin_diamond",
-          "weight": 2,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": 3.0
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "lightmanscurrency:coin_netherite",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": 1.0
-            }
-          ]
         }
       ]
     }

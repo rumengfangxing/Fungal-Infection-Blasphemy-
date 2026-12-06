@@ -5,7 +5,7 @@
     "item": "goety:void_echo"
   },
   "craftType": "end",
-  "research": "soul_research",
+  "research": "stars",
   "soulCost": 5,
   "duration": 10,
   "ingredients": [

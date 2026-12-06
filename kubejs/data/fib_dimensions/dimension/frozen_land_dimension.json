@@ -1,8 +1,11 @@
 {
     "type": "fib_dimensions:frozen_land",
     "generator": {
-        "type": "minecraft:noise",
-        "settings": "minecraft:overworld",
+        "type": "cityworld:city",
+        "made_with": 73,
+        "settings": "cityworld:living_frozen",
+        "style": "modern",
+        "decayed": false,
         "biome_source": {
             "type": "minecraft:multi_noise",
             "biomes": [

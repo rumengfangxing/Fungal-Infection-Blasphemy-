@@ -6,7 +6,7 @@ ServerEvents.recipes(event => {
             "item": "minecraft:baked_potato"
         },
         "craftType": "magic",
-        "research":"forbidden",  //该条用于前置（阅读禁书卷轴）
+        "research":"advanced_soul_knowledge",  //该条用于前置（阅读禁书卷轴）
         "soulCost": 4000,  //每秒灵魂消耗
         "duration": 5,  //持续时间
         "ingredients": [

@@ -3,8 +3,8 @@ ItemEvents.modification(event => {
     event.modify('spore:bezerk_syringe', item => {
         item.attachCapability(
             curiosWithAttributes([
-				[global.ATTR_BEZERK_SYRINGE_ATTACK_DAMAGE, 0.1],
-				[global.ATTR_BEZERK_SYRINGE_ATTACK_SPEED, 0.1]
+				[global.ATTR_BEZERK_SYRINGE_ATTACK_DAMAGE, 0.08],
+				[global.ATTR_BEZERK_SYRINGE_ATTACK_SPEED, 0.08]
 			], 20)
         )
     })
@@ -14,7 +14,9 @@ ItemEvents.modification(event => {
         item.attachCapability(
             curiosWithAttributes([
 				[global.ATTR_CALCIFIED_SYRINGE_KNOCKBACK, 0.1],
-                [global.ATTR_CALCIFIED_SYRINGE_KNOCKBACKADD, 0.3]
+                [global.ATTR_CALCIFIED_SYRINGE_KNOCKBACKADD, 0.3],
+                [global.ATTR_CALCIFIED_SYRINGE_TOUGHNESS, 2],
+                [global.ATTR_CALCIFIED_SYRINGE_KB_RES, 0.15]
 			])
         )
     })
@@ -30,8 +32,8 @@ ItemEvents.modification(event => {
     event.modify('spore:skeletal_syringe', item => {
         item.attachCapability(
             curiosWithAttributes([
-                [global.ATTR_SKELETAL_SYRINGE_MAX_HEALTH, 0.1],
-                [global.ATTR_SKELETAL_SYRINGE_MAX_HEALTHADD, 2]
+                [global.ATTR_SKELETAL_SYRINGE_MAX_HEALTH, 0.08],
+                [global.ATTR_SKELETAL_SYRINGE_MAX_HEALTHADD, 4]
             ])
         )
     })
@@ -47,7 +49,8 @@ ItemEvents.modification(event => {
     event.modify('spore:reinforced_syringe', item => {
         item.attachCapability(
             curiosWithAttributes([
-				[global.ATTR_REINFORCED_SYRINGE_ARMOR, 0.2]
+				[global.ATTR_REINFORCED_SYRINGE_ARMOR, 0.12],
+				[global.ATTR_REINFORCED_SYRINGE_TOUGHNESS, 2]
 			], 20)
         )
     })
@@ -56,7 +59,7 @@ ItemEvents.modification(event => {
     event.modify('spore:vampiric_syringe', item => {
         item.attachCapability(
             curiosWithAttributes([
-				[global.ATTR_VAMPIRIC_SYRINGE_LIFE_STEAL, 0.15]
+				[global.ATTR_VAMPIRIC_SYRINGE_LIFE_STEAL, 0.07]
 			])
         )
     })

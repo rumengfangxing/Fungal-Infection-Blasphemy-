@@ -1,0 +1,671 @@
+{
+	autofocus_id: "4F1B000100000001"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "4F1B000000000001"
+	group: "3940671EEBB12B1A"
+	icon: "fib:essenceoflife"
+	id: "4F1B000000000001"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4F1B000100000001"
+			x: -9.0d
+			y: -2.0d
+			title: "&f第一幕 · 死城余烬"
+			subtitle: "在断电废墟中苏醒，守住前十日黄金窗口"
+			icon: "minecraft:compass"
+			description: [
+				"文明熄灯后的主世界只剩成片断电死城与游荡的畸变体。"
+				"你在城市边缘的避让安全区醒来——趁雏型蜂巢思维（菌主）尚未苏醒，先完成最基础的物资筹备。"
+				"{@pagebreak}"
+				"&6【本步实操清单】"
+				"1. 准备基础铁器、火把、床与农夫乐事厨具（记住：&b潜行+右键&r可切回原版界面）。"
+				"2. 收集一些砂岩、铁锭与皮革，为下一步搭建工程师工作台和硝石粉产线打底。"
+				"3. 切勿在毫无防护的情况下夜间深入死城高楼地下室。"
+				"{@pagebreak}"
+				"&b【关联指引跳转】"
+				"{\"text\":\"🔗 新手必修 · 体温与部位血量\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000003\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：新手必修 · 体温与部位血量\"}}"
+				"{\"text\":\"🔗 新手必修 · 饮食三围与烹饪\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：新手必修 · 饮食三围与烹饪\"}}"
+				"{\"text\":\"🔗 死城搜刮与出生点避坑\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：死城搜刮与出生点避坑\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B100100000001"
+					title: "踏出死城求生第一步"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000006"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+		}
+		{
+			id: "4F1B000100000011"
+			x: -6.0d
+			y: -2.0d
+			title: "&e据点雏形 · 工程师工作台"
+			subtitle: "解锁军工、护甲模组与机械产线总入口"
+			icon: "fib_mod:engineer_workbench"
+			description: [
+				"赤手空拳撑不过第十天。你需要一台&6工程师工作台&r作为早期据点的核心中枢。"
+				"{@pagebreak}"
+				"&6【精准配方指引】"
+				"- &e工程师工作台&r = 动力扳手 + 安山桌布 + 合成蓝图 + 任意农夫乐事橱柜 + 2×安山脚手架。"
+				"- 同期建议配合机械动力石磨，把砂岩磨成&7硝石粉（fib:saltpeter）&r，配合糖和木炭稳定量产火药。"
+				"{@pagebreak}"
+				"&b【关联指引跳转】"
+				"{\"text\":\"🔗 前往《科学》机械动力入门\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7AC4F35B01AA1153\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《科学》机械动力入门\"}}"
+				"{\"text\":\"🔗 前往《构筑》据点防线规划\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《构筑》据点防线规划\"}}"
+				"{\"text\":\"🔗 前往《佣兵》硝石与火药产线\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》硝石与火药产线\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B220000000001"
+					item: "fib_mod:engineer_workbench"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000007"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "4F1B260000000002"
+					item: "fib:t1_equipment_module"
+					type: "item"
+				}
+			]
+			dependencies: [ "4F1B000100000001" ]
+			shape: "gear"
+		}
+		{
+			id: "4F1B000100000002"
+			x: -3.0d
+			y: -2.0d
+			title: "&a第十日正午 · 主脑苏醒"
+			subtitle: "手握孢子扫描仪，直面边缘节点扩张"
+			icon: "spore:scanner"
+			description: [
+				"第 10 日正午钟声敲响，潜伏在地底深处的&4雏型蜂巢思维（菌主）&r正式苏醒。"
+				"菌丝边缘小结构（fungal_edge_node）开始在废土蔓延，普通亡灵将逐步向高阶寄染体演化。"
+				"{@pagebreak}"
+				"&6【本步实操清单】"
+				"1. 务必制作并随身携带&a孢子扫描仪（spore:scanner）&r，右键任意寄染生物即可查看阶段与弱点。"
+				"2. 发现据点附近出现菌丝节点或奇异肉瘤，立即清除或准备往高处/极寒维度转移。"
+				"3. 记住：你不仅要打怪，还要尽快打开&5仪轨与跨维度通道&r。"
+				"{@pagebreak}"
+				"&b【关联指引跳转】"
+				"{\"text\":\"🔗 直达《致命威胁》菌染环境机制\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4A9008353B1A2BCD\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《致命威胁》菌染环境机制\"}}"
+				"{\"text\":\"🔗 直达《图鉴 · 寄染生物》查弱点\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3ED059FC7DD31728\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《图鉴 · 寄染生物》查弱点\"}}"
+				"{\"text\":\"🔗 查阅《十日窗口期》生存法则\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《十日窗口期》生存法则\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B220000000002"
+					item: "spore:scanner"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000008"
+					type: "xp"
+					xp: 45
+				}
+			]
+			dependencies: [ "4F1B000100000011" ]
+			shape: "diamond"
+			size: 1.2d
+		}
+		{
+			id: "4F1B000100000012"
+			x: 0.0d
+			y: -2.0d
+			title: "&d初触仪轨 · 识文解字"
+			subtitle: "搭建讲台与黑暗祭坛，读懂第一张卷轴"
+			icon: "fib:soul_research_scroll"
+			description: [
+				"在这个世界，跨维度钥匙、高阶神器与禁忌转化都绕不开&5诡厄巫法（Goety）&r仪式体系。"
+				"本包专门扩展了四大自定义仪式祭坛，其中最基础的两个现在就能搭建！"
+				"{@pagebreak}"
+				"&6【两大起步祭坛搭建】"
+				"1. 黑暗祭坛正下方紧贴放置&5诅咒之笼（goety:cursed_cage）&r并塞入充能灵魂图腾供能（同时满足 &ebasic&r 基础仪式条件）。"
+				"2. 在祭坛 32 格内放一座原版&e讲台（minecraft:lectern）&r，即满足 &bresearch&r 识文解字仪式条件。"
+				"3. 推导并右键研读&6初等灵魂知识（fib:soul_research_scroll）&r——四大维度钥匙的仪式随之解锁！"
+				"{@pagebreak}"
+				"&b【关联指引跳转】"
+				"{\"text\":\"🔗 前往《魔法》完整仪式路线\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》完整仪式路线\"}}"
+				"{\"text\":\"🔗 查阅《百科 · 仪式与卷轴》四大祭坛\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B081000000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 仪式与卷轴》四大祭坛\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B220000000003"
+					item: "fib:soul_research_scroll"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000009"
+					type: "xp"
+					xp: 50
+				}
+			]
+			dependencies: [ "4F1B000100000002" ]
+			shape: "rsquare"
+			size: 1.2d
+		}
+		{
+			id: "4F1B000100000013"
+			x: 3.0d
+			y: -2.0d
+			title: "&b第二幕 · 铸造冰封之钥"
+			subtitle: "启示录 × 冰霜祭坛，打开通往极寒活城之门"
+			icon: "fib:frozen_key"
+			description: [
+				"主世界死城正在被菌丝步步蚕食，但无线电波里仍回荡着极北冻原上人类活城的微弱讯号。"
+				"{@pagebreak}"
+				"&6【真实仪式配方（冰封之钥）】"
+				"- &b仪式类型&r：冰霜仪式（frost）· 前置研究：&e初等灵魂知识&r"
+				"- &e祭坛激活物&r：启示之证（enigmaticlegacy:the_acknowledgment）"
+				"- &f基座材料&r：末影珍珠 + 冰立方（goety:ice_cube）+ 蓝冰（8 灵魂/s × 30s）"
+				"- &c强烈提醒&r：右键钥匙会按&e当前坐标&r跨维传送！务必先完成上方支点「极寒防寒整备」再出发，并顺手铸造一把&a主界之钥&r留作返程！"
+				"{@pagebreak}"
+				"&b【关联指引跳转】"
+				"{\"text\":\"🔗 先看上方 · 极寒防寒与 T1 护甲整备\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000014\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：先看上方 · 极寒防寒与 T1 护甲整备\"}}"
+				"{\"text\":\"🔗 查阅《百科 · 世界》极寒维度档案\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0100000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 世界》极寒维度档案\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B220000000004"
+					item: "fib:frozen_key"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000000A"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "4F1B260000000003"
+					item: "fib:overworld_key"
+					type: "item"
+				}
+			]
+			dependencies: [ "4F1B000100000012" ]
+			shape: "hexagon"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000100000003"
+			x: 6.0d
+			y: -2.0d
+			title: "&b极寒稀疏活城 · 文明灯火"
+			subtitle: "在 Civillis HIGH 庇护下接入商路与仆从镇"
+			icon: "civil:civil_detector"
+			description: [
+				"踏过冰封之门，你会望见尚存灯火的&b极寒稀疏活城&r。"
+				"这里享有 Civillis HIGH 级文明与极寒抗性庇护，是人类行商、金融贸易与 Goety 仆从镇的最后港湾。"
+				"{@pagebreak}"
+				"&6【抵达极寒后必做三件事】"
+				"1. 找到活城内的&6人类行商与城镇中心&r，建立稳定补给与货币交易循环。"
+				"2. 利用极寒维度的高安全性建立中继据点，存放珍贵古卷与机械产线蓝图。"
+				"3. 若你正打算走&4《该隐》&r路线，请趁三阶前把该买的人类物资先备齐（三阶后人类活城将排斥你！）。"
+				"{@pagebreak}"
+				"&b【关联指引跳转】"
+				"{\"text\":\"🔗 前往《经营》商路与银行路线\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《经营》商路与银行路线\"}}"
+				"{\"text\":\"🔗 直达《玩转经济》货币与 ATM\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3D8CE0333D7EE683\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《玩转经济》货币与 ATM\"}}"
+				"{\"text\":\"🔗 直达《文礼》文明检测与城镇中心\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"1AFB799938C12C07\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《文礼》文明检测与城镇中心\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B100200000001"
+					title: "成功抵达极寒活城并建立联络"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000000B"
+					type: "xp"
+					xp: 75
+				}
+			]
+			dependencies: [ "4F1B000100000013" ]
+			shape: "hexagon"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000100000016"
+			x: 9.0d
+			y: -2.0d
+			title: "&b第三幕 · CDU 低温防菌线"
+			subtitle: "以机械动力与液氨锁死真菌蔓延"
+			icon: "spore:cdu"
+			description: [
+				"仅仅逃避无法夺回世界。要把主世界据点变成永不陷落的堡垒，你必须攻克&b低温防御装置（spore:cdu）&r的完整工业链。"
+				"{@pagebreak}"
+				"&6【真实工业制造链路】"
+				"1. 杂质气体压块液化 → 提取&b液氨（liquid_ammonia）&r与生物柴油。"
+				"2. 动力合成&b冷却单元（fib:cooling_unit）&r：需安山合金、铁板、坚固板、黄铜板、液氨桶、冰罐、压力罐、电路板与速度/应力表。"
+				"3. 工作台合成&bspore:cdu&r：4×复合板 + 铁活板门 + 冷却单元 + 2×电路板 + 发射器。"
+				"{@pagebreak}"
+				"&b【关联指引跳转】"
+				"{\"text\":\"🔗 前往《构筑》CDU 与电力防线专章\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000010\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《构筑》CDU 与电力防线专章\"}}"
+				"{\"text\":\"🔗 前往《科学》机械动力产线\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7AC4F35B01AA1153\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《科学》机械动力产线\"}}"
+				"{\"text\":\"🔗 查看上方 · T2 与五大专精护甲升级\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000017\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看上方 · T2 与五大专精护甲升级\"}}"
+				""
+				"&b【实战避坑 · CDU 与脑残余物】"
+				"- &eCDU 维护&r：灾厄级造物/雏型蜂巢思维可能堵塞 CDU（拆下重放即可清堵），幽灵（Specter）会主动拆毁 CDU，务必配防线保护。"
+				"- &c防原体复活&r：击杀雏型蜂巢思维（菌主）后务必捡走全部&e脑残余物&r，若 8×8×8 内残留 4 个以上，20 分钟后会凝结成蜂巢肿瘤并静默重生新主脑！"
+			]
+			tasks: [
+				{
+					id: "4F1B220000000005"
+					item: "spore:cdu"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000000C"
+					type: "xp"
+					xp: 90
+				}
+			]
+			dependencies: [ "4F1B000100000003" ]
+			shape: "gear"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000100000014"
+			x: 3.0d
+			y: -4.5d
+			title: "&3整备 · 极寒防寒与 T1 模组"
+			subtitle: "别在冻原活活冻死！先备齐热食与 T1 护甲"
+			icon: "fib:t1_equipment_module"
+			description: [ "极寒维度的低温会迅速拉垮你的 LSO 体温条并触发冻伤。", "- 随身带足热食与便携热源（篝火/暖炉），给基础护甲装配&aT1装备组件（fib:t1_equipment_module）&r。", "- &c防坑提醒&r：装备组件可与任意状态下的对应护甲组装，切忌重复装配导致组件白白浪费！", "", "{\"text\":\"🔗 查阅《图鉴 · 夺命利器》护甲模组总览\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0C0100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《图鉴 · 夺命利器》护甲模组总览\"}}", "{\"text\":\"🔗 查阅《百科 · 生态》LSO 温控详情\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 生态》LSO 温控详情\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000006"
+					item: "fib:t1_equipment_module"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000000D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			dependencies: [ "4F1B000100000013" ]
+			optional: true
+		}
+		{
+			id: "4F1B000100000015"
+			x: 6.0d
+			y: -4.5d
+			title: "&6攻坚 · T1–T2 菌染地牢与卷轴"
+			subtitle: "39 座魔改地牢已按 T0–T4 菌染分级"
+			icon: "minecraft:filled_map"
+			description: [ "本包对 `When Dungeons Arise` 全部 39 座大型地牢进行了动态菌染与战利品重构（fibloot）：", "- &eT1（15–25% 菌染）与 T2（40–55% 菌染）&r是中期获取机械素材、技巧饰品与&d第 2 层桥梁卷轴&r的最佳来源。", "- 越往高阶地牢走，箱子里的&6大世界古卷&r掉率越高，但刷怪笼也会升级为&5虚空刷怪笼（goety:void_spawner）&r！", "", "{\"text\":\"🔗 直达《百科 · 世界与39地牢》查分级表\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《百科 · 世界与39地牢》查分级表\"}}", "{\"text\":\"🔗 前往《佣兵》枪械弹药与地牢悬赏\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》枪械弹药与地牢悬赏\"}}" ]
+			tasks: [
+				{
+					id: "4F1B100300000001"
+					title: "已查阅 T1–T2 地牢战利品分级"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000000E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			dependencies: [ "4F1B000100000003" ]
+			shape: "diamond"
+			optional: true
+		}
+		{
+			id: "4F1B000100000017"
+			x: 9.0d
+			y: -4.5d
+			title: "&d进阶 · T2 与五大专精护甲"
+			subtitle: "生化 / 重甲 / 特战 / 回响 / 航空自由定型"
+			icon: "fib:t2_equipment_module"
+			description: [
+				"进入中后期后，你可以通过&bT2装备组件&r迈向五大 T3 专精路线："
+				"- &2生化（bio）&r：抗感染与生物协同（极小概率突变发光变体 `bio_equipment_module_0`！）"
+				"- &7重甲（h_a）&r：极致护甲与击退抗性，正面抗 Boss。"
+				"- &c特战（spec）&r：枪械机动与隐匿；&5回响（echo）&r：法术与深暗探索；&b航空（avi）&r：高空机动。"
+				""
+				"{\"text\":\"🔗 查阅《夺命利器》五大专精与 15 枚技巧饰品\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0C0100000008\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《夺命利器》五大专精与 15 枚技巧饰品\"}}"
+				"{\"text\":\"🔗 前往《佣兵》军工与装备养成\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000012\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》军工与装备养成\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B220000000007"
+					item: "fib:t2_equipment_module"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000000F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			dependencies: [ "4F1B000100000016" ]
+			shape: "gear"
+			optional: true
+		}
+		{
+			id: "4F1B000100000018"
+			x: 9.0d
+			y: 2.0d
+			title: "&6越界抉择 · 界定你是谁"
+			subtitle: "激活你的核心个人维度，决定人类火种或真菌篡位"
+			icon: "minecraft:writable_book"
+			description: [
+				"走到第三幕末尾，废土向你提出了最残酷的分岔问题："
+				"- &e第一组去处（坚守人类社会）&r：专注【学者 / 构筑者 / 经营者 / 佣兵 / 禁忌学者（未饮菌染静脉注射试剂）】，以人类文明与星辰灯塔照亮废土。"
+				"- &4第二组去处（越界异化）&r：研读&5《意识接管》&r成为【禁忌学者】后，开启隐藏章节&4《该隐》&r，饮下菌染静脉注射试剂走上 1→5 阶篡位主脑之路！"
+				"{@pagebreak}"
+				"&6【一键查看当前身份与分叉入口】"
+				"{\"text\":\"🔗 查看我的实时六维档案（47 原型）\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B090100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看我的实时六维档案（47 原型）\"}}"
+				"{\"text\":\"🔗 查看两组终局规则与硬约束\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B090100000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看两组终局规则与硬约束\"}}"
+				"{\"text\":\"🔗 前往《魔法》触及禁忌红线\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》触及禁忌红线\"}}"
+				"{\"text\":\"🔗 了解《生态与真菌化》0–5 阶真相\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000005\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：了解《生态与真菌化》0–5 阶真相\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B100400000001"
+					title: "明确自身六维发展路线"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000010"
+					type: "xp"
+					xp: 60
+				}
+			]
+			dependencies: [ "4F1B000100000016" ]
+			shape: "hexagon"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000100000019"
+			x: 6.0d
+			y: 2.0d
+			title: "&c第四幕 · 铸造下界之钥"
+			subtitle: "进阶下界仪式 × 下界之星，叩响炼狱废墟"
+			icon: "fib:the_nether_key"
+			description: [
+				"终局所需的古卷残章、旧神遗藏与天启核心，深埋在烈焰与核霾交织的炼狱远古废墟之中。"
+				"{@pagebreak}"
+				"&6【真实仪式配方（下界之钥）】"
+				"- &c仪式类型&r：进阶下界仪式（adept_nether）· 前置研究：&e初等灵魂知识&r"
+				"- &e祭坛激活物&r：启示之证（enigmaticlegacy:the_acknowledgment）"
+				"- &f基座材料&r：末影珍珠 + 下界之星 + 下界岩（8 灵魂/s × 30s）"
+				"- &c入场备战&r：带足抗火、散热料理（LSO 耐热）、高穿甲枪械或禁咒法术！"
+				"{@pagebreak}"
+				"&b【关联指引跳转】"
+				"{\"text\":\"🔗 查阅《百科 · 世界》下界炼狱档案\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0100000003\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 世界》下界炼狱档案\"}}"
+				"{\"text\":\"🔗 前往《魔法》高阶仪式与古卷\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》高阶仪式与古卷\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B220000000008"
+					item: "fib:the_nether_key"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000011"
+					type: "xp"
+					xp: 80
+				}
+			]
+			dependencies: [ "4F1B000100000018" ]
+			shape: "rsquare"
+			size: 1.2d
+		}
+		{
+			id: "4F1B000100000004"
+			x: 3.0d
+			y: 2.0d
+			title: "&c炼狱远古废墟 · 旧神遗存"
+			subtitle: "深入下界与 T3–T4 禁区，收割大世界古卷"
+			icon: "fib:purgatory_scroll"
+			description: [
+				"踏足下界，你将直面被烈焰吞噬的远古废墟与 T3–T4 极危地牢。"
+				"- 这里是收集第 3 层消耗品&6大世界古卷&r（《炼狱》《极恶》《恶魔门扉》《星辰》《天启》）的关键战场。"
+				"- 同时警惕辐射区与虚空刷怪笼，必要时使用&c凝固汽油块 / C4炸药&r或&5穿甲技巧饰品&r快速清场。"
+				"{@pagebreak}"
+				"&b【关联指引跳转】"
+				"{\"text\":\"🔗 查阅《百科 · 卷轴》第 3 层 7 张古卷\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B083000000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 卷轴》第 3 层 7 张古卷\"}}"
+				"{\"text\":\"🔗 查阅《百科 · 生态》核辐射交互机制\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 生态》核辐射交互机制\"}}"
+				"{\"text\":\"🔗 查阅《百科 · 地牢》T3–T4 禁区清单\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 地牢》T3–T4 禁区清单\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B230000000001"
+					dimension: "minecraft:the_nether"
+					type: "dimension"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000012"
+					type: "xp"
+					xp: 95
+				}
+			]
+			dependencies: [ "4F1B000100000019" ]
+			shape: "hexagon"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000100000020"
+			x: 0.0d
+			y: 2.0d
+			title: "&c斩首原生主脑 · 逆转菌潮"
+			subtitle: "定位并摧毁菌群中枢，打断废土扩张"
+			icon: "spore:brain_remnants"
+			description: [
+				"无论你是为了保卫人类社会，还是为了取而代之成为新王，&4原生主脑（Proto Hivemind）&r都是你绕不过去的宿敌。"
+				"{@pagebreak}"
+				"&6【主脑攻坚要点】"
+				"- 备妥&c魔导弹匣 / 穿甲 / 暴虐&r等 Curios 技巧饰品压制高护甲与回血；燃烧与爆发火力最为有效。"
+				"- 击破主脑后不仅能遏制菌潮扩张，还可收割&4脑骸（spore:brain_remnants）&r等顶级菌染祭坛核心素材！"
+				"{@pagebreak}"
+				"&b【关联指引跳转】"
+				"{\"text\":\"🔗 前往《佣兵》主脑斩首专章\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》主脑斩首专章\"}}"
+				"{\"text\":\"🔗 直达《寄染图鉴》灾厄级造物情报\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"60FE505BE02A63F4\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《寄染图鉴》灾厄级造物情报\"}}"
+				"{\"text\":\"🔗 前往《该隐》菌染祭坛搭建（需禁忌学者）\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000011\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》菌染祭坛搭建（需禁忌学者）\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B220000000009"
+					item: "spore:brain_remnants"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000013"
+					type: "xp"
+					xp: 120
+				}
+			]
+			dependencies: [ "4F1B000100000004" ]
+			shape: "diamond"
+			size: 1.4d
+		}
+		{
+			id: "4F1B000100000021"
+			x: -3.0d
+			y: 2.0d
+			title: "&e第五幕 · 铸造末地之钥"
+			subtitle: "以深渊之心叩开终末之门"
+			icon: "fib:the_end_key"
+			description: [
+				"一切线索都指向群星之下的终末维度——末地。"
+				"{@pagebreak}"
+				"&6【真实仪式配方（末地之钥）】"
+				"- &e仪式类型&r：末地仪式（end）· 前置研究：&e初等灵魂知识&r"
+				"- &e祭坛激活物&r：启示之证（enigmaticlegacy:the_acknowledgment）"
+				"- &f基座材料&r：末影珍珠 + 深渊之心（enigmaticlegacy:abyssal_heart）+ 末地石（8 灵魂/s × 30s）"
+				"{@pagebreak}"
+				"&b【关联指引跳转】"
+				"{\"text\":\"🔗 查阅《百科 · 世界》末地天启档案\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0100000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 世界》末地天启档案\"}}"
+				"{\"text\":\"🔗 直达玩法指南 · 救赎遗物线\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"56A8DBCAD360212D\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达玩法指南 · 救赎遗物线\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B22000000000A"
+					item: "fib:the_end_key"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000014"
+					type: "xp"
+					xp: 110
+				}
+			]
+			dependencies: [ "4F1B000100000020" ]
+			shape: "rsquare"
+			size: 1.2d
+		}
+		{
+			id: "4F1B000100000005"
+			x: -6.0d
+			y: 2.0d
+			title: "&e星辰祭坛 · 抵达终末"
+			subtitle: "12×袋装星尘 + 16×经验块，点亮 star 终局仪轨"
+			icon: "enigmaticlegacy:astral_block"
+			description: [
+				"踏入末地并构筑终局&e星辰仪式（star）&r祭坛，你便站在了重写废土命运的临界点。"
+				"{@pagebreak}"
+				"&6【星辰祭坛真实搭建规格（32 格内）】"
+				"- &e12×袋装星尘（enigmaticlegacy:astral_block）&r"
+				"- &a16×机械动力经验块（create:experience_block）&r"
+				"- 配合下方充能诅咒之笼与高额灵魂源，即可承接《神圣之石》与两大终极新卷仪轨！"
+				"{@pagebreak}"
+				"&b【关联指引跳转】"
+				"{\"text\":\"🔗 查阅《百科 · 祭坛》星辰祭坛详情\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B081000000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《百科 · 祭坛》星辰祭坛详情\"}}"
+				"{\"text\":\"🔗 查看下方 · 两大终极理念新卷抉择\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000022\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看下方 · 两大终极理念新卷抉择\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B230000000002"
+					dimension: "minecraft:the_end"
+					type: "dimension"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000015"
+					type: "xp"
+					xp: 130
+				}
+			]
+			dependencies: [ "4F1B000100000021" ]
+			shape: "hexagon"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000100000006"
+			x: -9.0d
+			y: 2.0d
+			title: "&6&l终末清算 · 旅程结算"
+			subtitle: "完成此步将自动打开《灾变纪年》旅程结算页"
+			icon: "enigmaticaddons:bless_stone"
+			description: [
+				"风雪、死城、菌潮与星辰都在你身后沉寂。"
+				"无论你是守护人间灯火的完整之人，还是以五阶该隐之躯篡夺主脑王座的深渊异端，你的每一步都已刻进废土的年轮。"
+				""
+				"&e完成此任务将触发 Quest Clusters 旅程地图结算页（可随时点击任务书右上角「结算」按钮重温）。"
+				"{@pagebreak}"
+				"&6【终局档案与成就跳转】"
+				"{\"text\":\"🔗 查看你的实时 47 原型判词\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B090100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看你的实时 47 原型判词\"}}"
+				"{\"text\":\"🔗 前往《成就里程碑》挑战全收集\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0D0100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《成就里程碑》挑战全收集\"}}"
+				""
+				"&c【救赎红线提醒】&r携神圣之石赴死升格救赎之戒时，祝福强度严格挂钩七咒佩戴率（≥99.5% 满配）；切勿以任何方式同戴七咒与救赎，否则触发神罚清空全背包！"
+			]
+			tasks: [
+				{
+					id: "4F1B100500000001"
+					title: "开启我的《灾变纪年》终局结算"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000016"
+					type: "xp"
+					xp: 250
+				}
+			]
+			dependencies: [ "4F1B000100000005" ]
+			shape: "octagon"
+			size: 1.6d
+		}
+		{
+			id: "4F1B000100000022"
+			x: -6.0d
+			y: 4.5d
+			title: "&d双终极理念 · 人类或无界"
+			subtitle: "《人之光辉》vs《爱，机械，血肉》"
+			icon: "fib:human_glory_scroll"
+			description: [
+				"站在第五幕的终点，两张第 4 层终极新卷指向两条截然不同的文明答案："
+				"1. &e新卷：人之光辉（fib:human_glory_scroll）&r — 前置：星辰 + 天平 + 旧世遗藏。献给坚守人类社会阵营的守望者。"
+				"2. &d新卷：爱，机械，血肉（fib:love_machine_flesh_scroll）&r — 前置：意识接管 + 旧世遗藏 + 魔法工具。献给踏破禁忌、迈向无界融合的异端。"
+				""
+				"{\"text\":\"🔗 前往《构筑》点亮人之光辉灯塔\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《构筑》点亮人之光辉灯塔\"}}"
+				"{\"text\":\"🔗 前往《该隐》迈入爱，机械，血肉终局\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》迈入爱，机械，血肉终局\"}}"
+				"{\"text\":\"🔗 查阅两张终极新卷完整图鉴\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B085000000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅两张终极新卷完整图鉴\"}}"
+			]
+			tasks: [
+				{
+					id: "4F1B100600000001"
+					title: "已见证两大终极理念新卷"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000017"
+					type: "xp"
+					xp: 100
+				}
+			]
+			dependencies: [ "4F1B000100000005" ]
+			shape: "hexagon"
+			size: 1.3d
+			optional: true
+		}
+	]
+	title: "&e灾变纪年"
+}

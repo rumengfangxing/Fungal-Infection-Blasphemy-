@@ -89,19 +89,22 @@ global.ATTR_PERMAFROST_COLD_DAMAGE = { key: 'attributeslib:cold_damage', name: '
 global.ATTR_PERMAFROST_ENTITY_REACH = { key: 'forge:entity_reach', name: 'PermafrostEntityReach', operation: 'addition' }
 
 // 狂暴血液样本
-global.ATTR_BEZERK_SYRINGE_ATTACK_DAMAGE = { key: 'minecraft:generic.attack_damage', name: 'BezerkSyringeAttackDamage', operation: 'multiply_total' }
-global.ATTR_BEZERK_SYRINGE_ATTACK_SPEED = { key: 'minecraft:generic.attack_speed', name: 'BezerkSyringeAttackSpeed', operation: 'multiply_total' }
+global.ATTR_BEZERK_SYRINGE_ATTACK_DAMAGE = { key: 'minecraft:generic.attack_damage', name: 'BezerkSyringeAttackDamage', operation: 'multiply_base' }
+global.ATTR_BEZERK_SYRINGE_ATTACK_SPEED = { key: 'minecraft:generic.attack_speed', name: 'BezerkSyringeAttackSpeed', operation: 'multiply_base' }
 
 // 钙化血液样本
-global.ATTR_CALCIFIED_SYRINGE_KNOCKBACK = { key: 'minecraft:generic.attack_knockback', name: 'CalcifiedSyringeKnockback', operation: 'multiply_total' }
+global.ATTR_CALCIFIED_SYRINGE_KNOCKBACK = { key: 'minecraft:generic.attack_knockback', name: 'CalcifiedSyringeKnockback', operation: 'multiply_base' }
 global.ATTR_CALCIFIED_SYRINGE_KNOCKBACKADD = { key: 'minecraft:generic.attack_knockback', name: 'CalcifiedSyringeKnockbackadd', operation: 'addition' }
+global.ATTR_CALCIFIED_SYRINGE_TOUGHNESS = { key: 'minecraft:generic.armor_toughness', name: 'CalcifiedSyringeToughness', operation: 'addition' }
+global.ATTR_CALCIFIED_SYRINGE_KB_RES = { key: 'minecraft:generic.knockback_resistance', name: 'CalcifiedSyringeKbRes', operation: 'addition' }
 
 // 强壮血液样本
-global.ATTR_REINFORCED_SYRINGE_ARMOR = { key: 'minecraft:generic.armor', name: 'ReinforcedSyringeArmor', operation: 'multiply_total' }
+global.ATTR_REINFORCED_SYRINGE_ARMOR = { key: 'minecraft:generic.armor', name: 'ReinforcedSyringeArmor', operation: 'multiply_base' }
+global.ATTR_REINFORCED_SYRINGE_TOUGHNESS = { key: 'minecraft:generic.armor_toughness', name: 'ReinforcedSyringeToughness', operation: 'addition' }
 
 // 吸血血液样本
 global.ATTR_VAMPIRIC_SYRINGE_LIFE_STEAL = { key: 'attributeslib:life_steal', name: 'VampiricSyringeLifeSteal', operation: 'addition' }
 
 // 脊柱髓液样本
-global.ATTR_SKELETAL_SYRINGE_MAX_HEALTH = { key: 'minecraft:generic.max_health', name: 'SkeletalSyringeMaxHealth', operation: 'multiply_total' }
+global.ATTR_SKELETAL_SYRINGE_MAX_HEALTH = { key: 'minecraft:generic.max_health', name: 'SkeletalSyringeMaxHealth', operation: 'multiply_base' }
 global.ATTR_SKELETAL_SYRINGE_MAX_HEALTHADD = { key: 'minecraft:generic.max_health', name: 'SkeletalSyringeMaxHealthADD', operation: 'addition' }

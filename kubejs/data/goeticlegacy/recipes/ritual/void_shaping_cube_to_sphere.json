@@ -1,0 +1,19 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goeticlegacy:void_shaping_cube"
+  },
+  "craftType": "geoturgy",
+  "soulCost": 5,
+  "duration": 3,
+  "research": "elemental_creation",
+  "ingredients": [
+    {
+      "item": "goety:magic_emerald"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:void_shaping_staff"
+  }
+}

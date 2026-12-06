@@ -1,0 +1,27 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:warred_scroll"
+  },
+  "craftType": "magic",
+  "soulCost": 4,
+  "duration": 24,
+  "ingredients": [
+    {
+      "item": "goety:rampaging_axe"
+    },
+    {
+      "item": "goety:hunger_core"
+    },
+    {
+      "item": "goety:hunger_core"
+    },
+    {
+      "item": "minecraft:beetroot_soup"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:rampaging_scrow"
+  }
+}

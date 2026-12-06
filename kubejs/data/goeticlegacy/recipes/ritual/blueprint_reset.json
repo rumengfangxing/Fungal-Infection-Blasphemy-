@@ -1,13 +1,19 @@
 {
   "type": "goety:ritual",
   "ritual_type": "goety:craft",
-  "activation_item": { "type": "forge:partial_nbt", "item": "goeticlegacy:old_world_echo", "nbt": "{State:1}" },
+  "activation_item": {
+    "type": "forge:partial_nbt",
+    "item": "goeticlegacy:old_world_echo",
+    "nbt": "{State:1}"
+  },
   "craftType": "geoturgy",
-  "research": "soul_research",
+  "research": "old_world_relic",
   "soulCost": 5,
   "duration": 3,
   "ingredients": [
-    { "item": "goety:magic_emerald" }
+    {
+      "item": "goety:magic_emerald"
+    }
   ],
   "result": {
     "item": "goeticlegacy:old_world_echo",

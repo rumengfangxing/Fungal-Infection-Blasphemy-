@@ -5,7 +5,7 @@
     "item": "minecraft:map"
   },
   "craftType": "divination",
-  "research": "soul_research",
+  "research": "stars",
   "structure_to_locate": {
     "tag": "goety:explorer_maps/end/end_city",
     "display_name": "filled_map.goety.end_city"

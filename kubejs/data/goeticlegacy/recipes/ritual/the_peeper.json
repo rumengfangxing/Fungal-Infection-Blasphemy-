@@ -1,0 +1,29 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "minecraft:ender_eye"
+  },
+  "craftType": "end",
+  "soulCost": 10,
+  "duration": 30,
+  "ingredients": [
+    {
+      "item": "goety:occult_fabric"
+    },
+    {
+      "item": "goety:occult_fabric"
+    },
+    {
+      "item": "goety:void_echo"
+    },
+    {
+      "item": "goety:void_shard"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:the_peeper",
+    "count": 1
+  },
+  "research": "stars"
+}

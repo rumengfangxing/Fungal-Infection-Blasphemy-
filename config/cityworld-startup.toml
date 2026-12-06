@@ -1,0 +1,21 @@
+
+#Create-world screen settings for modpacks. Per-instance, client-only; a server uses
+#level-type in server.properties instead.
+[worldCreation]
+	#World preset every new single-player world is locked to, e.g. "cityworld:apocalypse".
+	#The World Type button is greyed out and Customize keeps the preset's style, but its other
+	#settings stay editable. Empty = no lock (vanilla behaviour).
+	lockedWorldPreset = ""
+	#Lock the Nether of every new world: "cityworld" = the ruined-city Nether (the overworld's city at
+	#1:1, burnt), "vanilla" = vanilla's Nether. Customize shows the choice greyed out.
+	#Empty = the player chooses in Customize (the CityWorld world types default to the ruined city).
+	ruinedNether = ""
+	#Lock the End of every new world: "cityworld" = CityWorld's End (vanilla's End throughout, with
+	#CityWorld cities on the flat of the outer islands), "vanilla" = vanilla's End.
+	#Empty = the player chooses in Customize (the CityWorld world types default to the cities).
+	cityworldEnd = ""
+	#With lockedWorldPreset set: true removes the Customize button for that preset, so every new world
+	#gets the preset's own world_settings datapack entry unchanged (a pack that replaces that entry is
+	#then authoritative). false keeps Customize open with only the style held. Ignored without a lock.
+	lockCustomize = false
+

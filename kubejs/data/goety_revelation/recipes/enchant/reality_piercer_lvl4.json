@@ -2,15 +2,15 @@
   "type": "goety:ritual",
   "ritual_type": "goety:enchant",
   "activation_item": {
-    "type" : "goety_revelation:enchantment",
-    "enchantment" : "goety_revelation:reality_piercer",
+    "type": "goety_revelation:enchantment",
+    "enchantment": "goety_revelation:reality_piercer",
     "level": 3
   },
   "enchant": {
     "level": 3
   },
   "craftType": "magic",
-  "research": "soul_research",
+  "research": "reality_creation",
   "soulCost": 150,
   "duration": 30,
   "enchantment": "goety_revelation:reality_piercer",

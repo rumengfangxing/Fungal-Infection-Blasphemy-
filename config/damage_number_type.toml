@@ -903,6 +903,20 @@
 			format = ""
 			append = ""
 
+	[type.nuke_fire]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.nuke_fire.icon]
+			item = ""
+			tex = ""
+
+		[type.nuke_fire.format]
+			prepend = ""
+			format = ""
+			append = ""
+
 	[type.tick_poison_damage]
 		#Color of the damage number. [NO-VALUE] to use default color.
 		color = "#32CD32"
@@ -1841,6 +1855,20 @@
 			tex = ""
 
 		[type.calamity_damage1.format]
+			prepend = ""
+			format = ""
+			append = ""
+
+	[type.nuke]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.nuke.icon]
+			item = ""
+			tex = ""
+
+		[type.nuke.format]
 			prepend = ""
 			format = ""
 			append = ""
@@ -3224,6 +3252,20 @@
 				prepend = ""
 				format = ""
 				append = ""
+
+	[type.radiation]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.radiation.icon]
+			item = ""
+			tex = ""
+
+		[type.radiation.format]
+			prepend = ""
+			format = ""
+			append = ""
 
 	[type."Critical Damage"]
 		#Color of the damage number. [NO-VALUE] to use default color.

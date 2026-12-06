@@ -6,7 +6,7 @@ ServerEvents.recipes(event => {
             "item": "geodes:echo_block"
         },
         "craftType": "geoturgy",
-        "research": "fib:soul_research",
+        "research": "reality_creation",
         "soulCost": 1,
         "duration": 10,
         "ingredients": [

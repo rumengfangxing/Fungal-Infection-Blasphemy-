@@ -1,0 +1,199 @@
+{
+	autofocus_id: "4F1B0A0100000001"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4F1B000A00000001"
+	group: "21B93F40B013EE45"
+	icon: "explorerscompass:explorerscompass"
+	id: "4F1B000A00000001"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [ "&e维度 ID&r：`minecraft:overworld`（`cityworld:dead_overworld`）", "- 路灯熄灭的现代废墟，沥青路网尚可通行；出生点 190 格内为荒野缓冲带。", "- &4第 10 天正午&r在距出生点 300 格外刷出 1 只 `spore:proto`，每 3 分钟铺设菌缘节点扩区，直至全部主脑被击杀。", "", "{\"text\":\"🔗 返回主线 · 第一幕死城余烬\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 第一幕死城余烬\"}}", "{\"text\":\"🔗 查阅《荒野》死城搜刮法则\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《荒野》死城搜刮法则\"}}" ]
+			icon: "fib:overworld_key"
+			id: "4F1B0A0100000001"
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "维度生态档案"
+			tasks: [
+				{
+					id: "4F1B0A1000000001"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "维度一 · 断电死城（主世界）"
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			description: [ "&b维度 ID&r：`fib_dimensions:frozen_land_dimension`（`cityworld:living_frozen`）", "- 稀疏的活体人类都市，拥有照明、地铁、太阳能/RTG 与 Civillis HIGH 恒温安全区。", "- 城外荒野零星散布诡厄仆从镇；&c3+ 阶该隐踏入活城会触发排斥与敌对&r，且低温使生物质代谢翻倍。", "", "{\"text\":\"🔗 返回主线 · 铸造冰封之钥\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000013\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 铸造冰封之钥\"}}", "{\"text\":\"🔗 前往《经营》极寒商路\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《经营》极寒商路\"}}" ]
+			icon: "fib:frozen_key"
+			id: "4F1B0A0100000002"
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "维度生态档案"
+			tasks: [
+				{
+					id: "4F1B0A1000000002"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "维度二 · 极寒活城"
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			description: [ "&c维度 ID&r：`minecraft:the_nether`（`cityworld:ruined_nether`）", "- 摒弃现代摩天楼，完全由诡厄不祥石、粉砂岩与峭壁构成远古废墟（`civil_adventure:nether_ruins`）。", "- 盛产深层下界材料、恶魔门扉与星辰古卷线索。", "", "{\"text\":\"🔗 返回主线 · 铸造下界之钥\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000019\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 铸造下界之钥\"}}" ]
+			icon: "fib:the_nether_key"
+			id: "4F1B0A0100000003"
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "维度生态档案"
+			tasks: [
+				{
+					id: "4F1B0A1000000003"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "维度三 · 远古炼狱（下界）"
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			description: [ "&5维度 ID&r：`minecraft:the_end`", "- 保留原版末地地形，投放 `goety_revelation` 天启锭、残破/飞升光环、终末谜题与以太矿。", "- 完成《灾变纪年》第五幕与天启清算后开启最终旅程结算页。", "", "{\"text\":\"🔗 返回主线 · 铸造末地之钥\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000021\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 铸造末地之钥\"}}" ]
+			icon: "fib:the_end_key"
+			id: "4F1B0A0100000004"
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "维度生态档案"
+			tasks: [
+				{
+					id: "4F1B0A1000000004"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "维度四 · 末地天启"
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			description: [ "&a感染度：0%&r（保留建筑原貌，全数升级为 `goety:void_spawner` 灾厄守卫）", "", "&e陆地灾厄/匪徒（7 座）&r：`illager_campsite`、`illager_corsair`、`illager_fort`、`illager_galley`、`illager_windmill`、`bandit_towers`、`bandit_village`", "&b空天舰队（4 座，高甲强化守卫）&r：`heavenly_challenger`、`heavenly_conqueror`、`heavenly_rider`、`small_blimp`", "", "&6核心产出&r：早期安全物资、精锐灾厄箱低概率出&6旧世遗藏/古神锻造/炼狱&r古卷。" ]
+			icon: "minecraft:crossbow"
+			id: "4F1B0A0200000001"
+			shape: "diamond"
+			subtitle: "When Dungeons Arise 分级"
+			tasks: [
+				{
+					id: "4F1B0A1100000001"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "T0 · 灾厄与空天舰队（0% 感染）"
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			description: [ "&a感染度：15%–25%&r（严禁爆炸菌块与巢穴生成块，适合开荒期清剿）", "", "&f包含 10 座结构&r：`abandoned_temple`、`bathhouse`、`ceryneian_hind`、`fishing_hut`、`greenwood_pub`、`jungle_tree_house`、`lighthouse`、`merchant_campsite`、`small_prairie_house`、`wishing_well`" ]
+			icon: "spore:rotten_grass"
+			id: "4F1B0A0200000002"
+			shape: "diamond"
+			subtitle: "When Dungeons Arise 分级"
+			tasks: [
+				{
+					id: "4F1B0A1100000002"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "T1 · 轻度菌染（15%–25%）"
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			description: [ "&e感染度：40%–55%&r（严禁巢穴块，允许低权重爆炸菌块）", "", "&f包含 8 座结构&r：`giant_mushroom`、`mushroom_house`、`mushroom_mines`、`mushroom_village`、`mining_system`、`scorched_mines`、`undead_pirate_ship`、`typhon`", "", "&d核心产出&r：浓缩生物质、`fibloot` 桥梁卷轴池（神经入侵/天平/现实创生/意识接管）。" ]
+			icon: "spore:biomass_block"
+			id: "4F1B0A0200000003"
+			shape: "diamond"
+			subtitle: "When Dungeons Arise 分级"
+			tasks: [
+				{
+					id: "4F1B0A1100000003"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "T2 · 中度菌染（40%–55%）"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			description: [ "&c感染度：65%–80%&r（引入高阶生物质与 Biomancy 血肉；`mechanical_nest` 为锈蚀机械×真菌变体）", "", "&f包含 6 座结构&r：`aviary`、`coliseum`、`foundry`、`mechanical_nest`、`monastery`、`thornborn_towers`", "", "&6核心产出&r：回响装备组件、&6古神锻造残章 / 炼狱古卷&r。" ]
+			icon: "fib:echo_equipment_module"
+			id: "4F1B0A0200000004"
+			shape: "diamond"
+			subtitle: "When Dungeons Arise 分级"
+			tasks: [
+				{
+					id: "4F1B0A1100000004"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "T3 · 重度菌巢（65%–80%）"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			description: [ "&4感染度：80%–90%&r（核心区允许生成 `spore:hive_spawn` 与恶性血肉）", "", "&f包含 4 座终局结构&r：`infested_temple`、`plague_asylum`、`keep_kayra`、`shiraz_palace`", "", "&d核心产出&r：生化装备组件、&6极恶 / 星辰 / 天启&r古卷与终极新卷（人之光辉 / 爱，机械，血肉）。" ]
+			icon: "goety_revelation:apocalyptium_ingot"
+			id: "4F1B0A0200000005"
+			shape: "diamond"
+			subtitle: "When Dungeons Arise 分级"
+			tasks: [
+				{
+					id: "4F1B0A1100000005"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "T4 · 终局禁忌核心（80%–90%）"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"使用&b探险家指南针&r可直接搜索上述 39 座结构的英文 ID 进行定向攻坚。"
+				""
+				"&e卷轴战利品池挂载去向（fibloot）&r："
+				"- 菌染中阶箱（`fungal/fungal`）→ 第二层桥梁卷轴（神经入侵/天平/现实创生/意识接管）"
+				"- 灾厄精锐与机械打捞箱（`illager/elite` / `create_salvage`）→ 旧世遗藏 / 古神锻造残章 / 炼狱"
+				"- 菌染终局箱（`fungal/endgame`）→ 天启 / 人之光辉 / 爱，机械，血肉"
+				""
+				"{\"text\":\"🔗 前往《佣兵》地牢清剿悬赏\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000005\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》地牢清剿悬赏\"}}"
+				"{\"text\":\"🔗 查阅《卷轴百科》全 21 卷\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B082000000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《卷轴百科》全 21 卷\"}}"
+			]
+			icon: "explorerscompass:explorerscompass"
+			id: "4F1B0A0300000001"
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "探险指南针 + fibloot 掉落去向"
+			tasks: [
+				{
+					id: "4F1B0A1200000001"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&6战利品定位与卷轴掉落速查"
+			x: 0.0d
+			y: 4.0d
+		}
+	]
+	title: "百科 · 世界与39地牢"
+}

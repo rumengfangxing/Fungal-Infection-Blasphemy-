@@ -1,0 +1,30 @@
+{
+	version: 1
+	chapter: "4F1B000900000001"
+	clusters: [
+		{
+			id: "4F1BC00200000001"
+			title: "六大维度档案"
+			subtitle: "个人里程碑激活"
+			color: "#FF2E4057"
+			default_expanded: true
+			x: 0.0d
+			y: 0.5d
+			width: 5.0d
+			height: 1.0d
+			members: [ "4F1B090200000001", "4F1B090200000002", "4F1B090200000003", "4F1B090200000004", "4F1B090200000005", "4F1B090200000006" ]
+		}
+		{
+			id: "4F1BC00200000002"
+			title: "47 种角色原型全集"
+			subtitle: "分页查阅"
+			color: "#FF4C3B28"
+			default_expanded: true
+			x: 0.0d
+			y: 3.0d
+			width: 4.5d
+			height: 1.0d
+			members: [ "4F1B090300000001", "4F1B090300000002", "4F1B090300000003", "4F1B090300000004" ]
+		}
+	]
+}

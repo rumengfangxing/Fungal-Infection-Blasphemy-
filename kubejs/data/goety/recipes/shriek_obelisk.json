@@ -5,7 +5,7 @@
     "item": "minecraft:sculk_shrieker"
   },
   "craftType": "forge",
-  "research": "soul_research",
+  "research": "magic_tools",
   "soulCost": 1,
   "duration": 10,
   "ingredients": [

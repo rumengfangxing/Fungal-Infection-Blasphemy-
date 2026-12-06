@@ -5,7 +5,7 @@
     "item": "minecraft:totem_of_undying"
   },
   "craftType": "forge",
-  "research": "soul_research",
+  "research": "magic_tools",
   "soulCost": 10,
   "duration": 10,
   "ingredients": [

@@ -5,7 +5,7 @@
     "item": "enigmaticlegacy:mending_mixture"
   },
   "craftType": "magic",
-  "research": "soul_research",
+  "research": "balance",
   "soulCost": 15,
   "duration": 5,
   "ingredients": [

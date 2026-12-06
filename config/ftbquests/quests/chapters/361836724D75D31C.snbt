@@ -1,18 +1,342 @@
 {
+	autofocus_id: "4F1B000400000001"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "circle"
 	filename: "361836724D75D31C"
 	group: "3940671EEBB12B1A"
-	icon: {
-		Count: 1
-		id: "minecraft:filled_map"
-		tag: {
-			map: 0
-		}
-	}
+	icon: "spore:cdu"
 	id: "361836724D75D31C"
-	order_index: 2
+	order_index: 3
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "4F1B000400000001"
+			x: -7.5d
+			y: 0.0d
+			title: "&a废土立基 · 抗菌选址"
+			subtitle: "高墙、照明与避开低洼菌巢"
+			icon: "minecraft:stone_bricks"
+			description: [ "在菌潮肆虐的世界，随便挖个火柴盒撑不过第十天。", "- 选址优先避开死城地下室与低洼潮湿区；墙体采用高爆抗方块并留出射界与隔离带。", "", "{\"text\":\"🔗 返回主线 · 第一幕废墟苏醒\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 第一幕废墟苏醒\"}}" ]
+			tasks: [
+				{
+					id: "4F1B320100000001"
+					title: "完成首批防线选址"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000026"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000400000002"
+			x: -5.0d
+			y: -1.5d
+			title: "双工作站落成"
+			subtitle: "工程师工作台 × 科学家实验台"
+			icon: "fib_mod:engineer_workbench"
+			description: [ "配齐&6工程师工作台&r与&b科学家实验台&r，你的基地才真正拥有自主制造装备、弹药与生化抗体的能力。", "", "{\"text\":\"🔗 查看两大工作站精确配方\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000005\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看两大工作站精确配方\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000016"
+					item: "fib_mod:engineer_workbench"
+					type: "item"
+				}
+				{
+					id: "4F1B220000000017"
+					item: "fib_mod:scientists_experimental_platform"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000027"
+					type: "xp"
+					xp: 45
+				}
+			]
+			dependencies: [ "4F1B000400000001" ]
+			shape: "gear"
+		}
+		{
+			id: "4F1B000400000009"
+			x: -5.0d
+			y: 1.5d
+			title: "&e基地电网 · 蓄电池与太阳能"
+			subtitle: "免燃料清洁能源与高压充能"
+			icon: "fib:solar_module"
+			description: [ "中后期炮塔、充能设备与自动化产线耗电巨大：", "- 制作&b模块化蓄电池（createaddition:modular_accumulator）&r储电，并搭配&e太阳能板（fib:solar_module）&r构建全天候微电网。" ]
+			tasks: [
+				{
+					id: "4F1B220000000018"
+					item: "fib:solar_module"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000028"
+					type: "xp"
+					xp: 45
+				}
+			]
+			dependencies: [ "4F1B000400000001" ]
+			shape: "gear"
+		}
+		{
+			id: "4F1B000400000003"
+			x: -2.5d
+			y: 0.0d
+			title: "&b液氨与冷却单元"
+			subtitle: "CDU 低温防线的核心工业心脏"
+			icon: "fib:cooling_unit"
+			description: [ "要制造压制孢子的低温设备，必须先打通化工制冷线：", "1. 杂质气体压块液化 → 获得&b液氨桶（fib:liquid_ammonia_bucket）&r。", "2. 收集冰罐、压力罐、电路板与金属板材，在动力合成器拼装&b冷却单元（fib:cooling_unit）&r。", "", "{\"text\":\"🔗 前往《科学》机械动力产线\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7AC4F35B01AA1153\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《科学》机械动力产线\"}}" ]
+			tasks: [
+				{
+					id: "4F1B220000000019"
+					item: "fib:cooling_unit"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000029"
+					type: "xp"
+					xp: 60
+				}
+			]
+			dependencies: [ "4F1B000400000002", "4F1B000400000009" ]
+			shape: "gear"
+			min_required_dependencies: 1
+		}
+		{
+			id: "4F1B000400000010"
+			x: 0.0d
+			y: 0.0d
+			title: "&b战略防线 · CDU 低温装置"
+			subtitle: "冻结周边真菌蔓延的终极壁垒"
+			icon: "spore:cdu"
+			description: [ "将&b冷却单元&r与复合板、电路板、铁活板门、发射器组合为&b低温防御装置（spore:cdu）&r。", "- 在据点四周合理部署 CDU，即可形成稳定的低温抗菌隔离圈！", "", "{\"text\":\"🔗 返回主线 · 第三幕 CDU 防线\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000016\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 第三幕 CDU 防线\"}}" ]
+			tasks: [
+				{
+					id: "4F1B22000000001A"
+					item: "spore:cdu"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000002A"
+					type: "xp"
+					xp: 75
+				}
+			]
+			dependencies: [ "4F1B000400000003" ]
+			shape: "rsquare"
+			size: 1.3d
+		}
+		{
+			id: "4F1B000400000011"
+			x: 0.0d
+			y: -2.5d
+			title: "&3废土电台 · 前哨通讯信标"
+			subtitle: "竖起联络极寒活城的无线电台"
+			icon: "fib_mod:radio_station"
+			description: [ "放置&b电台（fib_mod:radio_station）&r作为前哨站核心地标，与极寒活城及其他幸存者保持联络。", "&a【RTS 建造提速】&r基地大规模施工强烈推荐制作&bRTS 相机（rtsbuilding:rts_control_core）&r搭配蓝图与存储整合插件。" ]
+			tasks: [
+				{
+					id: "4F1B22000000001B"
+					item: "fib_mod:radio_station"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000002B"
+					type: "xp"
+					xp: 45
+				}
+			]
+			dependencies: [ "4F1B000400000010" ]
+			optional: true
+		}
+		{
+			id: "4F1B000400000012"
+			x: 0.0d
+			y: 2.5d
+			title: "&6文礼结界 · 文明安全区"
+			subtitle: "用文明检测器与城镇中心撑起秩序"
+			icon: "civil:civil_detector"
+			description: [ "孤墙只能守一时，文明才能守一世。借助&6Civillis 文礼体系&r提升据点文明等级，从机制层面压制刷怪并吸引行商落脚！", "", "{\"text\":\"🔗 直达玩法指南 · 文礼城镇中心\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"178E3EB62F91B671\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达玩法指南 · 文礼城镇中心\"}}" ]
+			tasks: [
+				{
+					id: "4F1B22000000001C"
+					item: "civil:civil_detector"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000002C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			dependencies: [ "4F1B000400000010" ]
+			shape: "rsquare"
+			optional: true
+		}
+		{
+			id: "4F1B000400000004"
+			x: 2.5d
+			y: 0.0d
+			title: "&a&l个人定义 · 构筑者"
+			subtitle: "在废墟之上竖起永不陷落的围墙"
+			icon: "minecraft:beacon"
+			description: [ "&a【个人定义里程碑 · 激活「构筑者」维度】", "本任务为&e个人任务&r！集齐 CDU 低温防线、电力阵列与工业据点，你已成为废土之上无可撼动的&a【构筑者】&r。", "", "{\"text\":\"🔗 查看我的实时六维档案\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B090100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看我的实时六维档案\"}}", "{\"text\":\"🔗 前往《经营》将据点升级为商业城镇\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《经营》将据点升级为商业城镇\"}}" ]
+			tasks: [
+				{
+					id: "4F1B320200000001"
+					title: "我的要塞已能抵御菌潮"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000002D"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "4F1B270000000002"
+					auto: "enabled"
+					command: "/gamestage add @p fib_dim_builder"
+					elevate_perms: true
+					silent: true
+					title: "激活个人维度：构筑者"
+					type: "command"
+				}
+			]
+			dependencies: [ "4F1B000400000010" ]
+			shape: "octagon"
+			size: 1.5d
+		}
+		{
+			id: "4F1B000400000005"
+			x: 5.0d
+			y: -1.5d
+			title: "跨维枢纽 · 极寒中继站"
+			subtitle: "在极寒活城建立永冻后勤基地"
+			icon: "fib:frozen_key"
+			description: [ "打通主世界死城与极寒活城之间的物资通道，将核心仓储与精炼设施分散容灾。", "", "{\"text\":\"🔗 查阅《世界百科》极寒活城档案\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0100000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《世界百科》极寒活城档案\"}}" ]
+			tasks: [
+				{
+					id: "4F1B22000000001D"
+					item: "fib:frozen_key"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000002E"
+					type: "xp"
+					xp: 80
+				}
+			]
+			dependencies: [ "4F1B000400000004" ]
+		}
+		{
+			id: "4F1B000400000006"
+			x: 5.0d
+			y: 1.5d
+			title: "星辰仪轨圣殿"
+			subtitle: "按 12×袋装星尘 + 16×经验块构筑终局祭坛"
+			icon: "enigmaticlegacy:astral_block"
+			description: [ "以建筑师的严谨精度搭起第五幕&e星辰祭坛&r，承接人类文明最后一次反击。", "", "{\"text\":\"🔗 返回主线 · 第五幕星辰祭坛\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000005\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 第五幕星辰祭坛\"}}" ]
+			tasks: [
+				{
+					id: "4F1B22000000001E"
+					item: "enigmaticlegacy:astral_block"
+					type: "item"
+					count: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B25000000002F"
+					type: "xp"
+					xp: 110
+				}
+			]
+			dependencies: [ "4F1B000400000004" ]
+			shape: "rsquare"
+		}
+		{
+			id: "4F1B000400000007"
+			x: 7.5d
+			y: 0.0d
+			title: "&e&l终局灯塔 · 人之光辉"
+			subtitle: "第一组终局：点亮废土文明最后的火种"
+			icon: "fib:human_glory_scroll"
+			description: [ "研读第 4 层终极新卷&e《新卷：人之光辉》&r（前置：星辰 + 天平 + 旧世遗藏），在废土之上立起不灭的人类灯塔！", "- 本节点同时计入&6旅程结算页&r高额史诗叙事分！", "", "{\"text\":\"🔗 返回主线 · 终末清算结算页\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 终末清算结算页\"}}", "{\"text\":\"🔗 前往《成就》文明火种守护者\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0D0100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《成就》文明火种守护者\"}}" ]
+			tasks: [
+				{
+					id: "4F1B22000000001F"
+					item: "fib:human_glory_scroll"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000030"
+					type: "xp"
+					xp: 180
+				}
+			]
+			dependencies: [ "4F1B000400000005", "4F1B000400000006" ]
+			shape: "hexagon"
+			size: 1.5d
+			min_required_dependencies: 1
+		}
+		{
+			id: "4F1B000400000008"
+			x: 7.5d
+			y: -2.5d
+			title: "永续供能 · RTG 与制冰防线"
+			subtitle: "同位素热发电机 × 太阳能板 × 工业制冰机"
+			icon: "fib_mod:rtg"
+			description: [
+				"深入死城与极寒维度建设永久前哨站时，稳定电力与低温耗材缺一不可："
+				"- &eRTG-同位素热发电机（fib_mod:rtg）&r：无需燃料的永续电源，完美适配偏远 RS 存储与防线。"
+				"- &b工业制冰机（fib_mod:ice_maker）&r：持续产出冰源，无缝补给 CDU 冰罐产线。"
+				"- &e应力发电机（create_simple_generator:stress_generator）&r：前期单方块将机械动力应力直转 FE 供精致存储使用。"
+				""
+				"&c【RS 存储头号避坑】&r切勿将大量带复杂 NBT 的 TaCZ 枪械或附魔战利品塞进 RS 磁盘！请存入精妙存储控制器并用 RS 外部存储总线挂载。"
+				"&b【Create 6.0 提示】&r使用工厂仪表（factory_gauge）自动化时，务必设置「承诺过期时间」防止卡包死锁。"
+			]
+			tasks: [
+				{
+					id: "4F1B220000000020"
+					item: "fib_mod:rtg"
+					type: "item"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1B250000000031"
+					type: "xp"
+					xp: 60
+				}
+			]
+			dependencies: [ "4F1B000400000005" ]
+			optional: true
+		}
+	]
 	title: "构筑"
 }

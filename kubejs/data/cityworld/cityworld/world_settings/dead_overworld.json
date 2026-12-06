@@ -1,0 +1,89 @@
+{
+  "features": {
+    "includeSchematics": true,
+    "includeAirborneStructures": false
+  },
+  "terrain": {
+    "includeWorkingLights": false,
+    "includeDecayedRoads": false,
+    "includeDecayedBuildings": true,
+    "includeDecayedNature": true,
+    "windingCaves": true,
+    "largeCaverns": true
+  },
+  "world": {
+    "maxBuildingFloors": 40,
+    "wildDecoration": "VANILLA",
+    "ruralnessLevel": 0.25
+  },
+  "overgrowth": {
+    "enabled": true,
+    "intensity": 3.0,
+    "capVines": false
+  },
+  "shops": {
+    "enabled": false
+  },
+  "spawns": {
+    "spawnBeings": 0.0,
+    "spawnBaddies": 0.08,
+    "spawnAnimals": 0.1,
+    "spawnVagrants": 0.25,
+    "nameVillagers": false,
+    "showVillagersNames": false
+  },
+  "mobs": {
+    "baddies": [
+      "spore:inf_human",
+      "spore:inf_villager",
+      "spore:inf_husk",
+      "spore:knight",
+      "spore:griefer",
+      "spore:braiomil",
+      "spore:bloater",
+      "spore:stalker",
+      "spore:spitter"
+    ],
+    "sewers": [
+      "spore:inf_drowned",
+      "spore:inf_human",
+      "spore:inf_husk",
+      "spore:scamper",
+      "spore:bloater"
+    ],
+    "mine": [
+      "spore:inf_human",
+      "spore:inf_husk",
+      "spore:claw",
+      "spore:busser",
+      "spore:brute"
+    ],
+    "bunker": [
+      "spore:inf_hazmat",
+      "spore:inf_human",
+      "spore:inf_vindicator",
+      "spore:knight",
+      "spore:volatile"
+    ],
+    "vagrants": [
+      "spore:inf_villager",
+      "spore:inf_wanderer",
+      "spore:inf_human"
+    ],
+    "append": false
+  },
+  "cities": {
+    "rivers": true
+  },
+  "roads": {
+    "skybridges": true
+  },
+  "radius": {
+    "centerPointOfChunkRadiusX": 12,
+    "centerPointOfChunkRadiusZ": 12,
+    "constructChunkRadius": 8,
+    "roadChunkRadius": 7,
+    "cityChunkRadius": 5,
+    "minInbetweenChunkDistanceOfCities": 24
+  }
+}

@@ -6,7 +6,7 @@ ServerEvents.recipes(event => {
             "item": "create:brass_sheet"
         },
         "craftType": "animation",
-        "research": "fib:soul_research",
+        "research": "neural_invasion",
         "soulCost": 10,  //每秒灵魂消耗
         "duration": 10,  //持续时间
         "ingredients": [

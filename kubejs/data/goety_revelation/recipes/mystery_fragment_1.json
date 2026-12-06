@@ -5,14 +5,14 @@
     "item": "goety:empty_focus"
   },
   "craftType": "te_magic",
-  "research": "soul_research",
+  "research": "balance",
   "soulCost": 1,
   "duration": 5,
   "ingredients": [
     {
-      "type" : "goety_revelation:puzzle",
-      "puzzle" : 1,
-      "remainingInRitual" : true
+      "type": "goety_revelation:puzzle",
+      "puzzle": 1,
+      "remainingInRitual": true
     }
   ],
   "result": {

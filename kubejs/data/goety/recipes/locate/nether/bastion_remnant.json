@@ -5,7 +5,7 @@
     "item": "minecraft:map"
   },
   "craftType": "divination",
-  "research": "soul_research",
+  "research": "purgatory",
   "structure_to_locate": {
     "tag": "goety:explorer_maps/nether/bastion_remnant",
     "display_name": "filled_map.goety.bastion_remnant"

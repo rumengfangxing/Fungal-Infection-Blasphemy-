@@ -5,7 +5,7 @@
     "item": "goety_revelation:spider_leggings"
   },
   "craftType": "master_forge",
-  "research": "forging_arts",
+  "research": "advanced_soul_knowledge",
   "soulCost": 25,
   "duration": 30,
   "ingredients": [
@@ -30,12 +30,12 @@
   ],
   "result": {
     "item": "goety_revelation:spider_darkmage_leggings",
-    "keepingNBT" : true
+    "keepingNBT": true
   },
   "conditions": [
     {
       "type": "forge:not",
-      "value" : {
+      "value": {
         "type": "forge:mod_loaded",
         "modid": "irons_spellbooks"
       }

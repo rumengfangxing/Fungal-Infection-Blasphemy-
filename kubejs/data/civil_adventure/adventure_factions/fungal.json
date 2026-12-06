@@ -1,6 +1,6 @@
 {
   "name": "civil_adventure.faction.fungal.name",
-  "color": "#7CB342",
+  "color": "#7B1FA2",
   "min_dominance_score": 32.0,
   "structures": [
     "dungeons_arise:abandoned_temple",
@@ -16,9 +16,38 @@
     "spore:cell",
     "spore:lodge",
     "spore:military_camp",
-    "spore:mass_grave"
+    "spore:mass_grave",
+    "cityworld:dead_city_district",
+    "dungeons_arise:giant_mushroom",
+    "dungeons_arise:mushroom_house",
+    "dungeons_arise:mushroom_mines",
+    "dungeons_arise:mushroom_village",
+    "dungeons_arise:mining_system",
+    "dungeons_arise:scorched_mines",
+    "dungeons_arise:undead_pirate_ship",
+    "dungeons_arise:typhon",
+    "dungeons_arise:aviary",
+    "dungeons_arise:coliseum",
+    "dungeons_arise:foundry",
+    "dungeons_arise:mechanical_nest",
+    "dungeons_arise:monastery",
+    "dungeons_arise:thornborn_towers",
+    "spore:mines",
+    "spore:iceberg_mines",
+    "spore:lab",
+    "spore:hospital",
+    "spore:church",
+    "spore:biomass_tower",
+    "cityworld:dead_city_industrial",
+    "cityworld:dead_city_bunker",
+    "dungeons_arise:keep_kayra",
+    "dungeons_arise:shiraz_palace",
+    "dungeons_arise:plague_asylum",
+    "dungeons_arise:infested_temple",
+    "spore:cathedral",
+    "spore:prison"
   ],
-  "structure_base_score": 500.0,
+  "structure_base_score": 1200.0,
   "entity_whitelist": {
     "tags": [
       "#civil_adventure:fungal_entities"
@@ -310,11 +339,11 @@
     },
     {
       "block": "spore:infested_stone",
-      "weight": 0.05
+      "weight": 0.03
     },
     {
       "block": "spore:infested_dirt",
-      "weight": 0.05
+      "weight": 0.02
     },
     {
       "block": "spore:infested_deepslate",
@@ -346,7 +375,7 @@
     },
     {
       "block": "spore:infested_stone_bricks",
-      "weight": 0.05
+      "weight": 0.03
     },
     {
       "block": "spore:infested_bricks",
@@ -354,7 +383,7 @@
     },
     {
       "block": "spore:infested_cobblestone",
-      "weight": 0.05
+      "weight": 0.03
     },
     {
       "block": "spore:infested_cobbled_deepslate",
@@ -369,15 +398,51 @@
     "attributes": [
       {
         "attribute": "minecraft:generic.attack_damage",
-        "amount": 0.1,
+        "amount": 0.25,
+        "operation": 2
+      },
+      {
+        "attribute": "minecraft:generic.armor",
+        "amount": 0.25,
+        "operation": 2
+      },
+      {
+        "attribute": "minecraft:generic.armor_toughness",
+        "amount": 0.25,
         "operation": 2
       },
       {
         "attribute": "minecraft:generic.max_health",
-        "amount": 0.1,
+        "amount": 0.35,
         "operation": 2
+      },
+      {
+        "attribute": "goety_revelation:resistance",
+        "amount": 0.2,
+        "operation": 0
       }
     ],
-    "effects": []
+    "effects": [
+      {
+        "effect": "fib:frost_resistance",
+        "duration": 600,
+        "amplifier": 2
+      },
+      {
+        "effect": "minecraft:jump_boost",
+        "duration": 300,
+        "amplifier": 1
+      },
+      {
+        "effect": "minecraft:regeneration",
+        "duration": 300,
+        "amplifier": 2
+      },
+      {
+        "effect": "attributeslib:vitality",
+        "duration": 300,
+        "amplifier": 2
+      }
+    ]
   }
 }

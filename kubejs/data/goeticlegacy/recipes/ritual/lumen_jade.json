@@ -5,14 +5,22 @@
     "item": "goeticlegacy:jade_amulet"
   },
   "craftType": "sky",
-  "research": "soul_research",
+  "research": "balance",
   "soulCost": 5,
   "duration": 20,
   "ingredients": [
-    { "item": "goety:pale_steel_ingot" },
-    { "item": "minecraft:glowstone_dust" },
-    { "item": "goety:magic_emerald" },
-    { "item": "minecraft:nether_star" }
+    {
+      "item": "goety:pale_steel_ingot"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    },
+    {
+      "item": "goety:magic_emerald"
+    },
+    {
+      "item": "minecraft:nether_star"
+    }
   ],
   "result": {
     "item": "goeticlegacy:lumen_jade"

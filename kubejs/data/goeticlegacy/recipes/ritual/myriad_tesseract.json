@@ -1,0 +1,28 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:esoteric_tesseract"
+  },
+  "craftType": "necroturgy",
+  "soulCost": 5,
+  "duration": 30,
+  "research": "absolute_evil",
+  "ingredients": [
+    {
+      "item": "goety:mystic_core"
+    },
+    {
+      "item": "goety:forbidden_piece"
+    },
+    {
+      "item": "goety:indented_gold"
+    },
+    {
+      "item": "goety:shadow_essence"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:myriad_tesseract"
+  }
+}

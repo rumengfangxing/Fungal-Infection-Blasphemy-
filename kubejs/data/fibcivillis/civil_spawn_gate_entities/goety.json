@@ -1,5 +1,27 @@
 {
   "entries": [
-    { "blacklist": ["goety:web_spider","goety:icy_spider","goety:wraith","goety:reaper"] }
+    {
+      "blacklist": [
+        "goety:web_spider",
+        "goety:icy_spider",
+        "goety:wraith",
+        "goety:reaper"
+      ],
+      "whitelist": [
+        "goety:mountaineer_servant",
+        "goety:imperial_guard_servant",
+        "goety:enchanter_servant",
+        "goety:vindicator_chef_servant",
+        "goety:piker_servant",
+        "goety:crusher_servant",
+        "goety:cryologer_servant",
+        "goety:storm_caster_servant",
+        "goety:heretic_servant",
+        "goety:warlock_servant",
+        "goety:pillager_servant",
+        "goety:vindicator_servant",
+        "goety:royal_guard_servant"
+      ]
+    }
   ]
 }

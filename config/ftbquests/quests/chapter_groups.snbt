@@ -1,9 +1,24 @@
 {
 	chapter_groups: [
-		{ id: "7C3CC28B4F4C38EC", title: "&f引导" }
-		{ id: "3940671EEBB12B1A", title: "&6主线" }
-		{ id: "18296D6B380C1DA0", title: "玩法指南" }
-		{ id: "21B93F40B013EE45", title: "图鉴" }
-		{ id: "79300EFB8D8A68FC", title: "杂项" }
+		{
+			id: "7C3CC28B4F4C38EC"
+			title: "新手引导"
+		}
+		{
+			id: "3940671EEBB12B1A"
+			title: "&6主线 · 灾变与六维"
+		}
+		{
+			id: "18296D6B380C1DA0"
+			title: "玩法指南"
+		}
+		{
+			id: "21B93F40B013EE45"
+			title: "图鉴百科"
+		}
+		{
+			id: "79300EFB8D8A68FC"
+			title: "杂项与成就"
+		}
 	]
 }

@@ -1,0 +1,44 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "tag": "goeticlegacy:arcane_tower_activators"
+  },
+  "craftType": "geoturgy",
+  "research": "reality_creation",
+  "duration": 30,
+  "soulCost": 10,
+  "ingredients": [
+    {
+      "type": "goeticlegacy:echo_rarity",
+      "rarities": [
+        "transcendent"
+      ]
+    },
+    {
+      "item": "goeticlegacy:geomancy_core"
+    },
+    {
+      "item": "goeticlegacy:geomancy_core"
+    },
+    {
+      "item": "goety:animation_core"
+    },
+    {
+      "tag": "goeticlegacy:ritual_deepslate"
+    },
+    {
+      "tag": "goeticlegacy:ritual_deepslate"
+    },
+    {
+      "tag": "goeticlegacy:ritual_deepslate"
+    },
+    {
+      "item": "minecraft:calcite"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:arcane_tower_focus",
+    "count": 1
+  }
+}

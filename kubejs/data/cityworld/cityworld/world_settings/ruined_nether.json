@@ -1,0 +1,75 @@
+{
+  "features": {
+    "includeSchematics": false,
+    "includeAirborneStructures": false,
+    "includeBuildings": true,
+    "includeRoads": true,
+    "includeMines": true,
+    "includeBunkers": false,
+    "includeSewers": false
+  },
+  "terrain": {
+    "includeWorkingLights": false,
+    "includeDecayedRoads": true,
+    "includeDecayedBuildings": true,
+    "includeDecayedNature": true,
+    "windingCaves": true,
+    "largeCaverns": true
+  },
+  "world": {
+    "maxBuildingFloors": 8,
+    "wildDecoration": "NONE"
+  },
+  "overgrowth": {
+    "enabled": false,
+    "intensity": 0.0,
+    "capVines": false
+  },
+  "shops": {
+    "enabled": false
+  },
+  "mobs": {
+    "baddies": [
+      "minecraft:wither_skeleton",
+      "minecraft:blaze",
+      "minecraft:piglin_brute",
+      "goety:heretic",
+      "goety:warlock",
+      "goety:wraith",
+      "goety:border_wraith",
+      "goety:reaper",
+      "goety:hellhound",
+      "goety:inferno",
+      "goety:malghast"
+    ],
+    "mine": [
+      "minecraft:wither_skeleton",
+      "minecraft:magma_cube",
+      "minecraft:blaze",
+      "goety:wraith",
+      "goety:reaper",
+      "goety:wither_necromancer",
+      "goety:hellhound"
+    ],
+    "bunker": [
+      "minecraft:wither_skeleton",
+      "minecraft:piglin_brute",
+      "goety:heretic",
+      "goety:warlock",
+      "goety:wither_necromancer"
+    ],
+    "vagrants": [
+      "minecraft:wither_skeleton",
+      "goety:heretic",
+      "goety:wraith",
+      "goety:hellhound"
+    ],
+    "append": false
+  },
+  "cities": {
+    "rivers": false
+  },
+  "roads": {
+    "skybridges": false
+  }
+}

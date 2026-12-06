@@ -1,0 +1,56 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goeticlegacy:personal_court_focus"
+  },
+  "craftType": "geoturgy",
+  "soulCost": 5,
+  "duration": 15,
+  "research": "reality_creation",
+  "ingredients": [
+    {
+      "type": "goeticlegacy:echo_rarity",
+      "rarities": [
+        "common",
+        "uncommon",
+        "rare",
+        "epic",
+        "transcendent"
+      ]
+    },
+    {
+      "type": "goeticlegacy:echo_rarity",
+      "rarities": [
+        "common",
+        "uncommon",
+        "rare",
+        "epic",
+        "transcendent"
+      ]
+    },
+    {
+      "type": "goeticlegacy:echo_rarity",
+      "rarities": [
+        "common",
+        "uncommon",
+        "rare",
+        "epic",
+        "transcendent"
+      ]
+    },
+    {
+      "type": "goeticlegacy:echo_rarity",
+      "rarities": [
+        "common",
+        "uncommon",
+        "rare",
+        "epic",
+        "transcendent"
+      ]
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:personal_court_focus"
+  }
+}

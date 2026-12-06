@@ -2376,6 +2376,17 @@
         "value": 1
       }
     },
+    "lsobodymod:toxicity": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
     "taa:explosion_enabled": {
       "enabled": false,
       "min": {
@@ -2453,6 +2464,17 @@
         "value": 10000
       }
     },
+    "lsobodymod:laceration": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
     "newnew_attributes:loot_scale": {
       "enabled": false,
       "min": {
@@ -2517,6 +2539,17 @@
       "max": {
         "default": 64,
         "value": 64
+      }
+    },
+    "lsobodymod:projection": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     },
     "goety_revelation:wind_power": {

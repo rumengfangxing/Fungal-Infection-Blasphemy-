@@ -63,12 +63,16 @@ const playerCuriosOnHitHandlers = {
 	'fib:skill_atrocity': function(player, target) {
 		addLivingEffect(target, 'attributeslib:grievous', 2, 8 * 20)
 	},
-    // 腐化血液样本
+    // 腐化血液样本 (2s内置冷却, 凋零 II)
     'spore:rotten_syringe': function(player, target) {
-        addLivingEffect(target, 'minecraft:wither', 3, 5 * 20)
+        if (player.age < player.persistentData.getInt('fib_rotten_hit_cd')) return
+        player.persistentData.putInt('fib_rotten_hit_cd', player.age + 40)
+        addLivingEffect(target, 'minecraft:wither', 2, 5 * 20)
     },
-	// 剧毒血液样本
+	// 剧毒血液样本 (2s内置冷却, 中毒 II)
     'spore:toxic_syringe': function(player, target) {
+        if (player.age < player.persistentData.getInt('fib_toxic_hit_cd')) return
+        player.persistentData.putInt('fib_toxic_hit_cd', player.age + 40)
         addLivingEffect(target, 'minecraft:poison', 2, 5 * 20)
     }
 }

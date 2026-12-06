@@ -5,7 +5,7 @@
     "item": "goety_revelation:spectre_boots"
   },
   "craftType": "master_forge",
-  "research": "forging_arts",
+  "research": "advanced_soul_knowledge",
   "soulCost": 25,
   "duration": 30,
   "ingredients": [
@@ -28,21 +28,21 @@
       "item": "goety:dark_ingot"
     },
     {
-      "item" : "irons_spellbooks:magic_cloth"
+      "item": "irons_spellbooks:magic_cloth"
     },
     {
-      "item" : "irons_spellbooks:magic_cloth"
+      "item": "irons_spellbooks:magic_cloth"
     },
     {
-      "item" : "irons_spellbooks:magic_cloth"
+      "item": "irons_spellbooks:magic_cloth"
     },
     {
-      "item" : "irons_spellbooks:magic_cloth"
+      "item": "irons_spellbooks:magic_cloth"
     }
   ],
   "result": {
     "item": "goety_revelation:spectre_darkmage_boots",
-    "keepingNBT" : true
+    "keepingNBT": true
   },
   "conditions": [
     {

@@ -5,7 +5,7 @@
     "item": "goety_revelation:quietus_star"
   },
   "craftType": "expert_nether",
-  "research": "soul_research",
+  "research": "apocalypse",
   "soulCost": 25,
   "duration": 10,
   "ingredients": [

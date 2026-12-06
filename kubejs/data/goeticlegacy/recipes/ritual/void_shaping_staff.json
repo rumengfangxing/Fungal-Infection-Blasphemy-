@@ -1,0 +1,28 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goeticlegacy:geomancy_core"
+  },
+  "craftType": "geoturgy",
+  "soulCost": 25,
+  "duration": 34,
+  "research": "elemental_creation",
+  "ingredients": [
+    {
+      "item": "goety:tunnel_focus"
+    },
+    {
+      "item": "goety:pulverize_focus"
+    },
+    {
+      "item": "goety:waystone"
+    },
+    {
+      "tag": "goety:indented_gold_blocks"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:void_shaping_staff"
+  }
+}

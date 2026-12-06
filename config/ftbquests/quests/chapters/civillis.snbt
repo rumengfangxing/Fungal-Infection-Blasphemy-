@@ -64,22 +64,26 @@
 			]
 			icon: "minecraft:clock"
 			id: "2E096B38FB3A8058"
-			rewards: [{
-				id: "53E645C1E84CC52B"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "53E645C1E84CC52B"
+					type: "xp"
+					xp: 20
+				}
+			]
 			subtitle: "&m合乎周礼"
-			tasks: [{
-				id: "107308CB4857494E"
-				title: "文礼"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "107308CB4857494E"
+					title: "文礼"
+					type: "checkmark"
+				}
+			]
 			x: -1.5d
 			y: -5.5d
 		}
 		{
-			dependencies: ["178E3EB62F91B671"]
+			dependencies: [ "178E3EB62F91B671" ]
 			description: [
 				"这是你在本模组中最早能够合成出的功能性物品之一。"
 				""
@@ -104,22 +108,26 @@
 				"&7（荒野区域不会显示边界）&r"
 			]
 			id: "1AFB799938C12C07"
-			rewards: [{
-				id: "6247A77250AD66AD"
-				item: "minecraft:emerald_block"
-				team_reward: false
-				type: "item"
-			}]
-			tasks: [{
-				id: "39D709C9A56FC80C"
-				item: "civil:civil_detector"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "6247A77250AD66AD"
+					item: "minecraft:emerald_block"
+					team_reward: false
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "39D709C9A56FC80C"
+					item: "civil:civil_detector"
+					type: "item"
+				}
+			]
 			x: -1.5d
 			y: 0.5d
 		}
 		{
-			dependencies: ["1AFB799938C12C07"]
+			dependencies: [ "1AFB799938C12C07" ]
 			description: [
 				"这是一个十分简单的多方块结构。"
 				""
@@ -134,24 +142,28 @@
 				"因此这个结构非常适合建造在文明区域的边界附近。"
 			]
 			id: "4C2FF962A752F1D2"
-			rewards: [{
-				id: "1E40580791DC196A"
-				item: "minecraft:lodestone"
-				team_reward: false
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "1E40580791DC196A"
+					item: "minecraft:lodestone"
+					team_reward: false
+					type: "item"
+				}
+			]
 			subtitle: "&m编钟"
-			tasks: [{
-				id: "5FE40641BB446607"
-				item: "minecraft:bell"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "5FE40641BB446607"
+					item: "minecraft:bell"
+					type: "item"
+				}
+			]
 			title: "固定文明检测器"
 			x: -1.5d
 			y: 2.5d
 		}
 		{
-			dependencies: ["178E3EB62F91B671"]
+			dependencies: [ "178E3EB62F91B671" ]
 			description: [
 				"由于文礼拥有极其强势的文明影响范围，"
 				"许多刷怪塔如果未经特殊改造，"
@@ -212,17 +224,19 @@
 				}
 			]
 			subtitle: "&d&m亡灵军团来咯~"
-			tasks: [{
-				id: "19D3A1CCCFFD2A28"
-				item: "minecraft:soul_campfire"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "19D3A1CCCFFD2A28"
+					item: "minecraft:soul_campfire"
+					type: "item"
+				}
+			]
 			title: "刷怪祭坛"
 			x: -3.5d
 			y: -1.5d
 		}
 		{
-			dependencies: ["178E3EB62F91B671"]
+			dependencies: [ "178E3EB62F91B671" ]
 			description: [
 				"既然你已经建立起了一个强大的文明区，"
 				"那么也该顺手准备一些防护措施，以防万一了。"
@@ -274,18 +288,20 @@
 				}
 			]
 			subtitle: "&l&e超 越 生 死 ！"
-			tasks: [{
-				count: 4L
-				id: "33EDA04158EA7DAA"
-				item: "minecraft:gold_block"
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 4L
+					id: "33EDA04158EA7DAA"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+			]
 			title: "不死祭坛"
 			x: 0.5d
 			y: -1.5d
 		}
 		{
-			dependencies: ["1BF7111D20A953DE"]
+			dependencies: [ "1BF7111D20A953DE" ]
 			description: [
 				"这是文礼中最重要的建筑之一：&6城镇中心&r。"
 				""
@@ -394,23 +410,27 @@
 				"也是所有居民共同守护的家园。"
 			]
 			id: "178E3EB62F91B671"
-			rewards: [{
-				id: "786DA985784CAF81"
-				item: "minecraft:emerald_block"
-				team_reward: false
-				type: "item"
-			}]
-			tasks: [{
-				id: "287C66E5538965B8"
-				item: "minecraft:lectern"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "786DA985784CAF81"
+					item: "minecraft:emerald_block"
+					team_reward: false
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "287C66E5538965B8"
+					item: "minecraft:lectern"
+					type: "item"
+				}
+			]
 			title: "城镇中心"
 			x: -1.5d
 			y: -1.5d
 		}
 		{
-			dependencies: ["2E096B38FB3A8058"]
+			dependencies: [ "2E096B38FB3A8058" ]
 			description: [
 				"除了与村民交易，"
 				"绿宝石在文礼中的用处很大，"
@@ -424,18 +444,22 @@
 				"来快速创造一块文明区域。"
 			]
 			id: "1BF7111D20A953DE"
-			rewards: [{
-				count: 16
-				id: "77DC4DC339ECA572"
-				item: "minecraft:emerald"
-				team_reward: false
-				type: "item"
-			}]
-			tasks: [{
-				id: "57029DAE5E2656FE"
-				item: "minecraft:emerald"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 16
+					id: "77DC4DC339ECA572"
+					item: "minecraft:emerald"
+					team_reward: false
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "57029DAE5E2656FE"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
 			x: -1.5d
 			y: -3.5d
 		}

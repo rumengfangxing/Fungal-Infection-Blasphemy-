@@ -1,0 +1,187 @@
+{
+	autofocus_id: "4F1B0B0100000001"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4F1B000B00000001"
+	group: "21B93F40B013EE45"
+	icon: "fib:concentrated_biomass"
+	id: "4F1B000B00000001"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&e本包已关闭口渴条&r，核心生存循环聚焦于&a三维均衡饮食（Diet）&r与料理："
+				"- 三维维度：`饱腹（filling）`、`营养（nutrition）`、`美味（delicious）`。"
+				"- 上限规则：凡人上限 `100%`；Goety 巫妖锁死 `50%`；&4该隐随阶位解锁最高至 `200%`&r。"
+				"- 烹饪（CuisineDelight）带有 `ORGAN / BLOODY / MYCELIUM` 风味标签的菜品可高效补充真菌化生物质；`SPICY` 辛辣菜品可协助对抗极寒失温。"
+				""
+				"{\"text\":\"🔗 返回新手引导 · 饮食三围\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回新手引导 · 饮食三围\"}}"
+				"{\"text\":\"🔗 前往《经营》料理商行\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《经营》料理商行\"}}"
+			]
+			icon: "minecraft:cooked_beef"
+			id: "4F1B0B0100000001"
+			shape: "rsquare"
+			subtitle: "核心机制速查"
+			tasks: [
+				{
+					id: "4F1B0B1000000001"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "三维饮食（Diet）与风味烹饪"
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			description: [ "- 局部肢体血量与体温机制全程开启，严寒与酷暑需依靠衣物、热食与温控设施应对。", "- `lsobodymod` 提供 12 处可替换身体接口；&4该隐阶位（0–5 阶）决定安全生物接口上限：1 / 2 / 4 / 6 / 9 / 12 处&r。", "- 所有生物器官主动技统一通过 `IBiomassBridge` 消耗 `fib_mod` 生物质池。", "", "{\"text\":\"🔗 返回新手引导 · 体温与部位血量\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000003\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回新手引导 · 体温与部位血量\"}}", "{\"text\":\"🔗 前往《该隐》生物接口协同\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》生物接口协同\"}}" ]
+			icon: "biomancy:bio_lab"
+			id: "4F1B0B0100000002"
+			shape: "gear"
+			subtitle: "核心机制速查"
+			tasks: [
+				{
+					id: "4F1B0B1000000002"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "LSO 躯体健康、体温与 12 处接口"
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			description: [ "- 建筑带来文明，文明阻止怪物自然刷新（文明聚变 + 文明疲倦机制）。", "- 极寒活城自带 Civillis HIGH 安全区与免费恒温庇护，行商（TravelerEntity）提供职业补给。", "- 荒野「无名酒馆」为不问出身的灰色黑市，3+ 阶该隐亦可自由交易。", "", "{\"text\":\"🔗 直达《文礼》城镇中心\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"178E3EB62F91B671\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《文礼》城镇中心\"}}", "{\"text\":\"🔗 前往主线 · 极寒稀疏活城\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000003\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往主线 · 极寒稀疏活城\"}}" ]
+			icon: "civil:civil_detector"
+			id: "4F1B0B0100000003"
+			shape: "circle"
+			subtitle: "核心机制速查"
+			tasks: [
+				{
+					id: "4F1B0B1000000003"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "文礼（Civillis）与人类行商生态"
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			description: [ "- 常规人类需穿戴防护并避开核爆污染区。", "- &44–5 阶该隐&r免疫低中度辐射的慢性掉血，反而转化为短时攻速与进化刺激；高强度核心辐射会触发「过载狂暴」（攻击 +25%，但生物质代谢 ×2.5）。" ]
+			icon: "fib_mod:rtg"
+			id: "4F1B0B0100000004"
+			shape: "diamond"
+			subtitle: "核心机制速查"
+			tasks: [
+				{
+					id: "4F1B0B1000000004"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "核辐射（FIB_MOD Nuke）与环境交互"
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"本包采用&e机制驱动 + 收敛面板&r，告别后期站撸："
+				"- &f0 阶·凡躯&r：+0 HP / 生物质 0 / 生物接口 1"
+				"- &71 阶·初染&r：+20 HP, +2 攻, +2 甲 / 生物质 40 / 代谢 1/30s / Diet 110% / 接口 2"
+				"- &a2 阶·寄生&r：+40 HP, +4 攻, +4 甲 / 生物质 120 / 代谢 2/30s / Diet 130% / 接口 4"
+				"{@pagebreak}"
+				"- &e3 阶·同化&r：+70 HP, +7 攻, +6 甲 / 生物质 320 / 代谢 4/30s / Diet 160% / 接口 6"
+				"- &c4 阶·母体&r：+110 HP, +10 攻, +9 甲 / 生物质 800 / 代谢 8/30s / Diet 180% / 接口 9"
+				"- &45 阶·亵渎&r：+160 HP, +14 攻, +12 甲 / 生物质 2000 / 代谢 14/30s / Diet 200% / 接口 12"
+				"  （5 阶单次超 20 伤害按 1:1.5 耗生物质缓冲吸收；致命伤耗 600 生物质触发菌核替死，CD 300s）"
+				""
+				"{\"text\":\"🔗 前往《该隐》菌染祭坛筹备\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000011\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》菌染祭坛筹备\"}}"
+			]
+			icon: "fib:fungified_potion"
+			id: "4F1B0B0100000005"
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "核心机制速查"
+			tasks: [
+				{
+					id: "4F1B0B1000000005"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "该隐 0–5 阶数值总表（收敛面板）"
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"&a三路获取&r："
+				"1. 战斗虹吸：击打/击杀带菌丝效果目标回生物质（近战与潜行处决 ×1.8）；"
+				"2. 血肉/孢子饮食：Diet 均衡度超 100% 最高 +40% 获取、-30% 代谢；"
+				"3. 菌毯脱战汲取：2 阶起脱战站菌毯缓慢回至 20% 保底上限。"
+				"&c枯竭惩罚&r：低于 10% 触发去饱和脉动告警；归零后禁疗并每秒掉 2 点血。"
+				""
+				"{\"text\":\"🔗 前往《该隐》二阶生物质循环\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000003\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》二阶生物质循环\"}}"
+			]
+			icon: "fib:concentrated_biomass"
+			id: "4F1B0B0100000006"
+			shape: "circle"
+			subtitle: "核心机制速查"
+			tasks: [
+				{
+					id: "4F1B0B1000000006"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "动态生物质经济（三获四耗）"
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			description: [ "&43–5 阶正式触发双重排斥&r：", "- &b人类排斥&r：极寒活城失免温庇护、行商拒交易、人类守卫敌对（需仿生伪装、无名酒馆或构筑者以身镇界破局）。", "- &4菌群排斥&r：低阶孢子（`#fib:fungal_lesser`）畏惧/中立；上位主脑与精英（`#fib:fungal_apex_hostiles`）视你为篡位异端优先猎杀！", "- &b极寒克制&r：冰冻系伤害 ×3；极寒无温控时基础代谢 ×2、主动技冷却 +50%。", "", "{\"text\":\"🔗 前往《该隐》双重排斥破局\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000010\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》双重排斥破局\"}}" ]
+			icon: "spore:proto"
+			id: "4F1B0B0100000007"
+			shape: "diamond"
+			subtitle: "核心机制速查"
+			tasks: [
+				{
+					id: "4F1B0B1000000007"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "「双重排斥」与极寒 3 倍易伤"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"&e死亡惩罚（菌核回溯）&r："
+				"- 死亡时若生物质 ≥ 40% 上限：扣除 40% 触发&a保阶重塑&r（仅清多余进化度）；"
+				"- 若不足 40%：降 1 阶（最低维持 1 阶），获新阶 20% 生物质保底。"
+				""
+				"&b后悔药（彻底净化手术）&r：卸除全部生物器官后，在极寒活城或星辰仪轨下使用净化药剂可彻底归零并撤销 `fib_dim_cain`，重返人类社会。"
+				""
+				"{\"text\":\"🔗 前往《该隐》彻底净化回头路\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000008\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》彻底净化回头路\"}}"
+			]
+			icon: "enigmaticaddons:bless_stone"
+			id: "4F1B0B0100000008"
+			shape: "rsquare"
+			subtitle: "核心机制速查"
+			tasks: [
+				{
+					id: "4F1B0B1000000008"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "死亡菌核回溯与彻底净化手术"
+			x: 4.5d
+			y: 1.5d
+		}
+	]
+	title: "百科 · 生态与真菌化"
+}

@@ -6,7 +6,7 @@ ServerEvents.recipes(event => {
             "item": "minecraft:nether_star"
         },
         "craftType": "animation",
-        "research": "fib:soul_research",
+        "research": "neural_invasion",
         "entity_to_sacrifice":{
             "tag":"goety:villagers",       //请替换实体tag
             "display_name":"entity.minecraft.villager"  //请替换实体ID

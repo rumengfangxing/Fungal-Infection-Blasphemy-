@@ -1,0 +1,19 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goeticlegacy:ominous_crystal"
+  },
+  "craftType": "magic",
+  "soulCost": 10,
+  "duration": 3,
+  "ingredients": [
+    {
+      "item": "minecraft:writable_book"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:ominous_crystal"
+  },
+  "research": "balance"
+}

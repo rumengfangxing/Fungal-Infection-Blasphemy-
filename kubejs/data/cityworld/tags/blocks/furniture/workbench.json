@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "fib_mod:engineer_workbench",
+      "required": false
+    },
+    {
+      "id": "fib_mod:scientists_experimental_platform",
+      "required": false
+    },
+    {
+      "id": "tacz:gun_smith_table",
+      "required": false
+    },
+    {
+      "id": "automobility:auto_mechanic_table",
+      "required": false
+    }
+  ]
+}

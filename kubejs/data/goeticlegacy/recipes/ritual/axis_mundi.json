@@ -1,0 +1,40 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:geo_staff"
+  },
+  "craftType": "geoturgy",
+  "soulCost": 30,
+  "duration": 35,
+  "research": "reality_creation",
+  "ingredients": [
+    {
+      "item": "goety:tunnel_focus"
+    },
+    {
+      "item": "goeticlegacy:sage_core"
+    },
+    {
+      "item": "goeticlegacy:geomancy_amethyst"
+    },
+    {
+      "item": "goety:burrowing_focus"
+    },
+    {
+      "item": "goety:soul_emerald"
+    },
+    {
+      "item": "goety:waystone"
+    },
+    {
+      "item": "goeticlegacy:geomancy_core"
+    },
+    {
+      "item": "goety:occult_fabric"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:axis_mundi"
+  }
+}

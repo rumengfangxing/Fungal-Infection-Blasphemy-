@@ -1,0 +1,40 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:jade_block"
+  },
+  "craftType": "sabbath",
+  "research": "balance",
+  "soulCost": 50,
+  "duration": 45,
+  "ingredients": [
+    {
+      "item": "goeticlegacy:lumen_jade"
+    },
+    {
+      "item": "goeticlegacy:umbra_jade"
+    },
+    {
+      "item": "goety:heart_of_the_night"
+    },
+    {
+      "item": "goety:dark_ingot"
+    },
+    {
+      "item": "goety:shadow_essence"
+    },
+    {
+      "item": "goeticlegacy:mirror_ore"
+    },
+    {
+      "item": "goety:illuminate_focus"
+    },
+    {
+      "item": "goety:necrotic_gold_candlestick"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:confluent_jade"
+  }
+}

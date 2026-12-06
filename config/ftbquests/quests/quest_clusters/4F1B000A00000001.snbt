@@ -1,0 +1,30 @@
+{
+	version: 1
+	chapter: "4F1B000A00000001"
+	clusters: [
+		{
+			id: "4F1BC00300000001"
+			title: "四大世界维度档案"
+			subtitle: "五幕舞台"
+			color: "#FF243B55"
+			default_expanded: true
+			x: 0.0d
+			y: -1.5d
+			width: 4.5d
+			height: 1.0d
+			members: [ "4F1B0A0100000001", "4F1B0A0100000002", "4F1B0A0100000003", "4F1B0A0100000004" ]
+		}
+		{
+			id: "4F1BC00300000002"
+			title: "39 座地牢 T0–T4 污染分级"
+			subtitle: "按威胁度递增"
+			color: "#FF4A2C2A"
+			default_expanded: true
+			x: 0.0d
+			y: 1.5d
+			width: 5.5d
+			height: 1.0d
+			members: [ "4F1B0A0200000001", "4F1B0A0200000002", "4F1B0A0200000003", "4F1B0A0200000004", "4F1B0A0200000005" ]
+		}
+	]
+}

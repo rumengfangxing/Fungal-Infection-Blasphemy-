@@ -7,7 +7,7 @@
     "nbt": "{\"Pure\": 1b}"
   },
   "craftType": "expert_nether",
-  "research": "soul_research",
+  "research": "purgatory",
   "soulCost": 5,
   "duration": 10,
   "ingredients": [
