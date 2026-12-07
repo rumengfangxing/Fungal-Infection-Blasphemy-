@@ -185,7 +185,8 @@
     "com.lsobodymod.client.screen.PlayerLimbsScreen": true,
     "it.hurts.sskirillss.relics.client.screen.description.RelicDescriptionScreen": true,
     "io.homo.superresolution.common.gui.MaterialConfigScreen": true,
-    "com.questclusters.client.gui.LeaderboardScreen": true
+    "com.questclusters.client.gui.LeaderboardScreen": true,
+    "com.fib.fib.gui.container.screen.TurretScreen": true
   },
   "hideBackground": {
     "top.theillusivec4.curios.client.gui.CuriosScreenV2": true,
@@ -302,6 +303,7 @@
     "civil_adventure.client.gui.TravelerScreen": true,
     "com.illusivesoulworks.diet.client.screen.DietScreen": true,
     "com.lsobodymod.client.screen.PlayerLimbsScreen": true,
-    "it.hurts.sskirillss.relics.client.screen.description.RelicDescriptionScreen": true
+    "it.hurts.sskirillss.relics.client.screen.description.RelicDescriptionScreen": true,
+    "com.fib.fib.gui.container.screen.TurretScreen": true
   }
 }

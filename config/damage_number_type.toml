@@ -2091,6 +2091,20 @@
 				format = ""
 				append = ""
 
+	[type.turret]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.turret.icon]
+			item = ""
+			tex = ""
+
+		[type.turret.format]
+			prepend = ""
+			format = ""
+			append = ""
+
 	[type.meteor]
 		#Color of the damage number. [NO-VALUE] to use default color.
 		color = "[NO-VALUE]"
