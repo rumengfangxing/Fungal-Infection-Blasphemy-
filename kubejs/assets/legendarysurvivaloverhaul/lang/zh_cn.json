@@ -1,0 +1,8 @@
+{
+  "enchantment.legendarysurvivaloverhaul.purity": "净水",
+  "enchantment.legendarysurvivaloverhaul.purity.desc": "自动净化水壶中的所有水源",
+  "enchantment.legendarysurvivaloverhaul.refreshing": "沁凉甘冽",
+  "enchantment.legendarysurvivaloverhaul.refreshing.desc": "饮用水壶中的水时额外恢复水分与水分饱和度",
+  "enchantment.legendarysurvivaloverhaul.reservoir": "扩容蓄水",
+  "enchantment.legendarysurvivaloverhaul.reservoir.desc": "提高水壶的储水上限"
+}

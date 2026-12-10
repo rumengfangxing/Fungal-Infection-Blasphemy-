@@ -1,7 +1,6 @@
 PlayerEvents.loggedIn(event => {
     const { player, server } = event
-	
-	initFungifiedSystem(player)
+	// 注：真菌化初始化与数据同步已完全迁入 FIB_MOD（FungifiedEvents#onPlayerLogin）
 	
 	server.scheduleInTicks(20, (callback) => {
 		if (player.persistentData.contains('last_health')) {

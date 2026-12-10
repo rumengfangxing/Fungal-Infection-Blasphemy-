@@ -23,6 +23,7 @@
           "uniqueId": "c22c0f76-a697-4d95-8561-c2eccd992b77",
           "sourceAttributeId": "",
           "scoreboardObjective": "",
+          "sourcePotionId": "",
           "type": "dynamic_attribute",
           "customDisplayText": "生命值≥50%时获得最高1.5%的百分比自然回复,血量越低回复越弱",
           "customColor": "#F8005C",
@@ -43,6 +44,7 @@
           "uniqueId": "8813a2fc-4f11-469f-bd7b-1c160e0a43d6",
           "sourceAttributeId": "",
           "scoreboardObjective": "",
+          "sourcePotionId": "",
           "type": "dynamic_attribute",
           "customDisplayText": "生命值≤50%时血量越低减伤越高,最高提供15%伤害抗性",
           "customColor": "#C0C0C0",
@@ -54,6 +56,7 @@
           "field": "TAG",
           "comparator": "",
           "value": "The_Risen",
+          "effectAmplifier": -1,
           "type": "player_state",
           "customDisplayText": "获得不灭重生者的认可"
         }
@@ -80,6 +83,7 @@
           "uniqueId": "9aa4fc77-c7b6-48c0-a94b-34fb97a1ac78",
           "sourceAttributeId": "",
           "scoreboardObjective": "",
+          "sourcePotionId": "",
           "type": "dynamic_attribute",
           "customDisplayText": "初始提供10%弹射物伤害加成,随击杀数逐步成长至封顶40%",
           "customColor": "#F8005C",
@@ -91,6 +95,7 @@
           "field": "TAG",
           "comparator": "",
           "value": "The_Abhorrent",
+          "effectAmplifier": -1,
           "type": "player_state",
           "customDisplayText": "接受憎恶本质的洗礼"
         }
@@ -134,6 +139,7 @@
           "field": "TAG",
           "comparator": "",
           "value": "The_Defiler",
+          "effectAmplifier": -1,
           "type": "player_state",
           "customDisplayText": "接受毒蝎之尾的洗礼"
         }
@@ -160,9 +166,11 @@
         },
         {
           "attributeId": "betterstealth:stealth",
-          "operation": "ADDITION",
           "amount": 0.15,
+          "operation": "ADDITION",
           "uniqueId": "91d0e8c2-11a7-42b0-b97d-194d5b19b2a4",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
           "type": "attribute",
           "customDisplayText": "+15% 潜行隐蔽",
           "customColor": "#C0C0C0",
@@ -174,6 +182,7 @@
           "field": "TAG",
           "comparator": "",
           "value": "The_Dark",
+          "effectAmplifier": -1,
           "type": "player_state",
           "customDisplayText": "融入漆黑暗影之中"
         }
@@ -230,6 +239,7 @@
           "field": "TAG",
           "comparator": "",
           "value": "The_Great_Shadow",
+          "effectAmplifier": -1,
           "type": "player_state",
           "customDisplayText": "与黑天鹅之影共舞"
         }
@@ -256,9 +266,11 @@
         },
         {
           "attributeId": "goety_revelation:spell_power",
-          "operation": "ADDITION",
           "amount": 0.15,
+          "operation": "ADDITION",
           "uniqueId": "c17e9f11-43ea-4091-a2aa-3df7d4131c4f",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
           "type": "attribute",
           "customDisplayText": "+15% 法术强度",
           "customColor": "#C0C0C0",
@@ -270,6 +282,7 @@
           "field": "TAG",
           "comparator": "",
           "value": "The_Witch_King",
+          "effectAmplifier": -1,
           "type": "player_state",
           "customDisplayText": "接受女巫之王的洗礼"
         }
@@ -296,9 +309,11 @@
         },
         {
           "attributeId": "legendarysurvivaloverhaul:cold_resistance",
-          "operation": "ADDITION",
           "amount": 1.5,
+          "operation": "ADDITION",
           "uniqueId": "e17740be-09e1-4c9a-9002-7721b567f3a2",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
           "type": "attribute",
           "customDisplayText": "+1.5 抗寒值(极寒环境保温)",
           "customColor": "#C0C0C0",
@@ -310,6 +325,7 @@
           "field": "TAG",
           "comparator": "",
           "value": "The_Pyre_Lord",
+          "effectAmplifier": -1,
           "type": "player_state",
           "customDisplayText": "接受爆燃领主的洗礼"
         }
@@ -336,9 +352,11 @@
         },
         {
           "attributeId": "goety_revelation:soul_stealing",
-          "operation": "ADDITION",
           "amount": 0.15,
+          "operation": "ADDITION",
           "uniqueId": "7b2a9d41-6b7c-4f25-83de-5d7fa4570b33",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
           "type": "attribute",
           "customDisplayText": "+15% 灵魂窃取",
           "customColor": "#C0C0C0",
@@ -350,6 +368,7 @@
           "field": "TAG",
           "comparator": "",
           "value": "The_Profane",
+          "effectAmplifier": -1,
           "type": "player_state",
           "customDisplayText": "接受天启饥荒的洗礼"
         }
@@ -376,9 +395,11 @@
         },
         {
           "attributeId": "attributeslib:cold_damage",
-          "operation": "ADDITION",
           "amount": 3.0,
+          "operation": "ADDITION",
           "uniqueId": "a9e4e440-e1aa-4550-a9de-033fa4a82a10",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
           "type": "attribute",
           "customDisplayText": "+3.0 冰霜附加伤害",
           "customColor": "#C0C0C0",
@@ -390,6 +411,7 @@
           "field": "TAG",
           "comparator": "",
           "value": "The_Cruel",
+          "effectAmplifier": -1,
           "type": "player_state",
           "customDisplayText": "接受冷酷寒冬的洗礼"
         }
@@ -416,9 +438,11 @@
         },
         {
           "attributeId": "attributeslib:draw_speed",
-          "operation": "ADDITION",
           "amount": 0.15,
+          "operation": "ADDITION",
           "uniqueId": "83a34be7-14e5-4f4b-b8ae-1cfbb2092348",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
           "type": "attribute",
           "customDisplayText": "+15% 拉弓速度",
           "customColor": "#C0C0C0",
@@ -430,6 +454,7 @@
           "field": "TAG",
           "comparator": "",
           "value": "The_Terrible",
+          "effectAmplifier": -1,
           "type": "player_state",
           "customDisplayText": "直面可怖之物"
         }
@@ -456,9 +481,11 @@
         },
         {
           "attributeId": "minecraft:generic.armor_toughness",
-          "operation": "ADDITION",
           "amount": 2.0,
+          "operation": "ADDITION",
           "uniqueId": "f4c1a0f9-4ef0-4673-a1e8-e97c1e76db18",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
           "type": "attribute",
           "customDisplayText": "+2.0 盔甲韧性",
           "customColor": "#C0C0C0",
@@ -470,6 +497,7 @@
           "field": "TAG",
           "comparator": "",
           "value": "The_Glorious",
+          "effectAmplifier": -1,
           "type": "player_state",
           "customDisplayText": "继承荣耀之名"
         }
@@ -496,9 +524,11 @@
         },
         {
           "attributeId": "attributeslib:crit_damage",
-          "operation": "ADDITION",
           "amount": 0.2,
+          "operation": "ADDITION",
           "uniqueId": "a13224ff-74fc-486b-b4f2-28cb88e25c79",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
           "type": "attribute",
           "customDisplayText": "+20% 暴击伤害",
           "customColor": "#C0C0C0",
@@ -510,6 +540,7 @@
           "field": "TAG",
           "comparator": "",
           "value": "The_Atrocious",
+          "effectAmplifier": -1,
           "type": "player_state",
           "customDisplayText": "践行十恶不赦之举"
         }
@@ -533,6 +564,7 @@
       "effects": [
         {
           "abilityId": "FLIGHT",
+          "params": {},
           "type": "ability",
           "customDisplayText": "天启的力量加诸汝身,你可以自由飞行",
           "customColor": "#CC3333",

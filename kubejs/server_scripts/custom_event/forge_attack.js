@@ -1,19 +1,7 @@
 global.ForgeLivingAttackEvent = event => {
-	handleFungifiedPlayerAttackImmunity(event)
+	// 注：真菌化伤害免疫已完全迁入 FIB_MOD（FungifiedEvents#onLivingAttack）
 	handlePlayerItemOnHit(event)
 	handlePlayerCuriosOnHit(event)
-}
-
-
-function handleFungifiedPlayerAttackImmunity(event) {
-	const entity = event.entity
-	const source = event.source
-	if (!entity || !entity.isPlayer()) return
-	if (!source) return
-	if (getFungifiedStage(entity) == 0) return
-	
-	if (!FUNGIFIED_IMMUNITY_DAMAGE_TYPES.includes(source.type().msgId())) return
-	event.setCanceled(true)
 }
 
 function handlePlayerItemOnHit(event) {
@@ -41,8 +29,6 @@ function handlePlayerCuriosOnHit(event) {
 		if (handler) handler(player, entity)
 	}
 }
-
-// ==================================
 
 // 主手持特定物品时攻击敌人触发
 const playerItemOnHitHandlers = {

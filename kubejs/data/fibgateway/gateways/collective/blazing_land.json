@@ -62,7 +62,7 @@
                         "item": "gateways:gate_pearl", 
                         "count": 1,
                         "nbt": {
-                            "gateway": "fib:collective/blazing_land"
+                            "gateway": "fibgateway:collective/blazing_land"
 					    }
                     }
 				},

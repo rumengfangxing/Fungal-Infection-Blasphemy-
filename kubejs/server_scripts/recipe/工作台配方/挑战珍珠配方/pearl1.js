@@ -1,7 +1,7 @@
 ServerEvents.recipes(event => {
 
     event.shaped(
-        Item.of('gateways:gate_pearl', '{gateway:"fib:collective/blazing_land"}'),
+        Item.of('gateways:gate_pearl', '{gateway:"fibgateway:collective/blazing_land"}'),
         [
             'ABA',
             'BCB',
@@ -14,7 +14,7 @@ ServerEvents.recipes(event => {
         }
     )
     event.shaped(
-        Item.of('gateways:gate_pearl', '{gateway:"fib:collective/main_world_carnival"}'),
+        Item.of('gateways:gate_pearl', '{gateway:"fibgateway:collective/main_world_carnival"}'),
         [
             'ABA',
             'BCB',
@@ -28,7 +28,7 @@ ServerEvents.recipes(event => {
         }
     )
     event.shaped(
-        Item.of('gateways:gate_pearl', '{gateway:"fib:collective/spider_party"}'),
+        Item.of('gateways:gate_pearl', '{gateway:"fibgateway:collective/spider_party"}'),
         [
             'ABA',
             'BCB',
@@ -41,7 +41,7 @@ ServerEvents.recipes(event => {
         }
     )
     event.shaped(
-        Item.of('gateways:gate_pearl', '{gateway:"fib:endless/dormitory_supervisor"}'),
+        Item.of('gateways:gate_pearl', '{gateway:"fibgateway:endless/dormitory_supervisor"}'),
         [
             'ABB',
             'BCB',
@@ -54,7 +54,7 @@ ServerEvents.recipes(event => {
         }
     )
     event.shaped(
-        Item.of('gateways:gate_pearl', '{gateway:"fib:endless/fireball_storm"}'),
+        Item.of('gateways:gate_pearl', '{gateway:"fibgateway:endless/fireball_storm"}'),
         [
             'ABB',
             'BCB',
@@ -67,7 +67,7 @@ ServerEvents.recipes(event => {
         }
     )
     event.shaped(
-        Item.of('gateways:gate_pearl', '{gateway:"fib:endless/shadow_shell_party"}'),
+        Item.of('gateways:gate_pearl', '{gateway:"fibgateway:endless/shadow_shell_party"}'),
         [
             'ABB',
             'BCB',
@@ -80,7 +80,7 @@ ServerEvents.recipes(event => {
         }
     )
     event.shaped(
-        Item.of('gateways:gate_pearl', '{gateway:"fib:collective/skeleton_party"}'),
+        Item.of('gateways:gate_pearl', '{gateway:"fibgateway:collective/skeleton_party"}'),
         [
             'ABA',
             'BCB',
@@ -93,7 +93,7 @@ ServerEvents.recipes(event => {
         }
     )
     event.shaped(
-        Item.of('gateways:gate_pearl', '{gateway:"fib:endless/zombie_party"}'),
+        Item.of('gateways:gate_pearl', '{gateway:"fibgateway:endless/zombie_party"}'),
         [
             'ABB',
             'BCB',

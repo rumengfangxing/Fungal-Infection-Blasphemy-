@@ -45,7 +45,7 @@
 						"item": "gateways:gate_pearl",
 						"count": 1,
 						"nbt": {
-							"gateway": "fib:collective/skeleton_party"
+							"gateway": "fibgateway:collective/skeleton_party"
 						}
 					}
 				},

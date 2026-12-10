@@ -59,6 +59,7 @@
           "field": "HAS_EFFECT",
           "comparator": "EQ",
           "value": "minecraft:saturation",
+          "effectAmplifier": -1,
           "type": "player_state",
           "customDisplayText": ""
         }

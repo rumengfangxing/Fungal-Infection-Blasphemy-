@@ -105,14 +105,14 @@
       "effects": [
         {
           "target": "SELF",
-          "mobEffectId": "biomancy:frenzy",
+          "mobEffectId": "goeticlegacy:inspiration",
           "amplifier": 0,
           "durationSeconds": -1,
           "showParticles": true,
           "cooldownSeconds": 0,
-          "uniqueId": "c058c6e6-a1cc-47c0-ba5e-43521f206dab",
+          "uniqueId": "646fcc9c-e198-4bab-8bf0-e05047cd3ed8",
           "type": "potion",
-          "customDisplayText": "持续获得[狂暴]效果",
+          "customDisplayText": "持续获得[鼓舞]效果",
           "customColor": "yellow",
           "showPointer": true
         }

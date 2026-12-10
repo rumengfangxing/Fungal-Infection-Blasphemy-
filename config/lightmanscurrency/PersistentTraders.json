@@ -2,6 +2,1523 @@
   "Traders": [
     {
       "Type": "lightmanscurrency:item_trader",
+      "ID": "shop_help",
+      "Name": "【T1】幸存者救助站",
+      "OwnerName": "村民救助会",
+      "Trades": [
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Free": true,
+            "type": "lightmanscurrency:null"
+          },
+          "SellItem": {
+            "ID": "minecraft:bread",
+            "Count": 16
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Free": true,
+            "type": "lightmanscurrency:null"
+          },
+          "SellItem": {
+            "ID": "minecraft:campfire",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_copper",
+                "Amount": 6
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "fib_mod:canned_mushrooms",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_copper",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "minecraft:torch",
+            "Count": 32
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_copper",
+                "Amount": 6
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "minecraft:coal",
+            "Count": 16
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:bandage",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:plaster",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:healing_herbs",
+            "Count": 8
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:thermometer",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:ice_fern_leaf",
+            "Count": 6
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:sun_fern_leaf",
+            "Count": 6
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 5
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "minecraft:iron_ingot",
+            "Count": 8
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "minecraft:copper_ingot",
+            "Count": 12
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 5
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "minecraft:gunpowder",
+            "Count": 12
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "fib_mod:basic_hook",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "spore:gas_mask",
+            "Count": 1
+          }
+        }
+      ]
+    },
+    {
+      "Type": "lightmanscurrency:item_trader",
+      "ID": "create_a",
+      "Name": "【T2】工业基建援助所",
+      "OwnerName": "维度意志",
+      "Trades": [
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 6
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:andesite_alloy",
+            "Count": 16
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:shaft",
+            "Count": 16
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:cogwheel",
+            "Count": 12
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 6
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:belt_connector",
+            "Count": 8
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:andesite_casing",
+            "Count": 8
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 6
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "createaddition:copper_spool",
+            "Count": 8
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 5
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "createaddition:large_connector",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "createaddition:gold_spool",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:mechanical_press",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:mechanical_mixer",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:mechanical_saw",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:mechanical_drill",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:mechanical_harvester",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:blaze_burner",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:brass_funnel",
+            "Count": 2
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:smart_chute",
+            "Count": 2
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:brass_ingot",
+            "Count": 12
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:electron_tube",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:precision_mechanism",
+            "Count": 2
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:mechanical_crafter",
+            "Count": 3
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "createdieselgenerators:diesel_bucket",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 1
+              },
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "createaddition:electric_motor",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "createaddition:modular_accumulator",
+            "Count": 2
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:mechanical_arm",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:rotation_speed_controller",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:crushing_wheel",
+            "Count": 2
+          }
+        }
+      ]
+    },
+    {
+      "Type": "lightmanscurrency:item_trader",
+      "ID": "create_b",
+      "Name": "【T2】城防与军需补给站",
+      "OwnerName": "维度意志",
+      "Trades": [
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 6
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "fib:pressed_powder",
+            "Count": 16
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_iron",
+                "Amount": 6
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "fib:primer",
+            "Count": 16
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "createaddition:barbed_wire",
+            "Count": 8
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "minecraft:obsidian",
+            "Count": 16
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:sturdy_sheet",
+            "Count": 8
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "createaddition:capacitor",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "createaddition:tesla_coil",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 1
+              },
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "create:potato_cannon",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 2
+              },
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "createdieselgenerators:chemical_sprayer",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 2
+              },
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "createdieselgenerators:chemical_sprayer_lighter",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 3
+              },
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "createdieselgenerators:chemical_turret",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 3
+              },
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "sentrymechanicalarm:sentry_mechanical_arm",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "fib_mod:modular_turret",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "fib_mod:turret_rifle",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "fib_mod:turret_flame",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "fib_mod:turret_module_armor_plate",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "fib_mod:turret_module_auto_feed",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "fib_mod:turret_module_cooling",
+            "Count": 1
+          }
+        }
+      ]
+    },
+    {
+      "Type": "lightmanscurrency:item_trader",
+      "ID": "shop_bio_medical",
+      "Name": "【T2-T3】生化战地医疗站",
+      "OwnerName": "收容医疗部",
+      "Trades": [
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:medikit",
+            "Count": 2
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:morphine",
+            "Count": 3
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:heart_fruit",
+            "Count": 2
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "biomancy:nutrient_paste",
+            "Count": 16
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "biomancy:flesh_bits",
+            "Count": 16
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "biomancy:living_flesh",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "biomancy:cleansing_serum",
+            "Count": 2
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "biomancy:healing_additive",
+            "Count": 2
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "spore:circuit_board",
+            "Count": 2
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "spore:biomass",
+            "Count": 8
+          }
+        },
+        {
+          "TradeType": "BARTER",
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:heart_container",
+            "Count": 1
+          },
+          "BarterItem": {
+            "ID": "spore:mutated_heart",
+            "Count": 2
+          },
+          "BarterItem2": {
+            "ID": "biomancy:living_flesh",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "BARTER",
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:shield_container",
+            "Count": 1
+          },
+          "BarterItem": {
+            "ID": "spore:armor_fragment",
+            "Count": 4
+          },
+          "BarterItem2": {
+            "ID": "spore:shield_fragment",
+            "Count": 2
+          }
+        }
+      ]
+    },
+    {
+      "Type": "lightmanscurrency:item_trader",
+      "ID": "shop_arcane_blackmarket",
+      "Name": "【T3】神秘与试炼黑市",
+      "OwnerName": "维度意志",
+      "Trades": [
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "goety:ectoplasm",
+            "Count": 8
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "goety:void_bottle",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "goety:cursed_ingot",
+            "Count": 8
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "goety:empty_focus",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "goety:magic_emerald",
+            "Count": 2
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "goety:dark_ingot",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "minecraft:crying_obsidian",
+            "Count": 8
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "minecraft:ender_pearl",
+            "Count": 8
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "minecraft:ender_eye",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "enigmaticlegacy:astral_dust",
+            "Count": 4
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "enigmaticlegacy:evil_essence",
+            "Count": 2
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "minecraft:enchanted_golden_apple",
+            "Count": 1
+          }
+        },
+        {
+          "TradeType": "BARTER",
+          "SellItem": {
+            "ID": "enigmaticlegacy:ichor_bottle",
+            "Count": 1
+          },
+          "BarterItem": {
+            "ID": "goety:unholy_blood",
+            "Count": 2
+          },
+          "BarterItem2": {
+            "ID": "spore:mutated_heart",
+            "Count": 2
+          }
+        },
+        {
+          "TradeType": "BARTER",
+          "SellItem": {
+            "ID": "create_enchantment_industry:hyper_experience_bottle",
+            "Count": 2
+          },
+          "BarterItem": {
+            "ID": "legendarysurvivaloverhaul:heart_fragment",
+            "Count": 6
+          }
+        },
+        {
+          "TradeType": "BARTER",
+          "SellItem": {
+            "ID": "minecraft:nether_star",
+            "Count": 1
+          },
+          "BarterItem": {
+            "ID": "goety_revelation:broken_halo",
+            "Count": 2
+          },
+          "BarterItem2": {
+            "ID": "enigmaticlegacy:evil_essence",
+            "Count": 4
+          }
+        }
+      ]
+    },
+    {
+      "Type": "lightmanscurrency:item_trader",
       "ID": "shop_recycle_spore",
       "Name": "回收商店(spore)",
       "OwnerName": "维度意志",
@@ -650,232 +2167,6 @@
     },
     {
       "Type": "lightmanscurrency:item_trader",
-      "ID": "shop_help",
-      "Name": "救助会",
-      "OwnerName": "村民救助会",
-      "Trades": [
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "minecraft:bread",
-            "Count": 16
-          },
-          "Price": {
-            "Free": true,
-            "type": "lightmanscurrency:null"
-          },
-          "Rules": [
-            {
-              "Limit": 1,
-              "ForgetTime": 3600000,
-              "Type": "lightmanscurrency:player_trade_limit"
-            }
-          ]
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "minecraft:splash_potion",
-            "Count": 2,
-            "Tag": "{Potion:\"minecraft:strong_healing\"}"
-          },
-          "Price": {
-            "Free": true,
-            "type": "lightmanscurrency:null"
-          },
-          "Rules": [
-            {
-              "Limit": 1,
-              "ForgetTime": 3600000,
-              "Type": "lightmanscurrency:player_trade_limit"
-            }
-          ]
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "minecraft:campfire",
-            "Count": 4
-          },
-          "DisplayName": "营火会给附近玩家提供生命恢复",
-          "Price": {
-            "Free": true,
-            "type": "lightmanscurrency:null"
-          },
-          "Rules": [
-            {
-              "Limit": 1,
-              "ForgetTime": 3600000,
-              "Type": "lightmanscurrency:player_trade_limit"
-            }
-          ]
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "minecraft:diamond_sword",
-            "Count": 1,
-            "Tag": "{Damage:0,Enchantments:[{id:\"minecraft:sharpness\",lvl:2s},{id:\"minecraft:unbreaking\",lvl:1s}],RepairCost:0,display:{Name:'{\"text\":\"§e村好剑\"}'}}"
-          },
-          "DisplayName": "村好剑",
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "minecraft:diamond_pickaxe",
-            "Count": 1,
-            "Tag": "{Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:1s},{id:\"minecraft:efficiency\",lvl:3s}],RepairCost:0,display:{Name:'{\"text\":\"§e全村最好的镐\"}'}}"
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "minecraft:diamond_helmet",
-            "Count": 1,
-            "Tag": "{Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:1s},{id:\"minecraft:protection\",lvl:2s}],RepairCost:0,Trim:{material:\"minecraft:lapis\",pattern:\"minecraft:raiser\"},display:{Name:'{\"text\":\"§e全村最好的头盔\"}'}}"
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "minecraft:diamond_chestplate",
-            "Count": 1,
-            "Tag": "{Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:1s},{id:\"minecraft:protection\",lvl:2s}],RepairCost:0,Trim:{material:\"minecraft:redstone\",pattern:\"minecraft:raiser\"},display:{Name:'{\"text\":\"§e全村最好的胸甲\"}'}}"
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "minecraft:diamond_leggings",
-            "Count": 1,
-            "Tag": "{Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:1s},{id:\"minecraft:protection\",lvl:2s}],RepairCost:0,Trim:{material:\"minecraft:emerald\",pattern:\"minecraft:raiser\"},display:{Name:'{\"text\":\"§e全村最好的裤子\"}'}}"
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "minecraft:diamond_boots",
-            "Count": 1,
-            "Tag": "{Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:1s},{id:\"minecraft:protection\",lvl:2s}],RepairCost:0,Trim:{material:\"minecraft:emerald\",pattern:\"minecraft:raiser\"},display:{Name:'{\"text\":\"§e全村最好的鞋子\"}'}}"
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "minecraft:enchanted_golden_apple",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "BARTER",
-          "SellItem": {
-            "ID": "minecraft:netherite_sword",
-            "Count": 1,
-            "Tag": "{AttributeModifiers:[{Amount:8.0d,AttributeName:\"minecraft:generic.attack_damage\",Operation:0,Slot:\"mainhand\",UUID:[I;-1320776492,268650215,-2017526522,-1573760514]},{Amount:1.5d,AttributeName:\"minecraft:generic.attack_damage\",Operation:1,Slot:\"mainhand\",UUID:[I;963090649,-2031466068,-1126144236,2141022558]},{Amount:-2.4d,AttributeName:\"minecraft:generic.attack_speed\",Operation:0,Slot:\"mainhand\",UUID:[I;-321319977,-950382732,-1380795387,-1975771320]},{Amount:2.0d,AttributeName:\"minecraft:generic.attack_speed\",Operation:1,Slot:\"mainhand\",UUID:[I;-1281989988,1300120562,-1524042320,-1850822537]}],Damage:0,Enchantments:[{id:\"enigmaticlegacy:slayer\",lvl:5},{id:\"goety:soul_eater\",lvl:10},{id:\"goety_revelation:reality_piercer\",lvl:5},{id:\"minecraft:unbreaking\",lvl:5},{id:\"\",lvl:0}],display:{Lore:['{\"italic\":false,\"color\":\"white\",\"extra\":[{\"text\":\"\"},{\"text\":\"浸染\"},{\"color\":\"gold\",\"text\":\"使徒之血\"},{\"color\":\"white\",\"text\":\"的宝剑，已然具有\"},{\"color\":\"red\",\"text\":\"神性\"}],\"text\":\"\"}'],Name:'{\"italic\":false,\"extra\":[{\"text\":\"\"},{\"obfuscated\":true,\"text\":\"11\"},{\"italic\":true,\"strikethrough\":true,\"color\":\"dark_red\",\"text\":\"不洁\"},{\"bold\":true,\"color\":\"yellow\",\"text\":\"村好剑\"},{\"italic\":true,\"strikethrough\":true,\"color\":\"dark_red\",\"text\":\"染血\"},{\"strikethrough\":true,\"obfuscated\":true,\"color\":\"white\",\"text\":\"11\"}],\"text\":\"\"}'}}"
-          },
-          "DisplayName": "先将村好剑锻造成下界合金剑再兑换",
-          "BarterItem": {
-            "ID": "minecraft:netherite_sword",
-            "Count": 1,
-            "Tag": "{Damage:0,Enchantments:[{id:\"minecraft:sharpness\",lvl:2s},{id:\"minecraft:unbreaking\",lvl:1s}],RepairCost:0,display:{Name:'{\"text\":\"§e村好剑\"}'}}"
-          },
-          "BarterItem2": {
-            "ID": "goety:unholy_blood",
-            "Count": 1
-          }
-        },
-        {
-          "TradeType": "BARTER",
-          "SellItem": {
-            "ID": "minecraft:netherite_sword",
-            "Count": 1,
-            "Tag": "{AttributeModifiers:[{Amount:16.0d,AttributeName:\"minecraft:generic.attack_damage\",Operation:0,Slot:\"mainhand\",UUID:[I;-1320776492,268650215,-2017526522,-1573760514]},{Amount:1.5d,AttributeName:\"minecraft:generic.attack_damage\",Operation:1,Slot:\"mainhand\",UUID:[I;963090649,-2031466068,-1126144236,2141022558]},{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_speed\",Operation:0,Slot:\"mainhand\",UUID:[I;-321319977,-950382732,-1380795387,-1975771320]},{Amount:2.0d,AttributeName:\"minecraft:generic.attack_speed\",Operation:1,Slot:\"mainhand\",UUID:[I;-1281989988,1300120562,-1524042320,-1850822537]}],Damage:0,Enchantments:[{id:\"enigmaticlegacy:slayer\",lvl:10},{id:\"goety:soul_eater\",lvl:20},{id:\"goety_revelation:reality_piercer\",lvl:10},{id:\"minecraft:unbreaking\",lvl:10},{id:\"minecraft:looting\",lvl:10},{id:\"minecraft:smite\",lvl:10},{id:\"minecraft:sweeping\",lvl:5},{id:\"\",lvl:0}],HideFlags:1,display:{Lore:['{\"italic\":false,\"color\":\"white\",\"extra\":[{\"text\":\"\"},{\"text\":\"完全的\"},{\"color\":\"gold\",\"text\":\"神性造物\"},{\"text\":\"，当之无愧的\"},{\"color\":\"gold\",\"text\":\"神器\"}],\"text\":\"\"}','{\"italic\":false,\"color\":\"white\",\"extra\":[{\"text\":\"\"},{\"color\":\"dark_gray\",\"text\":\"(附魔提示已隐藏)\"}],\"text\":\"\"}'],Name:'{\"italic\":false,\"extra\":[{\"text\":\"\"},{\"obfuscated\":true,\"color\":\"red\",\"text\":\"11\"},{\"italic\":true,\"strikethrough\":true,\"color\":\"dark_red\",\"text\":\"至纯\"},{\"bold\":true,\"color\":\"yellow\",\"text\":\"村好剑\"},{\"italic\":true,\"strikethrough\":true,\"color\":\"dark_red\",\"text\":\"浸染\"},{\"obfuscated\":true,\"color\":\"red\",\"text\":\"11\"}],\"text\":\"\"}'}}"
-          },
-          "BarterItem": {
-            "ID": "minecraft:netherite_sword",
-            "Count": 1,
-            "Tag": "{AttributeModifiers:[{Amount:8.0d,AttributeName:\"minecraft:generic.attack_damage\",Operation:0,Slot:\"mainhand\",UUID:[I;-1320776492,268650215,-2017526522,-1573760514]},{Amount:1.5d,AttributeName:\"minecraft:generic.attack_damage\",Operation:1,Slot:\"mainhand\",UUID:[I;963090649,-2031466068,-1126144236,2141022558]},{Amount:-2.4d,AttributeName:\"minecraft:generic.attack_speed\",Operation:0,Slot:\"mainhand\",UUID:[I;-321319977,-950382732,-1380795387,-1975771320]},{Amount:2.0d,AttributeName:\"minecraft:generic.attack_speed\",Operation:1,Slot:\"mainhand\",UUID:[I;-1281989988,1300120562,-1524042320,-1850822537]}],Damage:0,Enchantments:[{id:\"enigmaticlegacy:slayer\",lvl:5},{id:\"goety:soul_eater\",lvl:10},{id:\"goety_revelation:reality_piercer\",lvl:5},{id:\"minecraft:unbreaking\",lvl:5},{id:\"\",lvl:0}],display:{Lore:['{\"italic\":false,\"color\":\"white\",\"extra\":[{\"text\":\"\"},{\"text\":\"浸染\"},{\"color\":\"gold\",\"text\":\"使徒之血\"},{\"color\":\"white\",\"text\":\"的宝剑，已然具有\"},{\"color\":\"red\",\"text\":\"神性\"}],\"text\":\"\"}'],Name:'{\"italic\":false,\"extra\":[{\"text\":\"\"},{\"obfuscated\":true,\"text\":\"11\"},{\"italic\":true,\"strikethrough\":true,\"color\":\"dark_red\",\"text\":\"不洁\"},{\"bold\":true,\"color\":\"yellow\",\"text\":\"村好剑\"},{\"italic\":true,\"strikethrough\":true,\"color\":\"dark_red\",\"text\":\"染血\"},{\"strikethrough\":true,\"obfuscated\":true,\"color\":\"white\",\"text\":\"11\"}],\"text\":\"\"}'}}"
-          },
-          "BarterItem2": {
-            "ID": "goety:unholy_blood",
-            "Count": 1,
-            "Tag": "{Pure:1b}"
-          }
-        }
-      ]
-    },
-    {
-      "Type": "lightmanscurrency:item_trader",
       "ID": "shop_recycle_goety",
       "Name": "回收商店(goety)",
       "OwnerName": "维度意志",
@@ -984,457 +2275,6 @@
               {
                 "Coin": "lightmanscurrency:coin_diamond",
                 "Amount": 3
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        }
-      ]
-    },
-    {
-      "Type": "lightmanscurrency:item_trader",
-      "ID": "create_a",
-      "Name": "工业援助商店",
-      "OwnerName": "维度意志",
-      "Trades": [
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "create:crushing_wheel",
-            "Count": 2
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 4
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "create:brass_funnel",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "create:mechanical_arm",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 2
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "create:blaze_burner",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 3
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "createaddition:large_connector",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_iron",
-                "Amount": 5
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "createdieselgenerators:diesel_bucket",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "createaddition:gold_spool",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "create:rotation_speed_controller",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 3
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "createaddition:modular_accumulator",
-            "Count": 1,
-            "Tag": "{BlockEntityTag:{EnergyCapacity:40000000,EnergyContent:{energy:40000000},ForgeCaps:{},Height:1,LastKnownPos:{X:51,Y:75,Z:103},Size:1,id:\"createaddition:modular_accumulator\"},display:{Lore:['\"(+NBT)\"']}}"
-          },
-          "DisplayName": "有电量的电池哦",
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 2
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "create:smart_chute",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 2
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "createaddition:electric_motor",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 1
-              },
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 2
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "create:mechanical_crafter",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "create:mechanical_press",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 3
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "create:mechanical_drill",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 3
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "create:mechanical_mixer",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 3
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "create:mechanical_saw",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 3
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "create:mechanical_harvester",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 3
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        }
-      ]
-    },
-    {
-      "Type": "lightmanscurrency:item_trader",
-      "ID": "create_b",
-      "Name": "城防援助商店",
-      "OwnerName": "维度意志",
-      "Trades": [
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "sentrymechanicalarm:sentry_mechanical_arm",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 3
-              },
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 3
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "createaddition:tesla_coil",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "createdieselgenerators:chemical_sprayer",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 2
-              },
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 2
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "createdieselgenerators:chemical_sprayer_lighter",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 2
-              },
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 4
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "createdieselgenerators:chemical_turret",
-            "Count": 1
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 3
-              },
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 2
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "createaddition:barbed_wire",
-            "Count": 4
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "SellItem": {
-            "ID": "create:potato_cannon",
-            "Count": 1,
-            "Tag": "{Damage:0}"
-          },
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_emerald",
-                "Amount": 1
-              },
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 2
               }
             ],
             "Chain": "main",
@@ -1671,6 +2511,65 @@
               {
                 "Coin": "lightmanscurrency:coin_iron",
                 "Amount": 5
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        }
+      ]
+    },
+    {
+      "Type": "lightmanscurrency:item_trader",
+      "ID": "shop_recycle_lso",
+      "Name": "回收商店(传说生存)",
+      "OwnerName": "维度意志",
+      "Trades": [
+        {
+          "TradeType": "PURCHASE",
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:heart_fragment",
+            "Count": 4
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "PURCHASE",
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:heart_container",
+            "Count": 1
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "PURCHASE",
+          "SellItem": {
+            "ID": "legendarysurvivaloverhaul:shield_container",
+            "Count": 1
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_gold",
+                "Amount": 2
               }
             ],
             "Chain": "main",

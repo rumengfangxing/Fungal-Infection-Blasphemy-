@@ -3,21 +3,10 @@ PlayerEvents.tick(event => {
     if (player.isFake()) return
 
     if (player.age % 20 == 0) {
-        if (getFungifiedStage(player) != 0) handleFungifiedBiomassExpend(player)
+        // 注：真菌化生物质消耗与饱食度锁定已完全迁入 FIB_MOD（FungifiedManager#tickServerPlayer）
 	    handePlayerMainHandItem(player)
     }
 })
-
-function handleFungifiedBiomassExpend(player) {
-    const biomass = player.persistentData.getInt(BIOMASS_KEY)
-	if (biomass <= 5) {
-		if (biomass == 0) player.attack(2)
-	} else {
-        player.foodData.foodLevel = 20
-    }
-	if (player.age % 600 != 0) return
-    addFungifiedBiomass(player, -1)
-}
 
 function handePlayerMainHandItem(player) {
     const itemStack = player.getHeldItem('main_hand')
@@ -26,8 +15,6 @@ function handePlayerMainHandItem(player) {
     if (!handler) return
     handler(player)
 }
-
-// ===========================================
 
 // 根据玩家主手所持物品间隔一定Tick触发
 const playerTickMainHandItemHandlers = {

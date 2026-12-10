@@ -144,7 +144,7 @@
 						"item": "gateways:gate_pearl",
 						"count": 1,
 						"nbt": {
-							"gateway": "fib:collective/explosion_carnival"
+							"gateway": "fibgateway:collective/explosion_carnival"
 						}
 					}
 				},
