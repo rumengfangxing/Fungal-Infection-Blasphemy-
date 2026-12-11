@@ -12,4 +12,10 @@ quest_visibility_cache = true
 cull_offscreen_dependency_lines = true
 #Set once Quest Enhance's client options were copied (internal)
 imported_quest_enhance = true
+#Show Adobe-style magenta Smart Guides and magnetic snap while moving objects in edit mode
+smart_guides = true
+#Show the bottom-right Navigator minimap in edit mode (F8 minimizes/expands)
+navigator_minimap = true
+#Show the pinned quest route tracker card on the in-game HUD
+route_tracker_hud = true
 

@@ -645,6 +645,20 @@
 			format = ""
 			append = ""
 
+	[tag."fib_mod:cold_damage"]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[tag."fib_mod:cold_damage".icon]
+			item = ""
+			tex = ""
+
+		[tag."fib_mod:cold_damage".format]
+			prepend = ""
+			format = ""
+			append = ""
+
 	[tag."minecraft:is_fire"]
 		#Color of the damage number. [NO-VALUE] to use default color.
 		color = "#FF4500"
