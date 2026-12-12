@@ -3,10 +3,14 @@
   "color": "#FF5722",
   "min_dominance_score": 35.0,
   "structures": [
-    "fibstructure:nether_ancient_sanctum",
-    "cityworld:nether_ruin_district"
+    "cityworld:nether_ruin_district",
+    "fibstructure:nether_ancient_sanctum"
   ],
-  "structure_base_score": 1500.0,
+  "structure_scores": {
+    "cityworld:nether_ruin_district": 550.0,
+    "fibstructure:nether_ancient_sanctum": 900.0
+  },
+  "structure_base_score": 500.0,
   "entity_whitelist": {
     "tags": [
       "#minecraft:raiders"
