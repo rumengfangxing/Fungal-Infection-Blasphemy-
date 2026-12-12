@@ -378,6 +378,71 @@
               "toggle": false,
               "mode": "AUTO"
             }
+          },
+          {
+            "id": "fib_gui_curios",
+            "title": {
+              "text": "打开饰品栏"
+            },
+            "icon": "minecraft:totem_of_undying",
+            "action": {
+              "type": "KEY",
+              "name": "key.curios.open.desc",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "fib_gui_diet",
+            "title": {
+              "text": "查看饮食营养"
+            },
+            "icon": "minecraft:cooked_beef",
+            "action": {
+              "type": "KEY",
+              "name": "key.diet.open.desc",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "fib_gui_ftbteams",
+            "title": {
+              "text": "打开 FTB 队伍"
+            },
+            "icon": "minecraft:white_banner",
+            "action": {
+              "type": "KEY",
+              "name": "key.ftbteams.open_gui",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "fib_gui_shoulder_toggle",
+            "title": {
+              "text": "切换越肩视角"
+            },
+            "icon": "minecraft:ender_eye",
+            "action": {
+              "type": "KEY",
+              "name": "key.shouldersurfing.toggle_third_person_back",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "fib_gui_shoulder_swap",
+            "title": {
+              "text": "越肩左右换肩"
+            },
+            "icon": "minecraft:spectral_arrow",
+            "action": {
+              "type": "KEY",
+              "name": "key.shouldersurfing.swap_shoulder",
+              "toggle": false,
+              "mode": "AUTO"
+            }
           }
         ]
       },
@@ -539,6 +604,45 @@
               "toggle": false,
               "mode": "AUTO"
             }
+          },
+          {
+            "id": "fib_goety_night_act_main",
+            "title": {
+              "text": "暗夜立方主动技"
+            },
+            "icon": "minecraft:obsidian",
+            "action": {
+              "type": "KEY",
+              "name": "key.goeticlegacy.night_cube_active",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "fib_goety_lich_form_main",
+            "title": {
+              "text": "切换巫妖形态"
+            },
+            "icon": "minecraft:wither_skeleton_skull",
+            "action": {
+              "type": "KEY",
+              "name": "key.goety.lich.lichForm",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "fib_goety_dismiss_main",
+            "title": {
+              "text": "解雇指向仆从"
+            },
+            "icon": "minecraft:barrier",
+            "action": {
+              "type": "KEY",
+              "name": "key.goety.dismiss",
+              "toggle": false,
+              "mode": "AUTO"
+            }
           }
         ]
       },
@@ -662,6 +766,71 @@
             "action": {
               "type": "KEY",
               "name": "key.ezactions.open_editor",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "fib_cfg_invmove",
+            "title": {
+              "text": "开关边拿边走 (InvMove)"
+            },
+            "icon": "minecraft:leather_boots",
+            "action": {
+              "type": "KEY",
+              "name": "keybind.invmove.toggleMove",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "fib_cfg_superres",
+            "title": {
+              "text": "打开超分辨率设置"
+            },
+            "icon": "minecraft:spyglass",
+            "action": {
+              "type": "KEY",
+              "name": "key.super_resolution.open_config",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "fib_cfg_gnetum",
+            "title": {
+              "text": "打开 Gnetum 渲染配置"
+            },
+            "icon": "minecraft:redstone",
+            "action": {
+              "type": "KEY",
+              "name": "gnetum.config.keyMapping",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "fib_cfg_visualset",
+            "title": {
+              "text": "打开套装编辑器"
+            },
+            "icon": "minecraft:armor_stand",
+            "action": {
+              "type": "KEY",
+              "name": "key.visual_set_edit.open_gui",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "fib_cfg_sporeprof",
+            "title": {
+              "text": "打开孢子性能分析"
+            },
+            "icon": "minecraft:clock",
+            "action": {
+              "type": "KEY",
+              "name": "key.spore_performance.profile_screen",
               "toggle": false,
               "mode": "AUTO"
             }
@@ -1179,6 +1348,45 @@
         "action": {
           "type": "KEY",
           "name": "key.goety.lich.laugh",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "goety_night_act",
+        "title": {
+          "text": "暗夜立方主动技"
+        },
+        "icon": "minecraft:obsidian",
+        "action": {
+          "type": "KEY",
+          "name": "key.goeticlegacy.night_cube_active",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "goety_lich_form",
+        "title": {
+          "text": "切换巫妖形态"
+        },
+        "icon": "minecraft:wither_skeleton_skull",
+        "action": {
+          "type": "KEY",
+          "name": "key.goety.lich.lichForm",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "goety_dismiss",
+        "title": {
+          "text": "解雇指向仆从"
+        },
+        "icon": "minecraft:barrier",
+        "action": {
+          "type": "KEY",
+          "name": "key.goety.dismiss",
           "toggle": false,
           "mode": "AUTO"
         }

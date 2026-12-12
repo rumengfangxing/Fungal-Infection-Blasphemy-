@@ -36,7 +36,6 @@
     "key.screenshot",
     "key.togglePerspective",
     "key.fullscreen",
-    "key.advancements",
     "key.ezactions.open",
     "key.sophisticatedbackpacks.open_backpack",
     "key.raws_visual_keybinder.open_screen"
@@ -285,6 +284,118 @@
     ],
     "key.ezactions.bundle.fib_fungified": [
       "bundle_fib_fungified"
+    ],
+    "gui.xaero_open_map": [
+      "default",
+      "gun",
+      "hook",
+      "nuke_item",
+      "nuke_view",
+      "goety_cast",
+      "biomancy",
+      "vehicle_goety",
+      "vehicle_aircraft",
+      "vehicle_maid",
+      "vehicle_other"
+    ],
+    "key.rtsbuilding.placement_state_wheel": [
+      "rts"
+    ],
+    "key.advancements": [
+      "default",
+      "gun",
+      "hook",
+      "nuke_item",
+      "nuke_view",
+      "goety_cast",
+      "biomancy",
+      "vehicle_goety",
+      "vehicle_aircraft",
+      "vehicle_maid",
+      "vehicle_other"
+    ],
+    "key.rtsbuilding.mode_link_storage": [
+      "rts"
+    ],
+    "key.shouldersurfing.adjust_camera_left": [
+      "default",
+      "gun",
+      "hook",
+      "nuke_item",
+      "nuke_view",
+      "goety_cast",
+      "biomancy",
+      "vehicle_goety",
+      "vehicle_aircraft",
+      "vehicle_maid",
+      "vehicle_other"
+    ],
+    "key.shouldersurfing.adjust_camera_right": [
+      "default",
+      "gun",
+      "hook",
+      "nuke_item",
+      "nuke_view",
+      "goety_cast",
+      "biomancy",
+      "vehicle_goety",
+      "vehicle_aircraft",
+      "vehicle_maid",
+      "vehicle_other"
+    ],
+    "key.shouldersurfing.adjust_camera_out": [
+      "default",
+      "gun",
+      "hook",
+      "nuke_item",
+      "nuke_view",
+      "goety_cast",
+      "biomancy",
+      "vehicle_goety",
+      "vehicle_aircraft",
+      "vehicle_maid",
+      "vehicle_other"
+    ],
+    "key.shouldersurfing.adjust_camera_up": [
+      "default",
+      "gun",
+      "hook",
+      "nuke_item",
+      "nuke_view",
+      "goety_cast",
+      "biomancy",
+      "vehicle_goety",
+      "vehicle_aircraft",
+      "vehicle_maid",
+      "vehicle_other"
+    ],
+    "key.shouldersurfing.adjust_camera_down": [
+      "default",
+      "gun",
+      "hook",
+      "nuke_item",
+      "nuke_view",
+      "goety_cast",
+      "biomancy",
+      "vehicle_goety",
+      "vehicle_aircraft",
+      "vehicle_maid",
+      "vehicle_other"
+    ],
+    "key.rtsbuilding.selection_nudge_left": [
+      "rts"
+    ],
+    "key.rtsbuilding.selection_nudge_right": [
+      "rts"
+    ],
+    "key.rtsbuilding.selection_nudge_back": [
+      "rts"
+    ],
+    "key.rtsbuilding.selection_nudge_up": [
+      "rts"
+    ],
+    "key.rtsbuilding.selection_nudge_down": [
+      "rts"
     ]
   },
   "prompts": {
