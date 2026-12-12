@@ -1,0 +1,480 @@
+{
+  "version": 1,
+  "debounceTicks": 2,
+  "instantContexts": [
+    "turret",
+    "nuke_view",
+    "rts",
+    "vehicle_goety",
+    "vehicle_aircraft",
+    "vehicle_maid",
+    "vehicle_other"
+  ],
+  "neverTouchPrefixes": [
+    "key.jei.",
+    "key.rsi.",
+    "key.trashslot.",
+    "key.sophisticatedcore.",
+    "key.ftbquests.",
+    "key.hotbar."
+  ],
+  "neverTouchExact": [
+    "key.attack",
+    "key.use",
+    "key.forward",
+    "key.left",
+    "key.back",
+    "key.right",
+    "key.jump",
+    "key.sneak",
+    "key.sprint",
+    "key.inventory",
+    "key.chat",
+    "key.playerlist",
+    "key.pickItem",
+    "key.command",
+    "key.screenshot",
+    "key.togglePerspective",
+    "key.fullscreen",
+    "key.advancements",
+    "key.ezactions.open",
+    "key.sophisticatedbackpacks.open_backpack",
+    "key.raws_visual_keybinder.open_screen"
+  ],
+  "turretEntities": [
+    "fib_mod:modular_turret",
+    "fib_mod:hellfire_turret"
+  ],
+  "hookItemFallback": [
+    "fib_mod:basic_hook",
+    "fib_mod:dual_hook",
+    "fib_mod:grappling_hook_gun",
+    "fib_mod:iron_hook",
+    "fib_mod:diamond_hook",
+    "fib_mod:netherite_hook",
+    "fib_mod:spore_hook"
+  ],
+  "nukeCallerItem": "fib_mod:nuke_caller",
+  "gunItem": "tacz:modern_kinetic_gun",
+  "goetyCastRegex": "^goety(_revelation|legacy)?:.*(_staff|_wand|_scroll)$",
+  "smartWheelBundles": {
+    "turret": "key.ezactions.bundle.fib_turret",
+    "nuke_view": "key.ezactions.bundle.fib_nuke",
+    "nuke_item": "key.ezactions.bundle.fib_nuke",
+    "rts": "key.ezactions.bundle.fib_rts",
+    "vehicle_goety": "key.ezactions.bundle.fib_vehicle",
+    "vehicle_aircraft": "key.ezactions.bundle.fib_vehicle",
+    "vehicle_maid": "key.ezactions.bundle.fib_vehicle",
+    "vehicle_other": "key.ezactions.bundle.fib_vehicle",
+    "gun": "key.ezactions.bundle.fib_gun",
+    "hook": "key.ezactions.bundle.fib_hook",
+    "goety_cast": "key.ezactions.bundle.fib_goety",
+    "biomancy": "key.ezactions.bundle.fib_main",
+    "fungified": "key.ezactions.bundle.fib_fungified",
+    "default": "key.ezactions.bundle.fib_main"
+  },
+  "routes": {
+    "key.tacz.reload.desc": [
+      "gun"
+    ],
+    "key.fib_mod.hook_mode_switch": [
+      "hook"
+    ],
+    "key.fib_mod.turret_reload": [
+      "turret"
+    ],
+    "key.rtsbuilding.rotate_shape": [
+      "rts"
+    ],
+    "key.rtsbuilding.mode_rotate": [
+      "rts"
+    ],
+    "key.goeticlegacy.unholy_scrow_cast": [
+      "goety_cast"
+    ],
+    "key.goety.mount.roar": [
+      "vehicle_goety"
+    ],
+    "key.immersive_aircraft.dismount": [
+      "vehicle_aircraft"
+    ],
+    "key.chokehold_execution.execute": [
+      "default_execute"
+    ],
+    "key.tacz.melee.desc": [
+      "gun"
+    ],
+    "key.tacz.zoom.desc": [
+      "gun"
+    ],
+    "key.fib_mod.nuke_topdown": [
+      "nuke_item",
+      "nuke_view"
+    ],
+    "key.biomancy.main_hand_item_action": [
+      "biomancy"
+    ],
+    "key.biomancy.off_hand_item_action": [
+      "biomancy"
+    ],
+    "key.fib_mod.skill_fungified_devour": [
+      "overlay_fungified_v"
+    ],
+    "key.goety.activate_curio": [
+      "default",
+      "biomancy",
+      "vehicle_other",
+      "vehicle_maid",
+      "vehicle_goety"
+    ],
+    "key.tacz.fire_select.desc": [
+      "gun"
+    ],
+    "key.fib_mod.hook_mining_toggle": [
+      "hook"
+    ],
+    "key.fib_mod.turret_lock_target": [
+      "turret"
+    ],
+    "key.goeticlegacy.phylactery_projection": [
+      "goety_cast"
+    ],
+    "key.immersive_aircraft.boost": [
+      "vehicle_aircraft"
+    ],
+    "key.tacz.inspect.desc": [
+      "gun"
+    ],
+    "key.fib_mod.hook_open_gui": [
+      "hook"
+    ],
+    "key.fib_mod.turret_toggle_target_box": [
+      "turret"
+    ],
+    "key.goeticlegacy.holy_dot_toggle": [
+      "goety_cast"
+    ],
+    "key.goety.mount.freeRoam": [
+      "vehicle_goety"
+    ],
+    "key.fib_mod.skill_fungified_health": [
+      "overlay_fungified_h"
+    ],
+    "key.swapOffhand": [
+      "default",
+      "gun",
+      "hook",
+      "nuke_item",
+      "goety_cast",
+      "biomancy",
+      "vehicle_goety",
+      "vehicle_aircraft",
+      "vehicle_maid",
+      "vehicle_other"
+    ],
+    "key.rtsbuilding.quick_funnel": [
+      "rts"
+    ],
+    "key.rtsbuilding.mode_funnel": [
+      "rts"
+    ],
+    "key.tacz.crawl.desc": [
+      "gun"
+    ],
+    "key.rtsbuilding.open_craft_terminal": [
+      "rts"
+    ],
+    "key.touhou_little_maid.dismount.desc": [
+      "vehicle_maid"
+    ],
+    "key.easy_villagers.cycle_trades": [
+      "default"
+    ],
+    "key.itemzoomer.toggle_zoom": [
+      "default",
+      "biomancy",
+      "nuke_item"
+    ],
+    "key.tacz.refit.desc": [
+      "gun"
+    ],
+    "key.fib_mod.hook_climb": [
+      "hook"
+    ],
+    "key.goety.wand": [
+      "goety_cast"
+    ],
+    "key.goeticlegacy.tool_menu": [
+      "goety_cast"
+    ],
+    "key.rtsbuilding.blueprint_cancel": [
+      "rts"
+    ],
+    "key.goety.focusCircle": [
+      "goety_cast"
+    ],
+    "key.goeticlegacy.tool_radial": [
+      "goety_cast"
+    ],
+    "key.touhou_little_maid.stt_chat.desc": [
+      "vehicle_maid"
+    ],
+    "key.relics.ability_list": [
+      "default",
+      "biomancy"
+    ],
+    "create.keyinfo.toolmenu": [
+      "default"
+    ],
+    "create.keyinfo.toolbelt": [
+      "default"
+    ],
+    "railways.keyinfo.bogey_menu": [
+      "default"
+    ],
+    "railways.keyinfo.cycle_menu": [
+      "default"
+    ],
+    "keyinfo.copycats.fill_copycat": [
+      "default"
+    ],
+    "key.fib_mod.turret_exit_manual": [
+      "turret"
+    ],
+    "key.goeticlegacy.unholy_scrow_cycle": [
+      "goety_cast"
+    ],
+    "key.drop": [
+      "default",
+      "gun",
+      "hook",
+      "nuke_item",
+      "goety_cast",
+      "biomancy",
+      "vehicle_goety",
+      "vehicle_aircraft",
+      "vehicle_maid",
+      "vehicle_other"
+    ],
+    "key.rtsbuilding.quick_drop": [
+      "rts"
+    ],
+    "key.ezactions.bundle.fib_main": [
+      "bundle_fib_main"
+    ],
+    "key.ezactions.bundle.fib_gun": [
+      "bundle_fib_gun"
+    ],
+    "key.ezactions.bundle.fib_hook": [
+      "bundle_fib_hook"
+    ],
+    "key.ezactions.bundle.fib_turret": [
+      "bundle_fib_turret"
+    ],
+    "key.ezactions.bundle.fib_nuke": [
+      "bundle_fib_nuke"
+    ],
+    "key.ezactions.bundle.fib_rts": [
+      "bundle_fib_rts"
+    ],
+    "key.ezactions.bundle.fib_goety": [
+      "bundle_fib_goety"
+    ],
+    "key.ezactions.bundle.fib_vehicle": [
+      "bundle_fib_vehicle"
+    ],
+    "key.ezactions.bundle.fib_fungified": [
+      "bundle_fib_fungified"
+    ]
+  },
+  "prompts": {
+    "turret": [
+      [
+        "key.fib_mod.turret_reload",
+        "key.fib_prompt.reload"
+      ],
+      [
+        "key.fib_mod.turret_lock_target",
+        "key.fib_prompt.turret_lock"
+      ],
+      [
+        "key.fib_mod.turret_toggle_target_box",
+        "key.fib_prompt.turret_box"
+      ],
+      [
+        "key.fib_mod.turret_exit_manual",
+        "key.fib_prompt.exit_manual"
+      ],
+      [
+        "key.ezactions.bundle.fib_turret",
+        "key.fib_prompt.ctx_wheel"
+      ]
+    ],
+    "nuke_view": [
+      [
+        "key.fib_mod.nuke_topdown",
+        "key.fib_prompt.nuke_exit_view"
+      ],
+      [
+        "key.ezactions.bundle.fib_nuke",
+        "key.fib_prompt.ctx_wheel"
+      ]
+    ],
+    "nuke_item": [
+      [
+        "key.fib_mod.nuke_topdown",
+        "key.fib_prompt.nuke_topdown"
+      ],
+      [
+        "key.ezactions.bundle.fib_nuke",
+        "key.fib_prompt.ctx_wheel"
+      ]
+    ],
+    "rts": [
+      [
+        "key.rtsbuilding.rotate_shape",
+        "key.fib_prompt.rts_rotate"
+      ],
+      [
+        "key.rtsbuilding.quick_funnel",
+        "key.fib_prompt.rts_funnel"
+      ],
+      [
+        "key.rtsbuilding.open_craft_terminal",
+        "key.fib_prompt.rts_craft"
+      ],
+      [
+        "key.rtsbuilding.blueprint_cancel",
+        "key.fib_prompt.rts_cancel"
+      ],
+      [
+        "key.ezactions.bundle.fib_rts",
+        "key.fib_prompt.ctx_wheel"
+      ]
+    ],
+    "gun": [
+      [
+        "key.tacz.reload.desc",
+        "key.fib_prompt.reload"
+      ],
+      [
+        "key.tacz.melee.desc",
+        "key.fib_prompt.melee"
+      ],
+      [
+        "key.tacz.fire_select.desc",
+        "key.fib_prompt.fire_select"
+      ],
+      [
+        "key.tacz.refit.desc",
+        "key.fib_prompt.refit"
+      ],
+      [
+        "key.ezactions.bundle.fib_gun",
+        "key.fib_prompt.ctx_wheel"
+      ]
+    ],
+    "hook": [
+      [
+        "key.fib_mod.hook_mode_switch",
+        "key.fib_prompt.hook_mode"
+      ],
+      [
+        "key.fib_mod.hook_mining_toggle",
+        "key.fib_prompt.hook_mining"
+      ],
+      [
+        "key.fib_mod.hook_open_gui",
+        "key.fib_prompt.hook_gui"
+      ],
+      [
+        "key.fib_mod.hook_climb",
+        "key.fib_prompt.hook_climb"
+      ],
+      [
+        "key.ezactions.bundle.fib_hook",
+        "key.fib_prompt.ctx_wheel"
+      ]
+    ],
+    "goety_cast": [
+      [
+        "key.goeticlegacy.unholy_scrow_cast",
+        "key.fib_prompt.goety_cast"
+      ],
+      [
+        "key.goeticlegacy.phylactery_projection",
+        "key.fib_prompt.goety_proj"
+      ],
+      [
+        "key.goety.wand",
+        "key.fib_prompt.goety_wand"
+      ],
+      [
+        "key.goety.focusCircle",
+        "key.fib_prompt.goety_circle"
+      ],
+      [
+        "key.ezactions.bundle.fib_goety",
+        "key.fib_prompt.ctx_wheel"
+      ]
+    ],
+    "vehicle_goety": [
+      [
+        "key.goety.mount.roar",
+        "key.fib_prompt.mount_roar"
+      ],
+      [
+        "key.goety.mount.freeRoam",
+        "key.fib_prompt.mount_roam"
+      ],
+      [
+        "key.ezactions.bundle.fib_vehicle",
+        "key.fib_prompt.ctx_wheel"
+      ]
+    ],
+    "vehicle_aircraft": [
+      [
+        "key.immersive_aircraft.dismount",
+        "key.fib_prompt.dismount"
+      ],
+      [
+        "key.immersive_aircraft.boost",
+        "key.fib_prompt.boost"
+      ],
+      [
+        "key.ezactions.bundle.fib_vehicle",
+        "key.fib_prompt.ctx_wheel"
+      ]
+    ],
+    "vehicle_maid": [
+      [
+        "key.touhou_little_maid.dismount.desc",
+        "key.fib_prompt.dismount"
+      ],
+      [
+        "key.touhou_little_maid.stt_chat.desc",
+        "key.fib_prompt.maid_chat"
+      ],
+      [
+        "key.ezactions.bundle.fib_vehicle",
+        "key.fib_prompt.ctx_wheel"
+      ]
+    ],
+    "vehicle_other": [
+      [
+        "key.ezactions.bundle.fib_vehicle",
+        "key.fib_prompt.ctx_wheel"
+      ]
+    ],
+    "biomancy": [
+      [
+        "key.biomancy.main_hand_item_action",
+        "key.fib_prompt.biomancy_act"
+      ],
+      [
+        "key.ezactions.bundle.fib_main",
+        "key.fib_prompt.smart_wheel"
+      ]
+    ]
+  }
+}
