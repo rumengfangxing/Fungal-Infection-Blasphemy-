@@ -14,9 +14,9 @@
 				"&f面对菌群与维度强敌，光靠堆甲硬扛只会死得更慢一点。"
 				""
 				"&e【Spore 通用铁律】"
-				"&f1. &e寒冷是全局弱点&f：粉雪与雪球对绝大部分感染体造成 &e5 倍冰冻伤害&f；冻伤可减速、暂停进化计时、阻断死亡掉落气味囊，并&e直接禁用器官方块的被动再生 II&f。"
-				"&f2. &e硬度 ≥ 4 方块克制器官&f：黑曜石等硬度 ≥ 4 的方块会令大多数器官方块瞬间消失，并阻断原生主脑在其上召唤器官、阻断噬洞者穿墙挖掘。"
-				"&f3. &e优先击杀序&f：育囊(Womb) / 守望者(Vigil) → 蜂巢肿瘤(20分钟内) / 酗酒者 / 嚎叫者 → 主脑与灾变体。"
+				"&f1. &e寒冷是全局弱点&f：粉雪与雪球对绝大部分感染体造成 &e5 倍冰冻伤害&f；冻伤可减速、暂停进化计时、阻断死亡掉落毒气囊，并&e直接禁用器官方块的被动再生 II&f。"
+				"&f2. &e硬度 ≥ 4 方块克制器官&f：黑曜石等硬度 ≥ 4 的方块会令大多数器官方块瞬间消失，并阻断雏生联合心智在其上召唤器官、阻断噬袭魔穿墙挖掘。"
+				"&f3. &e优先击杀序&f：菌兽构建者 / 哨戒者 → 蜂巢肿瘤(20分钟内) / 酗酒者 / 咆哮者 → 雏生联合心智与灾变体。"
 				""
 				"&a提示：下方 6 个折叠档案夹覆盖 Spore 全层级及诡厄/薪火维度 Boss，点击标题即可按需展开查阅。"
 				"{\"text\": \"🔗 查看《百科 · 生态与真菌化》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B0B0100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 生态与真菌化》\"}}"
@@ -47,10 +47,10 @@
 		{
 			description: [
 				"&f最常见的基础感染体，在暗处 2–5 只成群生成。"
-				"&f积攒 1 点进化点并存活 5 分钟后，演化为&e骑士 / 破坏者 / 脑噬体 / 飞掠者&f。"
-				"&a提示：用雪球或寒冷武器击杀可阻断气味囊掉落并加速饥饿。"
+				"&f积攒 1 点进化点并存活 5 分钟后，演化为&e菌骑士 / 侵袭者 / 舔食者 / 邪灵&f。"
+				"&a提示：用雪球或寒冷武器击杀可阻断毒气囊掉落并加速饥饿。"
 			]
-			icon: "spore:inf_human_spawnegg"
+			icon: "spore:infected_human_spawnegg"
 			id: "4F1B0E0000000002"
 			rewards: [
 				{
@@ -75,7 +75,7 @@
 		}
 		{
 			description: [
-				"&f比寄染人类更耐打，演化方向为&e棘刺者 / 猎犬 / 清道夫&f。"
+				"&f比寄染人类更耐打，演化方向为&e棘刺者 / 潜猎兽 / 食腐鹫&f。"
 				"&a提示：冰冻伤害可直接绕过其早期护甲并暂停进化。"
 			]
 			icon: "spore:inf_husk_spawnegg"
@@ -103,7 +103,7 @@
 		}
 		{
 			description: [
-				"&f48 格超远索敌，水下自由呼吸且移速极快；演化为&e肿胀体 / 水妖&f。"
+				"&f48 格超远索敌，水下自由呼吸且移速极快；演化为&e深潜者 / 塞壬&f。"
 				"&a提示：切忌在水里与它缠斗，拉上岸用远程与寒冷处理。"
 			]
 			icon: "spore:inf_drowned_spawnegg"
@@ -131,7 +131,7 @@
 		}
 		{
 			description: [
-				"&f保留原群系衣物，演化为&e跃迁者 / 斩击者 / 喷吐者&f。"
+				"&f保留原群系衣物，演化为&e激跃者 / 鞭笞者 / 喷吐者&f。"
 				"&7生前卖你高价草方块，死后追着咬你，也算保持了职业一致性。"
 			]
 			icon: "spore:inf_villager_spawnegg"
@@ -148,12 +148,12 @@
 				{
 					entity: "spore:inf_villager"
 					id: "4F1B1E0000000005"
-					title: "击杀记录：寄染村民与行商"
+					title: "击杀记录：寄染村民与流浪商人"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e寄染村民与行商"
+			title: "&e寄染村民与流浪商人"
 			x: -1.5d
 			y: -1.0d
 		}
@@ -176,12 +176,12 @@
 				{
 					entity: "spore:inf_diseased_villager"
 					id: "4F1B1E0000000006"
-					title: "击杀记录：病疫寄染村民"
+					title: "击杀记录：菌染僵尸村民"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e病疫寄染村民"
+			title: "&e菌染僵尸村民"
 			x: 0.0d
 			y: -1.0d
 		}
@@ -216,8 +216,8 @@
 		}
 		{
 			description: [
-				"&f50% 持弩发射感染箭(5s)，常被跃迁者/暴徒扛在肩上当移动炮台。"
-				"&c警告：6% 概率为袭击队长，链接主脑后会演化成极危的&e先锋(Vanguard)&c！"
+				"&f50% 持弩发射感染箭(5s)，常被激跃者或蛮兽扛在肩上当移动炮台。"
+				"&c警告：6% 概率为袭击队长，链接雏生联合心智后会演化成极危的&e先兆者&c！"
 			]
 			icon: "spore:inf_pillager_spawnegg"
 			id: "4F1B0E0000000008"
@@ -233,18 +233,18 @@
 				{
 					entity: "spore:inf_pillager"
 					id: "4F1B1E0000000008"
-					title: "击杀记录：寄染掠夺者"
+					title: "击杀记录：寄染劫掠者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e寄染掠夺者"
+			title: "&e寄染劫掠者"
 			x: 3.0d
 			y: -1.0d
 		}
 		{
 			description: [
-				"&f演化为&e核怪 / 护卫者 / 冲锋者 / 石像鬼&f，并会将头盔与命名继承给石像鬼。"
+				"&f演化为&e纳克拉维 / 守护者 / 蛮兽 / 石像鬼&f，并会将头盔与命名继承给石像鬼。"
 				"&7看一眼它的名字——说不定是上一个没看任务书的倒霉蛋。"
 			]
 			icon: "spore:inf_player_spawnegg"
@@ -272,7 +272,7 @@
 		}
 		{
 			description: [
-				"&f分三种形态并 100% 定向进化：常规→&e导体&f、气罐→&e化学家&f、大衣→&e酗酒者&f。"
+				"&f分三种形态并 100% 定向进化：常规→&e导电者&f、气罐→&e药剂师&f、大衣→&e酗酒者&f。"
 				"&c警告：气罐变体受击有 20% 概率发出漏气声并在 &e3 秒后自爆（威力 2.5）&c！"
 				"&a提示：听到嘶嘶声立刻后撤，用寒冷绕过 6 点护甲。"
 			]
@@ -290,21 +290,21 @@
 				{
 					entity: "spore:inf_hazmat"
 					id: "4F1B1E000000000A"
-					title: "击杀记录：寄染科学家"
+					title: "击杀记录：寄染研究员"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e寄染科学家"
+			title: "&e寄染研究员"
 			x: 6.0d
 			y: -1.0d
 		}
 		{
 			description: [
-				"&f脚步声仅 15% 音量极易偷袭，近战可三斧劈碎满配钻石甲；超进化为&e掷斧者&f。"
+				"&f脚步声仅 15% 音量极易偷袭，近战可三斧劈碎满配钻石甲；超进化为&e铁斧投手&f。"
 				"&a提示：进化体在困难模式下共享&e单次承伤上限 1/3 血量&a与 20% 死亡 60 格警戒。"
 			]
-			icon: "spore:inf_vindicator_spawnegg"
+			icon: "spore:inf_vind_spawnegg"
 			id: "4F1B0E000000000B"
 			rewards: [
 				{
@@ -329,7 +329,7 @@
 		}
 		{
 			description: [
-				"&f低脚步声高爆发近战进化体，拥有穿刺/重锤/抓取/钻探等变体。"
+				"&f低脚步声高爆发近战进化体，拥有穿刺、重锤、抓取、钻探等变体。"
 				"&a提示：切忌近身换血，优先远程风筝并挂冻伤。"
 			]
 			icon: "spore:slasher_spawnegg"
@@ -346,21 +346,21 @@
 				{
 					entity: "spore:slasher"
 					id: "4F1B1E000000000C"
-					title: "击杀记录：斩击者"
+					title: "击杀记录：鞭笞者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e斩击者"
+			title: "&e鞭笞者"
 			x: -4.5d
 			y: 1.0d
 		}
 		{
 			description: [
-				"&f女巫进化体，近战附菌丝感染 II，&e无冷却双瓶回血&f；着火喝 8 分钟抗火，入水喝 3 分钟水肺。"
+				"&f寄染女巫进化体，近战附菌丝感染 II，&e无冷却双瓶回血&f；着火喝 8 分钟抗火，入水喝 3 分钟水肺。"
 				"&c警告：火焰对其完全无效，需用高爆发配合寒冷速杀。"
 			]
-			icon: "spore:mephitic_spawnegg"
+			icon: "spore:corrosive_sack"
 			id: "4F1B0E000000000D"
 			rewards: [
 				{
@@ -374,12 +374,12 @@
 				{
 					entity: "spore:mephitic"
 					id: "4F1B1E000000000D"
-					title: "击杀记录：毒瘴体"
+					title: "击杀记录：恶涎者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e毒瘴体"
+			title: "&e恶涎者"
 			x: -3.0d
 			y: 1.0d
 		}
@@ -402,18 +402,18 @@
 				{
 					entity: "spore:gorgon"
 					id: "4F1B1E000000000E"
-					title: "击杀记录：美杜莎"
+					title: "击杀记录：戈耳工"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e美杜莎"
+			title: "&e戈耳工"
 			x: -1.5d
 			y: 1.0d
 		}
 		{
 			description: [
-				"&f掠夺者进化体，会持续嚎叫&e召唤寄染人类与掠夺者增援&f。"
+				"&f寄染劫掠者进化体，会持续咆哮&e召唤寄染人类与寄染劫掠者增援&f。"
 				"&a提示：尸潮中的第一优先点杀目标，别等它把整条街都叫醒。"
 			]
 			icon: "spore:howler_spawnegg"
@@ -430,12 +430,12 @@
 				{
 					entity: "spore:howler"
 					id: "4F1B1E000000000F"
-					title: "击杀记录：嚎叫者"
+					title: "击杀记录：咆哮者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e嚎叫者"
+			title: "&e咆哮者"
 			x: 0.0d
 			y: 1.0d
 		}
@@ -444,7 +444,7 @@
 				"&f高空俯冲砸地造成范围伤害（最高 24 点）并使周围方块失去支撑塌方。"
 				"&a提示：&e站在水中可完全免疫其俯冲伤害与方块塌方&a，或在低矮室内反打。"
 			]
-			icon: "spore:gargoyle_spawnegg"
+			icon: "spore:wing_membrane"
 			id: "4F1B0E0000000010"
 			rewards: [
 				{
@@ -470,7 +470,7 @@
 		{
 			description: [
 				"&f免疫负面效果；蓄电发射雷击弹（10 雷伤 + 5s 燃烧，&e对铁傀儡造成 3 倍伤害&f）。"
-				"&a提示：别派铁傀儡去送人头；断视线可清蓄电，用寒冷+远程处理。"
+				"&a提示：别派铁傀儡去送人头；断视线可清蓄电，用寒冷与远程处理。"
 			]
 			icon: "spore:conductor_spawnegg"
 			id: "4F1B0E0000000011"
@@ -486,12 +486,12 @@
 				{
 					entity: "spore:conductor"
 					id: "4F1B1E0000000011"
-					title: "击杀记录：导体"
+					title: "击杀记录：导电者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e导体"
+			title: "&e导电者"
 			x: 3.0d
 			y: 1.0d
 		}
@@ -525,7 +525,7 @@
 		}
 		{
 			description: [
-				"&f实验室休眠舱产物：&e撕裂者&f(30 HP，100% 击退抗，10% 凋零 10s)；&e生物胶&f(50 HP/8 甲，体型越大越肉越慢)。"
+				"&f实验室休眠舱产物：&e突袭者&f(30 HP，100% 击退抗，10% 凋零 10s)；&e菌染憎恶&f(50 HP/8 甲，体型越大越肉越慢)。"
 				"&a提示：搜刮实验室时逐个唤醒，切勿一次性触发整排休眠舱。"
 			]
 			icon: "spore:lacerator_spawnegg"
@@ -542,12 +542,12 @@
 				{
 					entity: "spore:lacerator"
 					id: "4F1B1E0000000013"
-					title: "击杀记录：实验室 · 撕裂者 & 生物胶"
+					title: "击杀记录：实验室 · 突袭者与菌染憎恶"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e实验室 · 撕裂者 & 生物胶"
+			title: "&e实验室 · 突袭者与菌染憎恶"
 			x: 6.0d
 			y: 1.0d
 		}
@@ -570,18 +570,18 @@
 				{
 					entity: "spore:saugling"
 					id: "4F1B1E0000000014"
-					title: "击杀记录：实验室 · 潜箱幼体"
+					title: "击杀记录：实验室 · 畸尾婴"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e实验室 · 潜箱幼体"
+			title: "&e实验室 · 畸尾婴"
 			x: 7.5d
 			y: 1.0d
 		}
 		{
 			description: [
-				"&f由骑士超进化。每杀 1 单位 +1 攻（上限 30）；&e每掉 2 血 +1 甲（残血高达 21 甲）&f。"
+				"&f由菌骑士超进化。每杀 1 单位 +1 攻（上限 30）；&e每掉 2 血 +1 甲（残血高达 21 甲）&f。"
 				"&a提示：越残血越硬，必用破甲武器与冻伤收割，别让它拿周围生物叠杀敌数。"
 			]
 			icon: "spore:inquisitor_spawnegg"
@@ -598,12 +598,12 @@
 				{
 					entity: "spore:inquisitor"
 					id: "4F1B1E0000000015"
-					title: "击杀记录：审讯者"
+					title: "击杀记录：殉道者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e审讯者"
+			title: "&e殉道者"
 			x: -6.0d
 			y: 3.0d
 		}
@@ -612,7 +612,7 @@
 				"&f目标在 11 格内蓄力 2 秒释放大范围毒气（凋零 I + 虚弱 II + 感染 II + 标记 II）。"
 				"&a提示：&e佩戴防毒面具可完全免疫其毒气负面&a，或在 26 格外远程点杀。"
 			]
-			icon: "spore:brot_spawnegg"
+			icon: "spore:brotkatze_spawnegg"
 			id: "4F1B0E0000000016"
 			rewards: [
 				{
@@ -626,12 +626,12 @@
 				{
 					entity: "spore:brot"
 					id: "4F1B1E0000000016"
-					title: "击杀记录：面包猫"
+					title: "击杀记录：长舌魔"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e面包猫"
+			title: "&e长舌魔"
 			x: -4.5d
 			y: 3.0d
 		}
@@ -654,19 +654,19 @@
 				{
 					entity: "spore:wendigo"
 					id: "4F1B1E0000000017"
-					title: "击杀记录：温迪戈"
+					title: "击杀记录：林中鹿菌"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e温迪戈"
+			title: "&e林中鹿菌"
 			x: -3.0d
 			y: 3.0d
 		}
 		{
 			description: [
 				"&f高血高甲重装超进化体，水中可短距冲刺，杀敌自强化。"
-				"&a提示：绝不近身换血，用冻伤减速配合破甲/远程风筝。"
+				"&a提示：绝不近身换血，用冻伤减速配合破甲远程风筝。"
 			]
 			icon: "spore:ogre_spawnegg"
 			id: "4F1B0E0000000018"
@@ -710,12 +710,12 @@
 				{
 					entity: "spore:hvindicator"
 					id: "4F1B1E0000000019"
-					title: "击杀记录：掷斧者"
+					title: "击杀记录：铁斧投手"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e掷斧者"
+			title: "&e铁斧投手"
 			x: 0.0d
 			y: 3.0d
 		}
@@ -738,20 +738,20 @@
 				{
 					entity: "spore:vanguard"
 					id: "4F1B1E000000001A"
-					title: "击杀记录：先锋"
+					title: "击杀记录：先兆者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e先锋"
+			title: "&e先兆者"
 			x: 1.5d
 			y: 3.0d
 		}
 		{
 			description: [
-				"&f&e奔袭者(Scamper)&f存活满 10 分钟会原地变出 1–3 个菌丘，或杀 7 怪演化为&e宿主(Gastgeber)&f。"
-				"&f宿主平时中立，受击后扎根 600s 疯狂蔓延菌毯，近战附 10 倍巨额击退与感染 III。"
-				"&a提示：见到奔袭者必须立刻清掉，绝不留过 10 分钟。"
+				"&f&e窜扰者&f存活满 10 分钟会原地变出 1–3 个肉囊，或杀 7 怪演化为&e菌主&f。"
+				"&f菌主平时中立，受击后扎根 600s 疯狂蔓延菌毯，近战附 10 倍巨额击退与感染 III。"
+				"&a提示：见到窜扰者必须立刻清掉，绝不留过 10 分钟。"
 			]
 			icon: "spore:gastgaber_spawnegg"
 			id: "4F1B0E000000001B"
@@ -767,12 +767,12 @@
 				{
 					entity: "spore:gastgaber"
 					id: "4F1B1E000000001B"
-					title: "击杀记录：奔袭者 & 宿主"
+					title: "击杀记录：窜扰者与菌主"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e奔袭者 & 宿主"
+			title: "&e窜扰者与菌主"
 			x: 3.0d
 			y: 3.0d
 		}
@@ -781,7 +781,7 @@
 				"&f100% 击退抗性，&e免疫除腐蚀外一切负面&f，破坏硬度 ≤3 方块，但&e入水即沉&f。"
 				"&a提示：引到深水坑里它会直接沉底，用腐蚀负面与冰冻伤害绕过 10 点护甲。"
 			]
-			icon: "spore:inf_contruct_spawnegg"
+			icon: "spore:armor_plate"
 			id: "4F1B0E000000001C"
 			rewards: [
 				{
@@ -795,19 +795,19 @@
 				{
 					entity: "spore:inf_contruct"
 					id: "4F1B1E000000001C"
-					title: "击杀记录：寄染构装体"
+					title: "击杀记录：菌染构造体"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e寄染构装体"
+			title: "&e菌染构造体"
 			x: 4.5d
 			y: 3.0d
 		}
 		{
 			description: [
-				"&f陆地重装灾变体，破坏硬度 ≤5 方块；对其尾部造成 25% 血量伤害可&e断尾&f，断尾会独立在 4.1 格内蔓延菌毯。"
-				"&a提示：别躲石头碉堡；用破甲+冻伤，断尾后记得顺手清掉尾巴。"
+				"&f陆地重装灾变体，破坏硬度 ≤5 方块；对其尾部造成 25% 血量伤害可&e断尾&f，强袭魔之尾会独立在 4.1 格内蔓延菌毯。"
+				"&a提示：别躲石头碉堡；用破甲加冻伤，断尾后记得顺手清掉尾巴。"
 			]
 			icon: "spore:sieger_spawnegg"
 			id: "4F1B0E000000001D"
@@ -823,22 +823,22 @@
 				{
 					entity: "spore:sieger"
 					id: "4F1B1E000000001D"
-					title: "击杀记录：灾变 · 攻城者"
+					title: "击杀记录：灾变 · 强袭魔"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&6灾变 · 攻城者"
+			title: "&6灾变 · 强袭魔"
 			x: -6.0d
 			y: 5.0d
 		}
 		{
 			description: [
-				"&f水域灾变体，每分钟 128 格声呐扫描，吐出可&e直接砸碎船只&f的胆汁弹；断舌会分离出远程舔食者。"
+				"&f水域灾变体，每分钟 128 格声呐扫描，吐出可&e直接砸碎船只&f的胆汁弹；断舌会分离出远程舔舐者。"
 				"&c警告：绝不在船上开打！"
 				"&a提示：&e把它引上陆地&a——岸上爬行极慢，先断舌废远程再收割。"
 			]
-			icon: "spore:gazenbreacher_spawnegg"
+			icon: "spore:gazen_spawnegg"
 			id: "4F1B0E000000001E"
 			rewards: [
 				{
@@ -852,21 +852,21 @@
 				{
 					entity: "spore:gazenbreacher"
 					id: "4F1B1E000000001E"
-					title: "击杀记录：灾变 · 凝视破壁者"
+					title: "击杀记录：灾变 · 凝袭魔"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&6灾变 · 凝视破壁者"
+			title: "&6灾变 · 凝袭魔"
 			x: -4.5d
 			y: 5.0d
 		}
 		{
 			description: [
-				"&f空中飞艇灾变体，对你处于其 &e10×10 正下方&f 时空投 16 威力无敌肿瘤核弹；击杀 50 单位后进入超频。"
+				"&f空中飞艇灾变体，对你处于其 &e10×10 正下方&f 时空投 16 威力无敌瘤弹；击杀 50 单位后进入超频。"
 				"&a提示：绝不站在它正下方！&e狙击侧炮享受 ×3.2 倍伤害，嘴部享受 ×2.7 倍伤害&a。"
 			]
-			icon: "spore:hindenburg_spawnegg"
+			icon: "spore:hinden_spawnegg"
 			id: "4F1B0E000000001F"
 			rewards: [
 				{
@@ -880,12 +880,12 @@
 				{
 					entity: "spore:hindenburg"
 					id: "4F1B1E000000001F"
-					title: "击杀记录：灾变 · 兴登堡"
+					title: "击杀记录：灾变 · 菌械空堡"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&6灾变 · 兴登堡"
+			title: "&6灾变 · 菌械空堡"
 			x: -3.0d
 			y: 5.0d
 		}
@@ -909,18 +909,18 @@
 				{
 					entity: "spore:howitzer"
 					id: "4F1B1E0000000020"
-					title: "击杀记录：灾变 · 榴弹炮"
+					title: "击杀记录：灾变 · 菌械重炮"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&6灾变 · 榴弹炮"
+			title: "&6灾变 · 菌械重炮"
 			x: -1.5d
 			y: 5.0d
 		}
 		{
 			description: [
-				"&f高速钻地沙虫，挖掘硬度 ≤3 方块并在新目标点种下 1 阶菌丘，吃矿提升呕吐伤害。"
+				"&f高速钻地沙虫，挖掘硬度 ≤3 方块并在新目标点种下 1 阶肉囊，吃矿提升呕吐伤害。"
 				"&a提示：&e集火粉红肉质节段享受 ×2.5 倍伤害&a；站在硬度 >3 方块（如黑曜石）上可彻底阻断它钻地与穿墙索敌！"
 			]
 			icon: "spore:hohlfresser_spawnegg"
@@ -937,12 +937,12 @@
 				{
 					entity: "spore:hohlfresser"
 					id: "4F1B1E0000000021"
-					title: "击杀记录：灾变 · 噬洞者"
+					title: "击杀记录：灾变 · 噬袭魔"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&6灾变 · 噬洞者"
+			title: "&6灾变 · 噬袭魔"
 			x: 0.0d
 			y: 5.0d
 		}
@@ -965,12 +965,12 @@
 				{
 					entity: "spore:kraken"
 					id: "4F1B1E0000000022"
-					title: "击杀记录：灾变 · 克拉肯"
+					title: "击杀记录：灾变 · 沉渊魔"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&6灾变 · 克拉肯"
+			title: "&6灾变 · 沉渊魔"
 			x: 1.5d
 			y: 5.0d
 		}
@@ -979,7 +979,7 @@
 				"&f基础身板最硬的水生灾变体，非空中灾变体每击杀 1 单位永久 +1 护甲（无上限）。"
 				"&a提示：切勿深海近战，利用冻伤与破甲远程风筝。"
 			]
-			icon: "spore:leviathan_spawnegg"
+			icon: "spore:mutated_heart"
 			id: "4F1B0E0000000023"
 			rewards: [
 				{
@@ -993,18 +993,18 @@
 				{
 					entity: "spore:leviathan"
 					id: "4F1B1E0000000023"
-					title: "击杀记录：灾变 · 利维坦"
+					title: "击杀记录：灾变 · 破舰魔"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&6灾变 · 利维坦"
+			title: "&6灾变 · 破舰魔"
 			x: 3.0d
 			y: 5.0d
 		}
 		{
 			description: [
-				"&f&e菌丘(Mound)&f随年龄(1–4)扩散感染与掉落倍率；&e育囊(Womb)&f吞噬生物积满 100 生物质即&e孵化灾变体&f。"
+				"&f&e肉囊&f随年龄(1–4)扩散感染与掉落倍率；&e菌兽构建者&f吞噬生物积满 100 生物质即&e孵化灾变体&f。"
 				"&a提示：两者出土瞬间即可挨打！趁 1–2 阶用冻伤（禁被动再生 II）第一时间拆掉。"
 			]
 			icon: "spore:mound_spawnegg"
@@ -1016,23 +1016,23 @@
 					xp: 25
 				}
 			]
-			subtitle: "菌丘 20–80 HP · 育囊 30–60 HP"
+			subtitle: "肉囊 20–80 HP · 构建者 30–60 HP"
 			tasks: [
 				{
 					entity: "spore:mound"
 					id: "4F1B1E0000000024"
-					title: "击杀记录：菌丘 & 育囊"
+					title: "击杀记录：肉囊与菌兽构建者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e菌丘 & 育囊"
+			title: "&e肉囊与菌兽构建者"
 			x: -6.0d
 			y: 7.0d
 		}
 		{
 			description: [
-				"&f发现目标即发动三波&e守望者袭击（第 3 波必刷超进化体）&f，灾变体半血也会召它；100% 掉守望者之眼。"
+				"&f发现目标即发动三波&e哨戒袭击（第 3 波必刷超进化体）&f，灾变体半血也会召它；100% 掉警戒之眼。"
 				"&c警告：战场第一高危靶子，见到立刻优先秒杀！"
 			]
 			icon: "spore:vigil_spawnegg"
@@ -1049,18 +1049,18 @@
 				{
 					entity: "spore:vigil"
 					id: "4F1B1E0000000025"
-					title: "击杀记录：守望者"
+					title: "击杀记录：哨戒者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e守望者"
+			title: "&e哨戒者"
 			x: -4.5d
 			y: 7.0d
 		}
 		{
 			description: [
-				"&f&e拥抱者&f会被主脑直接刷在你头顶，反向击退拉人+压制爬行（被抓立刻按 &eShift 脱离&f，肋骨格挡时远程仅 1/4 伤）；&e篡夺者&f则是发射 12 伤燃烧/腐蚀弹的固定狙击塔。"
+				"&f&e恒守者&f会被雏生联合心智直接刷在你头顶，反向击退拉人并压制爬行（被抓立刻按 &eShift 脱离&f，肋骨格挡时远程仅 1/4 伤）；&e僭主者&f则是发射 12 伤燃烧/腐蚀弹的固定狙击塔。"
 				"&a提示：硬度 ≥4 地面可令其瞬间消失。"
 			]
 			icon: "spore:umarmed_spawnegg"
@@ -1077,19 +1077,19 @@
 				{
 					entity: "spore:umarmed"
 					id: "4F1B1E0000000026"
-					title: "击杀记录：拥抱者 & 篡夺者"
+					title: "击杀记录：恒守者与僭主者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e拥抱者 & 篡夺者"
+			title: "&e恒守者与僭主者"
 			x: -3.0d
 			y: 7.0d
 		}
 		{
 			description: [
-				"&f分别负责施法雷火、给菌群加 Buff、以及刷怪；主脑神经网络会根据它们的表现强化对应召唤。"
-				"&a提示：血量很薄（幻术囊仅 35 HP），进场先点掉辅助囊再打主脑。"
+				"&f分别负责施法雷火、给菌群加 Buff、以及刷怪；雏生联合心智神经网络会根据它们的表现强化对应召唤。"
+				"&a提示：血量很薄（妄念魔仅 35 HP），进场先点掉辅助器官再打主脑。"
 			]
 			icon: "spore:delusioner_spawnegg"
 			id: "4F1B0E0000000027"
@@ -1100,26 +1100,26 @@
 					xp: 25
 				}
 			]
-			subtitle: "35 HP 起 · 主脑辅助器官"
+			subtitle: "35 HP 起 · 心智辅助器官"
 			tasks: [
 				{
 					entity: "spore:delusioner"
 					id: "4F1B1E0000000027"
-					title: "击杀记录：幻术囊 / 酿造囊 / 储藏囊"
+					title: "击杀记录：妄念魔 / 酿毒体 / 保育体"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&e幻术囊 / 酿造囊 / 储藏囊"
+			title: "&e妄念魔 / 酿毒体 / 保育体"
 			x: -1.5d
 			y: 7.0d
 		}
 		{
 			description: [
-				"&f8×8×8 内残留 ≥4 个脑骸即生成并弹出 &e\"Regrowth...\"&f；每 5 分钟 40 格喷发感染（&e会堵死 CDU&f），&e20 分钟后直接长成新原生主脑&f！"
+				"&f8×8×8 内残留 ≥4 个脑组织残块即生成并弹出 &e\"Regrowth...\"&f；每 5 分钟 40 格喷发感染（&e会堵死 CDU&f），&e20 分钟后直接长成新雏生联合心智&f！"
 				"&c警告：看到 Regrowth 提示立刻全图搜杀，别等它二次发育。"
 			]
-			icon: "spore:hivetumor_spawnegg"
+			icon: "spore:tumor"
 			id: "4F1B0E0000000028"
 			rewards: [
 				{
@@ -1128,7 +1128,7 @@
 					xp: 25
 				}
 			]
-			subtitle: "20 分钟重生新主脑"
+			subtitle: "20 分钟重生新雏生联合心智"
 			tasks: [
 				{
 					entity: "spore:hivetumor"
@@ -1145,7 +1145,7 @@
 		{
 			description: [
 				"&f废土菌潮的总司令，拥有 16 神经元网络，每 10 秒自适应召唤 1–4 个器官方块。"
-				"&a提示：主脑只能在&e连续 4 格高且硬度 <4&a的地面刷器官——&e在黑曜石平台或高空作战可直接废掉它的器官召唤&a！击杀后务必清理所有&e脑骸&a防止再生。"
+				"&a提示：它只能在&e连续 4 格高且硬度 <4&a的地面刷器官——&e在黑曜石平台或高空作战可直接废掉它的器官召唤&a！击杀后务必清理所有&e脑组织残块&a防止再生。"
 				"{\"text\": \"🔗 前往《佣兵》主脑斩首悬赏（奖《天启》）\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000007\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》主脑斩首悬赏（奖《天启》）\"}}"
 			]
 			icon: "spore:brain_remnants"
@@ -1162,12 +1162,12 @@
 				{
 					entity: "spore:proto"
 					id: "4F1B1E0000000029"
-					title: "击杀记录：原生主脑"
+					title: "击杀记录：雏生联合心智"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&6原生主脑"
+			title: "&6雏生联合心智"
 			x: 1.5d
 			y: 7.0d
 		}
@@ -1221,12 +1221,12 @@
 				{
 					entity: "goety:apostle"
 					id: "4F1B1E000000002B"
-					title: "击杀记录：下界 · 使徒 & 亚波伦"
+					title: "击杀记录：下界 · 使徒与亚波伦"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&6下界 · 使徒 & 亚波伦"
+			title: "&6下界 · 使徒与亚波伦"
 			x: -4.5d
 			y: 9.0d
 		}
@@ -1425,12 +1425,12 @@
 				{
 					entity: "torchesbecomesunlight:red"
 					id: "4F1B1E0000000032"
-					title: "击杀记录：主世界 · 红刀 & 追猎者"
+					title: "击杀记录：主世界 · 红刀与追猎者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "&6主世界 · 红刀 & 追猎者"
+			title: "&6主世界 · 红刀与追猎者"
 			x: 6.0d
 			y: 9.0d
 		}
@@ -1440,7 +1440,7 @@
 				"&a提示：拉满穿甲、减伤与机动再挑战，别在狭小掩体里和这尊铁塔硬拼。"
 				"{\"text\": \"🔗 前往《佣兵》爱国者挑战\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000027\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》爱国者挑战\"}}"
 			]
-			icon: "torchesbecomesunlight:patriot"
+			icon: "minecraft:shield"
 			id: "4F1B0E0000000033"
 			rewards: [
 				{

@@ -136,7 +136,7 @@
 			y: 0.5d
 		}
 		{
-			description: [ "主轴：战术枪械与近战、锻造之艺、T0–T4 地牢突击与斩首原生主脑。", "", "所属去处：第一组 · 人类社会内。", "", "{\"text\":\"🔗 直达《佣兵》佣兵里程碑\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《佣兵》佣兵里程碑\"}}" ]
+			description: [ "主轴：战术枪械与近战、锻造之艺、T0–T4 地牢突击与斩首雏生联合心智。", "", "所属去处：第一组 · 人类社会内。", "", "{\"text\":\"🔗 直达《佣兵》佣兵里程碑\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《佣兵》佣兵里程碑\"}}" ]
 			icon: "minecraft:blade_pottery_sherd"
 			id: "4F1B090200000005"
 			shape: "circle"

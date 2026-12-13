@@ -293,7 +293,7 @@
 			dependencies: [ "6B3C7C86BDB80F2D", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
-				"- &e第 1~9 天&r为黄金窗口期；&4第 10 天正午&r原生主脑苏醒并开始扩张菌域。"
+				"- &e第 1~9 天&r为黄金窗口期；&4第 10 天正午&r雏生联合心智苏醒并开始扩张菌域。"
 				"- 优先沿死城沥青路转移，先清 &aT0/T1 地牢&r与厂房/超市/楼顶物资箱。"
 				""
 				"{\"text\":\"🔗 进入五幕主线 · 灾变纪年\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"}}"
@@ -377,7 +377,7 @@
 				}
 			]
 			shape: "gear"
-			subtitle: "工程师工作台 & 科学家实验台"
+			subtitle: "工程师工作台与科学家实验台"
 			tasks: [
 				{
 					id: "4F1B300300000001"
