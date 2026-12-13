@@ -4,7 +4,7 @@ ServerEvents.recipes(event => {
         "ritual_type": "goety:craft",
         "activation_item": 
         {
-                "type": "forge:nbt",
+                "type": "forge:partial_nbt",
                 "item": "patchouli:guide_book",
                 "nbt": "{\"patchouli:book\":\"goety:black_book\"}"
        },
@@ -16,7 +16,7 @@ ServerEvents.recipes(event => {
                 "item": "minecraft:compass"
             },
             {
-                "type": "forge:nbt",
+                "type": "forge:partial_nbt",
                 "item": "minecraft:potion",
                 "nbt": "{Potion:\"minecraft:water\"}"
             },

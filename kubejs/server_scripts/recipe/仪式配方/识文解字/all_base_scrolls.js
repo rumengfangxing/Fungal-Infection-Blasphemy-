@@ -9,7 +9,7 @@
 
 ServerEvents.recipes(event => {
     const BLACK_BOOK = {
-        "type": "forge:nbt",
+        "type": "forge:partial_nbt",
         "item": "patchouli:guide_book",
         "nbt": "{\"patchouli:book\":\"goety:black_book\"}"
     }

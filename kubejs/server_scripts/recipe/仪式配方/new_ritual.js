@@ -1,6 +1,6 @@
 GoetyEvents.registerRitual(event => {
      event.create('infect', ritual => {
-        ritual.range = 32;
+        ritual.range = 12;
         ritual.blocks = [
             '2x spore:brain_remnants',
             'spore:zoaholic',
@@ -12,7 +12,7 @@ GoetyEvents.registerRitual(event => {
         ritual.setJeiIcon('spore:brain_remnants');  //菌染仪式
     });
     event.create('star', ritual => {
-        ritual.range = 32;
+        ritual.range = 12;
         ritual.blocks = [
             '12x enigmaticlegacy:astral_block',
             '16x create:experience_block'
@@ -20,14 +20,14 @@ GoetyEvents.registerRitual(event => {
         ritual.setJeiIcon('enigmaticlegacy:star_fabric');  //星辰仪式
     });
     event.create('research', ritual => {
-        ritual.range = 32;
+        ritual.range = 12;
         ritual.blocks = [
             'minecraft:lectern'
         ];
         ritual.setJeiIcon('minecraft:writable_book');  //识文解字
     });
     event.create('basic', ritual => {
-        ritual.range = 32;
+        ritual.range = 12;
         ritual.blocks = [
             'goety:cursed_cage'
         ];
