@@ -1,3381 +1,1468 @@
 {
-	autofocus_id: "6DF33AE4E834E3DF"
+	autofocus_id: "4F1B0E0000000001"
 	default_hide_dependency_lines: false
-	default_quest_shape: "none"
+	default_quest_shape: ""
 	filename: "4"
 	group: "21B93F40B013EE45"
-	icon: "spore:blomfung"
-	id: "02437E89F876B63D"
-	images: [
-		{
-			click: "#20DC23526C216C66"
-			height: 1.0d
-			hover: [ "初级感染体" ]
-			id: "55AE16B45AB81BD8"
-			image: "minecraft:item/light_01"
-			rotation: 0.0d
-			width: 1.0d
-			x: -7.0d
-			y: -4.5d
-		}
-		{
-			click: "#3ED059FC7DD31728"
-			height: 3.0d
-			id: "3C819C682F17B720"
-			image: "spore:textures/gui/creatures/infected_human_2.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -5.0d
-			y: -4.5d
-		}
-		{
-			click: "#4DD0B93CD0BC1A90"
-			height: 3.0d
-			id: "57E501F0C4713A88"
-			image: "spore:textures/gui/creatures/infected_husk.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -3.0d
-			y: -4.5d
-		}
-		{
-			click: "#120D67E806A46982"
-			height: 3.0d
-			id: "3F08276A894C00F0"
-			image: "spore:textures/gui/creatures/infected_drowned.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -1.0d
-			y: -4.5d
-		}
-		{
-			click: "#7778F75E6438FA4D"
-			height: 1.0d
-			hover: [ "进化体" ]
-			id: "771E33D321C2C8CC"
-			image: "minecraft:item/light_02"
-			rotation: 0.0d
-			width: 1.0d
-			x: -7.0d
-			y: 0.0d
-		}
-		{
-			click: "#702FAB67ACBA14D9"
-			height: 1.0d
-			hover: [ "实验体" ]
-			id: "30F4D2C4C6769F82"
-			image: "minecraft:item/light_03"
-			rotation: 0.0d
-			width: 1.0d
-			x: -7.0d
-			y: 8.5d
-		}
-		{
-			click: "#71137828580DA929"
-			height: 3.0d
-			id: "26F542B9B1613693"
-			image: "spore:textures/gui/creatures/knight.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -5.0d
-			y: 0.0d
-		}
-		{
-			click: "#15EDC17CEFDA62A8"
-			height: 3.0d
-			id: "2797BDE54F77F4DC"
-			image: "spore:textures/gui/creatures/griefer.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -3.0d
-			y: 0.0d
-		}
-		{
-			click: "#21C18302E4855938"
-			height: 3.0d
-			id: "0F82C8F421D3507B"
-			image: "spore:textures/gui/creatures/braio.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -1.0d
-			y: 0.0d
-		}
-		{
-			click: "#03BA165BA4B9DF2D"
-			height: 3.0d
-			id: "754D48E80E5B43DF"
-			image: "spore:textures/gui/creatures/infected_villager.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 1.0d
-			y: -4.5d
-		}
-		{
-			click: "#303489D05F73C24E"
-			height: 3.0d
-			id: "1A4BCDE51A520DB8"
-			image: "spore:textures/gui/creatures/infected_diseased_villager.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 3.0d
-			y: -4.5d
-		}
-		{
-			click: "#5E66CDEA3E718429"
-			height: 3.0d
-			id: "2B57169AA2EC976E"
-			image: "spore:textures/gui/creatures/infected_wandering_trader.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 5.0d
-			y: -4.5d
-		}
-		{
-			click: "#44772647380AAAA4"
-			height: 3.0d
-			id: "53D4DCD6ADABCFE5"
-			image: "spore:textures/gui/creatures/busser.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 1.0d
-			y: 0.0d
-		}
-		{
-			click: "#46C51DA4D572201E"
-			height: 3.0d
-			id: "02579DCED5658A35"
-			image: "spore:textures/gui/creatures/infected_witch.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 7.0d
-			y: -4.5d
-		}
-		{
-			click: "#6A653FB96099BC18"
-			height: 3.0d
-			id: "527F17D03B998513"
-			image: "spore:textures/gui/creatures/infected_pillager.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 9.0d
-			y: -4.5d
-		}
-		{
-			click: "#1DD8F1D883A7286C"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "67EE976EBD73D2A4"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 19.5d
-			y: 0.0d
-		}
-		{
-			click: "#0461DCB29A6D4A5C"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "4EFA48D08986E295"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 19.5d
-			y: 4.5d
-		}
-		{
-			click: "#205ABA889BEB2CB6"
-			height: 3.0d
-			id: "771FCFD89FF63B27"
-			image: "spore:textures/gui/creatures/spitter.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 9.5d
-			y: 0.0d
-		}
-		{
-			click: "#552CE817452F4853"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "5123F12C8DF89E78"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -3.0d
-			y: 4.5d
-		}
-		{
-			click: "#6CA75C105F9E00A0"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "54059285170CB2F5"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 11.5d
-			y: 0.0d
-		}
-		{
-			click: "#79F9D503CECC0CF7"
-			height: 3.0d
-			id: "183567ACF40B5900"
-			image: "spore:textures/gui/creatures/infected_scientist.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 11.0d
-			y: -4.5d
-		}
-		{
-			click: "#668289628F1EAA2D"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "6ED8172CA6B48717"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 13.5d
-			y: 0.0d
-		}
-		{
-			click: "#27FF6D2C9C896074"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "0D88C2C6520D10B7"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 15.5d
-			y: 0.0d
-		}
-		{
-			click: "#01BC84E6D7B66CB6"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "0DEDB89AF13AEF3A"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 17.5d
-			y: 0.0d
-		}
-		{
-			click: "#55EA16EE01C33595"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "535188FC79FD2D83"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -5.0d
-			y: 4.5d
-		}
-		{
-			click: "#124354C43CB39CC2"
-			height: 3.0d
-			id: "365CA4BD3E22B0A9"
-			image: "spore:textures/gui/creatures/inebriator.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 7.5d
-			y: 0.0d
-		}
-		{
-			click: "#27E06BDD502C0D36"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "350AC776CEE77F0B"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -1.0d
-			y: 4.5d
-		}
-		{
-			click: "#59B09317C0E1E9A4"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "40DFA6E1E00E9954"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 1.0d
-			y: 4.5d
-		}
-		{
-			click: "#38B7A082F5BD615A"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "3FEC637C3EC425DE"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 3.0d
-			y: 4.5d
-		}
-		{
-			click: "#46E3166B529E8BF1"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "36D8B2677C72EF13"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 5.0d
-			y: 4.5d
-		}
-		{
-			click: "#6795E71F98EB667A"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "78BA0208C0A87928"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 7.5d
-			y: 4.5d
-		}
-		{
-			click: "#4F6DE2028AE4986F"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "60908020FDA10888"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 9.5d
-			y: 4.5d
-		}
-		{
-			click: "#7219E1A18B3188F7"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "02E475997F2DE21E"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 11.5d
-			y: 4.5d
-		}
-		{
-			click: "#2CDFB97CD2DF9674"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "2AF2262EA26C2715"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 13.5d
-			y: 4.5d
-		}
-		{
-			click: "#3C77FC7084756248"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "2F4822FAEDD6AE9C"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 15.5d
-			y: 4.5d
-		}
-		{
-			click: "#12481A7F0AB7A78D"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "764B5E9A1F8A136E"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 17.5d
-			y: 4.5d
-		}
-		{
-			click: "#2BE2DD070614F8B4"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "3911AD4A467D500C"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 13.0d
-			y: -4.5d
-		}
-		{
-			click: "#677E32EBD2D397E9"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "7E2B700AD3B0DDBD"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -5.0d
-			y: 8.5d
-		}
-		{
-			click: "#2BA3D8570D4D942D"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "124E2C4593246790"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -3.0d
-			y: 8.5d
-		}
-		{
-			click: "#7DA44B9FE6FAA345"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "18AC97887F9ED2C7"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -1.0d
-			y: 8.5d
-		}
-		{
-			click: "#2A81BDE9BEF047E5"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "44E16C42E19A018F"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 1.0d
-			y: 8.5d
-		}
-		{
-			click: "#2F026AB65C4BD9EF"
-			height: 1.0d
-			hover: [ "超进化" ]
-			id: "0CE1E5B65B615408"
-			image: "minecraft:item/light_04"
-			rotation: 0.0d
-			width: 1.0d
-			x: -7.0d
-			y: 12.5d
-		}
-		{
-			click: "#5FC1D28759F90EA8"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "0536F1C466ED561A"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -5.0d
-			y: 12.5d
-		}
-		{
-			click: "#18953BC7A627A52F"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "1637F0A23EE6A02F"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -3.0d
-			y: 12.5d
-		}
-		{
-			click: "#7C7144EF7F99FDBE"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "5E0E25B02D646E41"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -1.0d
-			y: 12.5d
-		}
-		{
-			click: "#2533F78383A69B82"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "5677A2423300D134"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 1.0d
-			y: 12.5d
-		}
-		{
-			click: "#359D27EED45A823C"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "0D40FFC4DA5B1A21"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 3.0d
-			y: 12.5d
-		}
-		{
-			click: "#19DBB91362E1E597"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "1FB277D6C1936CB9"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 5.0d
-			y: 12.5d
-		}
-		{
-			click: "#719B4AF0BF39BFCD"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "261983FEEA43A85A"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 7.0d
-			y: 12.5d
-		}
-		{
-			click: "#7B3DACEE52BDDF2D"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "7173C731D2071B13"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 9.0d
-			y: 12.5d
-		}
-		{
-			click: "#570B05FF2BE49F49"
-			height: 3.0d
-			id: "3F9D479A979C54A4"
-			image: "spore:textures/gui/creatures/infected_vindicator.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 3.0d
-			y: 0.0d
-		}
-		{
-			click: "#48E7F311D1E186D3"
-			height: 3.0d
-			id: "5B1A191D91E29B24"
-			image: "spore:textures/gui/creatures/infected_evoker.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 5.0d
-			y: 0.0d
-		}
-		{
-			click: "#5C569FE84AFBD6CE"
-			height: 1.0d
-			hover: [ "类器官体" ]
-			id: "69EDDB232575CF06"
-			image: "minecraft:item/light_05"
-			rotation: 0.0d
-			width: 1.0d
-			x: -7.0d
-			y: 16.5d
-		}
-		{
-			click: "#387568DBB70EE040"
-			height: 1.0d
-			hover: [ "未知" ]
-			id: "1D6C36294EEE209E"
-			image: "minecraft:item/light_06"
-			rotation: 0.0d
-			width: 1.0d
-			x: -7.0d
-			y: 21.0d
-		}
-		{
-			click: "#60FE505BE02A63F4"
-			height: 1.0d
-			hover: [ "灾厄级造物" ]
-			id: "6B672A2D65734600"
-			image: "minecraft:item/light_07"
-			rotation: 0.0d
-			width: 1.0d
-			x: -7.0d
-			y: 26.0d
-		}
-		{
-			click: "#4F0BFEB87A3CF662"
-			height: 3.0d
-			id: "4F23B0365BEE8732"
-			image: "spore:textures/gui/creatures/mound.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -5.0d
-			y: 16.5d
-		}
-		{
-			click: "#4F3F6DBFFC3D2212"
-			height: 3.0d
-			id: "3A10455138A2A085"
-			image: "spore:textures/gui/creatures/vigil.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -2.0d
-			y: 16.5d
-		}
-		{
-			click: "#76468478F8C3E45E"
-			height: 3.0d
-			id: "365CFFC515793BA3"
-			image: "spore:textures/gui/creatures/umarmer.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 1.0d
-			y: 16.5d
-		}
-		{
-			click: "#0F9DB9D9089D5387"
-			height: 3.0d
-			id: "354C6C9F35D9B78F"
-			image: "spore:textures/gui/creatures/usurper.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 3.5d
-			y: 16.5d
-		}
-		{
-			click: "#10E7F351B265E927"
-			height: 3.0d
-			id: "53D02E382A5D89C2"
-			image: "spore:textures/gui/creatures/verwahrung.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 6.0d
-			y: 16.5d
-		}
-		{
-			click: "#137D087D93FF17E8"
-			height: 6.0d
-			id: "70C1DCD2CEED235C"
-			image: "spore:textures/gui/creatures/proto_hivemind.png"
-			rotation: 0.0d
-			width: 6.0d
-			x: 22.5d
-			y: 16.5d
-		}
-		{
-			click: "#0474C1CC84DDC03C"
-			height: 3.0d
-			id: "369FE905CEF7FAF8"
-			image: "spore:textures/gui/creatures/womb.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 9.0d
-			y: 16.5d
-		}
-		{
-			click: "#3A2E7B14EE05821B"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "38D1DE6E901BDAA0"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 12.0d
-			y: 16.5d
-		}
-		{
-			click: "#6841AD95CDA59BC6"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "777280B5C72A6271"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 15.0d
-			y: 16.5d
-		}
-		{
-			click: "#00E031AD91584621"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "2C0D5DDAE2C4D237"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 18.0d
-			y: 16.5d
-		}
-		{
-			height: 1.0d
-			hover: [ "氛围组(属于未知)" ]
-			id: "64F75EAA76AFEB49"
-			image: "minecraft:item/light_00"
-			rotation: 0.0d
-			width: 1.0d
-			x: 9.5d
-			y: 21.0d
-		}
-		{
-			click: "#26AD9FDECCCEAFD8"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "1611F67343682920"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -3.0d
-			y: 21.0d
-		}
-		{
-			click: "#3172A314E8C1E53F"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "11F19DA855D8C741"
-			image: "spore:textures/gui/creatures/scamper.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -5.0d
-			y: 21.0d
-		}
-		{
-			click: "#24B9A01F1D0FEC89"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "2E4963AEA5B06307"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -1.0d
-			y: 21.0d
-		}
-		{
-			click: "#2DC28E0DA848F68C"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "15DBC64E7AFC80E0"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 1.0d
-			y: 21.0d
-		}
-		{
-			click: "#5EF29C6B3CADA684"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "0B17A424D9E3D2CE"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 3.0d
-			y: 21.0d
-		}
-		{
-			click: "#037B894D768094F3"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "43C6D17494CE1E84"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 5.0d
-			y: 21.0d
-		}
-		{
-			click: "#7CA8D8002F4B431F"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "03FFCAAD09CFF24F"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 7.0d
-			y: 21.0d
-		}
-		{
-			click: "#198706E5988758F2"
-			height: 2.0d
-			id: "2ADBD898A533CE7E"
-			image: "spore:item/illusion"
-			rotation: 0.0d
-			width: 2.0d
-			x: 11.5d
-			y: 21.5d
-		}
-		{
-			click: "#480B5609288ED647"
-			height: 2.0d
-			id: "588F4022261423BC"
-			image: "spore:item/bottle_scent"
-			rotation: 0.0d
-			width: 2.0d
-			x: 14.5d
-			y: 21.5d
-		}
-		{
-			click: "#261E297B5D53D62F"
-			height: 3.0d
-			id: "248E542868A00C0E"
-			image: "spore:textures/gui/creatures/howitzer.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -4.5d
-			y: 26.0d
-		}
-		{
-			click: "#1D3D7A66A94B94FF"
-			height: 3.0d
-			id: "38CFC2664F6EFC89"
-			image: "spore:textures/gui/creatures/hindenburg.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -1.0d
-			y: 26.0d
-		}
-		{
-			click: "#747E747A10836F4D"
-			height: 3.0d
-			id: "17600E38F696409A"
-			image: "spore:textures/gui/creatures/hohlfresser.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 2.5d
-			y: 26.0d
-		}
-		{
-			click: "#239A6E91C88D7845"
-			height: 3.0d
-			id: "64750CAD449E3AD4"
-			image: "spore:textures/gui/creatures/sieger_border.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 6.0d
-			y: 26.0d
-		}
-		{
-			click: "#186CC1829F130E0B"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "6941533034184563"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 13.0d
-			y: 26.0d
-		}
-		{
-			click: "#249504C731CCFBE0"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "02239AA4A8CEADCC"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 9.5d
-			y: 26.0d
-		}
-		{
-			click: "#3C5D4F5E7A2C0026"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "6946E3A009AB6021"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 16.5d
-			y: 26.0d
-		}
-		{
-			click: "#14C206048602E82D"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "591CB9D43728EFAF"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 20.0d
-			y: 26.0d
-		}
-		{
-			click: "#25DFDEB898AD932A"
-			height: 3.0d
-			hover: [ "图像未记录在案..." ]
-			id: "58429E8F810D4EE6"
-			image: "fzzy_config:textures/gui/sprites/widget/decoration/question.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: 23.5d
-			y: 26.0d
-		}
-	]
+	icon: "spore:scanner"
+	id: "4"
 	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&0&l基础介绍"
-				"僵尸的感染形态，最低等的感染生物之一，只会用爪子攻击并感染其他怪物，比僵尸更快。"
+				"&f面对菌群与维度强敌，光靠堆甲硬扛只会死得更慢一点。"
 				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9突变心脏"
+				"&e【Spore 通用铁律】"
+				"&f1. &e寒冷是全局弱点&f：粉雪与雪球对绝大部分感染体造成 &e5 倍冰冻伤害&f；冻伤可减速、暂停进化计时、阻断死亡掉落气味囊，并&e直接禁用器官方块的被动再生 II&f。"
+				"&f2. &e硬度 ≥ 4 方块克制器官&f：黑曜石等硬度 ≥ 4 的方块会令大多数器官方块瞬间消失，并阻断原生主脑在其上召唤器官、阻断噬洞者穿墙挖掘。"
+				"&f3. &e优先击杀序&f：育囊(Womb) / 守望者(Vigil) → 蜂巢肿瘤(20分钟内) / 酗酒者 / 嚎叫者 → 主脑与灾变体。"
 				""
-				"&0&l行为/能力"
-				"不同于普通的僵尸，它们不会被阳光灼烧。"
-				""
-				"可以被&9&n邪灵&r捡起。"
-				""
-				"&0&l进化方向"
-				"当它杀死 1 个生物后会开始进化。200 秒后，它会转变成它的进化体。"
-				"菌染人类的进化体："
-				"{\"text\":\"🔗邪灵\",\"color\":\"blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"44772647380AAAA4\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至邪灵\"}}"
-				"{\"text\":\"🔗舔舐者\",\"color\":\"blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"21C18302E4855938\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至舔舐者\"}}"
-				"{\"text\":\"🔗菌骑士\",\"color\":\"blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"71137828580DA929\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至菌骑士\"}}"
-				"{\"text\":\"🔗侵袭者\",\"color\":\"blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"15EDC17CEFDA62A8\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至侵袭者\"}}"
+				"&a提示：下方 6 个折叠档案夹覆盖 Spore 全层级及诡厄/薪火维度 Boss，点击标题即可按需展开查阅。"
+				"{\"text\": \"🔗 查看《百科 · 生态与真菌化》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B0B0100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 生态与真菌化》\"}}"
 			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "3ED059FC7DD31728"
-			invisible: true
+			icon: "spore:scanner"
+			id: "4F1B0E0000000001"
+			rewards: [
+				{
+					id: "4F1B2E0000000001"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "寒冷弱点 × 硬度≥4 × 优先击杀顺序"
+			tasks: [
+				{
+					id: "4F1B1E0000000001"
+					title: "查阅档案"
+					type: "checkmark"
+				}
+			]
+			title: "&6废土威胁总纲 · 克制铁律"
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"&f最常见的基础感染体，在暗处 2–5 只成群生成。"
+				"&f积攒 1 点进化点并存活 5 分钟后，演化为&e骑士 / 破坏者 / 脑噬体 / 飞掠者&f。"
+				"&a提示：用雪球或寒冷武器击杀可阻断气味囊掉落并加速饥饿。"
+			]
+			icon: "spore:inf_human_spawnegg"
+			id: "4F1B0E0000000002"
+			rewards: [
+				{
+					id: "4F1B2E0000000002"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "15 HP · 1 甲 · 6 伤"
 			tasks: [
 				{
 					entity: "spore:inf_human"
-					icon: "goety:transfer_scroll"
-					id: "15E67FD3B70637DB"
+					id: "4F1B1E0000000002"
+					title: "击杀记录：寄染人类"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "寄染人类"
-			x: -4.5d
-			y: -4.0d
+			title: "&e寄染人类"
+			x: -6.0d
+			y: -1.0d
 		}
 		{
 			description: [
-				"&0&l基础介绍"
-				"菌染尸壳是尸壳被感染的形态，拥有比基础感染体更高的战斗能力和更大的体形（2.5 格）。"
-				""
-				"&0&l行为/能力"
-				"攻击附带饥饿效果，持续 1 分钟。"
-				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9突变心脏"
-				"&9骨头"
-				""
-				"&0&l进化方向"
-				"当它杀死 1 个生物后会开始进化。200 秒后，它会转变成它的进化体。"
-				"菌染尸壳的进化体："
-				"&9&n棘刺者"
-				"&9&n食腐鹫"
-				"&9&n潜猎兽"
+				"&f比寄染人类更耐打，演化方向为&e棘刺者 / 猎犬 / 清道夫&f。"
+				"&a提示：冰冻伤害可直接绕过其早期护甲并暂停进化。"
 			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "4DD0B93CD0BC1A90"
-			invisible: true
+			icon: "spore:inf_husk_spawnegg"
+			id: "4F1B0E0000000003"
+			rewards: [
+				{
+					id: "4F1B2E0000000003"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "21 HP · 3 甲 · 6 伤"
 			tasks: [
 				{
 					entity: "spore:inf_husk"
-					icon: "goety:transfer_scroll"
-					id: "2DE514F3CB0366F1"
+					id: "4F1B1E0000000003"
+					title: "击杀记录：寄染尸壳"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "寄染尸壳"
-			x: -2.5d
-			y: -4.0d
+			title: "&e寄染尸壳"
+			x: -4.5d
+			y: -1.0d
 		}
 		{
 			description: [
-				"&0&l基础介绍"
-				"菌染溺尸是溺尸被感染的形态，可以游泳，在水中行动迅速。"
-				""
-				"&0&l行为/能力"
-				"不同于普通的溺尸，它们不会被阳光灼烧。"
-				""
-				"菌染溺尸在水下快速游泳，并且能够在水下呼吸。"
-				""
-				"&0&l掉落物信息"
-				"&8掉落物       数量     概率"
-				"&9突变纤维 &r  1～3    50%"
-				"&9突变心脏&r   1           10%"
-				"&9铜锭 &r          1           15%"
-				""
-				"&0&l进化方向"
-				"当它杀死 1 个生物后会开始进化。200 秒后，它会转变成它的进化体。"
-				"菌染溺尸的进化体："
-				"&9&n深潜者"
-				"&9&n水仙女"
+				"&f48 格超远索敌，水下自由呼吸且移速极快；演化为&e肿胀体 / 水妖&f。"
+				"&a提示：切忌在水里与它缠斗，拉上岸用远程与寒冷处理。"
 			]
-			hide_dependent_lines: true
-			icon: {
-				Count: 1
-				id: "morerelics:crown_of_the_legend"
-				tag: {
-					abilities: {
-						never_die: {
-							points: 0
-							stats: {
-								potency: 0.13774d
-							}
-						}
-						pig_king: {
-							points: 0
-							stats: {
-								perch: 0.22273d
-							}
-						}
-					}
+			icon: "spore:inf_drowned_spawnegg"
+			id: "4F1B0E0000000004"
+			rewards: [
+				{
+					id: "4F1B2E0000000004"
+					type: "xp"
+					xp: 25
 				}
-			}
-			id: "120D67E806A46982"
-			invisible: true
+			]
+			subtitle: "16 HP · 1 甲 · 5 伤"
 			tasks: [
 				{
 					entity: "spore:inf_drowned"
-					icon: "goety:transfer_scroll"
-					id: "5E9CE9622C836D8C"
+					id: "4F1B1E0000000004"
+					title: "击杀记录：寄染溺尸"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "寄染溺尸"
-			x: -0.5d
-			y: -4.0d
+			title: "&e寄染溺尸"
+			x: -3.0d
+			y: -1.0d
 		}
 		{
 			description: [
-				"&0&l基础介绍"
-				"&9&n菌染人类&r的进化体，最基本的进化生物，主要目的是充当一个地区的战士，会快速奔跑向目标进行攻击。"
-				""
-				"&0&l行为/能力"
-				"菌骑士的生命值越低，它的护甲值就越高。每损失2点生命增加1点护甲。该能力原本是&9&n审判者&r独有的，后来被给予菌骑士。"
-				""
-				"菌骑士有一个自定义的死亡信息，为&o“【玩家名称】被菌骑士开膛破肚”&r。菌骑士造成的伤害中有 30% 是自定义的“菌骑士伤害”，这只会影响死亡信息。"
-				""
-				"可以被&9&n邪灵&r捡起。"
-				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9突变心脏"
-				"&9利爪残片"
-				"&9甲质残片"
-				""
-				"&0&l进化方向"
-				"当菌骑士获得7个进化点后会开始超进化。200 秒后，它会转变成对应的超进化体。"
-				"菌骑士的超进化体："
-				"&9&n审判者"
-				""
-				"&0&l其他"
-				"菌骑士是唯一可以被&9&n咆哮者&r召唤的进化体。"
-				"有趣的是，菌骑士的攻击距离高于&9&n审判者&r"
+				"&f保留原群系衣物，演化为&e跃迁者 / 斩击者 / 喷吐者&f。"
+				"&7生前卖你高价草方块，死后追着咬你，也算保持了职业一致性。"
 			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "71137828580DA929"
-			invisible: true
-			tasks: [
+			icon: "spore:inf_villager_spawnegg"
+			id: "4F1B0E0000000005"
+			rewards: [
 				{
-					entity: "spore:knight"
-					icon: "goety:transfer_scroll"
-					id: "0E342A6CCEA0F66C"
-					type: "kill"
-					value: 1L
+					id: "4F1B2E0000000005"
+					type: "xp"
+					xp: 25
 				}
 			]
-			title: "菌骑士"
-			x: -4.5d
-			y: 0.5d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"&9&n菌染人类&r的进化体，浑身长满了高压肿瘤。"
-				""
-				"&0&l行为/能力"
-				"侵袭者本质上是生物炸弹。当生命值低于 50% 时，它们会停留在目标附近并膨胀身上的肿瘤自爆，爆炸强度为 2 ，形成弹坑并生成一个&9支援孢气&r。"
-				""
-				"侵袭者拥有 1.0 的击退抗性，意味着它们不会被攻击击退。"
-				""
-				"侵袭者有一个自定义的死亡信息，为&o“【玩家名称】以为侵袭者只是想要拥抱”&r。侵袭者造成的伤害中有 30% 是自定义的“侵袭者伤害”，这只会影响死亡信息。"
-				""
-				"侵袭者可以被&9&n邪灵&r捡起。"
-				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9突变心脏"
-				"&9利爪残片"
-				"&9甲质残片"
-				"&9内脏"
-				"&9肿瘤"
-				"&9肌腱"
-				""
-				"&2&l剧毒变种"
-				"剧毒变种的侵袭者身体上沾满了绿色的粘液。"
-				"攻击目标时，会为目标施加 30 秒的&2中毒&r效果。爆炸时，对周围所有目标施加&2中毒Ⅲ&r。"
-				""
-				"&c&l火焰变种"
-				"火焰变种的侵袭者身体是黑色的。"
-				"爆炸后点燃周围的方块。"
-				""
-				"&6&l胆汁变种"
-				"胆汁变种的侵袭者身上的肿瘤是黄色的。"
-				"攻击和爆炸附带&6胆汁&rbuff10秒。"
-			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "15EDC17CEFDA62A8"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:griefer"
-					icon: "goety:transfer_scroll"
-					id: "5276A0B78C395AE8"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "侵袭者"
-			x: -2.5d
-			y: 0.5d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"&9&n菌染人类&r的进化体，长着一条长长的舌头，可以吐出有毒的气体。"
-				""
-				"行为/能力"
-				""
-				"战斗时，舔舐者会定期释放有害气体，对它的敌人进行减益。要使用此能力，需要目标在 7 格以内，达成后它将开始持续散发黑烟 2 秒，随后向水平方向 ～16.8 格，垂直方向 ～18 格的非真菌生物施加&2中毒Ⅱ（00：15）&r、&c菌丝感染Ⅱ（00：30）&r和&4菌群凝视Ⅱ（02：00）&r。该能力可以通过佩戴&9防毒面具&r来免疫。"
-				""
-				"舔舐者有一个自定义的死亡信息，为&o“【玩家名称】忘记了舔舐者的气味有多难闻”&r。舔舐者造成的伤害中有 30% 是自定义的&o“舔舐者伤害”&r，这只会影响死亡信息。"
-				""
-				"可以骑乘&9&n激跃者&r和&9&n蛮兽&r。"
-				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9突变心脏"
-				"&9利爪残片"
-				"&9甲质残片"
-				"&9肺泡状囊"
-				"&9利齿"
-				""
-				"&0&l进化方向"
-				"当它杀死 7 个生物后会开始超进化。200 秒后，它会转变成它的超进化体。"
-				"舔舐者的超进化体："
-				"&9&n长舌魔"
-			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "21C18302E4855938"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:braiomil"
-					icon: "goety:transfer_scroll"
-					id: "6195B3115190A746"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "舔食者"
-			x: -0.5d
-			y: 0.5d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"村民的感染形态，最低等的感染生物之一，只会用爪子攻击并感染其他怪物，拥有开门的能力。"
-				""
-				"&0&l行为/能力"
-				"菌染村民能够开门，这不适用于铁门或活板门。"
-				""
-				"可以被邪灵捡起。"
-				""
-				"拥有不同群系的皮肤，和原版村民一致。"
-				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9大脑"
-				"&9脊柱碎片"
-				"&9突变心脏"
-				"&9绿宝石"
-				""
-				"&0&l进化方向"
-				"当它杀死 1 个生物后会开始进化。200 秒后，它会转变成它的进化体。"
-				"菌染村民的进化体："
-				"&9&n喷吐者"
-				"&9&n杀戮者"
-				"&9&n激跃者"
-			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "03BA165BA4B9DF2D"
-			invisible: true
+			subtitle: "20 HP · 1 甲 · 6 伤"
 			tasks: [
 				{
 					entity: "spore:inf_villager"
-					icon: "goety:transfer_scroll"
-					id: "147DE4F3CF495A16"
+					id: "4F1B1E0000000005"
+					title: "击杀记录：寄染村民与行商"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "寄染村民"
-			x: 1.5d
-			y: -4.0d
+			title: "&e寄染村民与行商"
+			x: -1.5d
+			y: -1.0d
 		}
 		{
 			description: [
-				"&0&l基础介绍"
-				"僵尸村民的感染形态，最低等的感染生物之一，只会用爪子攻击并感染其他怪物，无法被治愈。"
-				""
-				"&0&l行为/能力"
-				"菌染村民能够开门，这不适用于铁门或活板门。"
-				""
-				"可以被&9&n邪灵&r捡起。"
-				""
-				"拥有不同群系的皮肤，和原版村民一致。"
-				""
-				"&0掉落物"
-				"&9突变纤维"
-				"&9大脑"
-				"&9脊柱碎片"
-				"&9突变心脏"
-				"&9绿宝石"
-				""
-				"&0&l进化方向"
-				"当它杀死 1 个生物后会开始进化。200 秒后，它会转变成它的进化体。"
-				"菌染村民的进化体："
-				"&9&n喷吐者"
-				"&9&n杀戮者"
-				"&9&n激跃者"
+				"&f近战同时附加&e中毒 + 反胃 + 菌丝感染(30s)&f。"
+				"&a提示：保持距离风筝，避免在反胃视野下被尸潮围住。"
 			]
-			hide_dependent_lines: true
-			icon: {
-				Count: 1
-				id: "morerelics:crown_of_the_legend"
-				tag: {
-					abilities: {
-						never_die: {
-							points: 0
-							stats: {
-								potency: 0.12509d
-							}
-						}
-						pig_king: {
-							points: 0
-							stats: {
-								perch: 0.38918d
-							}
-						}
-					}
+			icon: "spore:inf_diseased_villager_spawnegg"
+			id: "4F1B0E0000000006"
+			rewards: [
+				{
+					id: "4F1B2E0000000006"
+					type: "xp"
+					xp: 25
 				}
-			}
-			id: "303489D05F73C24E"
-			invisible: true
+			]
+			subtitle: "20 HP · 1 甲 · 6 伤"
 			tasks: [
 				{
 					entity: "spore:inf_diseased_villager"
-					icon: "goety:transfer_scroll"
-					id: "39FBD7229E411CB2"
+					id: "4F1B1E0000000006"
+					title: "击杀记录：病疫寄染村民"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "菌染僵尸村民"
-			x: 3.5d
-			y: -4.0d
+			title: "&e病疫寄染村民"
+			x: 0.0d
+			y: -1.0d
 		}
 		{
 			description: [
-				"&0&l基础介绍"
-				"流浪商人被真菌感染的形态，会隐身靠近目标并发起强烈的攻击，血量少时会饮用治疗药水。"
-				""
-				"&0&l行为/能力"
-				"菌染流浪商人在发现目标后会喝下隐身药水。"
-				""
-				"生命值不满时会喝下治疗药水恢复8点生命值。"
-				""
-				"可以被&9&n邪灵&r捡起。"
-				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9大脑"
-				"&9脊柱碎片"
-				"&9突变心脏"
-				"&9绿宝石"
-				""
-				"&0&l进化方向"
-				"当它杀死 1 个生物后会开始进化。200 秒后，它会转变成它的进化体。"
-				"菌染流浪商人的进化体："
-				"&9&n喷吐者"
-				"&9&n杀戮者"
-				"&9&n激跃者"
-				"被&9&n雏型蜂巢思维&r或&9&n蜂脑肿瘤&r链接后 100% 概率进化成&9&o&n幽灵&r。"
+				"&f血量不满时&e无冷却狂喝治疗药水&f，并给友军投掷隐身、迅捷、力量、再生与&e抗火药水&f。"
+				"&c警告：用火焰打它反而会触发其给全队上抗火！"
+				"&a提示：必优先集火秒杀，用爆发伤害配合寒冷处理。"
 			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "5E66CDEA3E718429"
-			invisible: true
-			tasks: [
+			icon: "spore:inf_witch_spawnegg"
+			id: "4F1B0E0000000007"
+			rewards: [
 				{
-					entity: "spore:inf_wanderer"
-					icon: "goety:transfer_scroll"
-					id: "2936E94DFBFAD61B"
-					type: "kill"
-					value: 1L
+					id: "4F1B2E0000000007"
+					type: "xp"
+					xp: 25
 				}
 			]
-			title: "寄染流浪商人"
-			x: 5.5d
-			y: -4.0d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				""
-				"&9&n菌染人类&r的进化体，是一种飞行进化感染生物。已经完全没有了人型，真菌使它的双臂上增生翼膜，让它能在天空中战斗和俯冲进攻地面上的生物。"
-				""
-				"&0&l行为/能力"
-				"邪灵是飞行生物，具有强大的机动性。它们能够轻易的越过障碍达到高处或躲藏在墙后的目标，也能降落在地面上“滑行”。"
-				""
-				"邪灵可以捡起配置文件中定义为一次性和远程的真菌生物（一次性生物包括&9菌染人类&r、&9菌染村民&r、&9菌染流浪商人&r、&9菌染卫道士&r、&9菌骑士&r、&9侵袭者&r、&9杀戮者&r、&9巫猎饕&r和&9苦力怕&r，远程生物包括&9菌染掠夺者&r、&9菌染唤魔者&r、&9舔舐者&r和&9喷吐者&r）。它会在非战斗状态下于周围 32 格半径范围内寻找可捡起的生物。如果邪灵有目标且有捡起的生物，它会尝试飞到目标Y轴高6格处。一旦邪灵在X轴和Z轴上都进入目标周围3格内，它就会扔下捡起的生物并给予它10秒的缓降Ⅱ效果。该能力仅原体独有。"
-				""
-				"邪灵能够将目标拉向它。它可以对距离自身～1.66格的目标执行此能力。该能力仅原体独有。"
-				"邪灵能够在液体中游泳，速度为常态的10%。"
-				""
-				"&0&l掉落物"
-				""
-				"&9突变纤维"
-				"&9变异的心脏"
-				"&9甲质残片"
-				"&9利爪残片"
-				"&9肌腱"
-				"&9翼膜"
-				""
-				"&0&l变种"
-				"邪灵有4种变种，每种变种皆有20%的概率生成"
-				""
-				"&0&l绑架者变种"
-				"绑架者变种邪灵可以捡起目标再带到高空扔下造成摔落伤害。它的体型是邪灵原体的1.2倍，生命值和护甲值也比原体更高"
-				""
-				"&0&l神风变种"
-				"神风变种邪灵在生命值低于50%时会尝试接近目标，以2的爆炸强度自爆并留下一团持续10秒的&c菌丝感染Ⅲ&r药水云和一团持续30秒的&4菌群凝视&r药水云。"
-				""
-				"&0&l剧毒变种"
-				"剧毒变种邪灵可以远程战斗，向目标发射毒刺造成6点伤害&2中毒Ⅰ&r效果"
-				""
-				"&0&l载物变种"
-				"载物变种邪灵每2秒检查他们下方2格的方块。如果方块硬度低于4，它会用尾巴将其拾起。当有目标时，每2秒如果它有方块，就会向目标投掷。方块造成的伤害是10乘以它投掷方块的硬度。"
-			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "44772647380AAAA4"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:busser"
-					icon: "goety:transfer_scroll"
-					id: "5DC7EC42E9C722DB"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "邪灵"
-			x: 1.5d
-			y: 0.5d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"&9&n菌染村民&r的进化体，有着强健的腿部肌肉，可以跳的非常高，并且还可以让真菌生物骑在它的身上作战。"
-				""
-				"&0&l行为/能力"
-				"激跃者能够进行远距离跳跃以到达远处的目标。"
-				"激跃者在近距离时会使用小跳扑向目标。它们也可以利用这一点来越过小间隙。"
-				"从高 13 格及以上掉落才会受到摔落伤害。"
-				""
-				"跃者具有极高的击退效果，是基础感染体的 10 倍，击退值为 3。"
-				""
-				"激跃者能够攀爬方块。"
-				""
-				"激跃者可以让配置文件中定义为远程和支援的真菌生物骑乘在自己身上（远程生物包括&9&n菌染掠夺者&r、&9&n菌染唤魔者&r和&9&n喷吐者&r，支援生物包括&9&n菌染女巫&r、&9&n恶涎者&r和&9&n咆哮者&r，&9&n舔舐者&r被同时定义为远程和支援生物）。它会在非战斗状态下于周围 32 格半径范围内寻找可骑乘的生物。"
-				""
-				"激跃者拥有 10 的击退抗性，意味着它们不会被攻击击退。"
-				"激跃者有自定义的死亡信息：“<玩家名称> 被激跃者飞扑致死”&r。其造成的伤害中有 30% 是自定义的‘激跃者伤害’&r，这仅影响死亡信息。"
-				""
-				"&0&l掉落物"
-				"&9利爪残片"
-				"&9甲质残片"
-				"&9突变心脏"
-				"&9突变纤维"
-				"&9大脑"
-				"&9内脏"
-				"&9肌腱"
-				"&9脊柱碎片"
-				""
-				"&0&l进化方向"
-				"当它杀死 7 个生物后会开始超进化。200 秒后，它会转变成它的超进化体。"
-				"激跃者的超进化体："
-				"&9&n金刚兽"
-			]
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "1DD8F1D883A7286C"
-			tasks: [
-				{
-					entity: "spore:leaper"
-					icon: "goety:transfer_scroll"
-					id: "77B956CBA5DC7990"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "激跃者"
-			x: 20.0d
-			y: 0.5d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"菌染女巫是女巫被感染的形态，属于支援型真菌生物，会向友方投掷增益药水以及向敌方投掷减益药水同时她也会近战攻击。"
-				""
-				"&0&l行为/能力"
-				"攻击方面，菌染女巫会向目标投掷&7虚弱&r、&2中毒&r、&4菌群凝视Ⅱ&r、&c菌丝感染Ⅱ&r的喷溅型药水。"
-				""
-				"菌染女巫还会向非亡灵生物投掷瞬间伤害药水，向亡灵生物投掷瞬间治疗药水。"
-				"在战斗中，菌染女巫有 10% 的概率切换至近战攻击。"
-				""
-				"防御方面，菌染女巫在生命值低于14点时将会饮用瞬间治疗药水为自身回复8点生命。"
-				"这没有冷却时间，且她可以一边攻击一边饮用药水。"
-				""
-				"作为支援生物，菌染女巫会向其他真菌生物投掷&7隐身&r、&6力量&r、&b速度&r的喷溅型药水。她还会向生命值不满的真菌生物投掷瞬间治疗药水。"
-				""
-				"为了确保其他真菌生物受到增益，菌染女巫会不断让自身受到&4菌群凝视Ⅲ&r的影响以吸引它们靠近。"
-				"菌染女巫有一个自定义的死亡信息，为“【玩家名称】玩得像Skyrill一样”。菌染女巫造成的近战伤害中有 30% 是自定义的“菌染女巫伤害”，这只会影响死亡信息。"
-				""
-				"可以骑乘&9&n激跃者&r。"
-				""
-				"&0&l掉落物信息"
-				"&8掉落物       数量    概率"
-				"&9突变纤维 &r  1～3   50%"
-				"&9大脑 &r          1～1   30%"
-				"&9脊柱碎片&r   1～3   15%"
-				"&9木棍 &r          1～6   60%"
-				"&9萤石粉 &r      1～3   30%"
-				""
-				"&0&l进化方向"
-				"当它杀死 1 个生物后会开始进化。200 秒后，它会转变成它的进化体。"
-				"菌染女巫的进化体："
-				"&9&n巫猎饕"
-				"&9&n恶涎者"
-				"&9&n戈尔工"
-			]
-			hide_dependent_lines: true
-			icon: {
-				Count: 1
-				id: "morerelics:crown_of_the_legend"
-				tag: {
-					abilities: {
-						never_die: {
-							points: 0
-							stats: {
-								potency: 0.15608d
-							}
-						}
-						pig_king: {
-							points: 0
-							stats: {
-								perch: 0.38227d
-							}
-						}
-					}
-				}
-			}
-			id: "46C51DA4D572201E"
-			invisible: true
+			subtitle: "25 HP · 1 甲 · 4 伤 · 高危辅助"
 			tasks: [
 				{
 					entity: "spore:inf_witch"
-					icon: "goety:transfer_scroll"
-					id: "32BDC79725DDA353"
+					id: "4F1B1E0000000007"
+					title: "击杀记录：寄染女巫"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "寄染女巫"
-			x: 7.5d
-			y: -4.0d
+			title: "&e寄染女巫"
+			x: 1.5d
+			y: -1.0d
 		}
 		{
 			description: [
-				"&0&l基础介绍"
-				"菌染掠夺者是掠夺者的感染的形态，拥有使用弩射击程度的能力。"
-				""
-				"&0&l行为/能力"
-				"菌染掠夺者生成时有 50% 的概率携带弩，此时它们可以发射箭矢造成4点伤害并施加 5 秒的菌丝感染。"
-				""
-				"可以骑乘&9&n激跃者&r和&9&n蛮兽&r。"
-				""
-				"骑乘生物时，如果它们还没有弩，则会直接获得一把弩。这是为&9&n激跃者&r和&9&n蛮兽&r准备的，这样它们就可以充当移动炮塔。但这适用于所有生物，包括船只和矿车。"
-				""
-				"&0&l掉落物信息"
-				"&9突变纤维"
-				"&9大脑"
-				"&9脊柱碎片"
-				"&9突变心脏"
-				"&9绿宝石"
-				"&9弩（仅限携带弩时掉落）"
-				""
-				"&0&l进化方向"
-				"当它杀死 1 个生物后会开始进化。200 秒后，它会转变成它的进化体。"
-				"菌染掠夺者的进化体："
-				"&9&n咆哮者"
-				"&9&n追迹者"
-				"&9&n蛮兽"
-				""
-				"袭击队长变种菌染掠夺者被&9&n雏型蜂巢思维&r或&9&n蜂脑肿瘤&r链接时会进化成&9&n先兆者&r。"
-				""
-				"&0&l袭击队长变种"
-				"袭击队长变种菌染掠夺者有 20% 的几率替代菌染掠夺者出现，袭击队长掠夺者在带有&9菌丝感染&r效果的情况下死亡时100%生成该变种，生成不取决于掠夺者感染前是否有旗帜，只判定是否是自然生成的袭击队长掠夺者。"
+				"&f50% 持弩发射感染箭(5s)，常被跃迁者/暴徒扛在肩上当移动炮台。"
+				"&c警告：6% 概率为袭击队长，链接主脑后会演化成极危的&e先锋(Vanguard)&c！"
 			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "6A653FB96099BC18"
-			invisible: true
+			icon: "spore:inf_pillager_spawnegg"
+			id: "4F1B0E0000000008"
+			rewards: [
+				{
+					id: "4F1B2E0000000008"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "20 HP · 2 甲 · 6 伤"
 			tasks: [
 				{
 					entity: "spore:inf_pillager"
-					icon: "goety:transfer_scroll"
-					id: "7002AA1D27838652"
+					id: "4F1B1E0000000008"
+					title: "击杀记录：寄染掠夺者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "寄染劫掠者"
-			x: 9.5d
-			y: -4.0d
+			title: "&e寄染掠夺者"
+			x: 3.0d
+			y: -1.0d
 		}
 		{
 			description: [
-				"&0&l基础介绍"
-				"菌染研究员是一种特定的只能在结构中生成的感染体，他们生前是创世纪实验室的员工，他们罪有应得。"
-				""
-				"&0&l行为/能力"
-				"菌染研究员免疫所有负面效果。"
-				""
-				"&0&l掉落物"
-				"没有"
-				""
-				"&0&l进化方向"
-				"当它杀死 1 个生物后会开始进化。200 秒后，它会转变成它的进化体。"
-				"菌染研究员的进化体："
-				"&9&n酗酒者&r（仅研究员变种进化而成）。"
-				"&9&n药剂师&r（仅自爆防化兵变种进化而成）。"
-				"&9&n导电者&r（仅原体进化而成）"
-				""
-				"&0&l变种"
-				"&0自爆防化兵"
-				"自爆防化兵拥有一个燃气罐，这使得它可以自爆。每次受到伤害都会尝试自爆。若成功，则会产生一个强度为 2.5 的爆炸，杀死自己和附近的生物。"
-				"菌染研究员（自爆防化兵）"
-				""
-				"&0研究员"
-				"研究员变种失去了免疫负面效果的能力。"
-				"菌染研究员（研究员）"
-				""
-				"&0&l其他"
-				"菌染研究员及其进化体的咆哮声采用了《半条命》中黑山科学家的声音。"
+				"&f演化为&e核怪 / 护卫者 / 冲锋者 / 石像鬼&f，并会将头盔与命名继承给石像鬼。"
+				"&7看一眼它的名字——说不定是上一个没看任务书的倒霉蛋。"
 			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "79F9D503CECC0CF7"
-			invisible: true
-			tasks: [
+			icon: "spore:inf_player_spawnegg"
+			id: "4F1B0E0000000009"
+			rewards: [
 				{
-					entity: "spore:inf_hazmat"
-					icon: "goety:transfer_scroll"
-					id: "19D82B39120A6FBC"
-					type: "kill"
-					value: 1L
+					id: "4F1B2E0000000009"
+					type: "xp"
+					xp: 25
 				}
 			]
-			title: "寄染研究员"
-			x: 11.5d
-			y: -4.0d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"&9&n菌染村民&r的进化体，一只手变成了长长的镰刀。"
-				""
-				"&0&l行为/能力"
-				"攻击时会把目标拉过来。它的拉扯范围为 ～1.66 格。"
-				"本质上具有&o&8横扫之刃（Sweeping Edge）&r，因为它的攻击是AOE。"
-				"鞭笞者有一个自定义的死亡信息，为&o“鞭笞者很乐意切除【玩家名称】的四肢“&r。鞭笞者造成的伤害中有 30% 是自定义的“鞭笞者伤害”，这只会影响死亡信息。"
-				"可以被&9&n邪灵&r捡起。"
-				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9突变心脏"
-				"&9甲质残片"
-				"&9大脑"
-				"&9脊柱碎片"
-				"&9镰刀残片"
-				""
-				"&0&l穿刺变种"
-				"穿刺变种鞭笞者手部的镰刀被换成了尖锐的刺刀。"
-				""
-				"如果目标穿戴盔甲，穿刺变种鞭笞者将会对目标造成2点的额外最小伤害（固定值LivingDamage事件伤害，无视护甲、附魔、限伤、&o&9伤害吸收&r和&o&9抗性提升&r），该最小伤害会因为配置文件中的鞭笞者攻击伤害数值变动而产生相应的变动。如果在穿刺变种鞭笞者攻击时目标举起盾牌防御，则会令目标进入 5 秒的“&8破盾&r”状态，期间该目标不能使用盾牌进行防御。该变种失去了拉扯目标的能力。"
-				""
-				"穿刺变种鞭笞者有一个自定义的死亡信息，为&o“【玩家名称】被鞭笞者刺穿“ &r。穿刺变种鞭笞者造成的伤害中有 30% 是自定义的&o“穿刺鞭笞者伤害”&r，这只会影响死亡信息。"
-				""
-				"&0&l碎颅变种"
-				"碎颅变种鞭笞者手部的镰刀被换成了沉重的锤子。"
-				"碎颅变种的鞭笞者能对目标造成极大的击退效果。该变种失去了拉扯目标的能力。"
-				""
-				"&0&l强爪变种"
-				"强爪变种鞭笞者手部的镰刀被换成了强力的爪子。"
-				"强爪变种鞭笞者每次攻击目标都有 15% 的概率夺取其主手或副手的物品，以掉落物的形式扔出（玩家可立即捡起）。此外，它的拉扯范围增加了 1.5 倍（即 ～2.49 格）"
-				""
-				"&0&l穿钻变种"
-				"穿钻变种鞭笞者两侧均长着镰刀，其肩部也长着棘刺板甲。"
-				"穿钻变种鞭笞者每次攻击都会使自身对当前攻击目标的伤害+50%，伤害上限为原先的350%。他们会记录自己伤害过的目标，这样就知道该用什么伤害修正。穿钻变种鞭笞者还有荆棘效果，每次受到攻击都会对攻击者造成5点伤害。"
-			]
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "0461DCB29A6D4A5C"
-			tasks: [
-				{
-					entity: "spore:slasher"
-					icon: "goety:transfer_scroll"
-					id: "4678E90B86B230C4"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "鞭笞者"
-			x: 20.0d
-			y: 5.0d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"&9&n菌染村民&r的进化体，拥有远程发射射弹程度的能力。"
-				""
-				"&0&l行为/能力"
-				"喷吐者会向它能看到的目标发射射弹，射程为 32 格。它有两种攻击模式：普通模式和机枪模式。在普通模式下，喷吐者会发射腐蚀性射弹，造成 15 秒的&a腐蚀&r效果，且每次命中都会使目标身上的腐蚀效果等级 +1 并重置效果时间。若目标距离喷吐者 ～5.66 格内，它会切换至机枪模式，以 8 倍的射速发射呕吐物射弹。"
-				""
-				"喷吐者发射的射弹具有基础伤害（腐蚀性射弹6点伤害，呕吐物射弹1点伤害），此伤害随着射弹移速而增加。射弹落在方块上时会在地上留下&9酸液池&r。"
-				"如果目标处于水中，喷吐者将完全无法发现它。"
-				""
-				"可以骑乘&9&n激跃者&r和&9&n蛮兽&r。"
-				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9突变心脏"
-				"&9甲质残片"
-				"&9大脑"
-				"&9脊柱碎片"
-				"&9腐蚀性囊"
-				""
-				"&0&l轰炸变种"
-				"轰炸变种能够发射酸性肿瘤，造成大量伤害的同时留下持续 30 秒的&a腐蚀Ⅱ&r药水云。该变体的射速为原体的 50%～60% ，且没有机枪模式。"
-				""
-				"&0&l胆汁变种"
-				"胆汁变种能够发射胆汁射弹，造成胆汁效果（&9失明&r、&9虚弱Ⅰ&r和&9缓慢&r效果，持续 5 秒，以及&9挖掘疲劳Ⅰ（00:10）&r）。胆汁射弹的伤害不会随速度增加，始终为6点伤害。该变体的射速为原体的 25%～50% ，且没有机枪模式。"
-				""
-				"&0&l双管变种"
-				"双管变种喷吐者每次射击都会发射两枚射弹，方向各不相同。射速和机枪模式方面与原体一致。"
-				""
-				"&0&l狙击手变种"
-				"狙击手变种喷吐者射程和索敌范围是原体的两倍，为 64 格。它的射速比原体慢 100%（射击冷却是原体的两倍），但射弹基础伤害比原体高 100%（即12点伤害）。狙击手变体没有机枪模式，且命中率比原体更差。"
-			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "205ABA889BEB2CB6"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:spitter"
-					icon: "goety:transfer_scroll"
-					id: "60DB06B5787BD5C9"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "喷吐者"
-			x: 10.0d
-			y: 0.5d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "552CE817452F4853"
-			tasks: [
-				{
-					entity: "spore:howler"
-					icon: "goety:transfer_scroll"
-					id: "24298DD53BD90F8D"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "咆哮者"
-			x: -2.5d
-			y: 5.0d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"&9&n菌染掠夺者&r的进化体，可以伪装自己并伏击周围的生物，能跳过小缝隙到达目标，会爬墙。"
-				""
-				"&0&l行为/能力"
-				"追迹者使用生物伪装来融入它们所处的环境，伪装时身上覆盖的树叶与生物群系的草色相同。它们每分钟都会更新自身的伪装。"
-				""
-				"追迹者经常在近距离时扑向目标，它们可以利用这一点跨越小缝隙达到目标。"
-				""
-				"追迹者具有极高的击退效果，是基础感染体的 10 倍，击退值为 3。"
-				""
-				"追迹者能够攀爬方块。"
-				""
-				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9突变心脏"
-				"&9利爪残片"
-				"&9甲质残片"
-				"&9椎骨"
-				"&9变异脾脏"
-				"&9大脑"
-				""
-				"&0&l进化方向"
-				"当它杀死 7 个生物后会开始超进化。300 秒后，它会转变成它的超进化体。"
-				"追迹者的超进化体："
-				"&9&n林中鹿菌"
-			]
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "6CA75C105F9E00A0"
-			shape: "none"
-			tasks: [
-				{
-					entity: "spore:stalker"
-					icon: "goety:transfer_scroll"
-					id: "343A66C80A69B979"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "追迹者"
-			x: 12.0d
-			y: 0.5d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"&9&n菌染掠夺者&r的进化体，缓慢但极其强壮，可以使真菌生物骑乘在自己身上战斗。"
-				""
-				"&0&l行为/能力"
-				"当目标距离蛮兽超过 14 格时，它会尝试背起周围的方块，4 秒后掷向目标。投掷的方块所造成伤害为 10×其硬度，它可以投掷硬度为 4 及以下的方块。"
-				""
-				"蛮兽可以让配置文件中定义为远程的真菌生物骑乘在自己身上（远程生物包括&9&n菌染掠夺者&r、&9&n菌染唤魔者&r、&9&n舔舐者&r和&9&n喷吐者&r）。它会在非战斗状态下于周围 32 格半径范围内寻找可骑乘的生物。"
-				""
-				"蛮兽拥有 10 的击退抗性，意味着它们不会被攻击击退。"
-				""
-				"&0&l掉落物"
-				"&9甲质残片"
-				"&9突变心脏"
-				"&9突变纤维"
-				"&9大脑"
-				"&9内脏"
-				"&9肌腱"
-				""
-				"&0&l进化方向"
-				"当它杀死 7 个生物后会开始超进化。300 秒后，它会转变成它的超进化体。"
-				"蛮兽的超进化体："
-				"&9&n食人魔"
-			]
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "668289628F1EAA2D"
-			tasks: [
-				{
-					entity: "spore:brute"
-					icon: "goety:transfer_scroll"
-					id: "399F44C1ABD6CA5E"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "蛮兽"
-			x: 14.0d
-			y: 0.5d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"&9&n菌染女巫&r的进化体，一个快速而致命的生物，身上携带着大量的药水。"
-				""
-				""
-				"&0&l行为/能力"
-				""
-				"每次近战攻击时，巫猎饕都会向目标施加随机一种减益Buff，包括&2中毒&r、&7虚弱&r、&2饥饿&r、&4菌群凝视&r，效果等级均为 1 ，持续时间均为 30 秒。"
-				""
-				"每次受到伤害时，巫猎饕都会向自身施加随机一种增益Buff，包括&d生命恢复&r、&b速度&r、抗&9性提升&r、&c抗火&r，效果等级均为 1 ，持续时间均为 30 秒。被火焰伤害时，她总会给予自己抗火。"
-				""
-				"如果生命值达到或低于 30% ，巫猎饕会有概率尝试以 2 的爆炸强度自爆，并留下&2中毒&r、&7虚弱&r、&2饥饿&r、&4菌群凝视&r的药水云，效果等级均为 2 ，持续时间均为 30 秒。"
-				""
-				"可以被&9&n邪灵&r捡起。"
-				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9变异的心脏"
-				"&9利爪残片"
-				"&9甲质残片"
-				"&9内脏"
-				"&9肿瘤"
-				""
-				"&0&l其他"
-				"有趣的是，巫猎饕是唯一不能从守夜突袭中生成的进化体。经证实，原因是她太强了。"
-			]
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "27FF6D2C9C896074"
-			tasks: [
-				{
-					entity: "spore:volatile"
-					icon: "goety:transfer_scroll"
-					id: "73B63016C9C2FD24"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "巫裂餮"
-			x: 16.0d
-			y: 0.5d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"&9&n菌染女巫&r的进化体，拥有不断投掷减益药水和饮用增益药水程度的能力。"
-				""
-				"&0&l行为/能力"
-				""
-				"当恶涎者锁定一个目标且与其距离不太近时，每隔 4 秒便会向它投掷 3 瓶喷溅型药水，包括&4瞬间伤害&r、&7虚弱（1：30）&r、&2中毒（0：45）&r、&c菌丝感染Ⅱ（3：00）&r、&4菌群凝视Ⅱ（3：00）&r。"
-				""
-				"投掷药水期间，恶涎者会持续尝试靠近目标来进行近战攻击，直到她靠近且可以造成近战伤害为止。"
-				""
-				"当与亡灵生物战斗时，恶涎者投掷的喷溅型伤害或&7虚弱&r药水将会被&c菌丝感染Ⅱ&r或瞬间&d治疗&r药水代替。"
-				""
-				"每隔10秒，当目标距离足够远时，恶涎者会张开下巴并吐出1~5瓶滞留型药水，这些药水的效果和持续时间与她平时投掷的药水相同。"
-				""
-				"当生命值低于100%时，恶涎者可以同时喝下两瓶&d治疗&r药水来为自身回复8点生命值，直到她的生命值回满。"
-				""
-				"每次饮用瞬间治疗药水时，她都有 20% 的概率在副手手持并同时饮用&6力量&r或&b速度药水&r，效果均持续3分钟。"
-				""
-				"恶涎者的药水饮用行为没有冷却时间，因此她可以根据需要尽快喝下它们。"
-				""
-				"她还会根据环境状态饮用不同的药水："
-				""
-				"当她在水中时，她会饮用&3水下呼吸&r药水，效果持续3分钟。"
-				""
-				"当她着火时，她会饮用&6抗火&r药水，效果持续8分钟。"
-				""
-				"若她已经有对应效果，则不会再饮用&3水下呼吸&r或&6抗火&r药水。"
-				""
-				"恶涎者能够攀爬方块。"
-				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9突变心脏"
-				"&9利爪残片"
-				"&9甲质残片"
-				"&9内脏"
-				"&9肿瘤"
-			]
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "01BC84E6D7B66CB6"
-			tasks: [
-				{
-					entity: "spore:mephitic"
-					icon: "goety:transfer_scroll"
-					id: "13B0000CD2747652"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "恶涎者"
-			x: 18.0d
-			y: 0.5d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "12481A7F0AB7A78D"
-			tasks: [
-				{
-					entity: "spore:gargoyle"
-					icon: "goety:transfer_scroll"
-					id: "0391F52CF5102679"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "石像鬼"
-			x: 18.0d
-			y: 5.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "3C77FC7084756248"
-			tasks: [
-				{
-					entity: "spore:protector"
-					icon: "goety:transfer_scroll"
-					id: "008DE522394422FF"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "守护者"
-			x: 16.0d
-			y: 5.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "2CDFB97CD2DF9674"
-			tasks: [
-				{
-					entity: "spore:nuclea"
-					icon: "goety:transfer_scroll"
-					id: "7174F4974AA0BBD7"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "纳克拉维"
-			x: 14.0d
-			y: 5.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "7219E1A18B3188F7"
-			tasks: [
-				{
-					entity: "spore:naiad"
-					icon: "goety:transfer_scroll"
-					id: "2E6FF53A92ECF004"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "塞壬"
-			x: 12.0d
-			y: 5.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "4F6DE2028AE4986F"
-			tasks: [
-				{
-					entity: "spore:bloater"
-					icon: "goety:transfer_scroll"
-					id: "6C797243807F300C"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "深潜者"
-			x: 10.0d
-			y: 5.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "6795E71F98EB667A"
-			tasks: [
-				{
-					entity: "spore:scavenger"
-					icon: "goety:transfer_scroll"
-					id: "452F3EBCA11913AD"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "食腐鹫"
-			x: 8.0d
-			y: 5.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "46E3166B529E8BF1"
-			tasks: [
-				{
-					entity: "spore:jagd"
-					icon: "goety:transfer_scroll"
-					id: "2C30BABA377E3706"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "潜猎兽"
-			x: 5.5d
-			y: 5.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "38B7A082F5BD615A"
-			tasks: [
-				{
-					entity: "spore:thorn"
-					icon: "goety:transfer_scroll"
-					id: "064542BFCF2D71EF"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "棘刺者"
-			x: 3.5d
-			y: 5.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "59B09317C0E1E9A4"
-			tasks: [
-				{
-					entity: "spore:conductor"
-					icon: "goety:transfer_scroll"
-					id: "253F026613570CC3"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "导电者"
-			x: 1.5d
-			y: 5.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "27E06BDD502C0D36"
-			tasks: [
-				{
-					entity: "spore:chemist"
-					icon: "goety:transfer_scroll"
-					id: "0FF7CC942FF1B3BC"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "药剂师"
-			x: -0.5d
-			y: 5.0d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"&n&9菌染研究员&r（仅研究员变种）的进化体，拥有治愈并增强其他真菌生物程度的能力。"
-				""
-				"&0&l行为/能力"
-				"当有真菌生物（不包括其他酗酒者）在酗酒者周围 16 格范围内时，酗酒者会向它们移动并使用针头进行注射，为其施加15秒&d生命恢复Ⅱ&r、20秒&9抗性提升Ⅰ&r和10秒&b速度Ⅱ&r。"
-				""
-				"该能力有 2 秒的冷却时间。酗酒者会随机选择周围的真菌生物而非根据距离或需求。"
-				""
-				"酗酒者会优先注射其他真菌生物战斗。除非在独自一人或周围只有其他酗酒者时，这会使它们被迫进行战斗"
-				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9变异的心脏"
-				"&9肿瘤"
-			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "124354C43CB39CC2"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:inebriater"
-					icon: "goety:transfer_scroll"
-					id: "4EF77DF7DBDACF63"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "酗酒者"
-			x: 8.0d
-			y: 0.5d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "55EA16EE01C33595"
-			tasks: [
-				{
-					entity: "spore:gorgon"
-					icon: "goety:transfer_scroll"
-					id: "10DF7D7FD6CC11D8"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "戈耳工"
-			x: -4.5d
-			y: 5.0d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"菌染冒险家是玩家被感染的形态，基本保持人类形态，拥有使用武器和装备盔甲程度的能力，衣服破烂。"
-				""
-				"&0&l行为/能力"
-				""
-				"菌染冒险家能够通过飞扑来接近目标或跨越障碍。"
-				""
-				"菌染冒险家能够开门。这不适用于铁门或活板门。"
-				""
-				"菌染冒险家会继承玩家生前的装备，自然生成的菌染冒险家会穿戴随机装备。"
-				""
-				"菌染冒险家会继承玩家生前手持的物品，自然生成的菌染冒险家会携带随机物品。"
-				""
-				"菌染冒险家能够使用弓和打火石。弓射出的箭矢会附带 30 秒的&9菌丝感染&r效果，打火石可以在近战攻击时点燃目标。然而，它们无法使用盾牌。"
-				""
-				"&0&l掉落物信息"
-				"掉落物       数量      概率"
-				"突变纤维   2～5     50%"
-				"突变心脏   1            10%"
-				""
-				""
-				"&0&l进化方向"
-				"当它杀死 1 个生物后会开始进化。200 秒后，它会转变成它的进化体。"
-				"菌染冒险家的进化体："
-				"&9&n纳克拉维"
-				"&9&n守护者"
-				"&9&n石像鬼"
-				""
-				"&0名称"
-				"菌染冒险家可以有许多不同的自定义名称，它们将保留生前玩家的名字，自然生成的则会从名称列表中提取。这些名字中的大多数都是Spore的贡献者。"
-			]
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "2BE2DD070614F8B4"
+			subtitle: "基础高潜感染体"
 			tasks: [
 				{
 					entity: "spore:inf_player"
-					icon: "goety:transfer_scroll"
-					id: "7A63B3FAE254E154"
+					id: "4F1B1E0000000009"
+					title: "击杀记录：寄染冒险者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "寄染冒险者"
-			x: 13.5d
-			y: -4.0d
-		}
-		{
-			dependencies: [
-				"4DD0B93CD0BC1A90"
-				"79F9D503CECC0CF7"
-				"120D67E806A46982"
-				"5E66CDEA3E718429"
-				"03BA165BA4B9DF2D"
-				"2BE2DD070614F8B4"
-				"3ED059FC7DD31728"
-				"303489D05F73C24E"
-				"46C51DA4D572201E"
-				"6A653FB96099BC18"
-			]
-			icon: {
-				Count: 1
-				id: "touhou_little_maid:entity_placeholder"
-				tag: {
-					RecipeId: "touhou_little_maid:altar/reborn_maid"
-				}
-			}
-			id: "20DC23526C216C66"
-			invisible: true
-			size: 2.0d
-			tasks: [
-				{
-					id: "5AB1BFCC65F8699D"
-					title: "点击以完成任务"
-					type: "checkmark"
-				}
-			]
-			title: "初级感染体"
-			x: -6.0d
-			y: -3.0d
+			title: "&e寄染冒险者"
+			x: 4.5d
+			y: -1.0d
 		}
 		{
 			description: [
-				"&0&l菌体介绍"
-				"零号病人是生成于模组各实验室结构中的实验体，创世纪实验室的作品之一，拥有对攻击目标施加大量 DeBuff 程度的能力，并且它们速度极快。"
-				""
-				"&0&l特殊行为"
-				"零号病人的移动速度比其他孢子生物更快。"
-				""
-				"零号病人常在近距离时对目标进行短距离跳扑。"
-				""
-				"近战攻击会造成&7虚弱Ⅱ&r、&8凋零Ⅱ&r、&2中毒Ⅱ&r各10秒。"
-				""
-				"&0&l实验体通用行为"
-				"疫病者会主动攻击具有感染形态的生物、铁傀儡和雪傀儡以及大多数敌对生物；"
-				""
-				"攻击目标时将对目标施加 30 秒的&9菌丝感染&r效果。；"
-				""
-				"零号病人死亡时有 5% 概率释放&8支援孢气&r；"
-				""
-				"零号病人能够在水中小幅快速上浮或冲刺来追逐敌人；"
-				""
-				"零号病人在自然生成时会处于\"&8休眠状态&r\"，在休眠状态下，它们会在生成的位置被固定，并且会被一个菌丝脉络实体包裹。当它们发现目标或受到伤害时，会退出休眠状态；"
-				""
-				"零号病人能够使用杀戮点给予自身各种增益，例如追逐目标时给予自身&6力量&r和&b速度&r，并能够在自身低血量时赋予自身&d生命恢复&r;"
-				""
-				"能够破坏硬度在 1 及以下的方块；"
-				""
-				"零号病人如同所有的孢子生物，受到 5 倍无视护甲和限伤的&b冰冻伤害&r;"
-				"零号病人在寒冷群系间息性受到 5 秒的&7虚弱&r和&7缓慢Ⅱ&r，若在细雪中则一直受到。"
-				""
-				"&0&l掉落物"
-				"&9大脑"
-				"&9突变纤维"
-				"&9突变心脏"
-				"&9脊椎碎片"
+				"&f分三种形态并 100% 定向进化：常规→&e导体&f、气罐→&e化学家&f、大衣→&e酗酒者&f。"
+				"&c警告：气罐变体受击有 20% 概率发出漏气声并在 &e3 秒后自爆（威力 2.5）&c！"
+				"&a提示：听到嘶嘶声立刻后撤，用寒冷绕过 6 点护甲。"
 			]
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "677E32EBD2D397E9"
+			icon: "spore:inf_hazmat_spawnegg"
+			id: "4F1B0E000000000A"
+			rewards: [
+				{
+					id: "4F1B2E000000000A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "20 HP · 6 甲 · 免疫多数负面"
 			tasks: [
 				{
-					entity: "spore:plagued"
-					icon: "goety:transfer_scroll"
-					id: "3BF56ABFD2F32256"
+					entity: "spore:inf_hazmat"
+					id: "4F1B1E000000000A"
+					title: "击杀记录：寄染科学家"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "零号病人"
-			x: -4.5d
-			y: 9.0d
+			title: "&e寄染科学家"
+			x: 6.0d
+			y: -1.0d
 		}
 		{
 			description: [
-				"&0&l基础介绍"
-				"突袭者属于实验级，是一名被改造的研究员，整体呈现血腥风格，创世纪实验室的作品之一，手部缝合链接着切割器械，常常伴随着机械轰鸣声。"
-				""
-				"&0&l菌体能力/行为"
-				"突袭者的攻击无视免疫帧，这意味着它比那些不忽略 I-frames 的怪物能更快地攻击你。"
-				""
-				"突袭者攻击目标时，有 10%的几率对其施加&8凋零&r效果，持续 10 秒。"
-				""
-				"突袭者通常在近距离时向目标小跳，它们可以利用这一点跳过小缝隙来接近目标。"
-				""
-				"&0&l实验体通用能力"
-				"会主攻击具有感染形态的生物、铁傀儡和雪傀儡以及大多数敌对生物。"
-				""
-				"攻击会附带&c菌丝感染 I（00：30）&r。"
-				""
-				"死亡时有5%概率释放&9支援孢气&r。"
-				""
-				"死亡时有几率释放一片持续短暂的菌丝感染药水云。"
-				"会随同其他感染进化体行动。"
-				"会被基础感染体追随，自身会追随超进化体和灾厄生物。"
-				"突袭者在自然生成时会处于\"&8休眠状态&r\"，在休眠状态下，它们会在生成的位置被固定，并且会被一个菌丝脉络实体包裹。当它们发现目标或受到伤害时，会退出休眠状态。"
-				""
-				"使用杀戮点给予自身各种增益，例如追逐目标时给予自身&6力量&r和&b速度&r。并能够在自身低血量时赋予自身&d生命恢复&r 。"
-				""
-				"能够破坏玻璃和树叶。"
-				""
-				"困难模式下具有最大生命值1/3的限伤。"
-				""
-				"如同所有的孢子生物，受到5倍无视护甲和限伤的冰冻伤害。"
-				"在寒冷群系间息性受到 5 秒的&b虚弱&r和&b缓慢Ⅱ&r，若在细雪中则一直受到。"
-				""
-				"&0&l掉落物"
-				"&9突变纤维"
-				"&9大脑"
-				"&9铁锭"
+				"&f脚步声仅 15% 音量极易偷袭，近战可三斧劈碎满配钻石甲；超进化为&e掷斧者&f。"
+				"&a提示：进化体在困难模式下共享&e单次承伤上限 1/3 血量&a与 20% 死亡 60 格警戒。"
 			]
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "2BA3D8570D4D942D"
-			tasks: [
+			icon: "spore:inf_vindicator_spawnegg"
+			id: "4F1B0E000000000B"
+			rewards: [
 				{
-					entity: "spore:lacerator"
-					icon: "goety:transfer_scroll"
-					id: "7FAF384944CF9C58"
-					type: "kill"
-					value: 1L
+					id: "4F1B2E000000000B"
+					type: "xp"
+					xp: 25
 				}
 			]
-			title: "突袭者"
-			x: -2.5d
-			y: 9.0d
-		}
-		{
-			description: [
-				"&0&l菌体介绍"
-				"菌染憎恶是生成于模组各实验室结构中的基础实验体，创世纪实验室的作品之一，菌染憎恶有两个头，拥有对攻击目标吐酸球和胆汁球的能力，它属于实验级。"
-				""
-				"&0&l菌体能力/行为"
-				"菌染憎恶每3秒各有50%几率向目标发射胆汁或酸液球投射物。酸液球性投射物会造成腐蚀Ⅱ效果，持续15秒，命中生物或接触到地面时还会留下&b酸液池&r。如果目标已被酸液球投射物击中且已存在腐蚀效果，则效果增强等级会提升1级。胆汁性投射物会施加胆汁效果（5秒的&7失明&r、&7虚弱&r和&7缓慢I&r，以及10秒的&7挖掘疲劳I&r)。"
-				""
-				"受到伤害时，菌染憎恶的尺寸会减少所受伤害的0.01%（例如，如果受到6点伤害，尺寸会减少0.06)。消灭任何生物时，菌染憎恶的尺寸会增加0.1%。菌染憎恶的尺寸比例被锁定在0.5倍到2.0倍正常尺寸之间。"
-				""
-				"任何试图超出锁定尺寸范围增加或减少比例的尝试都会失败，但消灭生物增加尺寸的情况除外，因为检查方式如此，消灭生物获得的尺寸可以超过上限约0.09;如果尺寸为1.99，菌染憎恶消灭生物后，计数器会增加0.1，溢出到2.09。没有检查防止这种溢出。"
-				""
-				"菌染憎恶的血量上限、攻击伤害和护甲与实体尺寸成正比，移速则与实体尺寸成反比。例如，尺寸为0.75的菌染憎恶相比基础比例状态，生命值为75%，攻击伤害为75%，护甲为75%；尺寸为2.0的菌染憎恶的移速仅有尺寸为1.0（基础尺寸）的50%。"
-				""
-				""
-				"&0&l实验体通用能力"
-				"会主动攻击具有感染形态的生物、铁傀儡和雪傀儡以及大多数敌对生物。"
-				""
-				"攻击会附带&c菌丝感染 I（00：30）&r。"
-				""
-				"死亡时有5%概率释放&9支援孢气&r。"
-				""
-				"死亡时有几率释放一片持续短暂的菌丝感染药水云。"
-				""
-				"会随同其他感染进化体行动。"
-				""
-				"会被基础感染体追随，自身会追随超进化体和灾厄生物。"
-				""
-				"菌染憎恶在自然生成时会处于\"&8休眠状态&r\"，在休眠状态下，它们会在生成的位置被固定，并且会被一个菌丝脉络实体包裹。当它们发现目标或受到伤害时，会退出休眠状态。"
-				""
-				"使用杀戮点给予自身各种增益，例如追逐目标时给予自身&6力量&r和&b速度&r。并能够在自身低血量时赋予自身&d生命恢复&r 。"
-				""
-				"能够破坏玻璃和树叶。"
-				""
-				"困难模式下具有最大生命值1/3的限伤。"
-				""
-				"如同所有的孢子生物，受到5倍无视护甲和限伤的冰冻伤害。"
-				"在寒冷群系间息性受到 5 秒的&7虚弱&r和&7缓慢Ⅱ&r，若在细雪中则一直受到。"
-				""
-				"&0&l掉落物"
-				"&9大脑；"
-				"&9突变纤维；"
-				"&9突变心脏；"
-				"&9肿瘤。"
-			]
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "7DA44B9FE6FAA345"
-			tasks: [
-				{
-					entity: "spore:biobloob"
-					icon: "goety:transfer_scroll"
-					id: "59417F74801D4FDA"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "菌染憎恶"
-			x: -0.5d
-			y: 9.0d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"畸尾婴是一个被菌化和改造的婴儿，创世纪实验室的作品之一，身上缝有额外的手臂，尾巴是一条脊椎，它属于实验级。"
-				""
-				"&0&l菌体能力/行为"
-				"当畸尾婴在 8 个方块范围内有箱子时，畸尾婴会走向并进入箱子。在箱子内部时，畸尾婴会发出沉闷的笑声。如果目标进入箱子 3 个方块范围内，畸尾婴会尖叫并跳出箱子，攻击目标，在此过程中如果箱子在被 畸尾婴 进入时被破坏，畸尾婴 会被强制推出箱子，当有目标时，畸尾婴不会进入箱子，一个箱子中可以有无限数量的 畸尾婴，没有限制，所以一个箱子中可能存在1~99999或以上更多的畸尾婴。"
-				""
-				"畸尾婴在近距离时会向目标扑击。它们可以利用这一点跳过小缝隙来接近目标。"
-				""
-				"畸尾婴在掉落高达 13 个方块之前不会受到坠落伤害，且畸尾婴能够攀爬方块。"
-				""
-				"畸尾婴会主动破坏红石装置。甚至简单到门和压力板的组合都会去破坏"
-				""
-				"&0&l实验体通用能力"
-				"会主动攻击具有感染形态的生物、铁傀儡和雪傀儡以及大多数敌对生物。"
-				""
-				"攻击会附带&c菌丝感染 I（00：30）&r。"
-				""
-				"死亡时有5%概率释放&9支援孢气&r。"
-				""
-				"死亡时有几率释放一片持续短暂的菌丝感染药水云。"
-				""
-				"会随同其他感染进化体行动。"
-				""
-				"会被基础感染体追随，自身会追随超进化体和灾厄生物。"
-				""
-				"畸尾婴在自然生成时会处于\"&8休眠状态&r\"，在休眠状态下，它们会在生成的位置被固定，并且会被一个菌丝脉络实体包裹。当它们发现目标或受到伤害时，会退出休眠状态。"
-				""
-				"使用杀戮点给予自身各种增益，例如追逐目标时给予自身&6力量&r和&b速度&r。并能够在自身低血量时赋予自身&d生命恢复&r 。"
-				""
-				"能够破坏玻璃和树叶。"
-				""
-				"困难模式下具有最大生命值1/3的限伤。"
-				""
-				"如同所有的孢子生物，受到5倍无视护甲和限伤的冰冻伤害。"
-				"在寒冷群系间息性受到 5 秒的&7虚弱&r和&7缓慢Ⅱ&r，若在细雪中则一直受到。"
-				""
-				"&0&l掉落物"
-				"&9突变纤维；"
-				"&9突变心脏；"
-				"&9肿瘤。"
-			]
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "2A81BDE9BEF047E5"
-			tasks: [
-				{
-					entity: "spore:saugling"
-					icon: "goety:transfer_scroll"
-					id: "31DEBE46EC9F0F2F"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "畸尾婴"
-			x: 1.5d
-			y: 9.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "5FC1D28759F90EA8"
-			tasks: [
-				{
-					entity: "spore:wendigo"
-					icon: "goety:transfer_scroll"
-					id: "6FEC4C717B45D626"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "林中鹿菌"
-			x: -4.5d
-			y: 13.0d
-		}
-		{
-			dependencies: [
-				"0461DCB29A6D4A5C"
-				"59B09317C0E1E9A4"
-				"15EDC17CEFDA62A8"
-				"4F6DE2028AE4986F"
-				"46E3166B529E8BF1"
-				"27E06BDD502C0D36"
-				"2CDFB97CD2DF9674"
-				"6CA75C105F9E00A0"
-				"1DD8F1D883A7286C"
-				"12481A7F0AB7A78D"
-				"27FF6D2C9C896074"
-				"205ABA889BEB2CB6"
-				"38B7A082F5BD615A"
-				"55EA16EE01C33595"
-				"668289628F1EAA2D"
-				"124354C43CB39CC2"
-				"01BC84E6D7B66CB6"
-				"3C77FC7084756248"
-				"6795E71F98EB667A"
-				"21C18302E4855938"
-				"44772647380AAAA4"
-				"7219E1A18B3188F7"
-				"71137828580DA929"
-				"48E7F311D1E186D3"
-				"570B05FF2BE49F49"
-				"552CE817452F4853"
-			]
-			icon: {
-				Count: 1
-				id: "touhou_little_maid:entity_placeholder"
-				tag: {
-					RecipeId: "touhou_little_maid:altar/reborn_maid"
-				}
-			}
-			id: "7778F75E6438FA4D"
-			invisible: true
-			size: 2.0d
-			tasks: [
-				{
-					id: "5AB46EE2742481A7"
-					title: "点击以完成任务"
-					type: "checkmark"
-				}
-			]
-			title: "进化体"
-			x: -6.0d
-			y: 1.5d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "18953BC7A627A52F"
-			tasks: [
-				{
-					entity: "spore:inquisitor"
-					icon: "goety:transfer_scroll"
-					id: "551318AB1E0EF769"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "殉道者"
-			x: -2.5d
-			y: 13.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "7C7144EF7F99FDBE"
-			tasks: [
-				{
-					entity: "spore:brot"
-					icon: "goety:transfer_scroll"
-					id: "238348526D90DF3A"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "长舌魔"
-			x: -0.5d
-			y: 13.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "2533F78383A69B82"
-			tasks: [
-				{
-					entity: "spore:hevoker"
-					icon: "goety:transfer_scroll"
-					id: "498F5F9DDC5CDEEC"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "邪菌术士"
-			x: 1.5d
-			y: 13.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "359D27EED45A823C"
-			tasks: [
-				{
-					entity: "spore:ogre"
-					icon: "goety:transfer_scroll"
-					id: "23E21241334FC861"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "食人魔"
-			x: 3.5d
-			y: 13.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "19DBB91362E1E597"
-			tasks: [
-				{
-					entity: "spore:hvindicator"
-					icon: "goety:transfer_scroll"
-					id: "24731FD933E7266A"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "铁斧投手"
-			x: 5.5d
-			y: 13.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "719B4AF0BF39BFCD"
-			tasks: [
-				{
-					entity: "spore:grober"
-					icon: "goety:transfer_scroll"
-					id: "6E959C0DE5A0C590"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "金刚兽"
-			x: 7.5d
-			y: 13.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "7B3DACEE52BDDF2D"
-			tasks: [
-				{
-					entity: "spore:hollen"
-					icon: "goety:transfer_scroll"
-					id: "42A9B59A6CAAD1D6"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "坠狱兽"
-			x: 9.5d
-			y: 13.0d
-		}
-		{
-			dependencies: [ "2BA3D8570D4D942D", "7DA44B9FE6FAA345", "2A81BDE9BEF047E5", "677E32EBD2D397E9" ]
-			icon: {
-				Count: 1
-				id: "touhou_little_maid:entity_placeholder"
-				tag: {
-					RecipeId: "touhou_little_maid:altar/reborn_maid"
-				}
-			}
-			id: "702FAB67ACBA14D9"
-			invisible: true
-			size: 2.0d
-			tasks: [
-				{
-					id: "4A735CB677DDBAB7"
-					title: "点击以完成任务"
-					type: "checkmark"
-				}
-			]
-			title: "实验体"
-			x: -6.0d
-			y: 10.0d
-		}
-		{
-			dependencies: [
-				"5FC1D28759F90EA8"
-				"7C7144EF7F99FDBE"
-				"18953BC7A627A52F"
-				"7B3DACEE52BDDF2D"
-				"719B4AF0BF39BFCD"
-				"2533F78383A69B82"
-				"19DBB91362E1E597"
-				"359D27EED45A823C"
-			]
-			icon: {
-				Count: 1
-				id: "touhou_little_maid:entity_placeholder"
-				tag: {
-					RecipeId: "touhou_little_maid:altar/reborn_maid"
-				}
-			}
-			id: "2F026AB65C4BD9EF"
-			invisible: true
-			size: 2.0d
-			tasks: [
-				{
-					id: "5ED29BB862C1251F"
-					title: "点击以完成任务"
-					type: "checkmark"
-				}
-			]
-			title: "超进化"
-			x: -6.0d
-			y: 14.0d
-		}
-		{
-			description: [
-				"&0&l基础介绍"
-				"卫道士被感染的形态，拥有强悍的攻击能力和移动速度。"
-				""
-				"&0&l行为/能力"
-				""
-				"菌染卫道士能够开门。这不适用于铁门或活板门。"
-				""
-				"菌染卫道士可以被&9&n邪灵&r捡起。"
-				""
-				"菌染卫道士的攻击不会施加&c菌丝感染&r，因为它用铁斧而非手攻击。"
-				""
-				"&0&l掉落物信息"
-				"&8掉落物         数量     概率"
-				"&9突变纤维&r    2～5     50%"
-				"&9甲质残片&r    1～4     80%"
-				"&9突变心脏&r    1           10%"
-				"&9大脑&r            1～1     25%"
-				"&9脊柱碎片&r    1～3     15%"
-				""
-				"&0&l进化方向"
-				"当它杀死 7 个生物后会开始超进化。200 秒后，它会转变成它的超进化体。"
-				"菌染卫道士的超进化体："
-				"&9&n铁斧投手"
-			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "570B05FF2BE49F49"
-			invisible: true
+			subtitle: "28 HP · 4 甲 · 7 伤 · 进化体"
 			tasks: [
 				{
 					entity: "spore:inf_vindicator"
-					icon: "goety:transfer_scroll"
-					id: "7F0731C385D3277B"
+					id: "4F1B1E000000000B"
+					title: "击杀记录：寄染卫道士"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "寄染卫道士"
-			x: 3.5d
-			y: 0.5d
+			title: "&e寄染卫道士"
+			x: -6.0d
+			y: 1.0d
 		}
 		{
 			description: [
-				"&0&l基础介绍"
-				"唤魔者被感染的形态，非常罕见。左臂被真菌寄生并替换，拥有拉扯目标和使用&9不死图腾&r的能力。"
-				""
-				"&0&l行为/能力"
-				""
-				"菌染唤魔者能够将目标拉向它。它可以对距离自身 ～14.1 至 ～24.5 格且与其有视线的目标执行此能力。"
-				""
-				"每次被攻击，它都有 30% 的概率掉落&9利爪&r。此后它将无法使用远程拉动能力且攻击距离大幅变短。"
-				""
-				"生命归零时会使用它的&9不死图腾&r，避免一次死亡并获得&6抗火（00：40）&r、&d生命恢复Ⅱ（00：45）&r和&7伤害吸收Ⅱ（00：05）&r。"
-				"可以骑乘&9&n激跃者&r和&9&n蛮兽&r。"
-				""
-				"&0&l掉落物信息"
-				""
-				"&8掉落物信息    数量        概率"
-				"&9突变纤维&r        2～5       50%"
-				"&9甲质残片&r        1～3       80%"
-				"&9利爪残片&r        3～6       80%"
-				"&9突变心脏&r        1              10%"
-				"&9大脑&r                1              25%"
-				"&9脊柱碎片&r        1～3       15%"
-				""
-				"&0&l进化方向"
-				"当它杀死 7 个生物后会开始超进化。200 秒后，它会转变成它的超进化体。"
-				"菌染唤魔者的超进化体："
-				"&9&n邪菌术士"
+				"&f低脚步声高爆发近战进化体，拥有穿刺/重锤/抓取/钻探等变体。"
+				"&a提示：切忌近身换血，优先远程风筝并挂冻伤。"
 			]
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "48E7F311D1E186D3"
-			invisible: true
+			icon: "spore:slasher_spawnegg"
+			id: "4F1B0E000000000C"
+			rewards: [
+				{
+					id: "4F1B2E000000000C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "35 HP · 2 甲 · 10 伤"
 			tasks: [
 				{
-					entity: "spore:inf_evoker"
-					icon: "goety:transfer_scroll"
-					id: "574F64A51A56050E"
+					entity: "spore:slasher"
+					id: "4F1B1E000000000C"
+					title: "击杀记录：斩击者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "寄染唤魔者"
-			x: 5.5d
-			y: 0.5d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "4F0BFEB87A3CF662"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:mound"
-					icon: "goety:transfer_scroll"
-					id: "7C3BCD119E3F5196"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "肉囊"
-			x: -4.0d
-			y: 17.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "4F3F6DBFFC3D2212"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:vigil"
-					icon: "goety:transfer_scroll"
-					id: "4115F4EB9ABA227F"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "哨戒者"
-			x: -1.0d
-			y: 17.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "76468478F8C3E45E"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:umarmed"
-					icon: "goety:transfer_scroll"
-					id: "68709AC1C2FFDDBD"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "恒守者"
-			x: 1.5d
-			y: 17.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "3A2E7B14EE05821B"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:braurei"
-					icon: "goety:transfer_scroll"
-					id: "11EA206AC85A6273"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "酿毒体"
-			x: 12.5d
-			y: 17.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "0474C1CC84DDC03C"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:reconstructor"
-					icon: "goety:transfer_scroll"
-					id: "4B814D9B6A6B2E19"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "菌兽构建者"
-			x: 10.0d
-			y: 17.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "10E7F351B265E927"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:verva"
-					icon: "goety:transfer_scroll"
-					id: "330D4D3A6398BEEE"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "保育体"
-			x: 7.0d
-			y: 17.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "0F9DB9D9089D5387"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:usurper"
-					icon: "goety:transfer_scroll"
-					id: "1DA43EC89AB9C18C"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "僭主者"
-			x: 4.0d
-			y: 17.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "6841AD95CDA59BC6"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:delusioner"
-					icon: "goety:transfer_scroll"
-					id: "6CF676A472DB4AC3"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "妄念魔"
-			x: 15.5d
-			y: 17.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "00E031AD91584621"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:hivetumor"
-					icon: "goety:transfer_scroll"
-					id: "411446AFDD34019B"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "蜂巢肿瘤"
-			x: 18.5d
-			y: 17.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "137D087D93FF17E8"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:proto"
-					icon: "goety:transfer_scroll"
-					id: "1D4CDA907CCF781C"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "雏生联合心智"
-			x: 24.5d
-			y: 17.5d
-		}
-		{
-			dependencies: [
-				"137D087D93FF17E8"
-				"00E031AD91584621"
-				"3A2E7B14EE05821B"
-				"0474C1CC84DDC03C"
-				"10E7F351B265E927"
-				"6841AD95CDA59BC6"
-				"0F9DB9D9089D5387"
-				"4F0BFEB87A3CF662"
-				"4F3F6DBFFC3D2212"
-				"76468478F8C3E45E"
-			]
-			icon: {
-				Count: 1
-				id: "touhou_little_maid:entity_placeholder"
-				tag: {
-					RecipeId: "touhou_little_maid:altar/reborn_maid"
-				}
-			}
-			id: "5C569FE84AFBD6CE"
-			invisible: true
-			size: 2.0d
-			tasks: [
-				{
-					id: "7B05C9D613B1F2BC"
-					title: "点击以完成任务"
-					type: "checkmark"
-				}
-			]
-			title: "类器官体"
-			x: -6.0d
-			y: 18.5d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "26AD9FDECCCEAFD8"
-			tasks: [
-				{
-					entity: "spore:bairn"
-					icon: "goety:transfer_scroll"
-					id: "20EED8718AC8F369"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "菌染幼体"
-			x: -2.5d
-			y: 21.5d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "3172A314E8C1E53F"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:scamper"
-					icon: "goety:transfer_scroll"
-					id: "3B6716ED8F82F16E"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "窜扰者"
+			title: "&e斩击者"
 			x: -4.5d
-			y: 21.5d
+			y: 1.0d
 		}
 		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "24B9A01F1D0FEC89"
+			description: [
+				"&f女巫进化体，近战附菌丝感染 II，&e无冷却双瓶回血&f；着火喝 8 分钟抗火，入水喝 3 分钟水肺。"
+				"&c警告：火焰对其完全无效，需用高爆发配合寒冷速杀。"
+			]
+			icon: "spore:mephitic_spawnegg"
+			id: "4F1B0E000000000D"
+			rewards: [
+				{
+					id: "4F1B2E000000000D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "25 HP · 4 甲 · 6 伤"
 			tasks: [
 				{
-					entity: "spore:gastgaber"
-					icon: "goety:transfer_scroll"
-					id: "6551CF20EC325C54"
+					entity: "spore:mephitic"
+					id: "4F1B1E000000000D"
+					title: "击杀记录：毒瘴体"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "菌主"
-			x: -0.5d
-			y: 21.5d
+			title: "&e毒瘴体"
+			x: -3.0d
+			y: 1.0d
 		}
 		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "2DC28E0DA848F68C"
+			description: [
+				"&f蓄满毒素后扎根发射菌丝射线（致盲 4s + 缓慢 III 20s + 感染 II 20s）。"
+				"&a提示：&e站进水里可令其彻底失去索敌与射线能力&a；防毒面具免疫感染 II，趁它扎根时集火。"
+			]
+			icon: "spore:gorgon_spawnegg"
+			id: "4F1B0E000000000E"
+			rewards: [
+				{
+					id: "4F1B2E000000000E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "射线 2 伤/s · 致盲缓速"
 			tasks: [
 				{
-					entity: "spore:specter"
-					icon: "goety:transfer_scroll"
-					id: "071FA3FCF381ADA4"
+					entity: "spore:gorgon"
+					id: "4F1B1E000000000E"
+					title: "击杀记录：美杜莎"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "幽灵"
+			title: "&e美杜莎"
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&f掠夺者进化体，会持续嚎叫&e召唤寄染人类与掠夺者增援&f。"
+				"&a提示：尸潮中的第一优先点杀目标，别等它把整条街都叫醒。"
+			]
+			icon: "spore:howler_spawnegg"
+			id: "4F1B0E000000000F"
+			rewards: [
+				{
+					id: "4F1B2E000000000F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "增援呼叫单位"
+			tasks: [
+				{
+					entity: "spore:howler"
+					id: "4F1B1E000000000F"
+					title: "击杀记录：嚎叫者"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e嚎叫者"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&f高空俯冲砸地造成范围伤害（最高 24 点）并使周围方块失去支撑塌方。"
+				"&a提示：&e站在水中可完全免疫其俯冲伤害与方块塌方&a，或在低矮室内反打。"
+			]
+			icon: "spore:gargoyle_spawnegg"
+			id: "4F1B0E0000000010"
+			rewards: [
+				{
+					id: "4F1B2E0000000010"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "飞行俯冲 · 最高 24 伤"
+			tasks: [
+				{
+					entity: "spore:gargoyle"
+					id: "4F1B1E0000000010"
+					title: "击杀记录：石像鬼"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e石像鬼"
 			x: 1.5d
-			y: 21.5d
+			y: 1.0d
 		}
 		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "5EF29C6B3CADA684"
+			description: [
+				"&f免疫负面效果；蓄电发射雷击弹（10 雷伤 + 5s 燃烧，&e对铁傀儡造成 3 倍伤害&f）。"
+				"&a提示：别派铁傀儡去送人头；断视线可清蓄电，用寒冷+远程处理。"
+			]
+			icon: "spore:conductor_spawnegg"
+			id: "4F1B0E0000000011"
+			rewards: [
+				{
+					id: "4F1B2E0000000011"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "25 HP · 3 甲 · 10 雷伤"
 			tasks: [
 				{
-					entity: "goety:reaper"
-					icon: "goety:transfer_scroll"
-					id: "530B688CA570C5F9"
+					entity: "spore:conductor"
+					id: "4F1B1E0000000011"
+					title: "击杀记录：导体"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "收割者"
-			x: 3.5d
-			y: 21.5d
+			title: "&e导体"
+			x: 3.0d
+			y: 1.0d
 		}
 		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "037B894D768094F3"
+			description: [
+				"&f每 2 秒给 16 格内感染友军注射&e再生 II(15s) + 抗性 I(20s) + 速度 II(10s)&f。"
+				"&c警告：放任它存活会让整群进化体变成打不死的铁桶，遭遇必第一时间点杀！"
+			]
+			icon: "spore:inebriater_spawnegg"
+			id: "4F1B0E0000000012"
+			rewards: [
+				{
+					id: "4F1B2E0000000012"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "高危战地奶妈"
 			tasks: [
 				{
-					entity: "spore:inf_contruct"
-					icon: "goety:transfer_scroll"
-					id: "7B4E6A7E268183D7"
+					entity: "spore:inebriater"
+					id: "4F1B1E0000000012"
+					title: "击杀记录：酗酒者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "菌染构造体"
-			x: 5.5d
-			y: 21.5d
+			title: "&e酗酒者"
+			x: 4.5d
+			y: 1.0d
 		}
 		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "7CA8D8002F4B431F"
+			description: [
+				"&f实验室休眠舱产物：&e撕裂者&f(30 HP，100% 击退抗，10% 凋零 10s)；&e生物胶&f(50 HP/8 甲，体型越大越肉越慢)。"
+				"&a提示：搜刮实验室时逐个唤醒，切勿一次性触发整排休眠舱。"
+			]
+			icon: "spore:lacerator_spawnegg"
+			id: "4F1B0E0000000013"
+			rewards: [
+				{
+					id: "4F1B2E0000000013"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "30–50 HP · 休眠伏击"
+			tasks: [
+				{
+					entity: "spore:lacerator"
+					id: "4F1B1E0000000013"
+					title: "击杀记录：实验室 · 撕裂者 & 生物胶"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e实验室 · 撕裂者 & 生物胶"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&f会&e藏在实验室箱子里&f（无数量上限），开箱即扑脸，可攀墙且 13 格内免摔伤。"
+				"&7在废土开箱子就像开盲盒，只不过这回盲盒会咬你的脸。"
+			]
+			icon: "spore:saugling_spawnegg"
+			id: "4F1B0E0000000014"
+			rewards: [
+				{
+					id: "4F1B2E0000000014"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "25 HP · 5 甲 · 7 伤"
+			tasks: [
+				{
+					entity: "spore:saugling"
+					id: "4F1B1E0000000014"
+					title: "击杀记录：实验室 · 潜箱幼体"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e实验室 · 潜箱幼体"
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&f由骑士超进化。每杀 1 单位 +1 攻（上限 30）；&e每掉 2 血 +1 甲（残血高达 21 甲）&f。"
+				"&a提示：越残血越硬，必用破甲武器与冻伤收割，别让它拿周围生物叠杀敌数。"
+			]
+			icon: "spore:inquisitor_spawnegg"
+			id: "4F1B0E0000000015"
+			rewards: [
+				{
+					id: "4F1B2E0000000015"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "60 HP · 7→21 甲 · 15→30 伤"
+			tasks: [
+				{
+					entity: "spore:inquisitor"
+					id: "4F1B1E0000000015"
+					title: "击杀记录：审讯者"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e审讯者"
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&f目标在 11 格内蓄力 2 秒释放大范围毒气（凋零 I + 虚弱 II + 感染 II + 标记 II）。"
+				"&a提示：&e佩戴防毒面具可完全免疫其毒气负面&a，或在 26 格外远程点杀。"
+			]
+			icon: "spore:brot_spawnegg"
+			id: "4F1B0E0000000016"
+			rewards: [
+				{
+					id: "4F1B2E0000000016"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "25.8 格持续毒气领域"
+			tasks: [
+				{
+					entity: "spore:brot"
+					id: "4F1B1E0000000016"
+					title: "击杀记录：面包猫"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e面包猫"
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&f伪装草丛并&e模仿村民/末影人/掠夺者叫声&f诱敌；近战有 &e8% 概率直接扒掉并丢出你的护甲&f！"
+				"&c警告：野外听见孤零零的村民声八成是陷阱；被扒甲后第一时间捡回穿戴。"
+			]
+			icon: "spore:wendigo_spawnegg"
+			id: "4F1B0E0000000017"
+			rewards: [
+				{
+					id: "4F1B2E0000000017"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "75 HP · 8 甲 · 15 伤 · 扒甲"
+			tasks: [
+				{
+					entity: "spore:wendigo"
+					id: "4F1B1E0000000017"
+					title: "击杀记录：温迪戈"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e温迪戈"
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&f高血高甲重装超进化体，水中可短距冲刺，杀敌自强化。"
+				"&a提示：绝不近身换血，用冻伤减速配合破甲/远程风筝。"
+			]
+			icon: "spore:ogre_spawnegg"
+			id: "4F1B0E0000000018"
+			rewards: [
+				{
+					id: "4F1B2E0000000018"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "100 HP · 12 甲 · 20 范围近战"
+			tasks: [
+				{
+					entity: "spore:ogre"
+					id: "4F1B1E0000000018"
+					title: "击杀记录：食人魔"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e食人魔"
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&f每 3 秒掷斧（9 伤），肩头最多叠 2 枚骷髅（共 +20% 减伤）；&e弹反 50% 远程弹道与 15% 近战&f。"
+				"&a提示：枪械和弓箭极易被弹反，优先用冻伤或稳定近战/范围伤处理。"
+			]
+			icon: "spore:hvindicator_spawnegg"
+			id: "4F1B0E0000000019"
+			rewards: [
+				{
+					id: "4F1B2E0000000019"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "80 HP · 7 甲 · 50% 弹反远程"
+			tasks: [
+				{
+					entity: "spore:hvindicator"
+					id: "4F1B1E0000000019"
+					title: "击杀记录：掷斧者"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e掷斧者"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&f搜索 128 区块内村庄并自我加载区块，200 格外直接瞬移拉近；速装 III 弩有 20% 射高爆烟花。"
+				"&c警告：务必在村外拦截，带好盾牌、爆炸保护与冻伤武器。"
+			]
+			icon: "spore:vanguard_spawnegg"
+			id: "4F1B0E000000001A"
+			rewards: [
+				{
+					id: "4F1B2E000000001A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "跨区块寻村 · 烟花速弩"
 			tasks: [
 				{
 					entity: "spore:vanguard"
-					icon: "goety:transfer_scroll"
-					id: "3A356437265498E8"
+					id: "4F1B1E000000001A"
+					title: "击杀记录：先锋"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "先兆者"
-			x: 7.5d
-			y: 21.5d
+			title: "&e先锋"
+			x: 1.5d
+			y: 3.0d
 		}
 		{
-			dependencies: [
-				"26AD9FDECCCEAFD8"
-				"24B9A01F1D0FEC89"
-				"7CA8D8002F4B431F"
-				"037B894D768094F3"
-				"3172A314E8C1E53F"
-				"5EF29C6B3CADA684"
-				"2DC28E0DA848F68C"
+			description: [
+				"&f&e奔袭者(Scamper)&f存活满 10 分钟会原地变出 1–3 个菌丘，或杀 7 怪演化为&e宿主(Gastgeber)&f。"
+				"&f宿主平时中立，受击后扎根 600s 疯狂蔓延菌毯，近战附 10 倍巨额击退与感染 III。"
+				"&a提示：见到奔袭者必须立刻清掉，绝不留过 10 分钟。"
 			]
-			icon: {
-				Count: 1
-				id: "touhou_little_maid:entity_placeholder"
-				tag: {
-					RecipeId: "touhou_little_maid:altar/reborn_maid"
+			icon: "spore:gastgaber_spawnegg"
+			id: "4F1B0E000000001B"
+			rewards: [
+				{
+					id: "4F1B2E000000001B"
+					type: "xp"
+					xp: 25
 				}
-			}
-			id: "387568DBB70EE040"
-			invisible: true
-			size: 2.0d
+			]
+			subtitle: "70 HP · 6 甲 · 10 倍击退"
 			tasks: [
 				{
-					id: "7D159F19E54F7A44"
-					title: "点击以完成任务"
-					type: "checkmark"
+					entity: "spore:gastgaber"
+					id: "4F1B1E000000001B"
+					title: "击杀记录：奔袭者 & 宿主"
+					type: "kill"
+					value: 1L
 				}
 			]
-			title: "未知"
-			x: -6.0d
-			y: 23.0d
+			title: "&e奔袭者 & 宿主"
+			x: 3.0d
+			y: 3.0d
 		}
 		{
-			dependencies: [
-				"1D3D7A66A94B94FF"
-				"261E297B5D53D62F"
-				"249504C731CCFBE0"
-				"747E747A10836F4D"
-				"186CC1829F130E0B"
-				"3C5D4F5E7A2C0026"
-				"25DFDEB898AD932A"
-				"239A6E91C88D7845"
-				"14C206048602E82D"
+			description: [
+				"&f100% 击退抗性，&e免疫除腐蚀外一切负面&f，破坏硬度 ≤3 方块，但&e入水即沉&f。"
+				"&a提示：引到深水坑里它会直接沉底，用腐蚀负面与冰冻伤害绕过 10 点护甲。"
 			]
-			icon: {
-				Count: 1
-				id: "touhou_little_maid:entity_placeholder"
-				tag: {
-					RecipeId: "touhou_little_maid:altar/reborn_maid"
+			icon: "spore:inf_contruct_spawnegg"
+			id: "4F1B0E000000001C"
+			rewards: [
+				{
+					id: "4F1B2E000000001C"
+					type: "xp"
+					xp: 25
 				}
-			}
-			id: "60FE505BE02A63F4"
-			invisible: true
-			size: 2.0d
+			]
+			subtitle: "60+50 机械血 · 10 甲 · 15 伤"
 			tasks: [
 				{
-					id: "08DC0EE6CB53D315"
-					title: "点击以完成任务"
-					type: "checkmark"
+					entity: "spore:inf_contruct"
+					id: "4F1B1E000000001C"
+					title: "击杀记录：寄染构装体"
+					type: "kill"
+					value: 1L
 				}
 			]
-			title: "灾厄级造物"
-			x: -6.0d
-			y: 28.0d
+			title: "&e寄染构装体"
+			x: 4.5d
+			y: 3.0d
 		}
 		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "198706E5988758F2"
-			tasks: [
+			description: [
+				"&f陆地重装灾变体，破坏硬度 ≤5 方块；对其尾部造成 25% 血量伤害可&e断尾&f，断尾会独立在 4.1 格内蔓延菌毯。"
+				"&a提示：别躲石头碉堡；用破甲+冻伤，断尾后记得顺手清掉尾巴。"
+			]
+			icon: "spore:sieger_spawnegg"
+			id: "4F1B0E000000001D"
+			rewards: [
 				{
-					id: "1935EB95795FE25A"
-					title: "点击以完成任务"
-					type: "checkmark"
+					id: "4F1B2E000000001D"
+					type: "xp"
+					xp: 25
 				}
 			]
-			title: "幻形魔"
-			x: 12.5d
-			y: 22.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "minecraft:writable_book"
-			id: "480B5609288ED647"
-			tasks: [
-				{
-					id: "2F165826314360EE"
-					title: "点击以完成任务"
-					type: "checkmark"
-				}
-			]
-			title: "毒气"
-			x: 15.0d
-			y: 22.0d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "239A6E91C88D7845"
-			invisible: true
+			subtitle: "300 HP · 25 甲 · 30 伤 · 70 伤上限"
 			tasks: [
 				{
 					entity: "spore:sieger"
-					icon: "goety:transfer_scroll"
-					id: "531116B532C34C2B"
+					id: "4F1B1E000000001D"
+					title: "击杀记录：灾变 · 攻城者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "强袭魔"
-			x: 7.5d
-			y: 26.5d
+			title: "&6灾变 · 攻城者"
+			x: -6.0d
+			y: 5.0d
 		}
 		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "747E747A10836F4D"
-			invisible: true
-			tasks: [
+			description: [
+				"&f水域灾变体，每分钟 128 格声呐扫描，吐出可&e直接砸碎船只&f的胆汁弹；断舌会分离出远程舔食者。"
+				"&c警告：绝不在船上开打！"
+				"&a提示：&e把它引上陆地&a——岸上爬行极慢，先断舌废远程再收割。"
+			]
+			icon: "spore:gazenbreacher_spawnegg"
+			id: "4F1B0E000000001E"
+			rewards: [
 				{
-					entity: "spore:hohlfresser"
-					icon: "goety:transfer_scroll"
-					id: "253F756ABB56A4E7"
-					type: "kill"
-					value: 1L
+					id: "4F1B2E000000001E"
+					type: "xp"
+					xp: 25
 				}
 			]
-			title: "噬袭魔"
-			x: 3.0d
-			y: 26.5d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "1D3D7A66A94B94FF"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:hindenburg"
-					icon: "goety:transfer_scroll"
-					id: "04873C793095A31B"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "菌械空堡"
-			x: 0.0d
-			y: 26.5d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "261E297B5D53D62F"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:howitzer"
-					icon: "goety:transfer_scroll"
-					id: "3C332ABBFA091C25"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "菌械重炮"
-			x: -3.5d
-			y: 26.5d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "249504C731CCFBE0"
-			invisible: true
+			subtitle: "350 HP · 15 甲 · 128 格声呐"
 			tasks: [
 				{
 					entity: "spore:gazenbreacher"
-					icon: "goety:transfer_scroll"
-					id: "1E7D273119F40D14"
+					id: "4F1B1E000000001E"
+					title: "击杀记录：灾变 · 凝视破壁者"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "凝袭魔"
-			x: 10.5d
-			y: 26.5d
+			title: "&6灾变 · 凝视破壁者"
+			x: -4.5d
+			y: 5.0d
 		}
 		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "186CC1829F130E0B"
-			invisible: true
+			description: [
+				"&f空中飞艇灾变体，对你处于其 &e10×10 正下方&f 时空投 16 威力无敌肿瘤核弹；击杀 50 单位后进入超频。"
+				"&a提示：绝不站在它正下方！&e狙击侧炮享受 ×3.2 倍伤害，嘴部享受 ×2.7 倍伤害&a。"
+			]
+			icon: "spore:hindenburg_spawnegg"
+			id: "4F1B0E000000001F"
+			rewards: [
+				{
+					id: "4F1B2E000000001F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "400 HP · 5 甲 · 40 伤上限"
 			tasks: [
 				{
-					entity: "spore:leviathan"
-					icon: "goety:transfer_scroll"
-					id: "048DB2D398EE1A54"
+					entity: "spore:hindenburg"
+					id: "4F1B1E000000001F"
+					title: "击杀记录：灾变 · 兴登堡"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "破舰魔"
-			x: 14.0d
-			y: 26.5d
+			title: "&6灾变 · 兴登堡"
+			x: -3.0d
+			y: 5.0d
 		}
 		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "3C5D4F5E7A2C0026"
-			invisible: true
+			description: [
+				"&f发射可孵化进化体的血肉弹，挖满 100 矿解锁大象脚核弹（每 0.5s 造成 10 火伤）。"
+				"&c警告：血量跌至 10% 时会&e闪绿光进入 30 秒核熔毁倒计时&c，炸出 20 格巨型核坑！"
+				"&a提示：备抗火药水；10% 血时要么 30 秒内集火秒杀，要么立刻撤出 20 格外。"
+			]
+			icon: "spore:howitzer_spawnegg"
+			id: "4F1B0E0000000020"
+			rewards: [
+				{
+					id: "4F1B2E0000000020"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "500 HP · 10 甲 · 10% 血核熔毁"
+			tasks: [
+				{
+					entity: "spore:howitzer"
+					id: "4F1B1E0000000020"
+					title: "击杀记录：灾变 · 榴弹炮"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6灾变 · 榴弹炮"
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			description: [
+				"&f高速钻地沙虫，挖掘硬度 ≤3 方块并在新目标点种下 1 阶菌丘，吃矿提升呕吐伤害。"
+				"&a提示：&e集火粉红肉质节段享受 ×2.5 倍伤害&a；站在硬度 >3 方块（如黑曜石）上可彻底阻断它钻地与穿墙索敌！"
+			]
+			icon: "spore:hohlfresser_spawnegg"
+			id: "4F1B0E0000000021"
+			rewards: [
+				{
+					id: "4F1B2E0000000021"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "250 HP · 25 甲 · 50 伤上限"
+			tasks: [
+				{
+					entity: "spore:hohlfresser"
+					id: "4F1B1E0000000021"
+					title: "击杀记录：灾变 · 噬洞者"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6灾变 · 噬洞者"
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"&f64 格主索敌、16 格触手抓捕范围，掉落水生重铸生物质与卷须鳍。"
+				"&a提示：卡在 16 格触手范围外用冻伤与远程拉扯。"
+			]
+			icon: "spore:kraken_spawnegg"
+			id: "4F1B0E0000000022"
+			rewards: [
+				{
+					id: "4F1B2E0000000022"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "400 HP · 15 甲 · 100 伤上限"
 			tasks: [
 				{
 					entity: "spore:kraken"
-					icon: "goety:transfer_scroll"
-					id: "48798EFCB898079C"
+					id: "4F1B1E0000000022"
+					title: "击杀记录：灾变 · 克拉肯"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "沉渊魔"
-			x: 17.5d
-			y: 26.5d
+			title: "&6灾变 · 克拉肯"
+			x: 1.5d
+			y: 5.0d
 		}
 		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "14C206048602E82D"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:stahl"
-					icon: "goety:transfer_scroll"
-					id: "4C5968A3754B854B"
-					type: "kill"
-					value: 1L
-				}
+			description: [
+				"&f基础身板最硬的水生灾变体，非空中灾变体每击杀 1 单位永久 +1 护甲（无上限）。"
+				"&a提示：切勿深海近战，利用冻伤与破甲远程风筝。"
 			]
-			title: "蚀刃魔"
-			x: 21.0d
-			y: 26.5d
-		}
-		{
-			hide_dependent_lines: true
-			icon: "morerelics:crown_of_the_legend"
-			id: "25DFDEB898AD932A"
-			invisible: true
-			tasks: [
-				{
-					entity: "spore:verfall"
-					icon: "goety:transfer_scroll"
-					id: "76373125214748D9"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "朽翼魔"
-			x: 24.5d
-			y: 26.5d
-		}
-		{
-			id: "6DF33AE4E834E3DF"
-			invisible: true
+			icon: "spore:leviathan_spawnegg"
+			id: "4F1B0E0000000023"
 			rewards: [
 				{
-					id: "69B52E1A15E87FF2"
-					item: "lightmanscurrency:coin_emerald"
-					type: "item"
+					id: "4F1B2E0000000023"
+					type: "xp"
+					xp: 25
 				}
 			]
+			subtitle: "450 HP · 25 甲 · 30 伤 · 100 伤上限"
 			tasks: [
 				{
-					id: "232F6914D615E164"
-					title: "被你发现了awa!"
-					type: "checkmark"
+					entity: "spore:leviathan"
+					id: "4F1B1E0000000023"
+					title: "击杀记录：灾变 · 利维坦"
+					type: "kill"
+					value: 1L
 				}
 			]
-			title: "你怎么发现这里的？？？"
-			x: 3.0612244897959187d
-			y: 0.051020408163267916d
+			title: "&6灾变 · 利维坦"
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"&f&e菌丘(Mound)&f随年龄(1–4)扩散感染与掉落倍率；&e育囊(Womb)&f吞噬生物积满 100 生物质即&e孵化灾变体&f。"
+				"&a提示：两者出土瞬间即可挨打！趁 1–2 阶用冻伤（禁被动再生 II）第一时间拆掉。"
+			]
+			icon: "spore:mound_spawnegg"
+			id: "4F1B0E0000000024"
+			rewards: [
+				{
+					id: "4F1B2E0000000024"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "菌丘 20–80 HP · 育囊 30–60 HP"
+			tasks: [
+				{
+					entity: "spore:mound"
+					id: "4F1B1E0000000024"
+					title: "击杀记录：菌丘 & 育囊"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e菌丘 & 育囊"
+			x: -6.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"&f发现目标即发动三波&e守望者袭击（第 3 波必刷超进化体）&f，灾变体半血也会召它；100% 掉守望者之眼。"
+				"&c警告：战场第一高危靶子，见到立刻优先秒杀！"
+			]
+			icon: "spore:vigil_spawnegg"
+			id: "4F1B0E0000000025"
+			rewards: [
+				{
+					id: "4F1B2E0000000025"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "60 HP · 5 甲 · 64 格索敌"
+			tasks: [
+				{
+					entity: "spore:vigil"
+					id: "4F1B1E0000000025"
+					title: "击杀记录：守望者"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e守望者"
+			x: -4.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"&f&e拥抱者&f会被主脑直接刷在你头顶，反向击退拉人+压制爬行（被抓立刻按 &eShift 脱离&f，肋骨格挡时远程仅 1/4 伤）；&e篡夺者&f则是发射 12 伤燃烧/腐蚀弹的固定狙击塔。"
+				"&a提示：硬度 ≥4 地面可令其瞬间消失。"
+			]
+			icon: "spore:umarmed_spawnegg"
+			id: "4F1B0E0000000026"
+			rewards: [
+				{
+					id: "4F1B2E0000000026"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "60–70 HP · 6 甲 · 近抓远狙"
+			tasks: [
+				{
+					entity: "spore:umarmed"
+					id: "4F1B1E0000000026"
+					title: "击杀记录：拥抱者 & 篡夺者"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e拥抱者 & 篡夺者"
+			x: -3.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"&f分别负责施法雷火、给菌群加 Buff、以及刷怪；主脑神经网络会根据它们的表现强化对应召唤。"
+				"&a提示：血量很薄（幻术囊仅 35 HP），进场先点掉辅助囊再打主脑。"
+			]
+			icon: "spore:delusioner_spawnegg"
+			id: "4F1B0E0000000027"
+			rewards: [
+				{
+					id: "4F1B2E0000000027"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "35 HP 起 · 主脑辅助器官"
+			tasks: [
+				{
+					entity: "spore:delusioner"
+					id: "4F1B1E0000000027"
+					title: "击杀记录：幻术囊 / 酿造囊 / 储藏囊"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e幻术囊 / 酿造囊 / 储藏囊"
+			x: -1.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"&f8×8×8 内残留 ≥4 个脑骸即生成并弹出 &e\"Regrowth...\"&f；每 5 分钟 40 格喷发感染（&e会堵死 CDU&f），&e20 分钟后直接长成新原生主脑&f！"
+				"&c警告：看到 Regrowth 提示立刻全图搜杀，别等它二次发育。"
+			]
+			icon: "spore:hivetumor_spawnegg"
+			id: "4F1B0E0000000028"
+			rewards: [
+				{
+					id: "4F1B2E0000000028"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "20 分钟重生新主脑"
+			tasks: [
+				{
+					entity: "spore:hivetumor"
+					id: "4F1B1E0000000028"
+					title: "击杀记录：蜂巢肿瘤"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e蜂巢肿瘤"
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"&f废土菌潮的总司令，拥有 16 神经元网络，每 10 秒自适应召唤 1–4 个器官方块。"
+				"&a提示：主脑只能在&e连续 4 格高且硬度 <4&a的地面刷器官——&e在黑曜石平台或高空作战可直接废掉它的器官召唤&a！击杀后务必清理所有&e脑骸&a防止再生。"
+				"{\"text\": \"🔗 前往《佣兵》主脑斩首悬赏（奖《天启》）\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000007\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》主脑斩首悬赏（奖《天启》）\"}}"
+			]
+			icon: "spore:brain_remnants"
+			id: "4F1B0E0000000029"
+			rewards: [
+				{
+					id: "4F1B2E0000000029"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "16 神经元自适应中枢 · 终极攻坚"
+			tasks: [
+				{
+					entity: "spore:proto"
+					id: "4F1B1E0000000029"
+					title: "击杀记录：原生主脑"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6原生主脑"
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"&f[诡厄启示录] 固定刷新在&e霜眠之庭&f中央，不走路只靠瞬移，满冷冻值直接触发&e100 伤冰川处决&f。"
+				"&c警告：50% 血无敌召 4 根 150 HP 冰柱（30 秒内全拆打断并晕 3 秒，否则回血至 75%）；25% 血三阶段无限绝对零度外推禁近战。"
+				"&a提示：穿&e冰霜长袍&a免疫持续冷冻，中远程稳定输出最优。"
+				"{\"text\": \"🔗 前往《魔法》寒冰隐士悬赏（奖《极恶》）\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000021\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》寒冰隐士悬赏（奖《极恶》）\"}}"
+			]
+			icon: "fib:absolute_evil_scroll"
+			id: "4F1B0E000000002A"
+			rewards: [
+				{
+					id: "4F1B2E000000002A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "268 HP · 20 伤上限 · 霜眠之庭"
+			tasks: [
+				{
+					entity: "revelationfix:ice_hermit"
+					id: "4F1B1E000000002A"
+					title: "击杀记录：极寒 · 寒冰隐士"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6极寒 · 寒冰隐士"
+			x: -6.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"&f[诡厄巫法] 下界仪式召唤，下界自带 50% 减伤与单伤上限；火龙卷会&e剥抗火+破盾&f，黑曜石方尖碑保无敌。"
+				"&a提示：&e亡灵杀手&a可断使徒回血，&e风爆法术&a吹散火龙卷，效率镐秒拆方尖碑；若触发启示录&e亚波伦&a（2s 绝对无敌帧+34 格死亡结界），攻速放缓至 2 秒一击，结界蓄力 3 秒立刻撤出。"
+				"{\"text\": \"🔗 前往《魔法》使徒悬赏（奖《恶魔之门》+《星辰》）\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000022\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》使徒悬赏（奖《恶魔之门》+《星辰》）\"}}"
+			]
+			icon: "fib:demon_gate_scroll"
+			id: "4F1B0E000000002B"
+			rewards: [
+				{
+					id: "4F1B2E000000002B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "使徒 600 HP · 亚波伦 6666 HP"
+			tasks: [
+				{
+					entity: "goety:apostle"
+					id: "4F1B1E000000002B"
+					title: "击杀记录：下界 · 使徒 & 亚波伦"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6下界 · 使徒 & 亚波伦"
+			x: -4.5d
+			y: 9.0d
+		}
+		{
+			description: [
+				"&f[诡厄巫法] 绑定末地&e虚空圣殿&f，推下虚空会自动瞬移回场，自带残影瞬移连斩与吸血技；掉落虚空回响与末影之刃材料。"
+				"&a提示：在圣殿内规避吸血和残影连击，按其单伤上限稳定输出。"
+				"{\"text\": \"🔗 前往《魔法》末影守望者悬赏（奖《天启》）\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000023\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》末影守望者悬赏（奖《天启》）\"}}"
+			]
+			icon: "fib:apocalypse_scroll"
+			id: "4F1B0E000000002C"
+			rewards: [
+				{
+					id: "4F1B2E000000002C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "虚空圣殿绑定 · 残影连斩 + 吸血"
+			tasks: [
+				{
+					entity: "goety:ender_keeper"
+					id: "4F1B1E000000002C"
+					title: "击杀记录：末地 · 末影守望者"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6末地 · 末影守望者"
+			x: -3.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"&f• &e异端教主(130 HP)&f：废弃修道院刷新，给信徒挂狂热掉血，掉邪恶头盔。"
+				"&f• &e尸妖(200 HP)&f：灵魂方舟 ≥9% 时背后概率偷袭，近战附 3 秒&e禁疗诅咒&f，别硬吃近战。"
+				"&f• &e敌对红石巨兽(600 HP / 25 伤上限)&f：掉 8 钻石块，&a正上方飞行/高台输出可彻底无视重击与 8 连弹幕&a。"
+			]
+			icon: "goety:unholy_hat"
+			id: "4F1B0E000000002D"
+			rewards: [
+				{
+					id: "4F1B2E000000002D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "异端教主 · 尸妖 · 敌对红石巨兽"
+			tasks: [
+				{
+					entity: "goety:hostile_redstone_monstrosity"
+					id: "4F1B1E000000002D"
+					title: "击杀记录：诡厄小 Boss 速查"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e诡厄小 Boss 速查"
+			x: -1.5d
+			y: 9.0d
+		}
+		{
+			description: [
+				"&f[薪火化阳] 雪原与雪地游击营地刷新。破冰盾后会读条回满；33% 血进二阶段，《摇篮曲》尾段 6 发冰晶&e无视无敌帧&f，冻结时吃冰刃双倍伤害。"
+				"&a提示：高频多段武器破盾最快，二阶段切忌贪刀吃冻结，摇篮曲全程侧向疾跑。"
+				"{\"text\": \"🔗 前往《佣兵》霜星悬赏（奖《炼狱》）\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000023\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》霜星悬赏（奖《炼狱》）\"}}"
+			]
+			icon: "fib:purgatory_scroll"
+			id: "4F1B0E000000002E"
+			rewards: [
+				{
+					id: "4F1B2E000000002E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "300 HP + 75 冰盾 · 30 伤上限"
+			tasks: [
+				{
+					entity: "torchesbecomesunlight:frost_nova"
+					id: "4F1B1E000000002E"
+					title: "击杀记录：极寒 · 霜星"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6极寒 · 霜星"
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"&f[薪火化阳] 罗德岛办事处刷新。失衡免疫期单次伤上限压至 &e4 点&f；33% 血跪地脉冲 3×24 伤后二阶段&e全程浮空&f。"
+				"&c警告：未先空手左键对话直接击杀会零掉落！必须先对话、击败后趁跪地再对话领奖。"
+				"&a提示：把她拉出静止减伤护罩，二阶段备好远程武器。"
+			]
+			icon: "torchesbecomesunlight:rhodes_island_eye"
+			id: "4F1B0E000000002F"
+			rewards: [
+				{
+					id: "4F1B2E000000002F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "300 HP · 必先对话再开打！"
+			tasks: [
+				{
+					entity: "torchesbecomesunlight:rosmontis"
+					id: "4F1B1E000000002F"
+					title: "击杀记录：罗德岛 · 迷迭香"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6罗德岛 · 迷迭香"
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			description: [
+				"&f[薪火化阳] 沙漠/萨尔贡结构触发。近战命中叠 +20% 伤（12 层）且吸血；二阶段《恶咒》将你&e血/甲/攻砍半&f。"
+				"&a提示：对红光/可弹反招式精准挥刀&e拼刀可 +200% 反击破盾&a；见到《石墨》格挡立刻停手（打满 3 次吃必中反击）。"
+			]
+			icon: "minecraft:netherite_sword"
+			id: "4F1B0E0000000030"
+			rewards: [
+				{
+					id: "4F1B2E0000000030"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "380 HP · 3 秒 40 伤上限 · 拼刀"
+			tasks: [
+				{
+					entity: "torchesbecomesunlight:gravestone"
+					id: "4F1B1E0000000030"
+					title: "击杀记录：沙漠 · 墓碑"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6沙漠 · 墓碑"
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"&f[薪火化阳] 携带“时刻”与“光阴”至萨科塔雕像敲大钟召唤。包内开启&e正面攻击无效化&f与高倍率血攻。"
+				"&a提示：正面子弹/劈砍全被格挡，务必绕背输出或使用范围/机制伤害破防。"
+				"{\"text\": \"🔗 前往《佣兵》圣卫铳骑悬赏（奖《星辰》）\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000024\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》圣卫铳骑悬赏（奖《星辰》）\"}}"
+			]
+			icon: "fib:stars_scroll"
+			id: "4F1B0E0000000031"
+			rewards: [
+				{
+					id: "4F1B2E0000000031"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "正面攻击无效 · 25% 单伤上限"
+			tasks: [
+				{
+					entity: "torchesbecomesunlight:gun_knight_patriot"
+					id: "4F1B1E0000000031"
+					title: "击杀记录：主世界 · 圣卫铳骑"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6主世界 · 圣卫铳骑"
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			description: [
+				"&f• &e复仇者红刀(red)&f：雪原/野外自然生成，高倍率血攻与单伤上限，半血后极其危险。"
+				"&f• &e追猎者(pursuer)&f：使用邪魔之眼召唤，高爆发斩杀与领域压制。"
+				"&a提示：绝不贪刀硬扛，备齐减伤饰品与充足弹药。"
+				"{\"text\": \"🔗 前往《佣兵》红刀悬赏（奖《旧世遗藏》）\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000021\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》红刀悬赏（奖《旧世遗藏》）\"}}"
+				"{\"text\": \"🔗 前往《佣兵》追猎者悬赏（奖《古神锻造残章》）\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000022\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》追猎者悬赏（奖《古神锻造残章》）\"}}"
+			]
+			icon: "fib:old_world_relic_scroll"
+			id: "4F1B0E0000000032"
+			rewards: [
+				{
+					id: "4F1B2E0000000032"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "薪火高危人类 Boss · 25% 伤上限"
+			tasks: [
+				{
+					entity: "torchesbecomesunlight:red"
+					id: "4F1B1E0000000032"
+					title: "击杀记录：主世界 · 红刀 & 追猎者"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6主世界 · 红刀 & 追猎者"
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"&f[薪火化阳] 博卓卡斯替，雪原与雪地游击营地终极重装单位，拥有极高耐久与毁灭性近战压迫力。"
+				"&a提示：拉满穿甲、减伤与机动再挑战，别在狭小掩体里和这尊铁塔硬拼。"
+				"{\"text\": \"🔗 前往《佣兵》爱国者挑战\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000027\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》爱国者挑战\"}}"
+			]
+			icon: "torchesbecomesunlight:patriot"
+			id: "4F1B0E0000000033"
+			rewards: [
+				{
+					id: "4F1B2E0000000033"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "雪地游击营地传奇重装"
+			tasks: [
+				{
+					entity: "torchesbecomesunlight:patriot"
+					id: "4F1B1E0000000033"
+					title: "击杀记录：极寒 · 爱国者"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6极寒 · 爱国者"
+			x: 7.5d
+			y: 9.0d
 		}
 	]
-	title: "图鉴 · 寄染生物"
+	title: "图鉴 · 寄染与维度强敌"
 }

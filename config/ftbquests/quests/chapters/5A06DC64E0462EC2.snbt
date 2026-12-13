@@ -16,7 +16,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [ "- 开局初始建筑与死城军械箱可获 `tacz` 现代枪械与 `lrtactical` 战术近战武器。", "- 适合应对前期街道零星感染体与 T0/T1 级地牢；配合潜行处决模组可无伤秒杀落单目标。", "{\"text\":\"🔗 前往《佣兵》机械弹药流水线\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》机械弹药流水线\"}}" ]
+			description: [ "- 开局初始建筑与死城军械箱可获 `tacz` 现代枪械与 `lrtactical` 战术近战武器。", "- 适合应对前期街道零星感染体与 T0/T1 级地牢；配合潜行处决模组可无伤秒杀落单目标。", "{\"text\":\"🔗 前往《佣兵》机械弹药流水线\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》机械弹药流水线\"}}" ]
 			icon: {
 				Count: 1
 				id: "lrtactical:melee"
@@ -74,7 +74,7 @@
 			y: -1.5d
 		}
 		{
-			description: [ "- 取得&6天启古卷&r与天启锭后，解锁全包顶阶装备组装：", "  • 天启重甲套（`goety_revelation:apocalyptium_*`）", "  • 末影守望者之剑、永恒之枪（`gungnir`）等终末神兵。", "{\"text\":\"🔗 前往《魔法》天启重甲仪式\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000014\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》天启重甲仪式\"}}" ]
+			description: [ "- 取得&6天启古卷&r与天启锭后，解锁全包顶阶装备组装：", "  • 天启重甲套（`goety_revelation:apocalyptium_*`）", "  • 末影守望者之剑、永恒之枪（`gungnir`）等终末神兵。", "{\"text\":\"🔗 前往《魔法》天启重甲仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000014\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》天启重甲仪式\"}}" ]
 			icon: "goety_revelation:apocalyptium_ingot"
 			id: "4F1B0C0100000004"
 			shape: "octagon"
@@ -91,7 +91,7 @@
 			y: -1.5d
 		}
 		{
-			description: [ "- 产自 T4 菌染核心箱（`fungal/endgame`），衔接&d《爱，机械，血肉》&r与 `lsobodymod` 顶阶生物接口。", "- 为该隐路线与混合流派提供高额生物质协同与抗性特化。" ]
+			description: [ "- 产自 T4 菌染核心箱（`fungal/endgame`），衔接&e《爱，机械，血肉》&r与 `lsobodymod` 顶阶生物接口。", "- 为该隐路线与混合流派提供高额生物质协同与抗性特化。" ]
 			icon: "fib:bio_equipment_module"
 			id: "4F1B0C0100000005"
 			shape: "hexagon"
@@ -153,11 +153,11 @@
 				"&a【弓系 3 枚】&r重弓（+100%伤/速，拉弓-50%）、强力射击（+30%伤/速）、连射（+75%拉弓+自动连射）。"
 				"&c【枪械 4 枚】&r爆头（+100%爆头）、射手经验（全能-30%后坐/换弹/开镜+30%射速射程移速）、魔导弹匣（+100%弹容+75%穿甲+50%伤速）、死神之眼（-50%开镜+200%爆头）。"
 				"{@pagebreak}"
-				"&5【巫术 4 枚】&r节魂（灵魂三项+20%）、迅捷（缩冷却提施法）、强效（+50%射程+30%倍率）、禁咒（核爆级法强范围，吟唱+50%）。"
+				"&e【巫术 4 枚】&r节魂（灵魂三项+20%）、迅捷（缩冷却提施法）、强效（+50%射程+30%倍率）、禁咒（核爆级法强范围，吟唱+50%）。"
 				"&6【通用战 4 枚】&r暴击（+80%暴率）、暴虐（+75%暴伤+重伤II）、穿甲（+12甲穿/+8保穿+50%碎甲碎防）、灵巧（潜行/跨步/移速）。"
 				""
-				"{\"text\":\"🔗 前往《佣兵》战斗饰品搭配\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》战斗饰品搭配\"}}"
-				"{\"text\":\"🔗 前往《魔法》巫术饰品搭配\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000010\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》巫术饰品搭配\"}}"
+				"{\"text\":\"🔗 前往《佣兵》战斗饰品搭配\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》战斗饰品搭配\"}}"
+				"{\"text\":\"🔗 前往《魔法》巫术饰品搭配\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000010\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》巫术饰品搭配\"}}"
 			]
 			tasks: [
 				{

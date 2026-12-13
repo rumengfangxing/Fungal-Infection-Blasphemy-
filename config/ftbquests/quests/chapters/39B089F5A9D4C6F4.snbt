@@ -261,7 +261,7 @@
 				"出门前收下这&e三瓶长效隐身药水&r，建议放进物品栏里的&5末影箱&r应急。"
 				"本包&a口渴已关闭&r，但保留了&b冷暖体温&r与&c部位血量&r（头/胸归零即死）。"
 				""
-				"{\"text\":\"🔗 查看《图鉴 · 寄染生物》\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3ED059FC7DD31728\"}}"
+				"{\"text\":\"🔗 查看《图鉴 · 寄染生物》\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0E0000000001\"}}"
 				"{\"text\":\"🔗 查看《体温与部位血量》详解\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000003\"}}"
 			]
 			hide_until_deps_complete: true

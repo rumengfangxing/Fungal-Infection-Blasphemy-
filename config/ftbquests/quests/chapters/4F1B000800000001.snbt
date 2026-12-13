@@ -16,8 +16,8 @@
 				""
 				"前置要求：查阅黑皮书确认祭坛结构（讲台/书架类研究布局），消耗低量灵魂即可推演。"
 				""
-				"{\"text\":\"🔗 前往《魔法》四大自定义祭坛实操\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》四大自定义祭坛实操\"}}"
-				"{\"text\":\"🔗 前往《灾变纪年》初触仪轨\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000012\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《灾变纪年》初触仪轨\"}}"
+				"{\"text\":\"🔗 前往《魔法》四大自定义祭坛实操\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》四大自定义祭坛实操\"}}"
+				"{\"text\":\"🔗 前往《灾变纪年》初触仪轨\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000012\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《灾变纪年》初触仪轨\"}}"
 			]
 			icon: "fib:soul_research_scroll"
 			id: "4F1B081000000001"
@@ -54,7 +54,7 @@
 			y: -3.0d
 		}
 		{
-			description: [ "&4[自定义仪式类型：infect]&r", "核心用途：专用于炼制&4菌染静脉注射试剂（fib:fungified_potion）&r、主脑残骸与感染生物质仪式。", "环境要求：需搭配孢子生物质/大脑残骸/嗜血核心类祭坛结构。", "", "{\"text\":\"🔗 前往《该隐》菌染祭坛筹备\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000011\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》菌染祭坛筹备\"}}" ]
+			description: [ "&c[自定义仪式类型：infect]&r", "核心用途：专用于炼制&c菌染静脉注射试剂（fib:fungified_potion）&r、主脑残骸与感染生物质仪式。", "环境要求：需搭配孢子生物质/大脑残骸/嗜血核心类祭坛结构。", "", "{\"text\":\"🔗 前往《该隐》菌染祭坛筹备\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000011\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》菌染祭坛筹备\"}}" ]
 			icon: "fib:fungified_potion"
 			id: "4F1B081000000003"
 			shape: "rsquare"
@@ -72,7 +72,7 @@
 			y: -3.0d
 		}
 		{
-			description: [ "&6[自定义仪式类型：star]&r", "核心用途：专用于&e救赎之石（bless_stone）&r、&c七咒之戒&r与&e人之光辉&r等终局星辰仪轨。", "灵魂消耗极高（通常需提前准备满载灵魂方舟与充足灵魂储备）。", "", "{\"text\":\"🔗 前往主线 · 第五幕星辰祭坛\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000005\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往主线 · 第五幕星辰祭坛\"}}", "{\"text\":\"🔗 查看《神圣之石》星辰配方\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000027\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《神圣之石》星辰配方\"}}" ]
+			description: [ "&6[自定义仪式类型：star]&r", "核心用途：专用于&e救赎之石（bless_stone）&r、&c七咒之戒&r与&e人之光辉&r等终局星辰仪轨。", "灵魂消耗极高（通常需提前准备满载灵魂方舟与充足灵魂储备）。", "", "{\"text\":\"🔗 前往主线 · 第五幕星辰祭坛\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000005\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往主线 · 第五幕星辰祭坛\"}}", "{\"text\":\"🔗 查看《神圣之石》星辰配方\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000027\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《神圣之石》星辰配方\"}}" ]
 			icon: "enigmaticaddons:bless_stone"
 			id: "4F1B081000000004"
 			shape: "rsquare"
@@ -98,7 +98,7 @@
 				""
 				"&f核心解锁范围&r：基础灵魂仪式、附魔书、主界之钥（overworld_key）"
 				""
-				"{\"text\":\"🔗 前往《魔法》灵魂初醒\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》灵魂初醒\"}}"
+				"{\"text\":\"🔗 前往《魔法》灵魂初醒\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》灵魂初醒\"}}"
 			]
 			icon: "fib:soul_research_scroll"
 			id: "4F1B082000000001"
@@ -235,7 +235,7 @@
 			y: 0.0d
 		}
 		{
-			description: [ "&d【第二层 · 越界桥梁】&r  卷轴：`fib:balance_scroll`", "&e前置研究&r：前置：进阶灵魂", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：高阶识文解字推导，或 T2 菌染地牢箱子低概率直出", "", "&f核心解锁范围&r：贤者之石、阴阳玉、天启等价锚点（经营/构筑中阶）" ]
+			description: [ "&e【第二层 · 越界桥梁】&r  卷轴：`fib:balance_scroll`", "&e前置研究&r：前置：进阶灵魂", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：高阶识文解字推导，或 T2 菌染地牢箱子低概率直出", "", "&f核心解锁范围&r：贤者之石、阴阳玉、天启等价锚点（经营/构筑中阶）" ]
 			icon: "fib:balance_scroll"
 			id: "4F1B083000000001"
 			shape: "rsquare"
@@ -252,7 +252,7 @@
 			y: 2.5d
 		}
 		{
-			description: [ "&d【第二层 · 越界桥梁】&r  卷轴：`fib:reality_creation_scroll`", "&e前置研究&r：前置：天平 + 元素创生", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：高阶识文解字推导，或 T2 菌染地牢箱子低概率直出", "", "&f核心解锁范围&r：永恒路石、替代仪式、绿宝石/回响母岩（构筑高阶）" ]
+			description: [ "&e【第二层 · 越界桥梁】&r  卷轴：`fib:reality_creation_scroll`", "&e前置研究&r：前置：天平 + 元素创生", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：高阶识文解字推导，或 T2 菌染地牢箱子低概率直出", "", "&f核心解锁范围&r：永恒路石、替代仪式、绿宝石/回响母岩（构筑高阶）" ]
 			icon: "fib:reality_creation_scroll"
 			id: "4F1B083000000002"
 			shape: "rsquare"
@@ -269,7 +269,7 @@
 			y: 2.5d
 		}
 		{
-			description: [ "&d【第二层 · 越界桥梁】&r  卷轴：`fib:neural_invasion_scroll`", "&e前置研究&r：前置：进阶灵魂", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：高阶识文解字推导，或 T2 菌染地牢箱子低概率直出", "", "&f核心解锁范围&r：生物质解析、生命精华与孢子神经前驱（T2 菌染掉落）" ]
+			description: [ "&e【第二层 · 越界桥梁】&r  卷轴：`fib:neural_invasion_scroll`", "&e前置研究&r：前置：进阶灵魂", "&a消耗属性&r：不消耗（可反复阅读）", "&a获取方式&r：高阶识文解字推导，或 T2 菌染地牢箱子低概率直出", "", "&f核心解锁范围&r：生物质解析、生命精华与孢子神经前驱（T2 菌染掉落）" ]
 			icon: "fib:neural_invasion_scroll"
 			id: "4F1B083000000003"
 			shape: "rsquare"
@@ -287,14 +287,14 @@
 		}
 		{
 			description: [
-				"&d【第二层 · 越界桥梁】&r  卷轴：`fib:consciousness_takeover_scroll`"
+				"&e【第二层 · 越界桥梁】&r  卷轴：`fib:consciousness_takeover_scroll`"
 				"&e前置研究&r：前置：神经入侵"
 				"&a消耗属性&r：不消耗（可反复阅读）"
 				"&a获取方式&r：高阶识文解字推导，或 T2 菌染地牢箱子低概率直出"
 				""
-				"&f核心解锁范围&r：【菌染仪式】菌染静脉注射试剂、主脑残骸 → 解锁《&4该隐》"
+				"&f核心解锁范围&r：【菌染仪式】菌染静脉注射试剂、主脑残骸 → 解锁《&c该隐》"
 				""
-				"{\"text\":\"🔗 前往《魔法》激活禁忌学者\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》激活禁忌学者\"}}"
+				"{\"text\":\"🔗 前往《魔法》激活禁忌学者\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》激活禁忌学者\"}}"
 			]
 			icon: "fib:consciousness_takeover_scroll"
 			id: "4F1B083000000004"
@@ -432,14 +432,14 @@
 		}
 		{
 			description: [
-				"&d【第四层 · 终极理念新卷】&r  卷轴：`fib:human_glory_scroll`"
+				"&e【第四层 · 终极理念新卷】&r  卷轴：`fib:human_glory_scroll`"
 				"&e前置研究&r：前置：旧世遗藏 + 星辰"
 				"&c消耗属性&r：一次性消耗品"
 				"&b主要投放来源&r：极寒活城终局 / T4 精英箱"
 				""
 				"&f核心解锁范围&r：人类终极文明/核威慑核心、高成本彻底净化手术与人类终局仪式"
 				""
-				"{\"text\":\"🔗 前往《构筑》点亮人之光辉\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《构筑》点亮人之光辉\"}}"
+				"{\"text\":\"🔗 前往《构筑》点亮人之光辉\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《构筑》点亮人之光辉\"}}"
 			]
 			icon: "fib:human_glory_scroll"
 			id: "4F1B085000000001"
@@ -453,20 +453,20 @@
 					type: "checkmark"
 				}
 			]
-			title: "&d人之光辉"
+			title: "&e人之光辉"
 			x: -2.5d
 			y: 7.5d
 		}
 		{
 			description: [
-				"&d【第四层 · 终极理念新卷】&r  卷轴：`fib:love_machine_flesh_scroll`"
+				"&e【第四层 · 终极理念新卷】&r  卷轴：`fib:love_machine_flesh_scroll`"
 				"&e前置研究&r：前置：意识接管 + 古神锻造残章"
 				"&c消耗属性&r：一次性消耗品"
 				"&b主要投放来源&r：T4 终局核心 × 机械巢穴 / 无名酒馆"
 				""
 				"&f核心解锁范围&r：生化装备组件、仿生伪装/稳定剂、顶阶机械×血肉混装与 5 阶该隐终局"
 				""
-				"{\"text\":\"🔗 前往《该隐》迈向无界融合\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》迈向无界融合\"}}"
+				"{\"text\":\"🔗 前往《该隐》迈向无界融合\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》迈向无界融合\"}}"
 			]
 			icon: "fib:love_machine_flesh_scroll"
 			id: "4F1B085000000002"
@@ -480,7 +480,7 @@
 					type: "checkmark"
 				}
 			]
-			title: "&d爱，机械，血肉"
+			title: "&e爱，机械，血肉"
 			x: 2.5d
 			y: 7.5d
 		}
