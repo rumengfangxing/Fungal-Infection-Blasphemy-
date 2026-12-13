@@ -10,7 +10,10 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [ "本章节将指引并辅助你外出", "", "无论你是&c流浪在外&r,还是&c外出探险&r", "", "探索本章节都能为您&e提供切实的帮助&r" ]
+			description: [
+				"离开初始安全屋后的第一步：领好&e便携存储终端&r，选定职业与落脚点。"
+				"本章按&a前期生存 → 前十日发育 → 中后期代步&r逐步展开。"
+			]
 			icon: "minecraft:minecart"
 			id: "1279707426A5CEAB"
 			rewards: [
@@ -32,11 +35,11 @@
 			tasks: [
 				{
 					id: "09CC6084DF836E6C"
-					title: "点击勾选以开启章节"
+					title: "点击勾选以开启荒野篇章"
 					type: "checkmark"
 				}
 			]
-			title: "荒野"
+			title: "荒野启程"
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
@@ -46,13 +49,7 @@
 			dependencies: [ "1279707426A5CEAB", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
-				"&e不会彻底改变&r你的&e游玩途径&r"
-				""
-				"选择职业后"
-				"你将&e获得一套相应职业的物品&r辅助游玩"
-				""
-				"职业没有高低贵贱哦,看你适合什么玩法"
-				"(#^ . ^#)"
+				"不会锁死游玩路线，仅提供一套对应的&e起手辅助物资&r，按喜好选即可。"
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:player_head"
@@ -69,7 +66,7 @@
 			tasks: [
 				{
 					id: "7AABB7C58A30BC71"
-					title: "点击勾选以完成任务"
+					title: "选择开局职业"
 					type: "checkmark"
 				}
 			]
@@ -82,42 +79,12 @@
 			dependencies: [ "1279707426A5CEAB", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
-				"本任务的奖励将为您提供一次"
-				""
-				"&e选点传送&r服务"
-				""
-				"考量所去之处的环境,权衡利弊。综合你现有的一切,做出决断吧。"
-				""
-				"&8考虑到一开始的情况较为复杂,请挪步后几页查看帮助,&r"
+				"奖励提供一次&e自选空降传送&r；多人老服建议先用 &c/rtp&r 再领传送。"
+				"常用指令已收进智能轮盘（&e/sethome&r 最多 3 个家、&e/home&r、&e/back&r、&e/tpa&r）。"
 				"{@pagebreak}"
-				"传送相关指令"
-				"&e/tpa+玩家名&r→向指定玩家申请传送"
-				"&e/tpahere+玩家名&r→邀请指定玩家传送过来"
-				"&e/sethome&r+自定义名称&8(可选)&r→将当前坐标设置为家，配置名称可用于分类"
-				"&e/home&r+自定义名称&8(可选)&r→传送到&8(指定名称)&r的家"
-				"&c/rtp&r进行&c有范围限制&r的随机传送"
-				"&c/back&r回到&c&n上一次&r&c传送/死亡&r点"
-				"&8翻至下一页以查看更详细的规则&r"
-				"{@pagebreak}"
-				"&c/back&r的&c冷却时间为5秒&r,最多&c可以连续返回20次&r"
-				"迫于感染生物的独特&c感染机制&r"
-				"我&c不建议&r你上头式的&c反复back&r,最好&e做好准备再走&r"
-				""
-				"&c/rtp冷却&r时间为&c两小时&r,且用且珍惜"
-				""
-				"&e/sethome&r,你可以&e设置最多三个家&r"
-				""
-				"&c/spawn 返回出生点指令已禁用&r"
-				"&c所有传送指令,都需要原地静止等待3秒充能&r"
-				"&8下一页:留给服务器中的流浪者的建议&r"
-				"{@pagebreak}"
-				"在服务器运营较长时间,难免出现以下情况"
-				"1出生点沦陷"
-				"2领取任务奖励前往的结构已经被探索"
-				""
-				"为了一定程度缓解上述问题"
-				"建议您&e先使用/rtp,再领取任务的传送奖励&r"
-				"以确保自己能&e拥有一个健康的开局&r"
+				"&c传送规则速览&r"
+				"- 所有传送均需原地静止充能 3 秒，&c/spawn&r 已禁用。"
+				"- &c/back&r 冷却 5 秒（最多连返 20 次）；&c/rtp&r 冷却 2 小时。"
 			]
 			hide_until_deps_complete: true
 			icon: "waystones:warp_scroll"
@@ -135,11 +102,11 @@
 			tasks: [
 				{
 					id: "36E90696658365C0"
-					title: "点击勾选以完成任务"
+					title: "了解传送规则并领取空降"
 					type: "checkmark"
 				}
 			]
-			title: "传送"
+			title: "传送与空降"
 			x: 5.5d
 			y: -2.5d
 			shape: "rsquare"
@@ -149,15 +116,7 @@
 			dependencies: [ "3FD7C21940CFA0DB", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
-				"感谢罗德岛给予的支持"
-				"只需要&c缴纳一点路费&r,你将&e即刻被送往&n最近的&r罗德岛给事处&r"
-				""
-				"相传这个组织是来源于世界之外的一个医药组织"
-				"现在正在积极从事感染者的救治工作"
-				""
-				"给事处并没有配备充足的药物"
-				"但是&3迷迭香小姐&r驻守在这里"
-				"或许&e她能护你周全&r"
+				"缴纳 5 枚金币即可即刻前往&e最近的罗德岛给事处&r，&3迷迭香小姐&r驻守于此。"
 			]
 			hide_until_deps_complete: true
 			icon: "torchesbecomesunlight:rhodes_island_eye"
@@ -174,7 +133,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.4d
+			size: 1.3d
 			tasks: [
 				{
 					consume_items: true
@@ -187,14 +146,82 @@
 					type: "item"
 				}
 			]
-			title: "前往最近的罗德岛给事处"
+			title: "前往罗德岛给事处"
 			x: 8.5d
 			y: -2.5d
 		}
 		{
+			dependencies: [ "1279707426A5CEAB", "4A6688F841FFDAEF" ]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6手持便携终端右键&r，把送的 &e1k 磁盘&r塞进右上角槽位即可当大容量移动仓库用。"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "sophisticatedbackpacks:backpack"
+				tag: {
+					inventorySlots: 27
+					upgradeSlots: 1
+				}
+			}
+			id: "0899FD63A2E65625"
+			tasks: [
+				{
+					id: "597FB1403B53C42C"
+					item: {
+						Count: 1
+						id: "refinedstorage:portable_grid"
+						tag: { }
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+			shape: "circle"
+			title: "便携存储终端"
+		}
+		{
 			dependencies: [ "0899FD63A2E65625", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
-			description: [ "文明探测器:&6手持右键&r使用,扫描周围&2文明区范围&r。同时输出&c周围地块感染情况&r,方便展开探测和清理工作", "", "探险家指南针:&6定位&n指定名称的&r&6结构&r", "", "自然指南针:&6定位&n指定名称的&r&6群系&r" ]
+			description: [
+				"- &a口渴已关闭&r，重点管好&b冷暖体温&r与&c头/胸部位血量&r（归零直接致命）。"
+				"- 温度计可戴进 Curios 槽常驻 HUD；缝纫机可给盔甲缝入恒温内衬。"
+				""
+				"{\"text\":\"🔗 深入阅读 · LSO 躯体与 12 处生物接口\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000002\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:campfire"
+			id: "4F1B001000000003"
+			rewards: [
+				{
+					id: "4F1B250000000001"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "rsquare"
+			subtitle: "口渴已关闭 · 护好头胸与冷暖"
+			tasks: [
+				{
+					id: "4F1B300100000001"
+					title: "了解体温与部位血量"
+					type: "checkmark"
+				}
+			]
+			title: "&b生存必修 · 体温与部位血量"
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [ "0899FD63A2E65625", "4A6688F841FFDAEF" ]
+			dependency_requirement: "one_completed"
+			description: [
+				"- &e文明探测器&r：扫描周边文明区与地块感染度。"
+				"- &e探险家 / 自然指南针&r：分别定位指定结构与群系。"
+			]
 			hide_dependency_lines: false
 			hide_until_deps_complete: true
 			icon: {
@@ -257,26 +284,152 @@
 					type: "item"
 				}
 			]
-			title: "探索必备工具"
+			title: "探索三件套"
 			x: 5.5d
 			y: 0.0d
 			shape: "rsquare"
 		}
 		{
+			dependencies: [ "6B3C7C86BDB80F2D", "4A6688F841FFDAEF" ]
+			dependency_requirement: "one_completed"
+			description: [
+				"- &e第 1~9 天&r为黄金窗口期；&4第 10 天正午&r原生主脑苏醒并开始扩张菌域。"
+				"- 优先沿死城沥青路转移，先清 &aT0/T1 地牢&r与厂房/超市/楼顶物资箱。"
+				""
+				"{\"text\":\"🔗 进入五幕主线 · 灾变纪年\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"}}"
+				"{\"text\":\"🔗 查看《世界与39地牢》百科\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0100000001\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "spore:scanner"
+			id: "4F1B001000000002"
+			rewards: [
+				{
+					id: "4F1B001400000001"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "第十日主脑苏醒前的黄金备战期"
+			tasks: [
+				{
+					id: "4F1B001300000001"
+					title: "知晓十日窗口期机制"
+					type: "checkmark"
+				}
+			]
+			title: "&e十日窗口期 · 生存法则"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "4F1B001000000002", "4A6688F841FFDAEF" ]
+			dependency_requirement: "one_completed"
+			description: [
+				"- 见菌丝覆膜先拿&e孢子扫描仪&r侦测，别空手硬闯地下室。"
+				"- 拿到的&6亡灵大军宝藏袋&r先别急着撕，完整遗物能高价变现。"
+				"- 本包 Relics 已移除研究台，悬停遗物直接打开面板升级。"
+				""
+				"{\"text\":\"🔗 前往《经营》了解遗物变现\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000001\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:spyglass"
+			id: "4F1B001000000007"
+			rewards: [
+				{
+					id: "4F1B250000000005"
+					type: "xp"
+					xp: 20
+				}
+			]
+			subtitle: "废墟高收益点位与三大避坑"
+			tasks: [
+				{
+					id: "4F1B300500000001"
+					title: "掌握死城搜刮法则"
+					type: "checkmark"
+				}
+			]
+			title: "&7死城搜刮与避坑"
+			x: 11.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "4F1B001000000002", "4A6688F841FFDAEF" ]
+			dependency_requirement: "one_completed"
+			description: [
+				"打通护甲模组、军工与生化的两张核心工作台："
+				"1. &6工程师工作台&r（前期优先造，做火药与 T1 护甲模组）"
+				"2. &b科学家实验台&r（中期推进生化与高端专精模组）"
+				""
+				"{\"text\":\"🔗 前往主线 · 建立首个工程据点\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000011\"}}"
+				"{\"text\":\"🔗 前往《构筑》据点防线\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000001\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "fib_mod:engineer_workbench"
+			id: "4F1B001000000005"
+			rewards: [
+				{
+					id: "4F1B250000000003"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "gear"
+			subtitle: "工程师工作台 & 科学家实验台"
+			tasks: [
+				{
+					id: "4F1B300300000001"
+					title: "记下两大核心工作站"
+					type: "checkmark"
+				}
+			]
+			title: "&6核心双工作站"
+			x: 8.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [ "4F1B001000000005", "4A6688F841FFDAEF" ]
+			dependency_requirement: "one_completed"
+			description: [
+				"主线《灾变纪年》记录世界滑向终末，&6六大维度&r定义你是谁（可自由兼修 47 种原型）。"
+				"&c唯一硬约束&r：走&4【该隐】&r真菌化路线前，需先在《魔法》线完成&5【禁忌学者】&r。"
+				""
+				"{\"text\":\"🔗 ★ 五幕主线 · 灾变纪年\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"}}"
+				"{\"text\":\"🔗 ◈ 科学\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2279A6A6151917F2\"}}  {\"text\":\"🔗 ◈ 魔法\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000001\"}}  {\"text\":\"🔗 ◈ 构筑\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000001\"}}"
+				"{\"text\":\"🔗 ◈ 经营\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000001\"}}  {\"text\":\"🔗 ◈ 佣兵\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000001\"}}  {\"text\":\"🔗 ◈ 47原型档案\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B090100000001\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:clock"
+			id: "4F1B001000000001"
+			rewards: [
+				{
+					id: "4F1B001200000001"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "一键直达主线与六大个人维度"
+			tasks: [
+				{
+					id: "4F1B001100000001"
+					title: "选择你的发展方向"
+					type: "checkmark"
+				}
+			]
+			title: "&6六维启示 · 选定路线"
+			x: 11.5d
+			y: -5.0d
+		}
+		{
 			dependencies: [ "1279707426A5CEAB", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
-				"我将向您介绍几样主要的出行工具"
-				""
-				"1沉浸式飞机模组提供的多种&6飞行载具&r"
-				""
-				"2飞车奇匠提供的多种&6陆地载具&r"
-				""
-				"3诡厄巫法模组提供的&6位移类法术&r"
-				""
-				"4机械动力&6火车,钩锁&r"
-				""
-				"5直接徒步或者飞行"
+				"&8（以下均为中后期可选代步方式，非开局必做）&r"
+				"包含飞车奇匠、沉浸式飞机、诡厄位移聚晶、恶魂热气球与机械动力火车。"
 			]
 			hide_dependency_lines: false
 			hide_until_deps_complete: true
@@ -301,11 +454,11 @@
 			tasks: [
 				{
 					id: "6E43AAE656FFE4D3"
-					title: "点击以完成任务"
+					title: "查看中后期可选代步工具"
 					type: "checkmark"
 				}
 			]
-			title: "代步工具"
+			title: "代步工具（中后期可选）"
 			x: 2.5d
 			y: 2.5d
 			shape: "rsquare"
@@ -315,24 +468,17 @@
 			dependencies: [ "51F4FA253AEABBCD", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
-				"优点:沉浸感强"
-				""
-				"缺点:吃地形，难操作"
-				""
-				"根据任务需求收集制作汽车的材料"
-				"&8(翻页查看陆地载具使用教程)&r"
+				"优点：沉浸感强；缺点：吃地形、难操作。"
+				"&8（翻页查看组装与漂移/上坡图解）&r"
 				"{@pagebreak}"
-				""
 				"{image:ftbquests:textures/picture/004.png width:180 height:120 align:center}"
-				"组装后的成品/半成品车可以用撬棍右键回收成零件"
+				"成品/半成品车可用撬棍右键回收成零件。"
 				"{@pagebreak}"
-				""
 				"{image:ftbquests:textures/picture/005.png width:180 height:100 align:center}"
-				"这类载具不需要燃料,转向过程中按空格可以进行漂移,松开漂移键后会进行加速"
+				"无需燃料，转向按空格漂移，松开后加速。"
 				"{@pagebreak}"
-				"                                           上坡问题"
 				"{image:ftbquests:textures/picture/006.png width:180 height:100 align:center}"
-				"车的&6越野性能&r是&6和轮胎挂钩&r的,像图中这俩车的轮胎明显不足以支持这俩车开上一格的高度"
+				"越野能力与轮胎挂钩，小轮胎无法直接爬一格高差。"
 			]
 			hide_until_deps_complete: true
 			icon: {
@@ -442,7 +588,10 @@
 		{
 			dependencies: [ "51F4FA253AEABBCD", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
-			description: [ "优点:夯,无需多言", "", "缺点:烧燃料或者饥饿值,制作较为复杂", "&8(任务需求的飞机可能是最好做的了)&r" ]
+			description: [
+				"优点：跑图极强；缺点：消耗燃料或饥饿值，合成较复杂。"
+				"&8（人力旋翼机是最容易入门的一款）&r"
+			]
 			hide_until_deps_complete: true
 			id: "3AF89EBC8A3DE824"
 			rewards: [
@@ -477,13 +626,8 @@
 			dependencies: [ "51F4FA253AEABBCD", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
-				"优点:夯,无需多言"
-				""
-				"缺点:获取方式较复杂"
-				""
-				"发射聚晶:让自己朝面朝方向弹射,获得&6&n时间短暂的&r&6缓降效果&r,出于安全考虑,需要持久附魔延迟摔落保护时间"
-				""
-				"飞行聚晶:\"升级版\"发射聚晶,牺牲了速度的爆发,但是可以更稳定的跑图"
+				"- &e发射聚晶&r：朝视角弹射并附带短暂缓降（建议附魔持久防摔）。"
+				"- &e飞行聚晶&r：牺牲爆发速度换取更稳定的持续跑图。"
 			]
 			hide_until_deps_complete: true
 			id: "78D2D531CCF1B764"
@@ -518,7 +662,9 @@
 		{
 			dependencies: [ "51F4FA253AEABBCD", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
-			description: [ "优点:夯,无需多言", "", "缺点:飞行较慢，需要恶魂，且恶魂容易死亡", "（一定要给家里的哨戒臂加一个恶魂白名单）" ]
+			description: [
+				"飞行较慢、需要恶魂且恶魂较脆（记得给家里的哨戒臂加恶魂白名单）。"
+			]
 			hide_until_deps_complete: true
 			icon: "create_biotech:ghast_helm"
 			id: "73256E0663CD13F0"
@@ -555,75 +701,37 @@
 					type: "item"
 				}
 			]
-			title: "机械动力-飞行载具"
+			title: "机械动力 · 恶魂热气球"
 			x: 7.5d
 			y: 4.5d
 			shape: "gear"
 		}
 		{
-			dependencies: [ "1279707426A5CEAB", "4A6688F841FFDAEF" ]
-			dependency_requirement: "one_completed"
-			description: [ "&6手持便携终端右键&r打开界面,把&6磁盘塞在右上角槽位&r就可以使用了", "", "背上背包正式开始&m逃亡&r探险之旅吧" ]
-			hide_until_deps_complete: true
-			icon: {
-				Count: 1
-				id: "sophisticatedbackpacks:backpack"
-				tag: {
-					inventorySlots: 27
-					upgradeSlots: 1
-				}
-			}
-			id: "0899FD63A2E65625"
-			tasks: [
-				{
-					id: "597FB1403B53C42C"
-					item: {
-						Count: 1
-						id: "refinedstorage:portable_grid"
-						tag: { }
-					}
-					match_nbt: false
-					type: "item"
-				}
-				{
-					id: "4E4CAC62317FDB7E"
-					title: "点击以完成任务"
-					type: "checkmark"
-				}
-			]
-			x: 2.5d
-			y: 0.0d
-			shape: "circle"
-			title: "便携存储终端"
-		}
-		{
 			dependencies: [ "51F4FA253AEABBCD", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
-				"优点:美观"
-				""
-				"缺点:地形/环境依赖,需要手动搭建"
+				"美观稳重，适合跨据点大宗运输（翻页查看锁链滑索与列车搭建步骤）。"
 				"{@pagebreak}"
 				"{image:ftbquests:textures/picture/007.png width:180 height:100 align:center}"
-				"使用扳手右键锁链传动箱之间连接的锁链就可以挂在上面了"
+				"扳手右键锁链传动箱之间的锁链即可挂索通行。"
 				"{@pagebreak}"
 				"{image:ftbquests:textures/picture/008.png width:180 height:100 align:center}"
-				"创建列车第一步:手持列车车站右键铁轨绑定,再放置方块以创建站点"
+				"手持列车车站右键铁轨绑定，再放置方块创建站点。"
 				"{@pagebreak}"
 				"{image:ftbquests:textures/picture/009.png width:180 height:100 align:center}"
-				"右键列车站点打开,点击创建新列车"
+				"右键列车站点打开界面，点击创建新列车。"
 				"{@pagebreak}"
 				"{image:ftbquests:textures/picture/010.png width:180 height:100 align:center}"
-				"手持列车机壳右键铁轨创建转向盘,这是列车的基底,可以在其上搭建列车&8(按住alt可以选择转向盘样式哦)&r"
+				"列车机壳右键铁轨创建转向盘（按住 Alt 可选样式）。"
 				"{@pagebreak}"
 				"{image:ftbquests:textures/picture/011.png width:180 height:100 align:center}"
-				"像这样搭一个坐垫上去,再搭一个列车驾驶台上去,用强力胶粘起来"
+				"搭上坐垫与列车驾驶台，用强力胶粘合。"
 				"{@pagebreak}"
 				"{image:ftbquests:textures/picture/012.png width:180 height:100 align:center}"
-				"搭好之后,右键列车站点组装列车,一辆(极端)简易的列车就建成了"
+				"右键站点组装列车。"
 				"{@pagebreak}"
 				"{image:ftbquests:textures/picture/013.png width:180 height:100 align:center}"
-				"坐在坐垫上,右键驾驶台操控列车,开启你的列车之旅吧！"
+				"坐上坐垫右键驾驶台即可发车！"
 			]
 			hide_until_deps_complete: true
 			icon: "create:track_station"
@@ -671,85 +779,10 @@
 					type: "item"
 				}
 			]
-			title: "机械动力"
+			title: "机械动力 · 列车与滑索"
 			x: 10.0d
 			y: 4.5d
 			shape: "gear"
-		}
-		{
-			dependencies: [ "6B3C7C86BDB80F2D", "4A6688F841FFDAEF" ]
-			description: [
-				"&c关键世界机制提示：&r"
-				"1. &e第 1~9 天&r是安全的准备窗口，出生点半径 190 格为荒野缓冲带。"
-				"2. &4第 10 天正午（12000 tick）&r，一只原生主脑（Proto）会在远离出生点的荒野苏醒，并每 3 分钟铺设菌缘节点扩张菌域。"
-				"3. 优先沿着断电死城的&b沥青路网&r转移，利用 Civillis 文明建筑建立安全据点，并先挑&a T0/T1 级地牢&r发育。"
-				""
-				"&7详见图鉴百科《世界与 39 地牢》。&r"
-				"{@pagebreak}"
-				"&6【关联指引跳转】"
-				"{\"text\":\"🔗 进入五幕主线 · 灾变纪年\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：进入五幕主线 · 灾变纪年\"}}"
-				"{\"text\":\"🔗 查看《世界与39地牢》主世界死城档案\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《世界与39地牢》主世界死城档案\"}}"
-				"{\"text\":\"🔗 查看《寄染生物》图鉴\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3ED059FC7DD31728\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《寄染生物》图鉴\"}}"
-			]
-			icon: "spore:scanner"
-			id: "4F1B001000000002"
-			rewards: [
-				{
-					id: "4F1B001400000001"
-					type: "xp"
-					xp: 50
-				}
-			]
-			shape: "hexagon"
-			size: 1.3d
-			subtitle: "在第十日主脑降临前站稳脚跟"
-			tasks: [
-				{
-					id: "4F1B001300000001"
-					title: "知晓十日窗口期机制"
-					type: "checkmark"
-				}
-			]
-			title: "&e十日窗口期 · 生存法则"
-			x: 8.5d
-			y: 0.0d
-			dependency_requirement: "one_completed"
-		}
-		{
-			id: "4F1B001000000007"
-			x: 11.5d
-			y: 0.0d
-			title: "&7死城搜刮与避坑法则"
-			subtitle: "出生点避让机制 · 废墟高收益点位"
-			icon: "minecraft:spyglass"
-			description: [
-				"主世界由 &bCityWorld 断电死城废墟&r与荒野交错构成："
-				"- 出生点周边已配置&a城市避让保护&r，方便你安全度过头两天。"
-				"- 进入死城楼宇搜刮时，优先留意&e工业厂房、超市货架、地下停车场与楼顶物资箱&r，能省下大量前期采矿时间。"
-				"{@pagebreak}"
-				"&c【新手三大避坑】"
-				"1. 连锁挖矿（FTB Ultimine）已对番茄藤等易误触植物做防呆，但挖死城承重结构仍需留神塌方与摔落。"
-				"2. 看到菌丝覆膜或奇怪生物组织时，先拿&e孢子扫描仪&r侦测，别空手硬闯地下室。"
-				"3. 背包里拿到的&6亡灵大军宝藏袋&r先别急着撕开——有人愿意高价收藏完整遗物！"
-				""
-				"{\"text\":\"🔗 前往主线 · 第一幕废墟苏醒\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往主线 · 第一幕废墟苏醒\"}}"
-				"{\"text\":\"🔗 前往《经营》了解遗物变现\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《经营》了解遗物变现\"}}"
-			]
-			tasks: [
-				{
-					id: "4F1B300500000001"
-					title: "掌握死城搜刮法则"
-					type: "checkmark"
-				}
-			]
-			rewards: [
-				{
-					id: "4F1B250000000005"
-					type: "xp"
-					xp: 20
-				}
-			]
-			dependencies: [ "4F1B001000000002" ]
 		}
 	]
 	title: "荒野生存与出行"

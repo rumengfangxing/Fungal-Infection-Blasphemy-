@@ -23,6 +23,70 @@
 	quests: [
 		{
 			can_repeat: true
+			description: [
+				"将自己标记为&e老手自由模式&r，解除全书大部分线性前置限制。"
+				"&8（不会重复发放开局奖励袋，仅切换任务解锁方式）&r"
+			]
+			icon: "goety:windswept_dead_bush"
+			id: "4F1B001000000021"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @s complete 4A6688F841FFDAEF"
+					elevate_perms: true
+					id: "4F1B001000000022"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "解除线性前置，随时跳阶段"
+			tasks: [
+				{
+					id: "4F1B001000000023"
+					title: "切换为老手自由模式"
+					type: "checkmark"
+				}
+			]
+			title: "&e切换：老手自由模式"
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			can_repeat: true
+			description: [
+				"重置老手跳过标记，恢复&a新手逐步展开模式&r。"
+				"&8（仅重置跳过标记，不会清空你已完成的其他任务进度）&r"
+			]
+			icon: "minecraft:oak_sapling"
+			id: "4F1B001000000024"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @s reset 4A6688F841FFDAEF"
+					elevate_perms: true
+					id: "4F1B001000000025"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "恢复任务逐步展开的引导节奏"
+			tasks: [
+				{
+					id: "4F1B001000000026"
+					title: "切回新手线性模式"
+					type: "checkmark"
+				}
+			]
+			title: "&a切换：新手线性模式"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			can_repeat: true
 			icon: "minecraft:cactus"
 			id: "6DADB4113A0826CC"
 			rewards: [
