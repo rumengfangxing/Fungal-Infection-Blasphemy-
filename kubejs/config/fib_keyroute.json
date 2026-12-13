@@ -38,7 +38,8 @@
     "key.fullscreen",
     "key.ezactions.open",
     "key.sophisticatedbackpacks.open_backpack",
-    "key.raws_visual_keybinder.open_screen"
+    "key.raws_visual_keybinder.open_screen",
+    "key.fib.smart_wheel"
   ],
   "turretEntities": [
     "fib_mod:modular_turret",
@@ -47,30 +48,30 @@
   "hookItemFallback": [
     "fib_mod:basic_hook",
     "fib_mod:dual_hook",
+    "fib_mod:wool_dual_hook",
     "fib_mod:grappling_hook_gun",
-    "fib_mod:iron_hook",
-    "fib_mod:diamond_hook",
-    "fib_mod:netherite_hook",
-    "fib_mod:spore_hook"
+    "fib_mod:prismarine_hook",
+    "fib_mod:wool_hook",
+    "fib_mod:netherite_hook"
   ],
   "nukeCallerItem": "fib_mod:nuke_caller",
   "gunItem": "tacz:modern_kinetic_gun",
   "goetyCastRegex": "^goety(_revelation|legacy)?:.*(_staff|_wand|_scroll)$",
   "smartWheelBundles": {
-    "turret": "key.ezactions.bundle.fib_turret",
-    "nuke_view": "key.ezactions.bundle.fib_nuke",
-    "nuke_item": "key.ezactions.bundle.fib_nuke",
-    "rts": "key.ezactions.bundle.fib_rts",
-    "vehicle_goety": "key.ezactions.bundle.fib_vehicle",
-    "vehicle_aircraft": "key.ezactions.bundle.fib_vehicle",
-    "vehicle_maid": "key.ezactions.bundle.fib_vehicle",
-    "vehicle_other": "key.ezactions.bundle.fib_vehicle",
-    "gun": "key.ezactions.bundle.fib_gun",
-    "hook": "key.ezactions.bundle.fib_hook",
-    "goety_cast": "key.ezactions.bundle.fib_goety",
-    "biomancy": "key.ezactions.bundle.fib_main",
-    "fungified": "key.ezactions.bundle.fib_fungified",
-    "default": "key.ezactions.bundle.fib_main"
+    "turret": "fib_turret",
+    "nuke_view": "fib_nuke",
+    "nuke_item": "fib_nuke",
+    "rts": "fib_rts",
+    "vehicle_goety": "fib_vehicle",
+    "vehicle_aircraft": "fib_vehicle",
+    "vehicle_maid": "fib_vehicle",
+    "vehicle_other": "fib_vehicle",
+    "gun": "fib_gun",
+    "hook": "fib_hook",
+    "goety_cast": "fib_goety",
+    "biomancy": "fib_main",
+    "fungified": "fib_fungified",
+    "default": "fib_main"
   },
   "routes": {
     "key.tacz.reload.desc": [
@@ -258,33 +259,6 @@
     "key.rtsbuilding.quick_drop": [
       "rts"
     ],
-    "key.ezactions.bundle.fib_main": [
-      "bundle_fib_main"
-    ],
-    "key.ezactions.bundle.fib_gun": [
-      "bundle_fib_gun"
-    ],
-    "key.ezactions.bundle.fib_hook": [
-      "bundle_fib_hook"
-    ],
-    "key.ezactions.bundle.fib_turret": [
-      "bundle_fib_turret"
-    ],
-    "key.ezactions.bundle.fib_nuke": [
-      "bundle_fib_nuke"
-    ],
-    "key.ezactions.bundle.fib_rts": [
-      "bundle_fib_rts"
-    ],
-    "key.ezactions.bundle.fib_goety": [
-      "bundle_fib_goety"
-    ],
-    "key.ezactions.bundle.fib_vehicle": [
-      "bundle_fib_vehicle"
-    ],
-    "key.ezactions.bundle.fib_fungified": [
-      "bundle_fib_fungified"
-    ],
     "gui.xaero_open_map": [
       "default",
       "gun",
@@ -417,7 +391,7 @@
         "key.fib_prompt.exit_manual"
       ],
       [
-        "key.ezactions.bundle.fib_turret",
+        "key.fib.smart_wheel",
         "key.fib_prompt.ctx_wheel"
       ]
     ],
@@ -427,7 +401,7 @@
         "key.fib_prompt.nuke_exit_view"
       ],
       [
-        "key.ezactions.bundle.fib_nuke",
+        "key.fib.smart_wheel",
         "key.fib_prompt.ctx_wheel"
       ]
     ],
@@ -437,7 +411,7 @@
         "key.fib_prompt.nuke_topdown"
       ],
       [
-        "key.ezactions.bundle.fib_nuke",
+        "key.fib.smart_wheel",
         "key.fib_prompt.ctx_wheel"
       ]
     ],
@@ -459,7 +433,7 @@
         "key.fib_prompt.rts_cancel"
       ],
       [
-        "key.ezactions.bundle.fib_rts",
+        "key.fib.smart_wheel",
         "key.fib_prompt.ctx_wheel"
       ]
     ],
@@ -481,7 +455,7 @@
         "key.fib_prompt.refit"
       ],
       [
-        "key.ezactions.bundle.fib_gun",
+        "key.fib.smart_wheel",
         "key.fib_prompt.ctx_wheel"
       ]
     ],
@@ -503,7 +477,7 @@
         "key.fib_prompt.hook_climb"
       ],
       [
-        "key.ezactions.bundle.fib_hook",
+        "key.fib.smart_wheel",
         "key.fib_prompt.ctx_wheel"
       ]
     ],
@@ -525,7 +499,7 @@
         "key.fib_prompt.goety_circle"
       ],
       [
-        "key.ezactions.bundle.fib_goety",
+        "key.fib.smart_wheel",
         "key.fib_prompt.ctx_wheel"
       ]
     ],
@@ -539,7 +513,7 @@
         "key.fib_prompt.mount_roam"
       ],
       [
-        "key.ezactions.bundle.fib_vehicle",
+        "key.fib.smart_wheel",
         "key.fib_prompt.ctx_wheel"
       ]
     ],
@@ -553,7 +527,7 @@
         "key.fib_prompt.boost"
       ],
       [
-        "key.ezactions.bundle.fib_vehicle",
+        "key.fib.smart_wheel",
         "key.fib_prompt.ctx_wheel"
       ]
     ],
@@ -567,13 +541,13 @@
         "key.fib_prompt.maid_chat"
       ],
       [
-        "key.ezactions.bundle.fib_vehicle",
+        "key.fib.smart_wheel",
         "key.fib_prompt.ctx_wheel"
       ]
     ],
     "vehicle_other": [
       [
-        "key.ezactions.bundle.fib_vehicle",
+        "key.fib.smart_wheel",
         "key.fib_prompt.ctx_wheel"
       ]
     ],
@@ -583,7 +557,7 @@
         "key.fib_prompt.biomancy_act"
       ],
       [
-        "key.ezactions.bundle.fib_main",
+        "key.fib.smart_wheel",
         "key.fib_prompt.smart_wheel"
       ]
     ]

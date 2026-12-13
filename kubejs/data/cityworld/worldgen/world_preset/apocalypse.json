@@ -5,6 +5,7 @@
       "generator": {
         "type": "cityworld:city",
         "made_with": 73,
+        "terrain": "vanilla",
         "settings": "cityworld:dead_overworld",
         "style": "apocalypse",
         "decayed": true,

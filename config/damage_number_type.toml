@@ -2787,6 +2787,36 @@
 			format = ""
 			append = ""
 
+	[type.fib_mod]
+
+		[type.fib_mod.high_temp_fire]
+			#Color of the damage number. [NO-VALUE] to use default color.
+			color = "[NO-VALUE]"
+			priority = 0
+
+			[type.fib_mod.high_temp_fire.icon]
+				item = ""
+				tex = ""
+
+			[type.fib_mod.high_temp_fire.format]
+				prepend = ""
+				format = ""
+				append = ""
+
+		[type.fib_mod.turret_freeze]
+			#Color of the damage number. [NO-VALUE] to use default color.
+			color = "[NO-VALUE]"
+			priority = 0
+
+			[type.fib_mod.turret_freeze.icon]
+				item = ""
+				tex = ""
+
+			[type.fib_mod.turret_freeze.format]
+				prepend = ""
+				format = ""
+				append = ""
+
 	[type.infected_damage3]
 		#Color of the damage number. [NO-VALUE] to use default color.
 		color = "#C0C0C0"

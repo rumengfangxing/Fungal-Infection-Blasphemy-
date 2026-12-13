@@ -73,17 +73,27 @@
     "append": false
   },
   "cities": {
-    "rivers": true
+    "vanillaTerrain": true,
+    "spacing": 1400,
+    "districts": 5,
+    "districtsVariance": 1,
+    "levelRange": 50,
+    "maxWater": 0.4,
+    "minNear": 0.65,
+    "rivers": true,
+    "highways": {
+      "enabled": true,
+      "width": 9,
+      "grade": 0.1,
+      "fillMax": 8,
+      "clearance": 5,
+      "tunnel": 12,
+      "speedLimit": 70,
+      "reach": 3,
+      "surface": "createdieselgenerators:asphalt_block"
+    }
   },
   "roads": {
     "skybridges": true
-  },
-  "radius": {
-    "centerPointOfChunkRadiusX": 12,
-    "centerPointOfChunkRadiusZ": 12,
-    "constructChunkRadius": 8,
-    "roadChunkRadius": 7,
-    "cityChunkRadius": 5,
-    "minInbetweenChunkDistanceOfCities": 24
   }
 }

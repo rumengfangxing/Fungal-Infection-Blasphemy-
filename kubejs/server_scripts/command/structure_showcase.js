@@ -5,6 +5,8 @@
 //   /structtest start       - 从当前位置开始异步陈列（默认使用玩家脚下 Y）
 //   /structtest start <y>   - 指定基准 Y 高度开始异步陈列（超平坦常用 -60 或 -48）
 //   /structtest one <id>    - 在玩家前方就地异步预加载并放置单个结构（无需跑完整列表）
+//   /structtest tpl <id>    - 直接按原生模板引擎在前方放置单个 .nbt 模板（含实体）
+//   /structtest trial       - 在前方并排一键放置试稿双结构（废土便利店 + 菌巢尖塔，对齐地坪）
 //   /structtest stop        - 中止当前陈列队列并清理临时 forceload
 //   /structtest status      - 查看当前进度
 //   /structtest tp <index>  - 传送到第 index 个已放置的结构（从 1 开始）
@@ -12,102 +14,22 @@
 
 var StructTestIntArg = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType');
 var StructTestStrArg = Java.loadClass('com.mojang.brigadier.arguments.StringArgumentType');
+var StructTestResLoc = Java.loadClass('net.minecraft.resources.ResourceLocation');
+var StructTestBlockPos = Java.loadClass('net.minecraft.core.BlockPos');
+var StructTestPlaceSettings = Java.loadClass('net.minecraft.world.level.levelgen.structure.templatesystem.StructurePlaceSettings');
 
 // ----------------------------------------------------------------------------
-// 1. 待测结构列表（按 T0 ~ T4 分组，可自由增删）
+// 1. 当前待测结构列表（只保留当前需要测试的条目，旧列表已清空）
 // ----------------------------------------------------------------------------
-var STRUCTURE_LIST = [
-    // === T0 灾厄与空中保留区 ===
-    'dungeons_arise:illager_campsite',
-    'dungeons_arise:illager_windmill',
-    'dungeons_arise:illager_corsair',
-    'dungeons_arise:illager_galley',
-    'dungeons_arise:illager_fort',
-    'dungeons_arise:bandit_village',
-    'dungeons_arise:bandit_towers',
-    'dungeons_arise:small_blimp',
-    'dungeons_arise:heavenly_rider',
-    'dungeons_arise:heavenly_conqueror',
-    'dungeons_arise:heavenly_challenger',
+var STRUCTURE_LIST = [];
 
-    // === T1 轻度侵蚀 ===
-    'dungeons_arise:wishing_well',
-    'dungeons_arise:small_prairie_house',
-    'dungeons_arise:fishing_hut',
-    'dungeons_arise:merchant_campsite',
-    'dungeons_arise:greenwood_pub',
-    'dungeons_arise:bathhouse',
-    'dungeons_arise:lighthouse',
-    'dungeons_arise:jungle_tree_house',
-    'dungeons_arise:ceryneian_hind',
-    'dungeons_arise:abandoned_temple',
+var FOOTPRINT_MAP = {};
 
-    // === T2 中度菌巢 ===
-    'dungeons_arise:mushroom_house',
-    'dungeons_arise:mushroom_village',
-    'dungeons_arise:mushroom_mines',
-    'dungeons_arise:giant_mushroom',
-    'dungeons_arise:undead_pirate_ship',
-    'dungeons_arise:mining_system',
-    'dungeons_arise:scorched_mines',
-    'dungeons_arise:typhon',
-
-    // === T3 重度亵渎 ===
-    'dungeons_arise:coliseum',
-    'dungeons_arise:monastery',
-    'dungeons_arise:thornborn_towers',
-    'dungeons_arise:aviary',
-    'dungeons_arise:foundry',
-    'dungeons_arise:mechanical_nest',
-
-    // === T4 终局亵渎核心 ===
-    'dungeons_arise:infested_temple',
-    'dungeons_arise:plague_asylum',
-    'dungeons_arise:shiraz_palace',
-    'dungeons_arise:keep_kayra'
+// 当前待测 .nbt 模板列表（供 /structtest trial 一键并排放置）
+var TRIAL_TEMPLATES = [
+    { id: 'fibstructure:wasteland_convenience_store', dx: 8,  dy: -4, dz: 0 },
+    { id: 'fibstructure:fungal_edge_node',            dx: 28, dy: 0,  dz: 2 }
 ];
-
-var FOOTPRINT_MAP = {
-    'dungeons_arise:wishing_well': 24,
-    'dungeons_arise:small_prairie_house': 28,
-    'dungeons_arise:fishing_hut': 28,
-    'dungeons_arise:merchant_campsite': 42,
-    'dungeons_arise:illager_campsite': 44,
-    'dungeons_arise:illager_windmill': 40,
-    'dungeons_arise:small_blimp': 42,
-    'dungeons_arise:lighthouse': 36,
-    'dungeons_arise:abandoned_temple': 48,
-    'dungeons_arise:mushroom_house': 40,
-    'dungeons_arise:giant_mushroom': 48,
-    'dungeons_arise:greenwood_pub': 56,
-    'dungeons_arise:bathhouse': 64,
-    'dungeons_arise:jungle_tree_house': 64,
-    'dungeons_arise:ceryneian_hind': 56,
-    'dungeons_arise:illager_corsair': 64,
-    'dungeons_arise:illager_galley': 72,
-    'dungeons_arise:undead_pirate_ship': 72,
-    'dungeons_arise:bandit_village': 96,
-    'dungeons_arise:bandit_towers': 96,
-    'dungeons_arise:mushroom_village': 96,
-    'dungeons_arise:mushroom_mines': 96,
-    'dungeons_arise:mining_system': 110,
-    'dungeons_arise:scorched_mines': 110,
-    'dungeons_arise:typhon': 96,
-    'dungeons_arise:heavenly_rider': 90,
-    'dungeons_arise:heavenly_conqueror': 120,
-    'dungeons_arise:heavenly_challenger': 150,
-    'dungeons_arise:illager_fort': 120,
-    'dungeons_arise:coliseum': 110,
-    'dungeons_arise:monastery': 120,
-    'dungeons_arise:thornborn_towers': 128,
-    'dungeons_arise:aviary': 128,
-    'dungeons_arise:foundry': 136,
-    'dungeons_arise:mechanical_nest': 136,
-    'dungeons_arise:infested_temple': 120,
-    'dungeons_arise:plague_asylum': 140,
-    'dungeons_arise:shiraz_palace': 160,
-    'dungeons_arise:keep_kayra': 180
-};
 
 // ----------------------------------------------------------------------------
 // 2. 排布与多阶段异步调度参数
@@ -253,6 +175,11 @@ ServerEvents.commandRegistry(function (event) {
         var player = source.player;
         if (!player) return 0;
 
+        if (!list || list.length === 0) {
+            player.tell(Text.of('§e[StructTest] 当前世界生成结构列表为空；如需测试当前 .nbt 试稿请使用 /structtest trial 或 /structtest tpl <id>。'));
+            return 0;
+        }
+
         if (showcaseState.running) {
             player.tell(Text.of('§e[StructTest] 已有陈列任务正在运行，请先执行 /structtest stop。'));
             return 0;
@@ -285,9 +212,74 @@ ServerEvents.commandRegistry(function (event) {
         return 1;
     }
 
+    function placeTemplateAt(player, templateId, px, py, pz) {
+        var ns = 'fibstructure';
+        var path = templateId;
+        var colon = templateId.indexOf(':');
+        if (colon >= 0) {
+            ns = templateId.substring(0, colon);
+            path = templateId.substring(colon + 1);
+        }
+        var lvl = player.level.minecraftLevel || player.level;
+        var tmplOpt = lvl.getStructureManager().get(new StructTestResLoc(ns, path));
+        if (!tmplOpt || tmplOpt.isEmpty()) {
+            player.tell(Text.of('§c[StructTest] 未找到 .nbt 模板: §f' + ns + ':' + path));
+            return false;
+        }
+        var tmpl = tmplOpt.get();
+        var size = tmpl.getSize();
+        var pos = new StructTestBlockPos(px, py, pz);
+        var settings = new StructTestPlaceSettings();
+        settings.setIgnoreEntities(false);
+        var ok = tmpl.placeInWorld(lvl, pos, pos, settings, lvl.random, 2);
+        if (ok) {
+            player.tell(Text.of(
+                '§a[StructTest] 已放置模板 §f' + ns + ':' + path +
+                ' §8(' + size.getX() + 'x' + size.getY() + 'x' + size.getZ() + ')' +
+                ' §b@ ' + px + ' ' + py + ' ' + pz
+            ));
+        } else {
+            player.tell(Text.of('§c[StructTest] 放置模板失败: §f' + ns + ':' + path));
+        }
+        return ok;
+    }
+
     event.register(
         commands.literal('structtest')
             .requires(function (src) { return src.hasPermission(2); })
+            .then(
+                commands.literal('tpl')
+                    .then(
+                        commands.argument('id', StructTestStrArg.greedyString())
+                            .executes(function (ctx) {
+                                var player = ctx.source.player;
+                                if (!player) return 0;
+                                var tid = String(StructTestStrArg.getString(ctx, 'id')).trim();
+                                var px = Math.floor(player.x) + 6;
+                                var py = Math.floor(player.y);
+                                var pz = Math.floor(player.z) + 6;
+                                return placeTemplateAt(player, tid, px, py, pz) ? 1 : 0;
+                            })
+                    )
+            )
+            .then(
+                commands.literal('trial')
+                    .executes(function (ctx) {
+                        var player = ctx.source.player;
+                        if (!player) return 0;
+                        var px = Math.floor(player.x);
+                        var py = Math.floor(player.y);
+                        var pz = Math.floor(player.z);
+                        var anyOk = false;
+                        for (var i = 0; i < TRIAL_TEMPLATES.length; i++) {
+                            var item = TRIAL_TEMPLATES[i];
+                            if (placeTemplateAt(player, item.id, px + item.dx, py + item.dy, pz + item.dz)) {
+                                anyOk = true;
+                            }
+                        }
+                        return anyOk ? 1 : 0;
+                    })
+            )
             .then(
                 commands.literal('start')
                     .executes(function (ctx) { return startQueue(ctx, STRUCTURE_LIST, null); })

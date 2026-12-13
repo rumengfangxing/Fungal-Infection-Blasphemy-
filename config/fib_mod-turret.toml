@@ -1,0 +1,52 @@
+
+#炮塔各武器使用的 TACZ 弹药 id。
+#换枪包导致弹药改名时改这里，无需改代码。
+#修改后需要重启游戏（运行期热改会让已装填的弹药失配）。
+[ammo]
+	#加特林（对应 TACZ minigun）的弹药 id
+	gatling = "tacz:308"
+	#火箭筒（对应 TACZ rpg7）的弹药 id
+	rocket = "tacz:rpg_rocket"
+	#大威力枪（对应 TACZ m107）的弹药 id
+	heavy = "tacz:50bmg"
+	#普通枪（对应 TACZ m4a1）的弹药 id
+	rifle = "tacz:556x45"
+	#火焰喷射器借用的弹药 id（TACZ 无喷火枪，默认借 AA-12 的霰弹）
+	flame = "tacz:12g"
+	#煤球弹的 TACZ 弹药 id。
+	#默认 fib_mod:coal_ball 是本模组注册的弹药类型
+	#（data/fib_mod/index/ammo/coal_ball.json），弹药盒会显示「煤球弹」。
+	coal_ball = "fib_mod:coal_ball"
+
+#新放置的炮塔自动携带的名单。
+#注意：玩家按名字配置，加载时解析为 UUID；从未上线的玩家会被跳过。
+[default_lists]
+	#默认黑名单玩家名（炮塔会主动攻击这些人）
+	blacklist_players = []
+	#默认不攻击的实体类型 id（白名单语义），如 ["minecraft:cow"]
+	entity_whitelist = []
+	#默认额外攻击的实体类型 id（黑名单语义）
+	entity_blacklist = []
+	#是否让炮塔默认攻击所有非友方生物。
+	#false（推荐）= 只打原版敌对生物与真菌；
+	#true = 除玩家/驯服生物/白名单外全打，容易误伤。
+	aggressive_targeting = false
+
+#多座炮塔协同分配目标（火力租约）。
+#作用是避免「所有塔围着一个残血杂兵打，真正的 Boss 却没人管」。
+[network]
+	#同一目标最多被几座塔集中火力，超过则后来者降级去打别的目标
+	#Range: 1 ~ 16
+	max_shooters_per_target = 2
+	#被围殴目标的降级权重（格），越大越倾向让开
+	#Range: 0.0 ~ 1000.0
+	deprioritize_penalty = 120.0
+	#炮塔网络是否默认启用（单塔仍可在 GUI 里关闭）
+	enabled_by_default = true
+
+#战术电台雷达底图外置地图模组联动（Xaero's World Map / JourneyMap）。
+#仅安装其中一个时自动启用；两个同时安装时按此配置决定优先使用哪一个。
+[radar]
+	#两个地图模组同时存在时的优先来源："xaero"（Xaero世界地图）或 "journeymap"（旅行地图）
+	map_provider_priority = "xaero"
+

@@ -79,7 +79,7 @@ key.fib_mod.turret_reload:key.keyboard.r
 key.fib_mod.turret_switch_ammo:key.keyboard.t
 key.fib_mod.turret_lock_target:key.keyboard.g
 key.fib_mod.turret_open_settings:key.keyboard.e
-key.fib_mod.turret_night_vision:key.keyboard.y
+key.fib_mod.turret_night_vision:key.keyboard.n
 key.fib_mod.turret_toggle_target_box:key.keyboard.h
 tooltipoverhaul.binds.compare_bind:key.keyboard.left.shift
 tooltipoverhaul.binds.open_config:key.keyboard.unknown
@@ -177,7 +177,7 @@ gui.xaero_quick_confirm:key.keyboard.right.shift
 gui.xaero_toggle_dimension:key.keyboard.unknown
 placebo.toggleTrails:key.keyboard.unknown
 placebo.toggleWings:key.keyboard.unknown
-key.sophisticatedbackpacks.open_backpack:key.keyboard.b:CONTROL
+key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key.sophisticatedbackpacks.inventory_interaction:key.keyboard.unknown
 key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
 key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
@@ -393,12 +393,4 @@ key.goety.lich.laugh:key.keyboard.unknown
 key.goety.activate_curio:key.keyboard.g
 key.goety.dismiss:key.keyboard.keypad.decimal
 keybind.invmove.toggleMove:key.keyboard.unknown
-key.ezactions.bundle.fib_main:key.keyboard.b
-key.ezactions.bundle.fib_gun:key.keyboard.b
-key.ezactions.bundle.fib_hook:key.keyboard.b
-key.ezactions.bundle.fib_turret:key.keyboard.b
-key.ezactions.bundle.fib_nuke:key.keyboard.b
-key.ezactions.bundle.fib_rts:key.keyboard.b
-key.ezactions.bundle.fib_goety:key.keyboard.b
-key.ezactions.bundle.fib_vehicle:key.keyboard.b
-key.ezactions.bundle.fib_fungified:key.keyboard.b
+key.fib.smart_wheel:key.keyboard.y

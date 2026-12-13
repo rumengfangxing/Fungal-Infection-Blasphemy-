@@ -187,7 +187,10 @@
     "io.homo.superresolution.common.gui.MaterialConfigScreen": true,
     "com.questclusters.client.gui.LeaderboardScreen": true,
     "com.fib.fib.gui.container.screen.TurretScreen": true,
-    "com.huanghuang.rsintegration.crafting.MachineManagementScreen": true
+    "com.huanghuang.rsintegration.crafting.MachineManagementScreen": true,
+    "com.fib.fib.gui.container.screen.RadioScreen": true,
+    "org.z2six.ezactions.gui.editor.MenuEditorScreen": true,
+    "com.fib.fib.gui.container.screen.CrateScreen": true
   },
   "hideBackground": {
     "top.theillusivec4.curios.client.gui.CuriosScreenV2": true,
@@ -306,6 +309,8 @@
     "com.lsobodymod.client.screen.PlayerLimbsScreen": true,
     "it.hurts.sskirillss.relics.client.screen.description.RelicDescriptionScreen": true,
     "com.fib.fib.gui.container.screen.TurretScreen": true,
-    "com.huanghuang.rsintegration.crafting.MachineManagementScreen": true
+    "com.huanghuang.rsintegration.crafting.MachineManagementScreen": true,
+    "com.fib.fib.gui.container.screen.RadioScreen": true,
+    "com.fib.fib.gui.container.screen.CrateScreen": true
   }
 }

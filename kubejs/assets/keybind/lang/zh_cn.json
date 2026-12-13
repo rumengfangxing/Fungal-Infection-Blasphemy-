@@ -39,5 +39,7 @@
   "key.fib_prompt.biomancy_act": "生物技能",
   "key.fib_prompt.fungified_devour": "吞噬",
   "key.fib_prompt.fungified_heal": "再生",
-  "key.fib_prompt.main_wheel": "总轮盘/全部分类"
+  "key.fib_prompt.main_wheel": "总轮盘/全部分类",
+  "key.fib.smart_wheel": "智能情境轮盘",
+  "key.categories.fib": "FIB 整合包"
 }
