@@ -33,9 +33,11 @@
     "goety:sorcerous_keep",
     "goety:dark_manor",
     "dungeons_arise:heavenly_conqueror",
-    "goety:final_terminal"
+    "goety:final_terminal",
+    "fibstructure:polar_goety_outpost"
   ],
   "structure_scores": {
+    "fibstructure:polar_goety_outpost": 900.0,
     "goety:blighted_shack": 180.0,
     "goety:secluded_igloo": 180.0,
     "goetydelight:abandoned_camp": 180.0,

@@ -35,9 +35,15 @@
     "spore:prison",
     "dungeons_arise:plague_asylum",
     "cityworld:dead_city_bunker",
-    "spore:cathedral"
+    "spore:cathedral",
+    "fibstructure:flesh_hatchery_cluster",
+    "fibstructure:infested_armored_convoy",
+    "fibstructure:dead_city_rtg_plant"
   ],
   "structure_scores": {
+    "fibstructure:flesh_hatchery_cluster": 380.0,
+    "fibstructure:infested_armored_convoy": 280.0,
+    "fibstructure:dead_city_rtg_plant": 450.0,
     "dungeons_arise:giant_mushroom": 160.0,
     "dungeons_arise:mushroom_house": 180.0,
     "spore:cell": 180.0,

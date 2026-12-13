@@ -39,6 +39,11 @@
     { "id": "dungeons_arise:keep_kayra", "required": false },
     { "id": "dungeons_arise:shiraz_palace", "required": false },
     { "id": "dungeons_arise:plague_asylum", "required": false },
-    { "id": "dungeons_arise:infested_temple", "required": false }
+    { "id": "dungeons_arise:infested_temple", "required": false },
+    { "id": "fibstructure:flesh_hatchery_cluster", "required": false },
+    { "id": "fibstructure:infested_armored_convoy", "required": false },
+    { "id": "fibstructure:highway_bunker_checkpoint", "required": false },
+    { "id": "fibstructure:dead_city_rtg_plant", "required": false },
+    { "id": "fibstructure:polar_goety_outpost", "required": false }
   ]
 }

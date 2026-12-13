@@ -1,0 +1,8 @@
+# CityWorld Schematic Config — suburban_garage_house
+GroundLevelY: 4
+OddsOfAppearance: 0.3
+FlipableX: false
+FlipableZ: false
+Decayable: true
+PristineChance: 0.15
+BroadcastLocation: false

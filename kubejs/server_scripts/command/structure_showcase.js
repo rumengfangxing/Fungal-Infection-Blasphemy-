@@ -27,8 +27,11 @@ var FOOTPRINT_MAP = {};
 
 // 当前待测 .nbt 模板列表（供 /structtest trial 一键并排放置）
 var TRIAL_TEMPLATES = [
-    { id: 'fibstructure:wasteland_convenience_store', dx: 8,  dy: -4, dz: 0 },
-    { id: 'fibstructure:fungal_edge_node',            dx: 28, dy: 0,  dz: 2 }
+    { id: 'fibstructure:suburban_garage_house', dx: 8,  dy: -4, dz: 0 },
+    { id: 'fibstructure:old_brick_apartment',   dx: 28, dy: -4, dz: 0 },
+    { id: 'fibstructure:corner_diner_cafe',     dx: 48, dy: -4, dz: 0 },
+    { id: 'fibstructure:street_hardware_store', dx: 68, dy: -4, dz: 0 },
+    { id: 'fibstructure:abandoned_pocket_park', dx: 88, dy: -4, dz: 0 }
 ];
 
 // ----------------------------------------------------------------------------

@@ -1,0 +1,8 @@
+# CityWorld Schematic Config — industrial_diesel_substation
+GroundLevelY: 4
+OddsOfAppearance: 0.06
+FlipableX: false
+FlipableZ: false
+Decayable: true
+PristineChance: 0.15
+BroadcastLocation: false
