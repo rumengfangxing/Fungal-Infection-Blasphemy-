@@ -48,7 +48,7 @@
 				""
 				"&c【唯一硬约束】&r：想点亮&4该隐&r，必须先点亮&5禁忌学者&r（其余 5 维可自由任意组合，构成数学完备的 47 种合法原型）。"
 				""
-				"{\"text\":\"🔗 查看主线 · 越界抉择节点\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000018\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看主线 · 越界抉择节点\"}}"
+				"{\"text\":\"🔗 查看主线 · 越界抉择节点\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000017\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看主线 · 越界抉择节点\"}}"
 				"{\"text\":\"🔗 前往《魔法》禁忌学者红线\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000006\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》禁忌学者红线\"}}"
 			]
 			icon: "enigmaticlegacy:cursed_ring"

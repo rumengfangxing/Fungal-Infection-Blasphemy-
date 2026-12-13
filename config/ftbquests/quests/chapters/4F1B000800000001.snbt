@@ -16,7 +16,7 @@
 				""
 				"前置要求：查阅黑皮书确认祭坛结构（讲台/书架类研究布局），消耗低量灵魂即可推演。"
 				""
-				"{\"text\":\"🔗 前往《魔法》四大自定义祭坛实操\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》四大自定义祭坛实操\"}}"
+				"{\"text\":\"🔗 前往《魔法》四大自定义祭坛实操\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》四大自定义祭坛实操\"}}"
 				"{\"text\":\"🔗 前往《灾变纪年》初触仪轨\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000012\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《灾变纪年》初触仪轨\"}}"
 			]
 			icon: "fib:soul_research_scroll"
@@ -72,7 +72,7 @@
 			y: -3.0d
 		}
 		{
-			description: [ "&6[自定义仪式类型：star]&r", "核心用途：专用于&e救赎之石（bless_stone）&r、&c七咒之戒&r与&e人之光辉&r等终局星辰仪轨。", "灵魂消耗极高（通常需提前准备满载灵魂方舟与充足灵魂储备）。", "", "{\"text\":\"🔗 前往主线 · 第五幕星辰祭坛\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000005\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往主线 · 第五幕星辰祭坛\"}}", "{\"text\":\"🔗 查看《神圣之石》星辰配方\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000013\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《神圣之石》星辰配方\"}}" ]
+			description: [ "&6[自定义仪式类型：star]&r", "核心用途：专用于&e救赎之石（bless_stone）&r、&c七咒之戒&r与&e人之光辉&r等终局星辰仪轨。", "灵魂消耗极高（通常需提前准备满载灵魂方舟与充足灵魂储备）。", "", "{\"text\":\"🔗 前往主线 · 第五幕星辰祭坛\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000005\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往主线 · 第五幕星辰祭坛\"}}", "{\"text\":\"🔗 查看《神圣之石》星辰配方\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000027\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查看《神圣之石》星辰配方\"}}" ]
 			icon: "enigmaticaddons:bless_stone"
 			id: "4F1B081000000004"
 			shape: "rsquare"

@@ -1,0 +1,22 @@
+{
+	version: 1
+	chapter: "00FE3FAF138A7E5A"
+	clusters: [
+		{
+			id: "4F1BC00700000001"
+			title: "异端协同与净化退路"
+			subtitle: "进阶指南与后悔药 · 点击展开"
+			color: "#FF451E24"
+			default_expanded: false
+			x: -6.0d
+			y: 4.5d
+			width: 5.5d
+			height: 1.0d
+			members: [
+				"4F1B000700000009"
+				"4F1B000700000010"
+				"4F1B000700000008"
+			]
+		}
+	]
+}

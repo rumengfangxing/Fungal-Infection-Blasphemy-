@@ -175,7 +175,7 @@
 				"- 灾厄精锐与机械打捞箱（`illager/elite` / `create_salvage`）→ 旧世遗藏 / 古神锻造残章 / 炼狱"
 				"- 菌染终局箱（`fungal/endgame`）→ 天启 / 人之光辉 / 爱，机械，血肉"
 				""
-				"{\"text\":\"🔗 前往《佣兵》地牢清剿悬赏\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000005\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》地牢清剿悬赏\"}}"
+				"{\"text\":\"🔗 前往《佣兵》地牢清剿悬赏\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》地牢清剿悬赏\"}}"
 				"{\"text\":\"🔗 查阅《卷轴百科》全 21 卷\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B082000000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《卷轴百科》全 21 卷\"}}"
 			]
 			icon: "explorerscompass:explorerscompass"

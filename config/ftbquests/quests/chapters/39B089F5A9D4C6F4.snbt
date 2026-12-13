@@ -166,7 +166,7 @@
 				"大厅中央留有一套&6已通蒸汽动力的机械动力工作站&r（搅拌、压块、传送带均可直接使用）。"
 				"前期加工材料可以直接借用，对着机器按住 &eY&r 可看思索教程。"
 				""
-				"{\"text\":\"🔗 前往《科学》机械动力入门\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7AC4F35B01AA1153\"}}"
+				"{\"text\":\"🔗 前往《科学》机械动力入门\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2279A6A6151917F2\"}}"
 			]
 			hide_until_deps_complete: true
 			icon: "create:mechanical_mixer"
@@ -237,7 +237,7 @@
 				"- 你身上的&e抗性V / 隐身X / 恒温&r与周边文明区均为&b开局保护&r。"
 				"- 此地已被渗透，建议搜完物资尽快撤离；若执意留下，务必清理污物。"
 				""
-				"{\"text\":\"🔗 查看《致命威胁》菌染机制\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4A9008353B1A2BCD\"}}"
+				"{\"text\":\"🔗 查看《百科 · 生态与真菌化》\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000001\"}}"
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:cherry_sapling"

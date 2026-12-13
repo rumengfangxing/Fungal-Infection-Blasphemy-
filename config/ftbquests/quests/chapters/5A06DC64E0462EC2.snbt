@@ -156,8 +156,8 @@
 				"&5【巫术 4 枚】&r节魂（灵魂三项+20%）、迅捷（缩冷却提施法）、强效（+50%射程+30%倍率）、禁咒（核爆级法强范围，吟唱+50%）。"
 				"&6【通用战 4 枚】&r暴击（+80%暴率）、暴虐（+75%暴伤+重伤II）、穿甲（+12甲穿/+8保穿+50%碎甲碎防）、灵巧（潜行/跨步/移速）。"
 				""
-				"{\"text\":\"🔗 前往《佣兵》战斗饰品搭配\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000012\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》战斗饰品搭配\"}}"
-				"{\"text\":\"🔗 前往《魔法》巫术饰品搭配\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000011\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》巫术饰品搭配\"}}"
+				"{\"text\":\"🔗 前往《佣兵》战斗饰品搭配\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》战斗饰品搭配\"}}"
+				"{\"text\":\"🔗 前往《魔法》巫术饰品搭配\",\"color\":\"light_purple\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000010\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》巫术饰品搭配\"}}"
 			]
 			tasks: [
 				{

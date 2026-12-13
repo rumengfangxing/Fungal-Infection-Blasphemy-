@@ -17,7 +17,7 @@
 				"- 烹饪（CuisineDelight）带有 `ORGAN / BLOODY / MYCELIUM` 风味标签的菜品可高效补充真菌化生物质；`SPICY` 辛辣菜品可协助对抗极寒失温。"
 				""
 				"{\"text\":\"🔗 返回新手引导 · 饮食三围\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000004\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回新手引导 · 饮食三围\"}}"
-				"{\"text\":\"🔗 前往《经营》料理商行\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《经营》料理商行\"}}"
+				"{\"text\":\"🔗 前往《经营》料理商行\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000026\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《经营》料理商行\"}}"
 			]
 			icon: "minecraft:cooked_beef"
 			id: "4F1B0B0100000001"
@@ -52,7 +52,7 @@
 			y: -1.5d
 		}
 		{
-			description: [ "- 建筑带来文明，文明阻止怪物自然刷新（文明聚变 + 文明疲倦机制）。", "- 极寒活城自带 Civillis HIGH 安全区与免费恒温庇护，行商（TravelerEntity）提供职业补给。", "- 荒野「无名酒馆」为不问出身的灰色黑市，3+ 阶该隐亦可自由交易。", "", "{\"text\":\"🔗 直达《文礼》城镇中心\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"178E3EB62F91B671\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《文礼》城镇中心\"}}", "{\"text\":\"🔗 前往主线 · 极寒稀疏活城\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000003\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往主线 · 极寒稀疏活城\"}}" ]
+			description: [ "- 建筑带来文明，文明阻止怪物自然刷新（文明聚变 + 文明疲倦机制）。", "- 极寒活城自带 Civillis HIGH 安全区与免费恒温庇护，行商（TravelerEntity）提供职业补给。", "- 荒野「无名酒馆」为不问出身的灰色黑市，3+ 阶该隐亦可自由交易。", "", "{\"text\":\"🔗 直达《文礼》城镇中心\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000012\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：直达《文礼》城镇中心\"}}", "{\"text\":\"🔗 前往主线 · 极寒稀疏活城\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000003\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往主线 · 极寒稀疏活城\"}}" ]
 			icon: "civil:civil_detector"
 			id: "4F1B0B0100000003"
 			shape: "circle"

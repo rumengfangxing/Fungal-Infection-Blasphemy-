@@ -1,0 +1,38 @@
+{
+	version: 1
+	chapter: "52A27E23FEBA1075"
+	clusters: [
+		{
+			id: "4F1BC00500000001"
+			title: "商贸基建与城镇清单"
+			subtitle: "交易与城镇核心 · 点击展开"
+			color: "#FF423824"
+			default_expanded: false
+			x: -6.0d
+			y: 4.5d
+			width: 5.0d
+			height: 1.0d
+			members: [
+				"4F1B000500000021"
+				"4F1B000500000022"
+				"4F1B000500000023"
+			]
+		}
+		{
+			id: "4F1BC00500000002"
+			title: "收藏与末日餐饮清单"
+			subtitle: "副业与补给 · 点击展开"
+			color: "#FF3B3026"
+			default_expanded: false
+			x: 0.5d
+			y: 4.5d
+			width: 5.0d
+			height: 1.0d
+			members: [
+				"4F1B000500000024"
+				"4F1B000500000025"
+				"4F1B000500000026"
+			]
+		}
+	]
+}
