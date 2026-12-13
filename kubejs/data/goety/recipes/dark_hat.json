@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    " f ",
+    "lgl"
+  ],
+  "key":
+  {
+    "f":
+    {
+      "item": "goety:dark_fabric"
+    },
+    "g":
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    "l":
+    {
+      "tag": "forge:leather"
+    }
+  },
+  "result":
+  {
+    "item": "goety:dark_hat",
+    "count": 1
+  }
+}

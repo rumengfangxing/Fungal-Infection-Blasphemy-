@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "research": "soul_research",
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "tag": "forge:feathers"
+    },
+    {
+      "item": "minecraft:ink_sac"
+    }
+  ],
+  "result": {
+    "item": "goety:transfer_scroll",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern": [
+    "###",
+    "# #",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "goety:haunted_planks"
+    }
+  },
+  "result": {
+    "item": "goety:haunted_chest"
+  }
+}

@@ -1,0 +1,523 @@
+{
+	autofocus_id: "4F1B000100000001"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4F1B000000000001"
+	group: "3940671EEBB12B1A"
+	icon: "spore:brain_remnants"
+	id: "4F1B000000000001"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&f城市断电了，感染者却精力充沛。"
+				"&7好消息是它们不收房租；坏消息是它们想住进你的肺里。"
+				""
+				"&a提示：开局后《灾变纪年》与六维成长线&e并行开放&a。先去挑一条顺手的路线武装自己，拿到关键物品会自动推进节点。"
+				"{\"text\": \"🔗 前往《科学》工业与动力线\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2279A6A6151917F2\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《科学》工业与动力线\"}}"
+				"{\"text\": \"🔗 前往《佣兵》军工与武装线\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》军工与武装线\"}}"
+				"{\"text\": \"🔗 查看《百科 · 生态与真菌化》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B0B0100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 生态与真菌化》\"}}"
+			]
+			icon: "minecraft:campfire"
+			id: "4F1B000100000001"
+			rewards: [
+				{
+					id: "4F1B200100000001"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "活过前十日，找到属于你的生存方式"
+			tasks: [
+				{
+					id: "4F1B100100000001"
+					title: "踏入废土纪年"
+					type: "checkmark"
+				}
+			]
+			title: "&6第一幕 · 死城余烬"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000001"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f光靠木棍和祈祷活不到第十天。竖起&e工程师工作台&f，废土工业才算真正开机。"
+				"&7别忘了顺手把科学家实验台也安排上，两个台子凑齐才像个正经据点。"
+				""
+				"&a提示：拿到关键工作台即自动完成软检测，不消耗物品。"
+				"{\"text\": \"🔗 前往《构筑》建立防线\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000400000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《构筑》建立防线\"}}"
+				"{\"text\": \"🔗 前往《科学》推进产线\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2279A6A6151917F2\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《科学》推进产线\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "fib_mod:engineer_workbench"
+			id: "4F1B000100000011"
+			rewards: [
+				{
+					id: "4F1B200100000011"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4F1B200100000111"
+					item: "fib:t1_equipment_module"
+					type: "item"
+				}
+			]
+			subtitle: "军工、护甲模组与机械产线的总入口"
+			tasks: [
+				{
+					id: "4F1B100100000011"
+					item: "fib_mod:engineer_workbench"
+					type: "item"
+				}
+			]
+			title: "&e据点雏形 · 工程师工作台"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000011"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f第十日正午一过，沉睡的&e雏生联合心智&f就会把你的呼吸声记进账本。"
+				"&7从此刻起，野外不再只是零散丧尸，而是会协作、会建巢的菌群网络。"
+				""
+				"&a提示：用&e孢子扫描仪&a查看目标抗性与演化阶段，切忌在夜间盲冲感染密集区。"
+				"{\"text\": \"🔗 查看《百科 · 生态与真菌化》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B0B0100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 生态与真菌化》\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "spore:scanner"
+			id: "4F1B000100000002"
+			rewards: [
+				{
+					id: "4F1B200100000002"
+					type: "xp"
+					xp: 50
+				}
+			]
+			subtitle: "手握孢子扫描仪，直面边缘菌潮"
+			tasks: [
+				{
+					id: "4F1B100100000002"
+					item: "spore:scanner"
+					type: "item"
+				}
+			]
+			title: "&e第十日正午 · 主脑苏醒"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000002"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f纯靠火药能杀穿街道，却轰不开通往异界的大门。"
+				"&f搭起黑暗祭坛，做出第一张&e初等灵魂知识卷轴&f，把旧世界的禁忌变成你的工具。"
+				""
+				"&a提示：卷轴推导树与四大祭坛摆放都在百科里，随时点下方跳转查表。"
+				"{\"text\": \"🔗 前往《魔法》开启仪轨线\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》开启仪轨线\"}}"
+				"{\"text\": \"🔗 查看《百科 · 仪式与卷轴》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B081000000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 仪式与卷轴》\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "fib:soul_research_scroll"
+			id: "4F1B000100000012"
+			rewards: [
+				{
+					id: "4F1B200100000012"
+					type: "xp"
+					xp: 50
+				}
+			]
+			subtitle: "读懂第一张灵魂卷轴，撬开维度之门"
+			tasks: [
+				{
+					id: "4F1B100100000012"
+					item: "fib:soul_research_scroll"
+					type: "item"
+				}
+			]
+			title: "&e初触仪轨 · 识文解字"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000012"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f死城之外，还有一座靠低温勉强锁住真菌的&e极寒稀疏活城&f。"
+				"&f铸造&e冰封之钥&f，去看看人类文明还剩几盏灯亮着。"
+				""
+				"&c警告：极寒维度会迅速抽干体温，裸装进去三分钟就能喜提冻尸成就。"
+				"&a提示：出发前备齐热食、便携篝火与防寒整备。"
+				"{\"text\": \"🔗 查看《百科 · 世界与39地牢》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B0A0100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 世界与39地牢》\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "fib:frozen_key"
+			id: "4F1B000100000013"
+			rewards: [
+				{
+					id: "4F1B200100000013"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "叩响极寒稀疏活城的大门"
+			tasks: [
+				{
+					id: "4F1B100100000013"
+					item: "fib:frozen_key"
+					type: "item"
+				}
+			]
+			title: "&6第二幕 · 铸造冰封之钥"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000013"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f冻原不会因为你刚从死城逃出来就对你网开一面。"
+				"&7至少冻死比被菌丝从肺里撑开要体面一点。"
+				""
+				"&a提示：配齐&eT1 装备模组&a后，即可在活城接入商路与安全区，并顺手清剿 T1–T2 菌染地牢收割高阶卷轴。"
+				"{\"text\": \"🔗 前往《经营》接入活城商路\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000500000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《经营》接入活城商路\"}}"
+				"{\"text\": \"🔗 查看《图鉴 · 夺命利器》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B0C0100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《图鉴 · 夺命利器》\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "fib:t1_equipment_module"
+			id: "4F1B000100000003"
+			rewards: [
+				{
+					id: "4F1B200100000003"
+					type: "xp"
+					xp: 70
+				}
+			]
+			subtitle: "站稳冻原，接入商路与 T1–T2 地牢"
+			tasks: [
+				{
+					id: "4F1B100100000003"
+					item: "fib:t1_equipment_module"
+					type: "item"
+				}
+			]
+			title: "&e极寒活城 · 防寒与 T1 整备"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000003"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f既然冻原能冻住孢子，那就把冬天搬回自己家门口。"
+				"&f造出&e低温防御装置（CDU）&f，让主脑明白这里不再是它的自助餐厅。"
+				""
+				"&a提示：CDU 依赖液氨与冷却单元，需要《科学》与《构筑》产线协同供能。"
+				"{\"text\": \"🔗 前往《构筑》完善防线\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000400000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《构筑》完善防线\"}}"
+				"{\"text\": \"🔗 前往《科学》搭起冷链\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2279A6A6151917F2\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《科学》搭起冷链\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "spore:cdu"
+			id: "4F1B000100000016"
+			rewards: [
+				{
+					id: "4F1B200100000016"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "以工业与液氨锁死真菌蔓延"
+			tasks: [
+				{
+					id: "4F1B100100000016"
+					item: "spore:cdu"
+					type: "item"
+				}
+			]
+			title: "&6第三幕 · CDU 低温防菌线"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000016"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f拿到&eT2 装备模组&f，你才算真正拥有在废土掀桌子的资格。"
+				"&7接下来你要决定：做守住人类火种的战士，还是越过红线去撬动禁忌与血肉。"
+				""
+				"&a提示：此时非常适合去六维点亮你的核心个人维度，或去《佣兵》《魔法》接取高危 Boss 悬赏拿保底古卷。"
+				"{\"text\": \"🔗 查看《百科 · 六维与47原型》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B090100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 六维与47原型》\"}}"
+				"{\"text\": \"🔗 前往《佣兵》专精武装与悬赏\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》专精武装与悬赏\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "fib:t2_equipment_module"
+			id: "4F1B000100000017"
+			rewards: [
+				{
+					id: "4F1B200100000017"
+					type: "xp"
+					xp: 90
+				}
+			]
+			subtitle: "武装成型，在六维中刻下你的身份"
+			tasks: [
+				{
+					id: "4F1B100100000017"
+					item: "fib:t2_equipment_module"
+					type: "item"
+				}
+			]
+			title: "&e战力定型 · T2 模组与越界抉择"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000017"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f极寒的答案已经翻完，剩下的线索埋在硫磺与岩浆里。"
+				"&f铸造&e下界之钥&f，准备直面炼狱深处的旧神遗存与使徒。"
+				""
+				"&c警告：下界不仅高温致命，还游荡着诡厄使徒与高阶恶魔。"
+				"&a提示：击杀极寒 Boss 可稳定获取《炼狱》古卷作为前期跳板。"
+				"{\"text\": \"🔗 前往《魔法》查看使徒与寒冰悬赏\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》查看使徒与寒冰悬赏\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "fib:the_nether_key"
+			id: "4F1B000100000019"
+			rewards: [
+				{
+					id: "4F1B200100000019"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "叩响炼狱废墟与旧神遗存"
+			tasks: [
+				{
+					id: "4F1B100100000019"
+					item: "fib:the_nether_key"
+					type: "item"
+				}
+			]
+			title: "&6第四幕 · 铸造下界之钥"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000019"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f欢迎来到炼狱——空气闻起来像烧焦的电路板和未还清的业债。"
+				"&7在这里活下来的人，通常已经不在乎主世界那几只普通感染者了。"
+				""
+				"&a提示：下界废墟与使徒击杀悬赏是《恶魔之门》《星辰》古卷的核心来源。"
+				"{\"text\": \"🔗 查看《百科 · 世界与39地牢》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B0A0100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 世界与39地牢》\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:netherrack"
+			id: "4F1B000100000004"
+			rewards: [
+				{
+					id: "4F1B200100000004"
+					type: "xp"
+					xp: 110
+				}
+			]
+			subtitle: "深入禁区，收割下界古卷与使徒战利品"
+			tasks: [
+				{
+					dimension: "minecraft:the_nether"
+					id: "4F1B100100000004"
+					title: "踏足下界"
+					type: "dimension"
+				}
+			]
+			title: "&e炼狱远古废墟 · 踏足下界"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000004"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f你清掉的每一个感染者都只是耗材，&e雏生联合心智&f才是这片废土的发令枪。"
+				"&c警告：靠近核心区会触发全频段增援与高强度菌染。"
+				"&a提示：带足火焰武器与撤离手段，拿到&e脑骸&a即算斩首成功——活人才能领赏。"
+				"{\"text\": \"🔗 前往《佣兵》领取主脑斩首古卷\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》领取主脑斩首古卷\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "spore:brain_remnants"
+			id: "4F1B000100000020"
+			rewards: [
+				{
+					id: "4F1B200100000020"
+					type: "xp"
+					xp: 150
+				}
+			]
+			subtitle: "摧毁菌群中枢，夺回废土的喘息"
+			tasks: [
+				{
+					id: "4F1B100100000020"
+					item: "spore:brain_remnants"
+					type: "item"
+				}
+			]
+			title: "&e斩首雏生联合心智 · 逆转菌潮"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000020"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f主脑倒下了，但这场灾变的句号还没画完。"
+				"&f铸造&e末地之钥&f，去群星尽头见一见最后的守门人。"
+				""
+				"&c警告：末地盘踞着&e末影守望者&c，战前请确保 T3/天启级防护与回复拉满。"
+				"{\"text\": \"🔗 前往《魔法》查看末影守望者悬赏\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》查看末影守望者悬赏\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "fib:the_end_key"
+			id: "4F1B000100000021"
+			rewards: [
+				{
+					id: "4F1B200100000021"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "以深渊之心叩开终末之门"
+			tasks: [
+				{
+					id: "4F1B100100000021"
+					item: "fib:the_end_key"
+					type: "item"
+				}
+			]
+			title: "&6第五幕 · 铸造末地之钥"
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000021"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f脚下是虚空，头顶是死寂的星海。"
+				"&7无论你选的是《人之光辉》还是《爱，机械，血肉》，这一趟都值回票价了。"
+				""
+				"&a提示：击败末影守望者可稳拿《天启》古卷；备好终局理念后即可前往右侧清算旅程。"
+				"{\"text\": \"🔗 查看《百科 · 仪式与卷轴》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B081000000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 仪式与卷轴》\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:end_stone"
+			id: "4F1B000100000005"
+			rewards: [
+				{
+					id: "4F1B200100000005"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "踏入末地，站在重写文明的临界点"
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "4F1B100100000005"
+					title: "抵达末地"
+					type: "dimension"
+				}
+			]
+			title: "&e星辰祭坛 · 抵达终末"
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4F1B000100000005"]
+			description: [
+				"&f世界不会为任何一条道路鼓掌，但你走过的每一步都刻在了废土的年轮里。"
+				"&7本节点保留硬前置（不跳过），抵达末地后即可结算你的六维原型与终局评分。"
+				""
+				"&a提示：建议先在《构筑》或《该隐》点亮你的终极理念，再点击清算。"
+				"{\"text\": \"🔗 查看《百科 · 六维与47原型》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B090100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 六维与47原型》\"}}"
+				"{\"text\": \"🔗 前往《构筑》人之光辉\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000400000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《构筑》人之光辉\"}}"
+				"{\"text\": \"🔗 前往《该隐》爱，机械，血肉\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000700000011\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《该隐》爱，机械，血肉\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:nether_star"
+			id: "4F1B000100000006"
+			rewards: [
+				{
+					id: "4F1B200100000006"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "完成此步将自动打开《灾变纪年》旅程结算页"
+			tasks: [
+				{
+					id: "4F1B100100000006"
+					title: "开启旅程清算"
+					type: "checkmark"
+				}
+			]
+			title: "&6终末清算 · 旅程结算"
+			x: -3.5d
+			y: 4.0d
+		}
+	]
+	title: "&6灾变纪年"
+}

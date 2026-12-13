@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "fibstructure:nether_ancient_sanctum",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 60,
+    "separation": 32,
+    "salt": 70112004
+  }
+}

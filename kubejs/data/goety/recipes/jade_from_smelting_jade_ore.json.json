@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "research": "soul_research",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "goety:jade_ore"
+  },
+  "result": "goety:jade"
+}

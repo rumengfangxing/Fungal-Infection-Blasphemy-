@@ -1,0 +1,40 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:heart_of_the_night"
+  },
+  "craftType": "necroturgy",
+  "soulCost": 44,
+  "duration": 44,
+  "research": "absolute_evil",
+  "ingredients": [
+    {
+      "tag": "curios:lantern"
+    },
+    {
+      "item": "goety:forbidden_fragment"
+    },
+    {
+      "item": "goety:mystic_core"
+    },
+    {
+      "tag": "minecraft:bookshelf_books"
+    },
+    {
+      "tag": "goety:research_scrolls"
+    },
+    {
+      "item": "goety:soul_emerald"
+    },
+    {
+      "item": "minecraft:ender_chest"
+    },
+    {
+      "item": "goety:cursed_cage"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:night_cube"
+  }
+}

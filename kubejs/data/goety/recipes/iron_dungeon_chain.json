@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "#",
+    "S",
+    "#"
+  ],
+  "key":
+  {
+    "#":
+    {
+      "tag": "forge:nuggets/iron"
+    },
+    "S":
+    {
+      "item": "goety:pale_steel_ingot"
+    }
+  },
+  "result":
+  {
+    "item": "goety:iron_dungeon_chain",
+    "count": 1
+  }
+}

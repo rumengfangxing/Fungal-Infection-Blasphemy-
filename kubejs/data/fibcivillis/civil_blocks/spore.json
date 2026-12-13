@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "entries": [
+    { "block": "spore:lab_block",                       "weight": 0.5 },
+    { "block": "spore:lab_block1",                       "weight": 0.5 },
+    { "block": "spore:lab_block2",                       "weight": 0.5 },
+    { "block": "spore:lab_block3",                       "weight": 0.5 },
+    { "block": "spore:lab_slab",                       "weight": 0.3 },
+    { "block": "spore:lab_slab1",                       "weight": 0.3 },
+    { "block": "spore:lab_slab2",                       "weight": 0.3 },
+    { "block": "spore:lab_slab3",                       "weight": 0.3 },
+    { "block": "spore:lab_stair",                       "weight": 0.5 },
+    { "block": "spore:vent_plate",                       "weight": 0.1 },
+    { "block": "spore:rusted_vent_plate",                       "weight": 0.1 },
+    { "block": "spore:vent_door",                       "weight": 1 },
+    { "block": "spore:reinforced_door",                       "weight": 1.5 },
+    { "block": "spore:rusted_reinforced_door",                       "weight": 1.5 },
+    { "block": "spore:frozen_reinforced_door",                       "weight": 1.5 },
+    { "block": "spore:laboratory",                       "weight": 2 },
+    { "block": "spore:cabinet",                       "weight": 1.5 },
+    { "block": "spore:container",                       "weight": 1.5 },
+    { "block": "spore:halogen_light",                       "weight": 1.5 },
+    { "block": "spore:cdu",                       "weight": 3 }
+  ]
+}

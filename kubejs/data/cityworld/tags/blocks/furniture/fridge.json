@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "fib_mod:ice_maker",
+      "required": false
+    },
+    {
+      "id": "legendarysurvivaloverhaul:cooler",
+      "required": false
+    }
+  ]
+}

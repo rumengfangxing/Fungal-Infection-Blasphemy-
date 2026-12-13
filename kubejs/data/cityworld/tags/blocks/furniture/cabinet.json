@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "fib_mod:metal_locker",
+      "required": false
+    },
+    {
+      "id": "spore:cabinet",
+      "required": false
+    }
+  ]
+}

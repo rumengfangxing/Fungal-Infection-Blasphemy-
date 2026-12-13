@@ -1,0 +1,28 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:forbidden_fragment"
+  },
+  "craftType": "necroturgy",
+  "soulCost": 4,
+  "duration": 30,
+  "ingredients": [
+    {
+      "item": "goety:forbidden_piece"
+    },
+    {
+      "item": "goety:forbidden_piece"
+    },
+    {
+      "item": "goety:forbidden_piece"
+    },
+    {
+      "item": "goety:forbidden_piece"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:forbidden_scrow"
+  },
+  "research": "advanced_soul_knowledge"
+}

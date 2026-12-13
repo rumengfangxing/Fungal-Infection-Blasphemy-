@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "ele",
+    "lbl",
+    "ele"
+  ],
+  "key":
+  {
+    "l":
+    {
+      "tag": "forge:leather"
+    },
+    "e":
+    {
+      "item": "goety:occult_fabric"
+    },
+    "b":
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  },
+  "result":
+  {
+    "item": "goety:brew_bag",
+    "count": 1
+  }
+}

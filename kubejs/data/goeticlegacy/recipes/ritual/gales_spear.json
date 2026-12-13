@@ -1,0 +1,40 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goeticlegacy:pale_steel_spear"
+  },
+  "craftType": "sky",
+  "soulCost": 15,
+  "duration": 30,
+  "research": "elemental_creation",
+  "ingredients": [
+    {
+      "item": "goeticlegacy:gale_charge"
+    },
+    {
+      "item": "goeticlegacy:gale_charge"
+    },
+    {
+      "item": "goety:jade"
+    },
+    {
+      "item": "goety:pale_steel_ingot"
+    },
+    {
+      "item": "goety:pale_steel_ingot"
+    },
+    {
+      "item": "goety:resonance_crystal"
+    },
+    {
+      "item": "goety:resonance_crystal"
+    },
+    {
+      "item": "goeticlegacy:gale_ingot"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:gales_spear"
+  }
+}

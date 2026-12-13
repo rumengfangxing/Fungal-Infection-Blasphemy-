@@ -1,0 +1,8 @@
+# CityWorld Schematic Config — street_hardware_store
+GroundLevelY: 4
+OddsOfAppearance: 0.25
+FlipableX: false
+FlipableZ: false
+Decayable: true
+PristineChance: 0.15
+BroadcastLocation: false

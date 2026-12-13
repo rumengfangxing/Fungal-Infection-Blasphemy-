@@ -1,0 +1,122 @@
+{
+  "replace": true,
+  "groups": [
+    "filling",
+    "nutrition",
+    "delicious"
+  ],
+  "effects": [
+    {
+      "conditions": [
+        { "groups": ["filling"], "match": "any", "above": 0.6, "below": 2.01 }
+      ],
+      "attributes": [
+        { "name": "minecraft:generic.max_health", "operation": "add", "amount": 2.0 },
+        { "name": "minecraft:generic.armor", "operation": "add", "amount": 1.0 },
+        { "name": "legendarysurvivaloverhaul:thermal_resistance", "operation": "add", "amount": 1.0 }
+      ]
+    },
+    {
+      "conditions": [
+        { "groups": ["filling"], "match": "any", "above": 0.75, "below": 2.01 }
+      ],
+      "attributes": [
+        { "name": "minecraft:generic.max_health", "operation": "add", "amount": 2.0 },
+        { "name": "minecraft:generic.armor", "operation": "add", "amount": 1.0 },
+        { "name": "legendarysurvivaloverhaul:thermal_resistance", "operation": "add", "amount": 1.5 }
+      ]
+    },
+    {
+      "conditions": [
+        { "groups": ["filling"], "match": "any", "above": 0.9, "below": 2.01 }
+      ],
+      "attributes": [
+        { "name": "minecraft:generic.max_health", "operation": "add", "amount": 2.0 },
+        { "name": "minecraft:generic.max_health", "operation": "multiply_base", "amount": 0.08 },
+        { "name": "minecraft:generic.armor", "operation": "add", "amount": 1.0 },
+        { "name": "minecraft:generic.armor", "operation": "multiply_base", "amount": 0.08 },
+        { "name": "legendarysurvivaloverhaul:thermal_resistance", "operation": "add", "amount": 1.5 }
+      ]
+    },
+    {
+      "conditions": [
+        { "groups": ["filling"], "match": "any", "above": 0.0, "below": 0.299 }
+      ],
+      "attributes": [
+        { "name": "minecraft:generic.max_health", "operation": "add", "amount": -2.0 },
+        { "name": "minecraft:generic.armor", "operation": "add", "amount": -1.0 }
+      ]
+    },
+    {
+      "conditions": [
+        { "groups": ["nutrition"], "match": "any", "above": 0.6, "below": 2.01 }
+      ],
+      "attributes": [
+        { "name": "newnew_attributes:percentage_natural_healing", "operation": "add", "amount": 0.0015 },
+        { "name": "attributeslib:healing_received", "operation": "multiply_base", "amount": 0.03 }
+      ]
+    },
+    {
+      "conditions": [
+        { "groups": ["nutrition"], "match": "any", "above": 0.75, "below": 2.01 }
+      ],
+      "attributes": [
+        { "name": "newnew_attributes:percentage_natural_healing", "operation": "add", "amount": 0.0015 },
+        { "name": "attributeslib:healing_received", "operation": "multiply_base", "amount": 0.03 }
+      ]
+    },
+    {
+      "conditions": [
+        { "groups": ["nutrition"], "match": "any", "above": 0.9, "below": 2.01 }
+      ],
+      "attributes": [
+        { "name": "newnew_attributes:percentage_natural_healing", "operation": "add", "amount": 0.002 },
+        { "name": "attributeslib:healing_received", "operation": "multiply_base", "amount": 0.04 }
+      ]
+    },
+    {
+      "conditions": [
+        { "groups": ["nutrition"], "match": "any", "above": 0.0, "below": 0.299 }
+      ],
+      "attributes": [
+        { "name": "attributeslib:healing_received", "operation": "multiply_base", "amount": -0.10 }
+      ]
+    },
+    {
+      "conditions": [
+        { "groups": ["delicious"], "match": "any", "above": 0.6, "below": 2.01 }
+      ],
+      "attributes": [
+        { "name": "minecraft:generic.attack_damage", "operation": "add", "amount": 1.0 },
+        { "name": "attributeslib:crit_chance", "operation": "add", "amount": 0.02 }
+      ]
+    },
+    {
+      "conditions": [
+        { "groups": ["delicious"], "match": "any", "above": 0.75, "below": 2.01 }
+      ],
+      "attributes": [
+        { "name": "minecraft:generic.attack_damage", "operation": "add", "amount": 1.0 },
+        { "name": "attributeslib:crit_chance", "operation": "add", "amount": 0.03 }
+      ]
+    },
+    {
+      "conditions": [
+        { "groups": ["delicious"], "match": "any", "above": 0.9, "below": 2.01 }
+      ],
+      "attributes": [
+        { "name": "minecraft:generic.attack_damage", "operation": "add", "amount": 1.0 },
+        { "name": "minecraft:generic.attack_damage", "operation": "multiply_base", "amount": 0.08 },
+        { "name": "attributeslib:crit_chance", "operation": "add", "amount": 0.03 }
+      ]
+    },
+    {
+      "conditions": [
+        { "groups": ["delicious"], "match": "any", "above": 0.0, "below": 0.299 }
+      ],
+      "attributes": [
+        { "name": "minecraft:generic.attack_damage", "operation": "multiply_base", "amount": -0.10 }
+      ]
+    }
+  ]
+}

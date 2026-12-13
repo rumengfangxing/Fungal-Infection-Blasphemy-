@@ -1,0 +1,8 @@
+# CityWorld Schematic Config — air_raid_evac_plaza
+GroundLevelY: 4
+OddsOfAppearance: 0.12
+FlipableX: false
+FlipableZ: false
+Decayable: true
+PristineChance: 0.15
+BroadcastLocation: false

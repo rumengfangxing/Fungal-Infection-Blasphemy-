@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "asa",
+    "ses",
+    "asa"
+  ],
+  "key":
+  {
+    "e":
+    {
+      "item": "goety:empty_focus"
+    },
+    "a":
+    {
+      "tag": "forge:gems/amethyst"
+    },
+    "s":
+    {
+      "tag": "forge:dusts/redstone"
+    }
+  },
+  "result": {
+    "item": "goety:sensing_focus"
+  }
+}

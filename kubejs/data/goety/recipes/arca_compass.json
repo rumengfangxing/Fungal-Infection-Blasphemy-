@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    " o ",
+    "ere",
+    " n "
+  ],
+  "key":
+  {
+    "r":
+    {
+      "item": "minecraft:recovery_compass"
+    },
+    "o":
+    {
+      "tag": "forge:obsidian"
+    },
+    "e":
+    {
+      "tag": "forge:ender_pearls"
+    },
+    "n":
+    {
+      "tag": "forge:ingots/netherite"
+    }
+  },
+  "result":
+  {
+    "item": "goety:arca_compass",
+    "count": 1
+  }
+}

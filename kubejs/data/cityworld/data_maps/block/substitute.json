@@ -1,0 +1,1390 @@
+{
+  "replace": false,
+  "values": {
+    "minecraft:white_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": "createdieselgenerators:asphalt_block"
+    },
+    "minecraft:cyan_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": "createdieselgenerators:asphalt_block"
+    },
+    "minecraft:stone_bricks": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:cracked_stone_bricks",
+          "weight": 6
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "spore:biomass_block",
+          "weight": 1
+        },
+        {
+          "block": "spore:sicken_biomass_block",
+          "weight": 1
+        }
+      ]
+    },
+    "minecraft:mossy_stone_bricks": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:cracked_stone_bricks",
+          "weight": 6
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "spore:biomass_block",
+          "weight": 1
+        },
+        {
+          "block": "spore:sicken_biomass_block",
+          "weight": 1
+        }
+      ]
+    },
+    "minecraft:cracked_stone_bricks": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:cracked_stone_bricks",
+          "weight": 6
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "spore:biomass_block",
+          "weight": 1
+        },
+        {
+          "block": "spore:sicken_biomass_block",
+          "weight": 1
+        }
+      ]
+    },
+    "minecraft:smooth_stone": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:cracked_stone_bricks",
+          "weight": 6
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "spore:biomass_block",
+          "weight": 1
+        },
+        {
+          "block": "spore:sicken_biomass_block",
+          "weight": 1
+        }
+      ]
+    },
+    "minecraft:terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:brown_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:red_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:orange_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:yellow_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:lime_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:green_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:light_blue_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:blue_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:purple_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:magenta_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:pink_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:gray_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:light_gray_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:black_terracotta": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:brown_concrete": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:red_concrete": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:orange_concrete": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:yellow_concrete": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:lime_concrete": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:green_concrete": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:cyan_concrete": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:light_blue_concrete": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:blue_concrete": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:purple_concrete": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:magenta_concrete": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:pink_concrete": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "fib_mod:weathered_concrete_panel",
+          "weight": 3
+        },
+        {
+          "block": "spore:infested_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "spore:calcified_biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gray_concrete",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:moss_carpet": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "spore:mycelium_veins",
+          "weight": 4
+        },
+        {
+          "block": "spore:growths_small",
+          "weight": 3
+        },
+        {
+          "block": "spore:blomfung",
+          "weight": 2
+        },
+        {
+          "block": "spore:bloomfung2",
+          "weight": 2
+        },
+        {
+          "block": "spore:rotten_grass",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:moss_block": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "spore:growth_mycelium",
+          "weight": 4
+        },
+        {
+          "block": "spore:biomass_block",
+          "weight": 2
+        },
+        {
+          "block": "spore:mycelium_block",
+          "weight": 2
+        },
+        {
+          "block": "spore:rooted_biomass",
+          "weight": 1
+        }
+      ]
+    },
+    "minecraft:vine": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "spore:wall_growths",
+          "weight": 4
+        },
+        {
+          "block": "spore:wall_growths_fleshy",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:vine",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:coarse_dirt": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "spore:infested_dirt",
+          "weight": 3
+        },
+        {
+          "block": "spore:mycelium_block",
+          "weight": 2
+        },
+        {
+          "block": "fib_mod:contaminated_soil",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:coarse_dirt",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:oak_planks": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "spore:rotten_planks",
+          "weight": 4
+        },
+        {
+          "block": "fib_mod:carbonized_planks",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:oak_planks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:spruce_planks": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "spore:rotten_planks",
+          "weight": 4
+        },
+        {
+          "block": "fib_mod:carbonized_planks",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:spruce_planks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:dark_oak_planks": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "spore:rotten_planks",
+          "weight": 4
+        },
+        {
+          "block": "fib_mod:carbonized_planks",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:dark_oak_planks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:oak_log": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "spore:rotten_log",
+          "weight": 4
+        },
+        {
+          "block": "fib_mod:carbonized_log",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:oak_log",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:oak_slab": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "spore:rotten_slab",
+          "weight": 4
+        },
+        {
+          "block": "fib_mod:carbonized_slab",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:oak_slab",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:oak_stairs": {
+      "realms": [
+        "overworld"
+      ],
+      "with": [
+        {
+          "block": "spore:rotten_stair",
+          "weight": 4
+        },
+        {
+          "block": "fib_mod:carbonized_stairs",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:oak_stairs",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:water": {
+      "realms": [
+        "nether"
+      ],
+      "with": "minecraft:lava"
+    },
+    "minecraft:sandstone": {
+      "realms": [
+        "nether"
+      ],
+      "with": [
+        {
+          "block": "goety:cobbled_ominous_stone",
+          "weight": 4
+        },
+        {
+          "block": "goety:chiseled_ominous_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "goety:chiseled_siltstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:smooth_sandstone": {
+      "realms": [
+        "nether"
+      ],
+      "with": [
+        {
+          "block": "goety:cobbled_ominous_stone",
+          "weight": 4
+        },
+        {
+          "block": "goety:chiseled_ominous_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "goety:chiseled_siltstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:cobblestone": {
+      "realms": [
+        "nether"
+      ],
+      "with": [
+        {
+          "block": "goety:cobbled_ominous_stone",
+          "weight": 4
+        },
+        {
+          "block": "goety:chiseled_ominous_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "goety:chiseled_siltstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:mossy_cobblestone": {
+      "realms": [
+        "nether"
+      ],
+      "with": [
+        {
+          "block": "goety:cobbled_ominous_stone",
+          "weight": 4
+        },
+        {
+          "block": "goety:chiseled_ominous_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "goety:chiseled_siltstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:andesite": {
+      "realms": [
+        "nether"
+      ],
+      "with": [
+        {
+          "block": "goety:cobbled_ominous_stone",
+          "weight": 4
+        },
+        {
+          "block": "goety:chiseled_ominous_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "goety:chiseled_siltstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:diorite": {
+      "realms": [
+        "nether"
+      ],
+      "with": [
+        {
+          "block": "goety:cobbled_ominous_stone",
+          "weight": 4
+        },
+        {
+          "block": "goety:chiseled_ominous_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "goety:chiseled_siltstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:granite": {
+      "realms": [
+        "nether"
+      ],
+      "with": [
+        {
+          "block": "goety:cobbled_ominous_stone",
+          "weight": 4
+        },
+        {
+          "block": "goety:chiseled_ominous_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "goety:chiseled_siltstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:bricks": {
+      "realms": [
+        "nether"
+      ],
+      "with": [
+        {
+          "block": "goety:cobbled_ominous_stone",
+          "weight": 4
+        },
+        {
+          "block": "goety:chiseled_ominous_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "goety:chiseled_siltstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:quartz_block": {
+      "realms": [
+        "nether"
+      ],
+      "with": [
+        {
+          "block": "goety:cobbled_ominous_stone",
+          "weight": 4
+        },
+        {
+          "block": "goety:chiseled_ominous_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "goety:chiseled_siltstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:smooth_quartz": {
+      "realms": [
+        "nether"
+      ],
+      "with": [
+        {
+          "block": "goety:cobbled_ominous_stone",
+          "weight": 4
+        },
+        {
+          "block": "goety:chiseled_ominous_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "goety:chiseled_siltstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:prismarine": {
+      "realms": [
+        "nether"
+      ],
+      "with": [
+        {
+          "block": "goety:cobbled_ominous_stone",
+          "weight": 4
+        },
+        {
+          "block": "goety:chiseled_ominous_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "goety:chiseled_siltstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "weight": 2
+        }
+      ]
+    },
+    "minecraft:dark_prismarine": {
+      "realms": [
+        "nether"
+      ],
+      "with": [
+        {
+          "block": "goety:cobbled_ominous_stone",
+          "weight": 4
+        },
+        {
+          "block": "goety:chiseled_ominous_stone_bricks",
+          "weight": 3
+        },
+        {
+          "block": "goety:chiseled_siltstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "weight": 2
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "min": 2,
+        "max": 4
+      },
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "fibloot:gameplay/first_aid",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "fibloot:gameplay/ammo",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "fibloot:gameplay/money_high",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "fibloot:gameplay/special/fungal/endgame",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

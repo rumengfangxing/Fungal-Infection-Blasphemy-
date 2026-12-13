@@ -1,0 +1,83 @@
+{
+	version: 1
+	chapter: "4F1B000800000001"
+	clusters: [
+		{
+			id: "4F1BC00100000001"
+			title: "四大自定义仪式祭坛"
+			subtitle: "点击标题可折叠"
+			color: "#FF2E3440"
+			default_expanded: true
+			x: 0.0d
+			y: -3.0d
+			width: 4.0d
+			height: 1.0d
+			members: [ "4F1B081000000001", "4F1B081000000002", "4F1B081000000003", "4F1B081000000004" ]
+		}
+		{
+			id: "4F1BC00100000002"
+			title: "第一层 · 基础研究（8 张，可推导）"
+			subtitle: "不消耗"
+			color: "#FF2E4057"
+			default_expanded: true
+			x: 0.0d
+			y: 0.0d
+			width: 5.0d
+			height: 1.0d
+			members: [
+				"4F1B082000000001"
+				"4F1B082000000002"
+				"4F1B082000000003"
+				"4F1B082000000004"
+				"4F1B082000000005"
+				"4F1B082000000006"
+				"4F1B082000000007"
+				"4F1B082000000008"
+			]
+		}
+		{
+			id: "4F1BC00100000003"
+			title: "第二层 · 越界桥梁（4 张）"
+			subtitle: "推导 / T2 掉落"
+			color: "#FF4A2545"
+			default_expanded: true
+			x: 0.0d
+			y: 2.5d
+			width: 4.5d
+			height: 1.0d
+			members: [ "4F1B083000000001", "4F1B083000000002", "4F1B083000000003", "4F1B083000000004" ]
+		}
+		{
+			id: "4F1BC00100000004"
+			title: "第三层 · 大世界古卷（7 张，消耗品）"
+			subtitle: "仅探索 / 黑市"
+			color: "#FF5E3A1E"
+			default_expanded: true
+			x: 0.0d
+			y: 5.0d
+			width: 5.0d
+			height: 1.0d
+			members: [
+				"4F1B084000000001"
+				"4F1B084000000002"
+				"4F1B084000000003"
+				"4F1B084000000004"
+				"4F1B084000000005"
+				"4F1B084000000006"
+				"4F1B084000000007"
+			]
+		}
+		{
+			id: "4F1BC00100000005"
+			title: "第四层 · 终极理念新卷（2 张）"
+			subtitle: "两大去处终局"
+			color: "#FF5B1B2E"
+			default_expanded: true
+			x: 0.0d
+			y: 7.5d
+			width: 4.5d
+			height: 1.0d
+			members: [ "4F1B085000000001", "4F1B085000000002" ]
+		}
+	]
+}

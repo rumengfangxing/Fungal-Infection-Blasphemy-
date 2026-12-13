@@ -1,0 +1,36 @@
+{
+  "enabled": true,
+  "respectSporeWeakToCold": true,
+  "cacheTicks": 20,
+  "baseEnvAmplifier": 0,
+  "degreesPerLevel": 3.5,
+  "maxEnvAmplifier": 5,
+  "envFrostbiteDurationTicks": 100,
+  "organoidMode": "CAPPED",
+  "organoidMaxEnvAmplifier": 1,
+  "envFrostbiteBlacklist": [
+    "spore:proto"
+  ],
+  "cryoRocket": {
+    "enabled": true,
+    "applySporeFrostbite": true,
+    "frostbiteBaseAmplifier": 2,
+    "frostbiteStackBonus": 1,
+    "frostbiteMaxAmplifier": 5,
+    "frostbiteDurationTicks": 400,
+    "cryoZoneEnabled": true,
+    "cryoZoneRadiusMultiplier": 2.0,
+    "cryoZoneDurationTicks": 300,
+    "cryoZoneTempDrop": -15.0,
+    "freezingEffectTempDrop": -8.0
+  },
+  "tierThresholds": {
+    "infected": 5.0,
+    "experiment": 2.0,
+    "evolved": 0.0,
+    "organoid": -2.0,
+    "hyper": -5.0,
+    "calamity": -10.0
+  },
+  "entityThresholds": {}
+}

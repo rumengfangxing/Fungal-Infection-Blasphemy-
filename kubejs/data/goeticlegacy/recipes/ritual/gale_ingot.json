@@ -1,0 +1,28 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:dark_ingot"
+  },
+  "craftType": "sky",
+  "soulCost": 15,
+  "duration": 20,
+  "research": "elemental_magic",
+  "ingredients": [
+    {
+      "tag": "goeticlegacy:wind_gear"
+    },
+    {
+      "item": "goety:jade"
+    },
+    {
+      "item": "goety:jade"
+    },
+    {
+      "item": "goety:jade"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:gale_ingot"
+  }
+}

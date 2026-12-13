@@ -1,0 +1,29 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:ominous_statue"
+  },
+  "craftType": "geoturgy",
+  "research": "elemental_creation",
+  "duration": 15,
+  "soulCost": 5,
+  "ingredients": [
+    {
+      "item": "minecraft:shield"
+    },
+    {
+      "item": "goety:animation_core"
+    },
+    {
+      "item": "goeticlegacy:geomancy_core"
+    },
+    {
+      "item": "goeticlegacy:geomancy_core"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:statue_shield_guard",
+    "count": 1
+  }
+}

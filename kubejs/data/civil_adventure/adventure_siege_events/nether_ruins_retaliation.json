@@ -1,0 +1,57 @@
+{
+  "id": "civil_adventure:nether_ruins_retaliation",
+  "faction": "civil_adventure:nether_ruins",
+  "triggers": [
+    {
+      "type": "tension_full",
+      "min_tension": 100.0
+    }
+  ],
+  "conditions": [
+    {
+      "type": "cooldown",
+      "cooldown_ticks": 6000
+    },
+    {
+      "type": "player_present",
+      "radius": 64
+    }
+  ],
+  "actions": [
+    {
+      "type": "sound",
+      "sound": "minecraft:entity.wither.ambient",
+      "target": "all_players",
+      "volume": 1.5,
+      "pitch": 0.7
+    },
+    {
+      "type": "title",
+      "title": "§6[古遗迹苏醒] 焦土守卫正在围攻压制核心！",
+      "subtitle": "§7下界废墟的古代力量已被惊动...",
+      "fadeIn": 10,
+      "stay": 60,
+      "fadeOut": 20
+    },
+    {
+      "type": "spawn_mobs",
+      "location": "perimeter",
+      "radius": 14,
+      "entities": [
+        {
+          "entity": "minecraft:wither_skeleton",
+          "count": "2..3"
+        },
+        {
+          "entity": "goety:heretic",
+          "count": 2
+        },
+        {
+          "entity": "goety:hellhound",
+          "count": 2
+        }
+      ],
+      "auto_aggro": true
+    }
+  ]
+}

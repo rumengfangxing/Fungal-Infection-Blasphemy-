@@ -1,0 +1,41 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:geo_robe"
+  },
+  "craftType": "geoturgy",
+  "research": "reality_creation",
+  "duration": 30,
+  "soulCost": 30,
+  "ingredients": [
+    {
+      "item": "minecraft:gold_block"
+    },
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "item": "goety:occult_fabric"
+    },
+    {
+      "item": "goety:occult_fabric"
+    },
+    {
+      "item": "goety:magic_fabric"
+    },
+    {
+      "item": "goety:magic_fabric"
+    },
+    {
+      "item": "goeticlegacy:sage_core"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:sage_robe",
+    "count": 1
+  }
+}

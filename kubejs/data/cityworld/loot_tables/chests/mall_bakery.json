@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "min": 2,
+        "max": 4
+      },
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "fibloot:gameplay/food",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "fibloot:gameplay/money_low",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goeticlegacy:meteor_focus"
+  },
+  "craftType": "geoturgy",
+  "research": "stars",
+  "duration": 35,
+  "soulCost": 100,
+  "ingredients": [
+    {
+      "item": "goeticlegacy:mirror_ore"
+    },
+    {
+      "item": "goeticlegacy:mirror_ore"
+    },
+    {
+      "item": "goeticlegacy:nebula_ore"
+    },
+    {
+      "item": "goeticlegacy:nebula_ore"
+    },
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "item": "minecraft:beacon"
+    },
+    {
+      "item": "goeticlegacy:geomancy_core"
+    },
+    {
+      "item": "goeticlegacy:sage_core"
+    },
+    {
+      "item": "goeticlegacy:geomancy_amethyst"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:starfall_focus",
+    "count": 1
+  }
+}

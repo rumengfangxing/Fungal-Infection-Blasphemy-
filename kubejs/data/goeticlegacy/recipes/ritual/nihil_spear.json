@@ -1,0 +1,19 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goeticlegacy:pale_steel_spear"
+  },
+  "craftType": "nihil",
+  "soulCost": 5,
+  "duration": 15,
+  "ingredients": [
+    {
+      "item": "goeticlegacy:nihil_bottle"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:nihil_spear"
+  },
+  "research": "stars"
+}

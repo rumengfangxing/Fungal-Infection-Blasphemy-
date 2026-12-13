@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "entries": [
+    {
+      "item": "goety:ectoplasm",
+      "ticks": 2400
+    },
+    {
+      "item": "goety:soul_emerald",
+      "ticks": 6000
+    },
+    {
+      "item": "fib:concentrated_biomass",
+      "ticks": 12000
+    },
+    {
+      "item": "lightmanscurrency:coin_emerald",
+      "ticks": 1200
+    },
+    {
+      "item": "lightmanscurrency:coin_diamond",
+      "ticks": 4800
+    },
+    {
+      "item": "lightmanscurrency:coin_netherite",
+      "ticks": 18000
+    }
+  ]
+}

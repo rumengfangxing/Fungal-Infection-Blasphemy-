@@ -1,0 +1,42 @@
+{
+  "display": {
+    "title": {
+      "text": "石之自由",
+      "color": "dark_gray"
+    },
+    "description": {
+      "text": "找到一处大型矿井"
+    },
+    "icon": {
+      "item": "minecraft:hopper_minecart"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "location0": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "dungeons_arise:mining_system"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "location0"
+    ]
+  ],
+  "parent": "dungeons_arise:wda_root"
+}

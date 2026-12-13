@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    " ii",
+    " ei",
+    "s  "
+  ],
+  "key":
+  {
+    "e":
+    {
+      "item": "goety:empty_focus"
+    },
+    "i":
+    {
+      "tag": "forge:storage_blocks/iron"
+    },
+    "s":
+    {
+      "tag": "minecraft:logs"
+    }
+  },
+  "result": {
+    "item": "goety:pulverize_focus"
+  }
+}

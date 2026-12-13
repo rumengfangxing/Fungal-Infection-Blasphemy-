@@ -1,0 +1,31 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:dark_chestplate"
+  },
+  "craftType": "nihil",
+  "soulCost": 50,
+  "duration": 30,
+  "ingredients": [
+    {
+      "item": "goety:void_echo"
+    },
+    {
+      "item": "goeticlegacy:nihil_bottle"
+    },
+    {
+      "item": "goeticlegacy:nihil_bottle"
+    },
+    {
+      "item": "goeticlegacy:nihil_bottle"
+    },
+    {
+      "item": "goeticlegacy:nihil_bottle"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:nihil_chestplate"
+  },
+  "research": "stars"
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "l",
+    "s",
+    "l"
+  ],
+  "key":
+  {
+    "l":
+    {
+      "item": "minecraft:prismarine_brick_slab"
+    },
+    "s":
+    {
+      "item": "minecraft:prismarine_bricks"
+    }
+  },
+  "result":
+  {
+    "item": "goety:pedestal_prismarine",
+    "count": 1
+  }
+}

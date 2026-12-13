@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "dd ",
+    "ds ",
+    " s "
+  ],
+  "key":
+  {
+    "d":
+    {
+      "item": "goety:dark_ingot"
+    },
+    "s":
+    {
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "result":
+  {
+    "item": "goety:dark_axe"
+  }
+}

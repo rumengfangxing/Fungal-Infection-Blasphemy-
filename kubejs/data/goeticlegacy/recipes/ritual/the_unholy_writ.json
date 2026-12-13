@@ -1,0 +1,29 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:infernal_tome"
+  },
+  "craftType": "expert_nether",
+  "soulCost": 6,
+  "duration": 24,
+  "ingredients": [
+    {
+      "item": "goety:forbidden_piece"
+    },
+    {
+      "item": "goety:forbidden_piece"
+    },
+    {
+      "item": "goety:malefic_helm"
+    },
+    {
+      "item": "goety:dark_fabric"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:the_unholy_writ",
+    "count": 1
+  },
+  "research": "purgatory"
+}

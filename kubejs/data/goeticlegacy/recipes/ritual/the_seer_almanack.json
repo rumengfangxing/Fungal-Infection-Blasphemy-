@@ -1,0 +1,37 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "type": "forge:partial_nbt",
+    "item": "patchouli:guide_book",
+    "nbt": "{\"patchouli:book\":\"goety:witches_brew\"}"
+  },
+  "craftType": "overgrown",
+  "soulCost": 5,
+  "duration": 24,
+  "ingredients": [
+    {
+      "item": "goety:crystal_ball"
+    },
+    {
+      "item": "goety:crone_hat"
+    },
+    {
+      "item": "goety:occult_fabric"
+    },
+    {
+      "item": "goety:magic_fabric"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:the_seer_almanack",
+    "count": 1
+  },
+  "research": "elemental_creation",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "patchouli"
+    }
+  ]
+}

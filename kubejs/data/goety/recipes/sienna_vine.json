@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern": [
+    "###",
+    "#$#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:vine"
+    },
+    "$": {
+      "item": "goety:red_moss_growth"
+    }
+  },
+  "result": {
+    "item": "goety:sienna_vine",
+    "count": 8
+  }
+}

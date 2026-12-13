@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    " l ",
+    "lsl",
+    " l "
+  ],
+  "key":
+  {
+    "s":
+    {
+      "item": "goety:shocking_focus"
+    },
+    "l":
+    {
+      "item": "minecraft:lightning_rod"
+    }
+  },
+  "result":
+  {
+    "item": "goety:electrocute_focus",
+    "count": 1
+  }
+}

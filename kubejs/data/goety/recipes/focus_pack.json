@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "lbl",
+    "lll",
+    "lbl"
+  ],
+  "key":
+  {
+    "l":
+    {
+      "tag": "forge:leather"
+    },
+    "b":
+    {
+      "item": "goety:focus_bag"
+    }
+  },
+  "result":
+  {
+    "item": "goety:focus_pack",
+    "count": 1
+  }
+}

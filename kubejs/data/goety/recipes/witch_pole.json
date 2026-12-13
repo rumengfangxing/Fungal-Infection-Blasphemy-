@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "fl",
+    "sl",
+    " l"
+  ],
+  "key":
+  {
+    "f":
+    {
+      "tag": "minecraft:flowers"
+    },
+    "l":
+    {
+      "tag": "minecraft:logs"
+    },
+    "s":
+    {
+      "item": "minecraft:skeleton_skull"
+    }
+  },
+  "result":
+  {
+    "item": "goety:witch_pole",
+    "count": 1
+  }
+}

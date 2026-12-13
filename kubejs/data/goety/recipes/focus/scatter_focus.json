@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "rgr",
+    "geg",
+    "rgr"
+  ],
+  "key":
+  {
+    "e":
+    {
+      "item": "goety:empty_focus"
+    },
+    "r":
+    {
+      "tag": "forge:storage_blocks/redstone"
+    },
+    "g":
+    {
+      "tag": "forge:gunpowder"
+    }
+  },
+  "result":
+  {
+    "item": "goety:scatter_focus",
+    "count": 1
+  }
+}

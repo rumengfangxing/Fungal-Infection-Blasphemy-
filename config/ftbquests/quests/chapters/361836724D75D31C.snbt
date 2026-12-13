@@ -1,0 +1,420 @@
+{
+	autofocus_id: "4F1B000400000001"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "361836724D75D31C"
+	group: "3940671EEBB12B1A"
+	icon: "spore:cdu"
+	id: "361836724D75D31C"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&f再硬的防弹衣也挡不住半夜拆家的菌群，你需要一座真正能守住的据点。"
+				"&f配齐&e工程师工作台&f与&e科学家实验台&f，把临时避难所升级成永久堡垒。"
+				""
+				"&a提示：选址尽量避开密集菌毯与低洼死角，屋顶炮塔视野越开阔越好。"
+			]
+			icon: "fib_mod:engineer_workbench"
+			id: "4F1B000400000001"
+			rewards: [
+				{
+					id: "4F1B200400000001"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.2d
+			subtitle: "工程师工作台 + 科学家实验台齐备"
+			tasks: [
+				{
+					id: "4F1B100400000001"
+					item: "fib_mod:engineer_workbench"
+					type: "item"
+				}
+				{
+					id: "4F1B100400000002"
+					item: "fib_mod:scientists_experimental_platform"
+					type: "item"
+				}
+			]
+			title: "&e废土立基 · 双工作站落成"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F1B000400000001"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f停电的堡垒和豪华棺材没有区别。"
+				"&f装上&e太阳能组件&f，为后续的 CDU 低温防线与通信电台打好电力底子。"
+			]
+			hide_until_deps_complete: true
+			icon: "fib:solar_module"
+			id: "4F1B000400000009"
+			rewards: [
+				{
+					id: "4F1B200400000009"
+					type: "xp"
+					xp: 45
+				}
+			]
+			subtitle: "给防线、终端与医疗设施通上稳定电力"
+			tasks: [
+				{
+					id: "4F1B100400000009"
+					item: "fib:solar_module"
+					type: "item"
+				}
+			]
+			title: "&e基地电网 · 太阳能供能"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F1B000400000009"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f真菌喜欢温暖潮湿，那就给它们准备一场全年无休的人工寒潮。"
+				"&a提示：冷却单元需要机械动力产线协同，可随时跳转《科学》查看冷链清单。"
+				"{\"text\": \"🔗 前往《科学》冷链产线\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2279A6A6151917F2\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《科学》冷链产线\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "fib:cooling_unit"
+			id: "4F1B000400000003"
+			rewards: [
+				{
+					id: "4F1B200400000003"
+					type: "xp"
+					xp: 55
+				}
+			]
+			subtitle: "量产 CDU 的前置核心组件"
+			tasks: [
+				{
+					id: "4F1B100400000003"
+					item: "fib:cooling_unit"
+					type: "item"
+				}
+			]
+			title: "&e低温预备 · 冷却单元"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F1B000400000003"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f点亮&e低温防御装置（CDU）&f，让周边菌群的演替进度彻底卡死。"
+				"&7别忘了给自己穿厚点——冻走怪物顺便冻感冒就不划算了。"
+				"{\"text\": \"🔗 查看《百科 · 生态与真菌化》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B0B0100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 生态与真菌化》\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "spore:cdu"
+			id: "4F1B000400000010"
+			rewards: [
+				{
+					id: "4F1B200400000010"
+					type: "xp"
+					xp: 70
+				}
+			]
+			subtitle: "在据点周围划出真菌止步的寒带结界"
+			tasks: [
+				{
+					id: "4F1B100400000010"
+					item: "spore:cdu"
+					type: "item"
+				}
+			]
+			title: "&e战略防线 · CDU 低温装置"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F1B000400000010"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f架起&e废土电台&f，向这片死寂的大陆广播你的坐标与防线状态。"
+			]
+			hide_until_deps_complete: true
+			icon: "fib_mod:radio_station"
+			id: "4F1B000400000011"
+			rewards: [
+				{
+					id: "4F1B200400000011"
+					type: "xp"
+					xp: 75
+				}
+			]
+			subtitle: "把孤岛般的据点连进幸存者频道"
+			tasks: [
+				{
+					id: "4F1B100400000011"
+					item: "fib_mod:radio_station"
+					type: "item"
+				}
+			]
+			title: "&e废土电台 · 前哨通讯信标"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F1B000400000011"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f造出&e文明检测器&f，当聚居地的文明度达标后，这里就是名副其实的安全区。"
+				"&a提示：固定文明检测器、刷怪祭坛与不死祭坛的详细件已收纳在下方折叠清单里。"
+			]
+			hide_until_deps_complete: true
+			icon: "civil:civil_detector"
+			id: "4F1B000400000012"
+			rewards: [
+				{
+					id: "4F1B200400000012"
+					type: "xp"
+					xp: 80
+				}
+			]
+			subtitle: "用文明度压制敌对刷怪，建立真正的安全屋"
+			tasks: [
+				{
+					id: "4F1B100400000012"
+					item: "civil:civil_detector"
+					type: "item"
+				}
+			]
+			title: "&e文礼结界 · 文明安全区"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F1B000400000012"]
+			description: [
+				"&f本节点为&e个人限定任务&f。确认完成防线与安全区基建，正式点亮&e【构筑者】&f维度。"
+				"&7世界崩塌过一次了，这一次轮到你来决定围墙画在哪里。"
+				"{\"text\": \"🔗 查看《百科 · 六维与47原型》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B090100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 六维与47原型》\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "fib_mod:vault_gate"
+			id: "4F1B000400000004"
+			rewards: [
+				{
+					id: "4F1B200400000004"
+					type: "xp"
+					xp: 100
+				}
+				{
+					auto: "enabled"
+					command: "/gamestage add @p fib_dim_builder"
+					elevate_perms: true
+					id: "4F1B200400000099"
+					silent: true
+					title: "激活个人维度：构筑者"
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "在废墟之上竖起永不陷落的围墙"
+			tasks: [
+				{
+					id: "4F1B100400000004"
+					title: "点亮构筑者身份"
+					type: "checkmark"
+				}
+			]
+			title: "&6个人定义 · 构筑者"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4F1B000400000004"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f筑起&e星辰块&f核心圣殿，同时接入&eRTG&f实现全天候无人值守供能。"
+			]
+			hide_until_deps_complete: true
+			icon: "enigmaticlegacy:astral_block"
+			id: "4F1B000400000006"
+			rewards: [
+				{
+					id: "4F1B200400000006"
+					type: "xp"
+					xp: 130
+				}
+			]
+			subtitle: "为终局灯塔准备星辰基座"
+			tasks: [
+				{
+					id: "4F1B100400000006"
+					item: "enigmaticlegacy:astral_block"
+					type: "item"
+				}
+				{
+					id: "4F1B100400000008"
+					item: "fib_mod:rtg"
+					type: "item"
+				}
+			]
+			title: "&e星辰仪轨圣殿"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4F1B000400000006"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f拿到&e《人之光辉》&f，那些“无法被杀死”的火种将与你同在。"
+				"&a提示：点亮此卷后可返回《灾变纪年》第五幕完成终末清算。"
+				"{\"text\": \"🔗 返回《灾变纪年》终末清算\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000100000006\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：返回《灾变纪年》终末清算\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "fib:human_glory_scroll"
+			id: "4F1B000400000007"
+			rewards: [
+				{
+					id: "4F1B200400000007"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "献给坚守人类阵营的终极理念"
+			tasks: [
+				{
+					id: "4F1B100400000007"
+					item: "fib:human_glory_scroll"
+					type: "item"
+				}
+			]
+			title: "&6终局灯塔 · 人之光辉"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"&f右键查看当前区块的文明等级，判断是否已形成安全区庇护。"
+			]
+			icon: "civil:civil_detector"
+			id: "4F1B000400000021"
+			rewards: [
+				{
+					id: "4F1B200400000021"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "手持查询当前区域文明度"
+			tasks: [
+				{
+					id: "4F1B100400000021"
+					item: "civil:civil_detector"
+					type: "item"
+				}
+			]
+			title: "&e文明检测器"
+			x: -6.0d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&f在据点核心安置&e钟&f，搭建固定文明检测结构，让安全区长期生效。"
+			]
+			icon: "minecraft:bell"
+			id: "4F1B000400000022"
+			rewards: [
+				{
+					id: "4F1B200400000022"
+					type: "xp"
+					xp: 40
+				}
+			]
+			subtitle: "以钟为核心固化区域文明结界"
+			tasks: [
+				{
+					id: "4F1B100400000022"
+					item: "minecraft:bell"
+					type: "item"
+				}
+			]
+			title: "&e固定文明检测器"
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&f以&e灵魂营火&f构筑文礼刷怪祭坛，把危险留在围墙之外。"
+			]
+			icon: "minecraft:soul_campfire"
+			id: "4F1B000400000023"
+			rewards: [
+				{
+					id: "4F1B200400000023"
+					type: "xp"
+					xp: 45
+				}
+			]
+			subtitle: "利用灵魂营火定向控制刷怪规则"
+			tasks: [
+				{
+					id: "4F1B100400000023"
+					item: "minecraft:soul_campfire"
+					type: "item"
+				}
+			]
+			title: "&e刷怪祭坛"
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&f消耗&e金块&f构筑不死祭坛，为据点守卫提供最后一道保险。"
+			]
+			icon: "minecraft:gold_block"
+			id: "4F1B000400000024"
+			rewards: [
+				{
+					id: "4F1B200400000024"
+					type: "xp"
+					xp: 55
+				}
+			]
+			subtitle: "以金块搭建高阶据点庇护祭坛"
+			tasks: [
+				{
+					id: "4F1B100400000024"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+			]
+			title: "&e不死祭坛"
+			x: -1.5d
+			y: 4.5d
+		}
+	]
+	title: "构筑"
+}

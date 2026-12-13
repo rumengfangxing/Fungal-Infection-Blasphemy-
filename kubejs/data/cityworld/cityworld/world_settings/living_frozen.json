@@ -1,0 +1,67 @@
+{
+  "features": {
+    "includeSchematics": true,
+    "includeAirborneStructures": false
+  },
+  "terrain": {
+    "includeWorkingLights": true,
+    "includeDecayedRoads": false,
+    "includeDecayedBuildings": false,
+    "includeDecayedNature": false,
+    "windingCaves": true,
+    "largeCaverns": true
+  },
+  "radius": {
+    "minInbetweenChunkDistanceOfCities": 24
+  },
+  "world": {
+    "maxBuildingFloors": 25,
+    "wildDecoration": "VANILLA"
+  },
+  "overgrowth": {
+    "enabled": false,
+    "intensity": 1.0,
+    "capVines": false
+  },
+  "shops": {
+    "enabled": true
+  },
+  "mobs": {
+    "goodies": [
+      "minecraft:villager",
+      "minecraft:iron_golem",
+      "goety:vindicator_servant",
+      "goety:blackguard_servant"
+    ],
+    "baddies": [
+      "minecraft:stray",
+      "minecraft:zombie"
+    ],
+    "sewers": [
+      "minecraft:drowned",
+      "goety:drowned_servant",
+      "goety:sunken_skeleton_servant"
+    ],
+    "mine": [
+      "minecraft:stray",
+      "goety:cairn_necromancer_servant",
+      "goety:rattled_servant"
+    ],
+    "bunker": [
+      "goety:blackguard_servant",
+      "goety:piker_servant",
+      "goety:vanguard_servant"
+    ],
+    "vagrants": [
+      "minecraft:villager",
+      "minecraft:iron_golem"
+    ],
+    "append": false
+  },
+  "cities": {
+    "rivers": true
+  },
+  "roads": {
+    "skybridges": true
+  }
+}

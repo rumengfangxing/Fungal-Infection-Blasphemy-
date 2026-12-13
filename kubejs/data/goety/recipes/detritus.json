@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "research": "soul_research",
+  "ingredients": [
+    {
+      "tag": "minecraft:dirt"
+    },
+    {
+      "item": "minecraft:gravel"
+    },
+    {
+      "tag": "minecraft:coals"
+    },
+    {
+      "tag": "forge:sand"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "goety:detritus"
+  }
+}

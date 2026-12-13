@@ -1,0 +1,8 @@
+# CityWorld Schematic Config — wasteland_corner_complex
+GroundLevelY: 4
+OddsOfAppearance: 0.08
+FlipableX: false
+FlipableZ: false
+Decayable: true
+PristineChance: 0.15
+BroadcastLocation: false

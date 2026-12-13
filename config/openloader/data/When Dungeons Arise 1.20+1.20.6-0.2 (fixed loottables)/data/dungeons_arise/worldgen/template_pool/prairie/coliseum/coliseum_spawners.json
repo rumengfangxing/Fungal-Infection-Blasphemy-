@@ -1,0 +1,24 @@
+{
+  "name": "dungeons_arise:prairie/coliseum/coliseum_main",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "dungeons_arise:coliseum/coliseum_enemy_0",
+        "processors": "dungeons_arise:fib_infect_t3",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "dungeons_arise:coliseum/coliseum_spawner_0",
+        "processors": "dungeons_arise:fib_infect_t3",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

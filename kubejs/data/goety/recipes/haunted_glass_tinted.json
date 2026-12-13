@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "research": "soul_research",
+  "ingredients": [
+    {
+      "item": "goety:haunted_glass"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "result": {
+    "item": "goety:haunted_glass_tinted",
+    "count": 2
+  }
+}

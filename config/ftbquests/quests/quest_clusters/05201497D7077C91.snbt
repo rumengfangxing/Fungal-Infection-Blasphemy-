@@ -1,0 +1,39 @@
+{
+	version: 1
+	chapter: "05201497D7077C91"
+	clusters: [
+		{
+			id: "4F1BC00300000001"
+			title: "维度 Boss 古卷悬赏"
+			subtitle: "击杀保底古卷 · 点击展开"
+			color: "#FF4A2545"
+			default_expanded: false
+			x: -6.0d
+			y: 4.5d
+			width: 5.5d
+			height: 1.0d
+			members: [
+				"4F1B000300000021"
+				"4F1B000300000022"
+				"4F1B000300000023"
+			]
+		}
+		{
+			id: "4F1BC00300000002"
+			title: "七咒与救赎遗物清单"
+			subtitle: "开局自带七咒 · 遗物与救赎"
+			color: "#FF3B2438"
+			default_expanded: false
+			x: 1.0d
+			y: 4.5d
+			width: 5.5d
+			height: 1.0d
+			members: [
+				"4F1B000300000024"
+				"4F1B000300000025"
+				"4F1B000300000026"
+				"4F1B000300000027"
+			]
+		}
+	]
+}

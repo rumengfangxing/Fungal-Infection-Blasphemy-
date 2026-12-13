@@ -1,0 +1,9 @@
+{
+  "type": "goety:cursed_infuser_recipes",
+  "research": "soul_research",
+  "ingredient": {
+    "tag": "minecraft:saplings"
+  },
+  "result": "goety:haunted_sapling",
+  "cookingTime": 60
+}

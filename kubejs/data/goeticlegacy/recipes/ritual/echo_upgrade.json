@@ -1,0 +1,44 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "type": "goeticlegacy:echo_rarity",
+    "rarities": [
+      "initiate",
+      "common",
+      "uncommon",
+      "rare",
+      "epic"
+    ]
+  },
+  "craftType": "geoturgy",
+  "soulCost": 6,
+  "duration": 10,
+  "research": "old_world_relic",
+  "ingredients": [
+    {
+      "type": "goeticlegacy:echo_rarity",
+      "rarities": [
+        "initiate",
+        "common",
+        "uncommon",
+        "rare",
+        "epic"
+      ]
+    },
+    {
+      "type": "goeticlegacy:echo_rarity",
+      "rarities": [
+        "initiate",
+        "common",
+        "uncommon",
+        "rare",
+        "epic"
+      ]
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:old_world_echo",
+    "nbt": "{State:1,Rarity:\"common\"}"
+  }
+}

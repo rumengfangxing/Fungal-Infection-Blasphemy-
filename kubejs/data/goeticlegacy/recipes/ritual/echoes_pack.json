@@ -1,0 +1,43 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:focus_pack"
+  },
+  "craftType": "geoturgy",
+  "soulCost": 5,
+  "duration": 20,
+  "research": "old_world_relic",
+  "ingredients": [
+    {
+      "item": "minecraft:quartz"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "type": "forge:difference",
+      "base": {
+        "item": "goeticlegacy:old_world_echo"
+      },
+      "subtracted": [
+        {
+          "type": "forge:partial_nbt",
+          "item": "goeticlegacy:old_world_echo",
+          "nbt": "{State:1}"
+        },
+        {
+          "type": "forge:partial_nbt",
+          "item": "goeticlegacy:old_world_echo",
+          "nbt": "{State:2}"
+        }
+      ]
+    },
+    {
+      "item": "goeticlegacy:geomancy_core"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:echoes_pack"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "group": "wooden_slab",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "goety:haunted_planks"
+    }
+  },
+  "result": {
+    "item": "goety:haunted_slab",
+    "count": 6
+  }
+}

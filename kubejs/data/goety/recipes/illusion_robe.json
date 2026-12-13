@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "f f",
+    "yyy",
+    "fff"
+  ],
+  "key":
+  {
+    "f":
+    {
+      "item": "goety:occult_fabric"
+    },
+    "y":
+    {
+      "tag": "forge:leather"
+    }
+  },
+  "result":
+  {
+    "item": "goety:illusion_robe",
+    "count": 1
+  }
+}

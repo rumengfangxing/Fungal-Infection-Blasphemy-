@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "group": "wooden_pressure_plate",
+  "pattern": [
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "goety:haunted_planks"
+    }
+  },
+  "result": {
+    "item": "goety:haunted_pressure_plate"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "min": 2,
+        "max": 4
+      },
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "fibloot:gameplay/food",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "fibloot:gameplay/special/fungal/fungal",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

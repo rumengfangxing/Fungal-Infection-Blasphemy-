@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "fib_mod:crate",
+      "required": false
+    },
+    {
+      "id": "fib_mod:oil_drum",
+      "required": false
+    },
+    {
+      "id": "fib_mod:rusted_dumpster",
+      "required": false
+    }
+  ]
+}

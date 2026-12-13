@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "l",
+    "s",
+    "l"
+  ],
+  "key":
+  {
+    "l":
+    {
+      "tag": "goety:slab_highrock_craft"
+    },
+    "s":
+    {
+      "tag": "goety:full_highrock_craft"
+    }
+  },
+  "result":
+  {
+    "item": "goety:pedestal_highrock",
+    "count": 1
+  }
+}

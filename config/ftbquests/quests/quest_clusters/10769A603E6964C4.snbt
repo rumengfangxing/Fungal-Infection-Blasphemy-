@@ -1,0 +1,40 @@
+{
+	version: 1
+	chapter: "10769A603E6964C4"
+	clusters: [
+		{
+			id: "4F1BC00200000001"
+			title: "机械动力产线清单"
+			subtitle: "可选目标 · 点击展开"
+			color: "#FF2B3A42"
+			default_expanded: false
+			x: -6.0d
+			y: 4.5d
+			width: 5.5d
+			height: 1.0d
+			members: [
+				"4F1B000200000021"
+				"4F1B000200000022"
+				"4F1B000200000023"
+				"4F1B000200000024"
+			]
+		}
+		{
+			id: "4F1BC00200000002"
+			title: "工业冷链与能源清单"
+			subtitle: "可选目标 · 点击展开"
+			color: "#FF263849"
+			default_expanded: false
+			x: 1.0d
+			y: 4.5d
+			width: 5.5d
+			height: 1.0d
+			members: [
+				"4F1B000200000025"
+				"4F1B000200000026"
+				"4F1B000200000027"
+				"4F1B000200000028"
+			]
+		}
+	]
+}

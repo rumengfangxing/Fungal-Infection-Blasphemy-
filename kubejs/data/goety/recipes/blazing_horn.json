@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "nbg",
+    "bhb",
+    "gbn"
+  ],
+  "key":
+  {
+    "b":
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    "h":
+    {
+      "item": "minecraft:goat_horn"
+    },
+    "n":
+    {
+      "item": "minecraft:netherite_scrap"
+    },
+    "g":
+    {
+      "tag": "forge:ingots/gold"
+    }
+  },
+  "result":
+  {
+    "item": "goety:blazing_horn",
+    "count": 1
+  }
+}

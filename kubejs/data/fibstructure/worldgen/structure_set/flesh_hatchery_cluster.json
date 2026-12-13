@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "fibstructure:flesh_hatchery_cluster",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 44,
+    "separation": 24,
+    "salt": 70112011
+  }
+}

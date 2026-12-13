@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "research": "soul_research",
+  "ingredients": [
+    {
+      "tag": "goety:chests"
+    }
+  ],
+  "result": {
+    "item": "minecraft:chest"
+  }
+}

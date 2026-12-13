@@ -1,0 +1,28 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goeticlegacy:wind_umbrella"
+  },
+  "craftType": "sky",
+  "soulCost": 50,
+  "duration": 15,
+  "research": "elemental_magic",
+  "ingredients": [
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    },
+    {
+      "item": "goety:whirlwind_focus"
+    },
+    {
+      "item": "goety:jade"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:gale_plume_fan"
+  }
+}

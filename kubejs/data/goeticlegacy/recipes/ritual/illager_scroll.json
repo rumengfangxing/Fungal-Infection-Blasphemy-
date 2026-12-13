@@ -1,0 +1,27 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:ravaging_scroll"
+  },
+  "craftType": "magic",
+  "soulCost": 5,
+  "duration": 24,
+  "ingredients": [
+    {
+      "item": "minecraft:black_dye"
+    },
+    {
+      "item": "goety:ominous_shard"
+    },
+    {
+      "item": "goety:ominous_shard"
+    },
+    {
+      "item": "goety:ominous_shard"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:illager_scrow"
+  }
+}

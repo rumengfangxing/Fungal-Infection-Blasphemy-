@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern": [
+    "PSP",
+    "CBC",
+    "C C"
+  ],
+  "key": {
+    "B": {
+      "tag": "forge:storage_blocks/silver"
+    },
+    "P": {
+      "tag": "forge:ingots/silver"
+    },
+    "S": {
+      "item": "minecraft:saddle"
+    },
+    "C": {
+      "item": "minecraft:chain"
+    }
+  },
+  "result": {
+    "item": "goety:ominous_saddle"
+  },
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "tag": "forge:storage_blocks/silver",
+        "type": "forge:tag_empty"
+      }
+    }
+  ]
+}

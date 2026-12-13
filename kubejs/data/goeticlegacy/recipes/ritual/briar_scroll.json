@@ -1,0 +1,27 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:floral_scroll"
+  },
+  "craftType": "overgrown",
+  "soulCost": 5,
+  "duration": 24,
+  "ingredients": [
+    {
+      "item": "minecraft:rose_bush"
+    },
+    {
+      "item": "minecraft:rose_bush"
+    },
+    {
+      "item": "goety:overgrown_roots"
+    },
+    {
+      "item": "goety:overgrown_roots"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:briar_scrow"
+  }
+}

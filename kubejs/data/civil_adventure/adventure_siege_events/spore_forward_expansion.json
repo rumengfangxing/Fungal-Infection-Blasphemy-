@@ -1,0 +1,11 @@
+{
+  "id": "civil_adventure:spore_forward_expansion",
+  "faction": "civil_adventure:fungal",
+  "triggers": [
+    { "type": "interval_pulse", "interval_ticks": 6000 }
+  ],
+  "conditions": [
+    { "type": "chance", "chance": -1.0 }
+  ],
+  "actions": []
+}

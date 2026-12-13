@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "BVM",
+    "K#K",
+    "MVB"
+  ],
+  "key":
+  {
+    "#":
+    {
+      "tag": "forge:seeds"
+    },
+    "V":
+    {
+      "item": "minecraft:vine"
+    },
+    "K":
+    {
+      "item": "minecraft:kelp"
+    },
+    "B":
+    {
+      "item": "minecraft:bamboo"
+    },
+    "M":
+    {
+      "item": "minecraft:bone_meal"
+    }
+  },
+  "result":
+  {
+    "item": "goety:quick_growing_seed",
+    "count": 16
+  }
+}

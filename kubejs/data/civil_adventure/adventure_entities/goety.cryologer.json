@@ -1,0 +1,26 @@
+{
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "modifier": 0.3,
+      "operation": 0
+    },
+    {
+      "attribute": "minecraft:generic.armor",
+      "modifier": 0.2,
+      "operation": 2
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "modifier": 0.3,
+      "operation": 2
+    }
+  ],
+  "effects": [
+    {
+      "effect": "fib:frost_resistance",
+      "duration": 600,
+      "amplifier": 1
+    }
+  ]
+}

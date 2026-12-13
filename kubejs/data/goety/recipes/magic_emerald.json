@@ -1,0 +1,9 @@
+{
+  "type": "goety:cursed_infuser_recipes",
+  "research": "soul_research",
+  "ingredient": {
+    "item": "minecraft:emerald"
+  },
+  "result": "goety:magic_emerald",
+  "cookingTime": 60
+}

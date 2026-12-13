@@ -1,0 +1,18 @@
+{
+	version: 1
+	chapter: "378966E0F18A5EE2"
+	clusters: [
+		{
+			id: "4F1BC00400000001"
+			title: "五大代步载具教程"
+			subtitle: "点击标题可收起"
+			color: "#FF2B3A42"
+			default_expanded: true
+			x: 5.0d
+			y: 4.5d
+			width: 4.5d
+			height: 1.0d
+			members: [ "5A94431BE65F9676", "3AF89EBC8A3DE824", "78D2D531CCF1B764", "73256E0663CD13F0", "3F1A186FC3B705FA" ]
+		}
+	]
+}

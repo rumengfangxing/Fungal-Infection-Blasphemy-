@@ -1,0 +1,113 @@
+{
+  "entries": [
+    {
+      "type": "VEG",
+      "ingredient": { "item": "legendarysurvivaloverhaul:ice_fern_leaf" },
+      "min_time": 0, "max_time": 320, "stir_time": 200,
+      "raw_penalty": 0.0, "overcook_penalty": 0.4, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "legendarysurvivaloverhaul:heat_resistance", "level": 0, "time": 1200 }
+      ]
+    },
+    {
+      "type": "VEG",
+      "ingredient": { "item": "legendarysurvivaloverhaul:sun_fern_leaf" },
+      "min_time": 0, "max_time": 320, "stir_time": 200,
+      "raw_penalty": 0.0, "overcook_penalty": 0.4, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "legendarysurvivaloverhaul:cold_resistance", "level": 0, "time": 1200 }
+      ]
+    },
+    {
+      "type": "VEG",
+      "ingredient": { "item": "legendarysurvivaloverhaul:healing_herbs" },
+      "min_time": 20, "max_time": 360, "stir_time": 200,
+      "raw_penalty": 0.1, "overcook_penalty": 0.4, "size": 1, "nutrition": 5,
+      "effects": [
+        { "effect": "legendarysurvivaloverhaul:recovery", "level": 0, "time": 400 },
+        { "effect": "minecraft:regeneration", "level": 0, "time": 160 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": { "item": "fib_mod:spring_and_autumn_intestines" },
+      "min_time": 80, "max_time": 400, "stir_time": 220,
+      "raw_penalty": 0.5, "overcook_penalty": 0.4, "size": 2, "nutrition": 9,
+      "effects": [
+        { "effect": "minecraft:strength", "level": 0, "time": 600 },
+        { "effect": "farmersdelight:comfort", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "VEG",
+      "ingredient": { "item": "fib_mod:canned_mushrooms" },
+      "min_time": 20, "max_time": 380, "stir_time": 220,
+      "raw_penalty": 0.1, "overcook_penalty": 0.3, "size": 2, "nutrition": 7,
+      "effects": [
+        { "effect": "farmersdelight:nourishment", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": { "item": "fib_mod:wild_dog_milk" },
+      "min_time": 0, "max_time": 360, "stir_time": 200,
+      "raw_penalty": 0.0, "overcook_penalty": 0.3, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "minecraft:speed", "level": 0, "time": 400 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": { "item": "fib_mod:ice_ball" },
+      "min_time": 0, "max_time": 200, "stir_time": 180,
+      "raw_penalty": 0.0, "overcook_penalty": 0.5, "size": 1, "nutrition": 2,
+      "effects": [
+        { "effect": "fib_mod:freezing", "level": 0, "time": 100 },
+        { "effect": "legendarysurvivaloverhaul:heat_resistance", "level": 0, "time": 900 }
+      ]
+    },
+    {
+      "type": "VEG",
+      "ingredient": { "item": "minecraft:glistering_melon_slice" },
+      "min_time": 0, "max_time": 200, "stir_time": 180,
+      "raw_penalty": 0.0, "overcook_penalty": 0.3, "size": 1, "nutrition": 6,
+      "effects": [
+        { "effect": "minecraft:regeneration", "level": 0, "time": 160 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": { "item": "minecraft:cocoa_beans" },
+      "min_time": 20, "max_time": 320, "stir_time": 200,
+      "raw_penalty": 0.1, "overcook_penalty": 0.3, "size": 1, "nutrition": 3,
+      "effects": [
+        { "effect": "minecraft:haste", "level": 0, "time": 400 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": [
+        { "item": "create:bar_of_chocolate" },
+        { "item": "create:sweet_roll" },
+        { "item": "create:honeyed_apple" }
+      ],
+      "min_time": 0, "max_time": 240, "stir_time": 180,
+      "raw_penalty": 0.0, "overcook_penalty": 0.3, "size": 1, "nutrition": 6,
+      "effects": [
+        { "effect": "minecraft:speed", "level": 0, "time": 400 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": [
+        { "item": "create_biotech:butter" },
+        { "item": "create_biotech:super_butter" }
+      ],
+      "min_time": 0, "max_time": 320, "stir_time": 200,
+      "raw_penalty": 0.0, "overcook_penalty": 0.4, "size": 1, "nutrition": 5,
+      "effects": [
+        { "effect": "farmersdelight:comfort", "level": 0, "time": 600 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "type": "NONE",
+      "ingredient": [
+        { "item": "ltc2:salt" },
+        { "item": "ltc2:refined_salt" },
+        { "item": "ltc2:umami_crystal" },
+        { "item": "ltc2:enriched_umami_crystal" }
+      ],
+      "min_time": 0, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.0, "overcook_penalty": 0.2, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "farmersdelight:nourishment", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": [
+        { "item": "ltc2:yummy_sauce" },
+        { "item": "ltc2:legendary_yummy_sauce" },
+        { "item": "ltc2:infinity_yummy_sauce" },
+        { "item": "ltc2:chewy_sauce" }
+      ],
+      "min_time": 0, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.0, "overcook_penalty": 0.3, "size": 1, "nutrition": 6,
+      "effects": [
+        { "effect": "farmersdelight:comfort", "level": 0, "time": 900 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": { "item": "ltc2:volcanic_mustard" },
+      "min_time": 0, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.0, "overcook_penalty": 0.3, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "ltc2:rage", "level": 0, "time": 300 },
+        { "effect": "legendarysurvivaloverhaul:cold_resistance", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "VEG",
+      "ingredient": { "item": "ltc2:sculk_mint" },
+      "min_time": 0, "max_time": 320, "stir_time": 200,
+      "raw_penalty": 0.0, "overcook_penalty": 0.4, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "legendarysurvivaloverhaul:heat_resistance", "level": 0, "time": 800 }
+      ]
+    },
+    {
+      "type": "VEG",
+      "ingredient": { "item": "ltc2:illage_lime" },
+      "min_time": 0, "max_time": 320, "stir_time": 200,
+      "raw_penalty": 0.0, "overcook_penalty": 0.4, "size": 1, "nutrition": 5,
+      "effects": [
+        { "effect": "ltc2:tailwind", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "VEG",
+      "ingredient": { "item": "ltc2:bitterheart_root" },
+      "min_time": 40, "max_time": 400, "stir_time": 200,
+      "raw_penalty": 0.2, "overcook_penalty": 0.4, "size": 1, "nutrition": 5,
+      "effects": [
+        { "effect": "legendarysurvivaloverhaul:recovery", "level": 0, "time": 400 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": { "item": "ltc2:mushroom_creme" },
+      "min_time": 20, "max_time": 360, "stir_time": 200,
+      "raw_penalty": 0.0, "overcook_penalty": 0.4, "size": 1, "nutrition": 6,
+      "effects": [
+        { "effect": "ltc2:cream_counter", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": { "item": "ltc2:cleanse_powder" },
+      "min_time": 0, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.0, "overcook_penalty": 0.3, "size": 1, "nutrition": 3,
+      "effects": [
+        { "effect": "ltc2:purifying", "level": 0, "time": 400 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": { "item": "ltc2:luminrot_dust" },
+      "min_time": 0, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.0, "overcook_penalty": 0.3, "size": 1, "nutrition": 3,
+      "effects": [
+        { "effect": "minecraft:night_vision", "level": 0, "time": 900 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": [
+        { "item": "ltc2:pepper_red_powder" },
+        { "item": "ltc2:pepper_green_powder" },
+        { "item": "ltc2:pepper_yellow_powder" },
+        { "item": "ltc2:pepper_sweet_powder" },
+        { "item": "ltc2:pepper_jalapeno_powder" },
+        { "item": "ltc2:pepper_jolokia_powder" },
+        { "item": "ltc2:pepper_sahara_powder" },
+        { "item": "ltc2:pepper_black_powder" },
+        { "item": "ltc2:pepper_white_powder" }
+      ],
+      "min_time": 0, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.0, "overcook_penalty": 0.3, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "legendarysurvivaloverhaul:cold_resistance", "level": 0, "time": 600 },
+        { "effect": "ltc2:hot", "level": 0, "time": 300 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": { "item": "ltc2:pepper_frost_powder" },
+      "min_time": 0, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.0, "overcook_penalty": 0.3, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "ltc2:cryoshield", "level": 0, "time": 400 },
+        { "effect": "legendarysurvivaloverhaul:heat_resistance", "level": 0, "time": 800 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": { "item": "ltc2:pepper_bloody_powder" },
+      "min_time": 0, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.0, "overcook_penalty": 0.3, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "ltc2:blood_sucker", "level": 0, "time": 400 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": [
+        { "item": "ltc2:pepper_soul_powder" },
+        { "item": "ltc2:pepper_wither" },
+        { "item": "ltc2:pepper_complained_powder" },
+        { "item": "ltc2:pepper_umbrvol_powder" }
+      ],
+      "min_time": 0, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.0, "overcook_penalty": 0.3, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "ltc2:exp_plunderer", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": { "item": "ltc2:pepper_endbond_powder" },
+      "min_time": 0, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.0, "overcook_penalty": 0.3, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "ltc2:ender_chain", "level": 0, "time": 400 }
+      ]
+    }
+  ]
+}

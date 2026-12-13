@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "entries": [
+    {
+      "id": "cityworld_hostile_districts",
+      "structures": [
+        "cityworld:dead_city_district",
+        "cityworld:dead_city_industrial",
+        "cityworld:dead_city_bunker",
+        "cityworld:nether_ruin_district"
+      ],
+      "rules": {
+        "allow_hostile_spawn": true
+      }
+    }
+  ]
+}

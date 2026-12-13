@@ -1,0 +1,45 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:vanguard_focus"
+  },
+  "craftType": "geoturgy",
+  "research": "reality_creation",
+  "duration": 35,
+  "soulCost": 25,
+  "entity_to_sacrifice": {
+    "tag": "goeticlegacy:ritual_horses",
+    "display_name": "entity.minecraft.horse"
+  },
+  "ingredients": [
+    {
+      "tag": "goeticlegacy:ritual_deepslate"
+    },
+    {
+      "tag": "goeticlegacy:ritual_deepslate"
+    },
+    {
+      "item": "minecraft:budding_amethyst"
+    },
+    {
+      "item": "minecraft:shield"
+    },
+    {
+      "item": "goeticlegacy:pale_steel_spear"
+    },
+    {
+      "item": "goety:animation_core"
+    },
+    {
+      "item": "goeticlegacy:geomancy_core"
+    },
+    {
+      "item": "minecraft:saddle"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:statue_cavalry_focus",
+    "count": 1
+  }
+}

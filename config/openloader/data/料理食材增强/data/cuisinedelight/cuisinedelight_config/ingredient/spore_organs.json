@@ -1,0 +1,211 @@
+{
+  "entries": [
+    {
+      "type": "MEAT",
+      "ingredient": { "item": "spore:cerebrum" },
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.75, "overcook_penalty": 0.5, "size": 2, "nutrition": 8,
+      "effects": [
+        { "effect": "minecraft:night_vision", "level": 0, "time": 1200 },
+        { "effect": "spore:madness", "level": 0, "time": 200 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": { "item": "spore:mutated_heart" },
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.75, "overcook_penalty": 0.5, "size": 2, "nutrition": 9,
+      "effects": [
+        { "effect": "minecraft:regeneration", "level": 0, "time": 300 },
+        { "effect": "minecraft:health_boost", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": { "item": "spore:amalgamated_heart" },
+      "min_time": 120, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.75, "overcook_penalty": 0.5, "size": 3, "nutrition": 12,
+      "effects": [
+        { "effect": "minecraft:regeneration", "level": 1, "time": 300 },
+        { "effect": "minecraft:absorption", "level": 0, "time": 900 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": [
+        { "item": "spore:altered_spleen" },
+        { "item": "spore:hyperbolized_liver" }
+      ],
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.75, "overcook_penalty": 0.5, "size": 2, "nutrition": 8,
+      "effects": [
+        { "effect": "minecraft:strength", "level": 0, "time": 600 },
+        { "effect": "spore:symbiosis", "level": 0, "time": 400 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": [
+        { "item": "spore:innards" },
+        { "item": "spore:alveolic_sack" }
+      ],
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.75, "overcook_penalty": 0.5, "size": 2, "nutrition": 7,
+      "effects": [
+        { "effect": "minecraft:water_breathing", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": [
+        { "item": "spore:spine" },
+        { "item": "spore:spine_fragment" },
+        { "item": "spore:fleshy_bone" }
+      ],
+      "min_time": 120, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.75, "overcook_penalty": 0.5, "size": 2, "nutrition": 8,
+      "effects": [
+        { "effect": "minecraft:resistance", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": { "item": "spore:vigil_eye" },
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.75, "overcook_penalty": 0.5, "size": 1, "nutrition": 6,
+      "effects": [
+        { "effect": "minecraft:night_vision", "level": 0, "time": 1800 },
+        { "effect": "minecraft:glowing", "level": 0, "time": 200 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": [
+        { "item": "spore:nerves" },
+        { "item": "spore:tendons" },
+        { "item": "spore:ligaments" }
+      ],
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.75, "overcook_penalty": 0.5, "size": 1, "nutrition": 6,
+      "effects": [
+        { "effect": "minecraft:speed", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": [
+        { "item": "spore:plated_muscle" },
+        { "item": "spore:fleshy_claw" },
+        { "item": "spore:mutated_fiber" }
+      ],
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.75, "overcook_penalty": 0.5, "size": 2, "nutrition": 9,
+      "effects": [
+        { "effect": "minecraft:strength", "level": 0, "time": 500 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": [
+        { "item": "spore:wing_membrane" },
+        { "item": "spore:organoid_membrane" },
+        { "item": "spore:r_wing" }
+      ],
+      "min_time": 80, "max_time": 400, "stir_time": 200,
+      "raw_penalty": 0.75, "overcook_penalty": 0.5, "size": 1, "nutrition": 6,
+      "effects": [
+        { "effect": "minecraft:slow_falling", "level": 0, "time": 400 },
+        { "effect": "minecraft:jump_boost", "level": 0, "time": 400 }
+      ]
+    },
+    {
+      "type": "SEAFOOD",
+      "ingredient": { "item": "spore:fins" },
+      "min_time": 80, "max_time": 400, "stir_time": 200,
+      "raw_penalty": 0.75, "overcook_penalty": 0.5, "size": 1, "nutrition": 7,
+      "effects": [
+        { "effect": "minecraft:dolphins_grace", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": { "item": "spore:milky_sack" },
+      "min_time": 60, "max_time": 400, "stir_time": 200,
+      "raw_penalty": 0.5, "overcook_penalty": 0.4, "size": 1, "nutrition": 6,
+      "effects": [
+        { "effect": "farmersdelight:comfort", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": [
+        { "item": "spore:acidic_gland" },
+        { "item": "spore:corrosive_sack" },
+        { "item": "spore:bile_tumor" },
+        { "item": "spore:sicken_tumor" }
+      ],
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.85, "overcook_penalty": 0.5, "size": 1, "nutrition": 5,
+      "effects": [
+        { "effect": "spore:corrosion", "level": 0, "time": 200 },
+        { "effect": "spore:biled", "level": 0, "time": 200 }
+      ]
+    },
+    {
+      "type": "VEG",
+      "ingredient": [
+        { "item": "spore:tumor" },
+        { "item": "spore:calcified_tumor" },
+        { "item": "spore:fungal_bonemeal" }
+      ],
+      "min_time": 80, "max_time": 400, "stir_time": 200,
+      "raw_penalty": 0.5, "overcook_penalty": 0.4, "size": 1, "nutrition": 6,
+      "effects": [
+        { "effect": "spore:mycelium_ef", "level": 0, "time": 400 }
+      ]
+    },
+    {
+      "type": "VEG",
+      "ingredient": [
+        { "item": "spore:frozen_tumor" },
+        { "item": "spore:frozen_decayed_biomass" }
+      ],
+      "min_time": 60, "max_time": 360, "stir_time": 200,
+      "raw_penalty": 0.4, "overcook_penalty": 0.4, "size": 1, "nutrition": 6,
+      "effects": [
+        { "effect": "legendarysurvivaloverhaul:heat_resistance", "level": 0, "time": 900 },
+        { "effect": "spore:frostbite", "level": 0, "time": 120 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": { "item": "spore:reforged_biomass_t" },
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.5, "overcook_penalty": 0.4, "size": 2, "nutrition": 12,
+      "effects": [
+        { "effect": "minecraft:resistance", "level": 0, "time": 900 },
+        { "effect": "spore:symbiosis", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": { "item": "spore:reforged_biomass_w" },
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.5, "overcook_penalty": 0.4, "size": 2, "nutrition": 12,
+      "effects": [
+        { "effect": "minecraft:water_breathing", "level": 0, "time": 1200 },
+        { "effect": "spore:symbiosis", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": { "item": "spore:reforged_biomass_a" },
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.5, "overcook_penalty": 0.4, "size": 2, "nutrition": 12,
+      "effects": [
+        { "effect": "minecraft:speed", "level": 0, "time": 900 },
+        { "effect": "spore:symbiosis", "level": 0, "time": 600 }
+      ]
+    }
+  ]
+}

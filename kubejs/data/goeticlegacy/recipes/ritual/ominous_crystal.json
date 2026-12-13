@@ -1,0 +1,29 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:ominous_orb"
+  },
+  "craftType": "geoturgy",
+  "soulCost": 25,
+  "duration": 10,
+  "research": "elemental_creation",
+  "ingredients": [
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "goeticlegacy:geomancy_core"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:ominous_crystal",
+    "count": 4
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "replace": false,
+  "values": {
+    "minecraft:glowstone": {
+      "with": "spore:broken_halogen_light"
+    },
+    "minecraft:sea_lantern": {
+      "with": "spore:broken_halogen_light"
+    },
+    "minecraft:redstone_lamp": {
+      "with": "spore:broken_halogen_light"
+    },
+    "minecraft:ochre_froglight": {
+      "with": "spore:broken_halogen_light"
+    },
+    "minecraft:verdant_froglight": {
+      "with": "spore:broken_halogen_light"
+    },
+    "minecraft:pearlescent_froglight": {
+      "with": "spore:broken_halogen_light"
+    },
+    "minecraft:end_rod": {
+      "with": "spore:broken_halogen_light"
+    },
+    "minecraft:jack_o_lantern": {
+      "with": "minecraft:carved_pumpkin"
+    },
+    "minecraft:torch": {
+      "with": "minecraft:redstone_torch"
+    },
+    "minecraft:soul_torch": {
+      "with": "minecraft:redstone_torch"
+    },
+    "minecraft:wall_torch": {
+      "with": "minecraft:redstone_wall_torch"
+    },
+    "minecraft:soul_wall_torch": {
+      "with": "minecraft:redstone_wall_torch"
+    },
+    "minecraft:lantern": {
+      "with": "minecraft:chain"
+    },
+    "minecraft:soul_lantern": {
+      "with": "minecraft:chain"
+    }
+  }
+}

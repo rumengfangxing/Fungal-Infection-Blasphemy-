@@ -1,0 +1,40 @@
+{
+  "attributes": {
+    "attack_range": 4.0,
+    "two_handed": true,
+    "pose": "bettercombat:pose_two_handed_polearm",
+    "category": "glaive",
+    "attacks": [
+      {
+        "hitbox": "FORWARD_BOX",
+        "damage_multiplier": 0.95,
+        "angle": 0,
+        "upswing": 0.45,
+        "animation": "bettercombat:two_handed_stab_right",
+        "swing_sound": {
+          "id": "bettercombat:glaive_slash_quick"
+        }
+      },
+      {
+        "hitbox": "HORIZONTAL_PLANE",
+        "damage_multiplier": 1.05,
+        "angle": 155,
+        "upswing": 0.5,
+        "animation": "bettercombat:two_handed_slash_horizontal_left",
+        "swing_sound": {
+          "id": "bettercombat:glaive_slash_slow"
+        }
+      },
+      {
+        "hitbox": "VERTICAL_PLANE",
+        "damage_multiplier": 1.25,
+        "angle": 140,
+        "upswing": 0.55,
+        "animation": "bettercombat:two_handed_slash_vertical_right",
+        "swing_sound": {
+          "id": "bettercombat:glaive_slash_slow"
+        }
+      }
+    ]
+  }
+}

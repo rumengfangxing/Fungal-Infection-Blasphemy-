@@ -1,0 +1,20 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "minecraft:blaze_rod"
+  },
+  "craftType": "end",
+  "research": "stars",
+  "soulCost": 10,
+  "duration": 10,
+  "ingredients": [
+    {
+      "item": "goety:void_echo"
+    }
+  ],
+  "result": {
+    "item": "goety:void_key",
+    "count": 9
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "research": "soul_research",
+  "ingredients": [
+    {
+      "tag": "forge:raw_materials/gold"
+    },
+    {
+      "item": "goety:philosophers_stone"
+    }
+  ],
+  "result": {
+    "item": "minecraft:raw_gold",
+    "count": 2
+  }
+}

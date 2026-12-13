@@ -1,0 +1,111 @@
+{
+  "entries": [
+    {
+      "type": "NONE",
+      "ingredient": { "item": "goety:ectoplasm" },
+      "min_time": 40, "max_time": 400, "stir_time": 200,
+      "raw_penalty": 0.2, "overcook_penalty": 0.4, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "minecraft:night_vision", "level": 0, "time": 600 },
+        { "effect": "minecraft:glowing", "level": 0, "time": 300 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": [
+        { "item": "goety:unholy_blood" },
+        { "item": "goety:pure_unholy_blood" }
+      ],
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.75, "overcook_penalty": 0.5, "size": 1, "nutrition": 6,
+      "effects": [
+        { "effect": "ltc2:blood_sucker", "level": 0, "time": 400 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": { "item": "goety:heart_of_the_night" },
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.75, "overcook_penalty": 0.5, "size": 2, "nutrition": 10,
+      "effects": [
+        { "effect": "minecraft:night_vision", "level": 0, "time": 1800 },
+        { "effect": "goetydelight:warden", "level": 0, "time": 400 }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": { "item": "goety:spider_egg" },
+      "min_time": 60, "max_time": 360, "stir_time": 200,
+      "raw_penalty": 0.5, "overcook_penalty": 0.4, "size": 1, "nutrition": 6,
+      "effects": [
+        { "effect": "goetydelight:tingling", "level": 0, "time": 400 }
+      ]
+    },
+    {
+      "type": "VEG",
+      "ingredient": [
+        { "item": "goety:wartful_egg" },
+        { "item": "goety:warped_wartful_egg" }
+      ],
+      "min_time": 60, "max_time": 360, "stir_time": 200,
+      "raw_penalty": 0.5, "overcook_penalty": 0.4, "size": 1, "nutrition": 6,
+      "effects": [
+        { "effect": "minecraft:fire_resistance", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": { "item": "goety:venomous_fang" },
+      "min_time": 100, "max_time": 420, "stir_time": 240,
+      "raw_penalty": 0.85, "overcook_penalty": 0.5, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "minecraft:poison", "level": 0, "time": 160 }
+      ]
+    },
+    {
+      "type": "VEG",
+      "ingredient": [
+        { "item": "goety:snap_warts" },
+        { "item": "goety:snap_fungus" }
+      ],
+      "min_time": 60, "max_time": 360, "stir_time": 200,
+      "raw_penalty": 0.4, "overcook_penalty": 0.4, "size": 1, "nutrition": 5,
+      "effects": [
+        { "effect": "goetydelight:inferno", "level": 0, "time": 300 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": { "item": "goety:ice_cube" },
+      "min_time": 0, "max_time": 200, "stir_time": 180,
+      "raw_penalty": 0.0, "overcook_penalty": 0.5, "size": 1, "nutrition": 2,
+      "effects": [
+        { "effect": "legendarysurvivaloverhaul:heat_resistance", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "VEG",
+      "ingredient": [
+        { "item": "goetydelight:metamorphic_scent_fruit" },
+        { "item": "goetydelight:metamorphic_scent_grass" }
+      ],
+      "min_time": 20, "max_time": 360, "stir_time": 200,
+      "raw_penalty": 0.2, "overcook_penalty": 0.4, "size": 1, "nutrition": 5,
+      "effects": [
+        { "effect": "farmersdelight:comfort", "level": 0, "time": 600 }
+      ]
+    },
+    {
+      "type": "NONE",
+      "ingredient": [
+        { "item": "goetydelight:ruby_syrup" },
+        { "item": "goetydelight:sugar_pack" }
+      ],
+      "min_time": 0, "max_time": 320, "stir_time": 200,
+      "raw_penalty": 0.0, "overcook_penalty": 0.3, "size": 1, "nutrition": 4,
+      "effects": [
+        { "effect": "minecraft:speed", "level": 0, "time": 400 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goeticlegacy:myriad_tesseract"
+  },
+  "craftType": "necroturgy",
+  "soulCost": 10,
+  "duration": 15,
+  "research": "absolute_evil",
+  "ingredients": [
+    {
+      "item": "goety:forbidden_fragment"
+    },
+    {
+      "item": "goety:arca"
+    },
+    {
+      "item": "minecraft:totem_of_undying"
+    },
+    {
+      "tag": "goeticlegacy:personal_court_minerals"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:myriad_tesseract"
+  }
+}

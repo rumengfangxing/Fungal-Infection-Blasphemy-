@@ -1,0 +1,89 @@
+{
+  "entries": [
+    {
+      "type": "MEAT",
+      "ingredient": {
+        "item": "legendarysurvivaloverhaul:heart_fragment"
+      },
+      "min_time": 60,
+      "max_time": 360,
+      "stir_time": 200,
+      "raw_penalty": 0.4,
+      "overcook_penalty": 0.4,
+      "size": 1,
+      "nutrition": 6,
+      "effects": [
+        {
+          "effect": "legendarysurvivaloverhaul:recovery",
+          "level": 0,
+          "time": 400
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "level": 0,
+          "time": 160
+        }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": {
+        "item": "legendarysurvivaloverhaul:heart_container"
+      },
+      "min_time": 100,
+      "max_time": 420,
+      "stir_time": 240,
+      "raw_penalty": 0.5,
+      "overcook_penalty": 0.4,
+      "size": 2,
+      "nutrition": 12,
+      "effects": [
+        {
+          "effect": "minecraft:absorption",
+          "level": 1,
+          "time": 1200
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "level": 1,
+          "time": 240
+        },
+        {
+          "effect": "farmersdelight:nourishment",
+          "level": 0,
+          "time": 1200
+        }
+      ]
+    },
+    {
+      "type": "MEAT",
+      "ingredient": {
+        "item": "legendarysurvivaloverhaul:shield_container"
+      },
+      "min_time": 100,
+      "max_time": 420,
+      "stir_time": 240,
+      "raw_penalty": 0.5,
+      "overcook_penalty": 0.4,
+      "size": 2,
+      "nutrition": 10,
+      "effects": [
+        {
+          "effect": "minecraft:resistance",
+          "level": 0,
+          "time": 1200
+        },
+        {
+          "effect": "minecraft:absorption",
+          "level": 0,
+          "time": 1200
+        },
+        {
+          "effect": "farmersdelight:comfort",
+          "level": 0,
+          "time": 1200
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+	version: 1
+	chapter: "361836724D75D31C"
+	clusters: [
+		{
+			id: "4F1BC00400000010"
+			title: "文礼 · 安全区与祭坛清单"
+			subtitle: "Civillis 结界组件 · 点击展开"
+			color: "#FF243B32"
+			default_expanded: false
+			x: -6.0d
+			y: 4.5d
+			width: 5.5d
+			height: 1.0d
+			members: [
+				"4F1B000400000021"
+				"4F1B000400000022"
+				"4F1B000400000023"
+				"4F1B000400000024"
+			]
+		}
+	]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "research": "soul_research",
+  "ingredients": [
+    {
+      "item": "goety:jade_block"
+    }
+  ],
+  "result": {
+    "item": "goety:jade",
+    "count": 9
+  }
+}

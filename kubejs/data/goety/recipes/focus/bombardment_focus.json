@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "bdb",
+    "ded",
+    "bwb"
+  ],
+  "key":
+  {
+    "b":
+    {
+      "tag": "forge:rods/blaze"
+    },
+    "e":
+    {
+      "item": "goety:fireball_focus"
+    },
+    "d":
+    {
+      "item": "minecraft:dispenser"
+    },
+    "w":
+    {
+      "item": "goety:wind_core"
+    }
+  },
+  "result": {
+    "item": "goety:bombardment_focus"
+  }
+}

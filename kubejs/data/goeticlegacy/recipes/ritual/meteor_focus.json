@@ -1,0 +1,25 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:smack_stone_focus"
+  },
+  "craftType": "geoturgy",
+  "research": "stars",
+  "soulCost": 20,
+  "duration": 15,
+  "ingredients": [
+    {
+      "item": "goeticlegacy:geomancy_core"
+    },
+    {
+      "item": "goeticlegacy:geomancy_core"
+    },
+    {
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:meteor_focus"
+  }
+}

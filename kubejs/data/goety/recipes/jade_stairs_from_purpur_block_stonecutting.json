@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:stonecutting",
+  "research": "soul_research",
+  "count": 1,
+  "ingredient": {
+    "item": "goety:jade_tiles"
+  },
+  "result": "goety:jade_stairs"
+}

@@ -1,0 +1,9 @@
+{
+  "type": "goety:soul_absorber_recipes",
+  "research": "soul_research",
+  "ingredient": {
+    "item": "minecraft:sculk_sensor"
+  },
+  "soulIncrease": 10,
+  "cookingtime": 100
+}

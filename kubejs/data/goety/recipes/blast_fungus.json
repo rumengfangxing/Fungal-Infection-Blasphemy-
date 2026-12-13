@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    " # ",
+    "#G#",
+    " # "
+  ],
+  "key":
+  {
+    "#":
+    {
+      "item": "goety:snap_fungus"
+    },
+    "G":
+    {
+      "item": "minecraft:ghast_tear"
+    }
+  },
+  "result":
+  {
+    "item": "goety:blast_fungus",
+    "count": 2
+  }
+}

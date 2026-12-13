@@ -1,0 +1,9 @@
+{
+  "type": "goety:cursed_infuser_recipes",
+  "research": "soul_research",
+  "ingredient": {
+    "item" : "minecraft:bone_block"
+  },
+  "result": "goety:savage_tooth",
+  "cookingTime": 60
+}

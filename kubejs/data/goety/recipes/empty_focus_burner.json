@@ -1,0 +1,9 @@
+{
+  "type": "goety:cursed_infuser_recipes",
+  "research": "soul_research",
+  "ingredient": {
+    "tag": "forge:gems/amethyst"
+  },
+  "result": "goety:empty_focus",
+  "cookingTime": 60
+}

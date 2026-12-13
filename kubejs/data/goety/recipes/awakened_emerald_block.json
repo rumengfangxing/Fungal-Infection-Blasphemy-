@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "###",
+    "###",
+    "###"
+  ],
+  "key":
+  {
+    "#":
+    {
+      "item": "goety:magic_emerald"
+    }
+  },
+  "result":
+  {
+    "item": "goety:awakened_emerald_block",
+    "count": 1
+  }
+}

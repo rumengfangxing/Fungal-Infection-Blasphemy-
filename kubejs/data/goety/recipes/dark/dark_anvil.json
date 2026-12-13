@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    "ddd",
+    " s ",
+    "sss"
+  ],
+  "key":
+  {
+    "d":
+    {
+      "item": "goety:dark_metal_block"
+    },
+    "s":
+    {
+      "item": "goety:dark_ingot"
+    }
+  },
+  "result":
+  {
+    "item": "goety:dark_anvil"
+  }
+}

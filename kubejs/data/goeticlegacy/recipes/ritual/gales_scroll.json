@@ -1,0 +1,28 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:mistral_scroll"
+  },
+  "craftType": "sky",
+  "soulCost": 5,
+  "duration": 24,
+  "ingredients": [
+    {
+      "item": "goety:pale_steel_ingot"
+    },
+    {
+      "item": "goety:pale_steel_ingot"
+    },
+    {
+      "item": "goeticlegacy:gale_charge"
+    },
+    {
+      "item": "goeticlegacy:gale_charge"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:gales_scrow",
+    "count": 1
+  }
+}

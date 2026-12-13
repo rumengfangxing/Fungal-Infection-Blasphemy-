@@ -1,0 +1,40 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:great_hammer"
+  },
+  "craftType": "sky",
+  "soulCost": 15,
+  "duration": 30,
+  "research": "elemental_magic",
+  "ingredients": [
+    {
+      "item": "goeticlegacy:gale_charge"
+    },
+    {
+      "item": "goeticlegacy:gale_charge"
+    },
+    {
+      "item": "goety:jade"
+    },
+    {
+      "item": "goety:pale_steel_ingot"
+    },
+    {
+      "item": "goety:pale_steel_ingot"
+    },
+    {
+      "item": "goety:resonance_crystal"
+    },
+    {
+      "item": "goeticlegacy:gale_ingot"
+    },
+    {
+      "item": "goety:updraft_focus"
+    }
+  ],
+  "result": {
+    "item": "goeticlegacy:gale_mace"
+  }
+}

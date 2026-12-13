@@ -1,0 +1,335 @@
+{
+	autofocus_id: "215D3703A213D335"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "39B089F5A9D4C6F4"
+	group: "7C3CC28B4F4C38EC"
+	icon: "enigmaticlegacy:cursed_ring"
+	id: "39B089F5A9D4C6F4"
+	images: [
+		{
+			height: 2.5d
+			id: "01DA09126FBFA5A3"
+			image: "enigmaticlegacy:item/enigmatic_eye_dormant"
+			rotation: 0.0d
+			width: 2.5d
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependency: "215D3703A213D335"
+			height: 2.5d
+			id: "3587238218E6702A"
+			image: "enigmaticlegacy:item/enigmatic_eye"
+			order: 5
+			rotation: 0.0d
+			width: 2.5d
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependency: "23EF250B8502B51E"
+			height: 6.0d
+			id: "0EC0F1826A6CFA76"
+			image: "goetydelight:item/false_proverbs"
+			order: 1
+			rotation: 135.0d
+			width: 6.0d
+			x: 0.0d
+			y: 2.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"起点，亦有可能是终点。"
+				"勾选下方奖励，选择你的游玩模式："
+				"- &a新手模式&r：领取 3 个补给袋，任务随探索逐步展开。"
+				"- &e老手模式&r：解除全书大部分线性前置，随时跳阶段自由游玩。"
+				""
+				"&c【七咒 99.5% 红线】&r若想走神秘遗物终局或救赎线，请&e第一天就戴上七咒之戒&r。"
+				"&8（随时可在《实用控制台》中切换新手/老手模式）&r"
+			]
+			icon: {
+				Count: 1
+				id: "goeticlegacy:old_world_echo"
+				tag: {
+					Rarity: "epic"
+					SizeX: 43
+					SizeY: 43
+					SizeZ: 32
+					State: 1
+					TemplateName: "Thousand_Nights_Sanctuary"
+				}
+			}
+			id: "215D3703A213D335"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "367FCCA909D3E458"
+					table_id: 1469343899369008503L
+					team_reward: false
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&m依旧文青病"
+			tasks: [
+				{
+					id: "7D7619675F8FD3AD"
+					title: "点击勾选以开启旅程"
+					type: "checkmark"
+				}
+			]
+			title: "&c欢迎，受难者"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "215D3703A213D335", "4A6688F841FFDAEF" ]
+			dependency_requirement: "one_completed"
+			description: [
+				"- 长按 &e智能轮盘&r（默认 &bB&r / 侧键预设 &bMouse 4&r）：按当前手持自动切情境轮盘。"
+				"- &eCtrl+G&r：打开总轮盘 / 全部分类；&eCtrl+B&r：快捷开背包。"
+				"- &eF10&r：切换键位预设（&bFIB_默认&r / &bFIB_有侧键&r）。"
+				"- &eY&r：悬停机械动力物品按住查看思索（已避开 W 防边拿边走误触）。"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:compass"
+			id: "4F1B001000000011"
+			rewards: [
+				{
+					id: "4F1B001000000012"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			subtitle: "十秒上手本包核心快捷键"
+			tasks: [
+				{
+					id: "4F1B001000000013"
+					title: "了解核心按键与轮盘"
+					type: "checkmark"
+				}
+			]
+			title: "&b操作与轮盘速通"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [ "215D3703A213D335", "4A6688F841FFDAEF" ]
+			dependency_requirement: "one_completed"
+			description: [
+				"安全屋左侧是车库，右侧是主体生活空间。"
+				"- 左侧车库门旁有个&e阀门&r可开启大门；嫌麻烦的话，直接&b破窗进餐厅&r也行。"
+				"- 一楼大厅右侧的&6战利品木桶&r里存放着开局武器与存储物资，先武装自己。"
+				""
+				"&8若多人服初始结构已被搜空，可直接跳转下一章：&r"
+				"{\"text\":\"🔗 直达《荒野生存与出行》\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"1279707426A5CEAB\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:barrel"
+			id: "57D3706321DFAAE6"
+			tasks: [
+				{
+					consume_items: false
+					id: "638A2D768D3C3928"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunCurrentAmmoCount: 17
+							GunFireMode: "SEMI"
+							GunId: "tacz:glock_17"
+							HasBulletInBarrel: 1b
+						}
+					}
+					match_nbt: false
+					only_from_crafting: false
+					title: "在大厅木桶中取得任意枪械"
+					type: "item"
+				}
+			]
+			title: "旋阀进门 · 搜刮大厅"
+			x: -3.0d
+			y: 0.0d
+			shape: "rsquare"
+		}
+		{
+			dependencies: [ "57D3706321DFAAE6", "4A6688F841FFDAEF" ]
+			dependency_requirement: "one_completed"
+			description: [
+				"大厅中央留有一套&6已通蒸汽动力的机械动力工作站&r（搅拌、压块、传送带均可直接使用）。"
+				"前期加工材料可以直接借用，对着机器按住 &eY&r 可看思索教程。"
+				""
+				"{\"text\":\"🔗 前往《科学》机械动力入门\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2279A6A6151917F2\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "create:mechanical_mixer"
+			id: "4F1B001000000014"
+			rewards: [
+				{
+					id: "4F1B001000000015"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "gear"
+			subtitle: "现成 2,048 SU 动力产线，开局直接白嫖"
+			tasks: [
+				{
+					id: "4F1B001000000016"
+					title: "查看大厅机械动力工作站"
+					type: "checkmark"
+				}
+			]
+			title: "&6大厅 · 机械动力工作站"
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "57D3706321DFAAE6", "4A6688F841FFDAEF" ]
+			dependency_requirement: "one_completed"
+			description: [
+				"车库旁配有&e厨房与冷藏室&r，二楼还有现成的&a菜地与水池&r，前期不愁口粮。"
+				"- 厨锅/煎锅右键为 3D 手工烹饪，&bShift+右键&r可切回原版快捷界面。"
+				"- &c注意&r：饱食度满格时进食不涨饮食三围（充实/营养/美味），别满饱硬吃。"
+				""
+				"{\"text\":\"🔗 查看《饮食三围与风味烹饪》百科\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000001\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "farmersdelight:cooking_pot"
+			id: "4F1B001000000004"
+			rewards: [
+				{
+					id: "4F1B250000000002"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "4F1B260000000001"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "厨房冷藏室 + 二楼菜地，顺手熟悉饮食系统"
+			tasks: [
+				{
+					id: "4F1B300200000001"
+					title: "查看厨房与二楼菜地"
+					type: "checkmark"
+				}
+			]
+			title: "&a厨房、冷藏室与二楼菜地"
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [ "215D3703A213D335", "4A6688F841FFDAEF" ]
+			dependency_requirement: "one_completed"
+			description: [
+				"楼顶架有&e枪械塔防线&r，但你肯定也看到了大厅地板与门外的&c血渍和孢子污物&r。"
+				"- 你身上的&e抗性V / 隐身X / 恒温&r与周边文明区均为&b开局保护&r。"
+				"- 此地已被渗透，建议搜完物资尽快撤离；若执意留下，务必清理污物。"
+				""
+				"{\"text\":\"🔗 查看《百科 · 生态与真菌化》\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000001\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:cherry_sapling"
+			id: "59ED3CACCCE1E932"
+			tasks: [
+				{
+					id: "53B08769CFC399C0"
+					title: "巡视楼顶枪械塔并明确现状"
+					type: "checkmark"
+				}
+			]
+			title: "楼顶防线 · 污染的庇护所"
+			x: 3.0d
+			y: 0.0d
+			shape: "rsquare"
+		}
+		{
+			dependencies: [ "59ED3CACCCE1E932", "4A6688F841FFDAEF" ]
+			dependency_requirement: "one_completed"
+			description: [
+				"出门前收下这&e三瓶长效隐身药水&r，建议放进物品栏里的&5末影箱&r应急。"
+				"本包&a口渴已关闭&r，但保留了&b冷暖体温&r与&c部位血量&r（头/胸归零即死）。"
+				""
+				"{\"text\":\"🔗 查看《图鉴 · 寄染生物》\",\"color\":\"dark_red\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0E0000000001\"}}"
+				"{\"text\":\"🔗 查看《体温与部位血量》详解\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000003\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:player_head"
+			id: "526688B9DD496C7E"
+			rewards: [
+				{
+					count: 3
+					id: "3E46C75D35267E95"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_invisibility"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "12CDE686CD3801CD"
+					title: "收下应急隐身药水"
+					type: "checkmark"
+				}
+			]
+			title: "绝境底牌"
+			x: 6.0d
+			y: 0.0d
+			shape: "circle"
+		}
+		{
+			dependencies: [ "57D3706321DFAAE6", "59ED3CACCCE1E932", "4A6688F841FFDAEF" ]
+			dependency_requirement: "one_completed"
+			description: [
+				"用你手里的枪或者是刀——&c&l去面对，去撕碎。&r&r"
+				"&8（本序章不卡主线，随时可前往下一章领取便携终端、选职业与空降传送）&r"
+				""
+				"{\"text\":\"🔗 下一章 · 荒野生存与出行\",\"color\":\"aqua\",\"underlined\":true,\"bold\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"1279707426A5CEAB\"}}"
+				"{\"text\":\"🔗 直达主线 · 五幕灾变纪年\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"}}"
+			]
+			hide_dependency_lines: false
+			hide_until_deps_complete: true
+			icon: "spore:inf_diseased_villager_spawnegg"
+			id: "23EF250B8502B51E"
+			rewards: [
+				{
+					id: "7728137F021F0C0B"
+					item: "enigmaticlegacy:soul_compass"
+					team_reward: false
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "spore:inf_mobs"
+					criterion: ""
+					id: "7483A2FC19E0A9D8"
+					type: "advancement"
+				}
+			]
+			title: "踏出庇护所 · 首战"
+			x: 0.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.4d
+		}
+	]
+	title: "降临之初"
+}

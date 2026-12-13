@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "research": "soul_research",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "goety:feet_of_frog"
+  },
+  "result": "goety:cooked_feet_of_frog"
+}

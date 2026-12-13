@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "pattern":
+  [
+    " i ",
+    "dtd",
+    " g "
+  ],
+  "key":
+  {
+    "i":
+    {
+      "tag": "forge:ingots/iron"
+    },
+    "g":
+    {
+      "tag": "forge:ingots/gold"
+    },
+    "d":
+    {
+      "tag": "goety:cursed_ingot_craft"
+    },
+    "t":
+    {
+      "tag": "goety:totems"
+    }
+  },
+  "result":
+  {
+    "item": "goety:cursed_ingot",
+    "count": 2
+  }
+}

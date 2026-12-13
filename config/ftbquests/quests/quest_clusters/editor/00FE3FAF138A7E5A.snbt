@@ -1,0 +1,6 @@
+{
+	version: 1
+	chapter: "00FE3FAF138A7E5A"
+	background: "fib:textures/gui/quests/bg_cain_fungal.png"
+	prerequisites: [ "4F1B000300000006" ]
+}

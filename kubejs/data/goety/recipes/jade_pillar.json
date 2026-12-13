@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "research": "soul_research",
+  "key": {
+    "#": {
+      "item": "goety:jade_slab"
+    }
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "result": {
+    "item": "goety:jade_pillar"
+  }
+}
