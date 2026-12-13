@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    {
-      "id": "fib_mod:radio_station",
-      "required": false
-    }
-  ]
-}

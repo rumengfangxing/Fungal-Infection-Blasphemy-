@@ -1,8 +1,0 @@
-# CityWorld Schematic Config — wasteland_convenience_store
-GroundLevelY: 4
-OddsOfAppearance: 0.22
-FlipableX: false
-FlipableZ: false
-Decayable: true
-PristineChance: 0.2
-BroadcastLocation: false

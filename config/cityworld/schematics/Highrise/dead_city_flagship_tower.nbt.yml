@@ -1,8 +1,0 @@
-# CityWorld Schematic Config — dead_city_flagship_tower
-GroundLevelY: 4
-OddsOfAppearance: 0.04
-FlipableX: false
-FlipableZ: false
-Decayable: true
-PristineChance: 0.15
-BroadcastLocation: false

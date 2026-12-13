@@ -1,8 +1,0 @@
-{
-  "schemaVersion": 2,
-  "items": [
-    "$minecraft:breakable",
-    "enigmaticaddons:totem_of_malice"
-  ],
-  "incompatible": []
-}

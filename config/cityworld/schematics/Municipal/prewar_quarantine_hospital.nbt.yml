@@ -1,8 +1,0 @@
-# CityWorld Schematic Config — prewar_quarantine_hospital
-GroundLevelY: 6
-OddsOfAppearance: 0.05
-FlipableX: false
-FlipableZ: false
-Decayable: true
-PristineChance: 0.15
-BroadcastLocation: false

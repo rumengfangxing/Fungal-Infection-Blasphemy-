@@ -4,15 +4,15 @@
 #修改后需要重启游戏（运行期热改会让已装填的弹药失配）。
 [ammo]
 	#加特林（对应 TACZ minigun）的弹药 id
-	gatling = "tacz:308"
+	gatling = "tacz_unidict:rifle"
 	#火箭筒（对应 TACZ rpg7）的弹药 id
-	rocket = "tacz:rpg_rocket"
+	rocket = "tacz_unidict:barrel"
 	#大威力枪（对应 TACZ m107）的弹药 id
-	heavy = "tacz:50bmg"
+	heavy = "tacz_unidict:sniper"
 	#普通枪（对应 TACZ m4a1）的弹药 id
-	rifle = "tacz:556x45"
+	rifle = "tacz_unidict:rifle"
 	#火焰喷射器借用的弹药 id（TACZ 无喷火枪，默认借 AA-12 的霰弹）
-	flame = "tacz:12g"
+	flame = "tacz_unidict:fuel_tank"
 	#煤球弹的 TACZ 弹药 id。
 	#默认 fib_mod:coal_ball 是本模组注册的弹药类型
 	#（data/fib_mod/index/ammo/coal_ball.json），弹药盒会显示「煤球弹」。

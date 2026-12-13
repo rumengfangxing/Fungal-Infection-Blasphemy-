@@ -1,5 +1,0 @@
-{
-  "order": 250,
-  "icon": "curios:slot/empty_blood_slot",
-  "validators": ["curios:tag"]
-}

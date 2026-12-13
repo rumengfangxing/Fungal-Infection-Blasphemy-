@@ -1,7 +1,0 @@
-{
-  "modid": "ezactions_skp",
-  "vars": {
-    "screenOpen": "isScreenOpen()"
-  },
-  "entries": []
-}
