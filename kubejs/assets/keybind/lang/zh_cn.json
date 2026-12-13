@@ -8,8 +8,8 @@
   "key.ezactions.bundle.fib_goety": "诡厄法术轮盘",
   "key.ezactions.bundle.fib_vehicle": "载具坐骑轮盘",
   "key.ezactions.bundle.fib_fungified": "真菌化轮盘",
-  "key.fib_prompt.smart_wheel": "智能轮盘",
-  "key.fib_prompt.ctx_wheel": "情境轮盘",
+  "key.fib_prompt.smart_wheel": "智能轮盘(按住)",
+  "key.fib_prompt.ctx_wheel": "情境轮盘(按住)",
   "key.fib_prompt.reload": "装填",
   "key.fib_prompt.melee": "近战/变倍",
   "key.fib_prompt.fire_select": "射速切换",
@@ -38,5 +38,6 @@
   "key.fib_prompt.maid_chat": "语音",
   "key.fib_prompt.biomancy_act": "生物技能",
   "key.fib_prompt.fungified_devour": "吞噬",
-  "key.fib_prompt.fungified_heal": "再生"
+  "key.fib_prompt.fungified_heal": "再生",
+  "key.fib_prompt.main_wheel": "总轮盘/全部分类"
 }

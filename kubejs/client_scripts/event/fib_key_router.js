@@ -385,13 +385,12 @@
     function emitPrompts(player) {
         const promptsMap = config.prompts || {};
         if (lastCtx === 'default') {
-            // default 情境下零噪音：仅空手潜行时提示智能轮盘，或真菌化瞄准孢子生物时提示吞噬
+            // default 情境常驻精简 2 行通用提示（智能轮盘 + 总轮盘），真菌化瞄准孢子生物时动态叠加吞噬
             if (lastFungified && lastAimingSpore) {
                 pushPrompt('key.fib_mod.skill_fungified_devour', 'key.fib_prompt.fungified_devour');
             }
-            if (player.isShiftKeyDown() && player.getMainHandItem().isEmpty()) {
-                pushPrompt(lastActiveBundle, 'key.fib_prompt.smart_wheel');
-            }
+            pushPrompt(lastActiveBundle, 'key.fib_prompt.smart_wheel');
+            pushPrompt('key.ezactions.open', 'key.fib_prompt.main_wheel');
             return;
         }
 
