@@ -39,6 +39,7 @@
     var ChunkCoordPacker       = Java.loadClass('civil_adventure.core.ChunkCoordPacker');
     var CustomTerritoryStorage = Java.loadClass('civil_adventure.siege.CustomTerritoryStorage');
     var CustomTerritoryRecord  = Java.loadClass('civil_adventure.siege.CustomTerritoryRecord');
+    var TownAnchor             = Java.loadClass('civil_adventure.siege.TownAnchor');
     var UUID                   = Java.loadClass('java.util.UUID');
 
     var STORY = [
@@ -127,7 +128,7 @@
                 var dz = epi.getZ() - spawnPos.getZ();
                 if (dx * dx + dz * dz <= limit) continue;
             }
-            var sc = Number(c.getDominantScore());
+            var sc = Number(c.getDominantTotalScore());
             if (sc > bestScore) {
                 bestScore = sc;
                 bestCluster = c;
@@ -150,6 +151,24 @@
         entity.setPersistenceRequired();
         entity.getPersistentData().putBoolean("protoDay10", true);
         lvl.addFreshEntity(entity);
+
+        // 同步在心智苏醒处确立独立敌对城镇，并将 spore:proto 绑定为实体核心锚点（击杀即坍塌）
+        try {
+            var town = AdventureAPI.createHostileTown(
+                lvl,
+                new BlockPos(tx, ty, tz),
+                new ResourceLocation("civil_adventure", "fungal"),
+                "心智母巢",
+                1200.0,
+                "hive_carapace",
+                false
+            );
+            if (town != null) {
+                AdventureAPI.addTownAnchor(lvl, town.id(), TownAnchor.entity(entity.getUUID(), new BlockPos(tx, ty, tz), "proto_core"));
+            }
+        } catch (townErr) {
+            console.warn("[第10天事件] 绑定心智母巢城镇锚点失败: " + townErr);
+        }
 
         protoWasAlive = true;
         console.log("[第10天事件] 在真菌领地 (" + tx + ", " + ty + ", " + tz + ") 唤醒 1 只 spore:proto");
@@ -234,6 +253,7 @@
 
                 var wx = (nx << 4) + 8;
                 var wz = (nz << 4) + 8;
+                if (AdventureAPI.isSpreadBlocked(lvl, new BlockPos(wx, 64, wz))) continue;
                 for (var pIdx = 0; pIdx < players.size(); pIdx++) {
                     var p = players.get(pIdx);
                     if (!p || p.isSpectator() || p.isCreative()) continue;
@@ -274,17 +294,14 @@
         var placed = tmpl.placeInWorld(lvl, pos, pos, settings, lvl.random, 2);
         if (!placed) return false;
 
-        var rec = new CustomTerritoryRecord(
-            UUID.randomUUID(),
-            "FungalEdge_" + centerX + "_" + centerZ,
-            new ResourceLocation("civil_adventure", "fungal"),
+        AdventureAPI.createTown(
+            lvl,
             pos,
+            new ResourceLocation("civil_adventure", "fungal"),
+            "FungalEdge_" + centerX + "_" + centerZ,
             2,
-            150.0,
-            true,
-            new CompoundTag()
+            150.0
         );
-        CustomTerritoryStorage.get(lvl).addTerritory(rec);
         console.log("[第10天事件] 在边缘放置 fungal_edge_node 并扩区: (" + centerX + ", " + placeY + ", " + centerZ + ")");
         return true;
     }

@@ -70,5 +70,193 @@
       }
     ],
     "effects": []
+  },
+  "anchors": {
+    "blocks": [
+      "fib_mod:ancient_bronze_brazier",
+      "fib_mod:ruined_obsidian_pillar",
+      "minecraft:spawner"
+    ],
+    "entities": [
+      "goety:wither_necromancer",
+      "goety:inferno",
+      "minecraft:piglin_brute"
+    ],
+    "scoreboard_tags": [
+      "civil_adventure:town_anchor"
+    ],
+    "scan_radius": 36
+  },
+  "town_tiers": [
+    0.0,
+    500.0,
+    1400.0,
+    2800.0
+  ],
+  "town_directions": [
+    {
+      "id": "ashen_legion",
+      "name": "灰烬军团",
+      "weight": 1.0,
+      "buffs": [
+        {
+          "id": "ashen_wrath",
+          "name": "灰烬狂怒（攻击与防火）",
+          "min_tier": 1,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "minecraft:generic.attack_damage",
+              "amount": 0.22,
+              "operation": 2
+            }
+          ],
+          "effects": [
+            {
+              "effect": "minecraft:fire_resistance",
+              "duration": 180,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "minecraft:amethyst_shard",
+          "cost_count": 4
+        },
+        {
+          "id": "ashen_charge",
+          "name": "焦土冲锋（力量与迅捷）",
+          "min_tier": 2,
+          "target": "whitelisted",
+          "effects": [
+            {
+              "effect": "minecraft:strength",
+              "duration": 180,
+              "amplifier": 0
+            },
+            {
+              "effect": "minecraft:speed",
+              "duration": 180,
+              "amplifier": 0
+            }
+          ],
+          "grant_tags": [
+            "civil_adventure:nether_ashen"
+          ],
+          "cost_item": "minecraft:amethyst_shard",
+          "cost_count": 8
+        }
+      ],
+      "events": [
+        "civil_adventure:nether_ruins_retaliation"
+      ]
+    },
+    {
+      "id": "cinder_sanctum",
+      "name": "余烬圣殿",
+      "weight": 1.0,
+      "buffs": [
+        {
+          "id": "cinder_plating",
+          "name": "余烬重甲（护甲与生命提升）",
+          "min_tier": 1,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "minecraft:generic.armor",
+              "amount": 5.0,
+              "operation": 0
+            },
+            {
+              "attribute": "minecraft:generic.max_health",
+              "amount": 0.22,
+              "operation": 2
+            }
+          ],
+          "cost_item": "minecraft:amethyst_shard",
+          "cost_count": 4
+        },
+        {
+          "id": "cinder_ward",
+          "name": "古殿护佑（抗性提升与防火）",
+          "min_tier": 2,
+          "target": "whitelisted",
+          "effects": [
+            {
+              "effect": "minecraft:resistance",
+              "duration": 180,
+              "amplifier": 0
+            },
+            {
+              "effect": "minecraft:fire_resistance",
+              "duration": 180,
+              "amplifier": 0
+            }
+          ],
+          "grant_tags": [
+            "civil_adventure:nether_sanctum"
+          ],
+          "cost_item": "minecraft:amethyst_shard",
+          "cost_count": 8
+        }
+      ],
+      "events": [
+        "civil_adventure:nether_ruins_retaliation"
+      ]
+    }
+  ],
+  "town_score_triggers": [
+    {
+      "entity": "minecraft:player",
+      "op": "+",
+      "value": 160.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "goety:wither_necromancer",
+      "op": "-",
+      "value": 160.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "goety:inferno",
+      "op": "-",
+      "value": 140.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "minecraft:piglin_brute",
+      "op": "-",
+      "value": 90.0,
+      "radius": 128.0
+    }
+  ],
+  "town_notifications": {
+    "api_structure": {
+      "title": "§6【焦土遗迹落成】{town_name}",
+      "subtitle": "§e古代遗迹防线已苏醒 · 发展方向：{direction}",
+      "color": "#FF5722",
+      "sound": "minecraft:entity.wither.ambient",
+      "duration_ticks": 120
+    },
+    "natural_structure": {
+      "title": "§6【发现焦土古遗迹】{town_name}",
+      "subtitle": "§e侦测到高能遗迹据点 · 发展方向：{direction}",
+      "color": "#FF5722",
+      "sound": "minecraft:entity.wither.ambient",
+      "duration_ticks": 100
+    },
+    "direct_api": {
+      "title": "§6【焦土圣殿确立】{town_name}",
+      "subtitle": "§e古遗迹核心已锚定 · 发展方向：{direction}",
+      "color": "#FF5722",
+      "sound": "minecraft:entity.wither.ambient",
+      "duration_ticks": 110
+    },
+    "collapsed": {
+      "title": "§a【焦土古遗迹瓦解】{town_name}",
+      "subtitle": "§7遗迹核心锚点已熄灭",
+      "color": "#4CAF50",
+      "sound": "minecraft:ui.toast.challenge_complete",
+      "duration_ticks": 100
+    }
   }
 }

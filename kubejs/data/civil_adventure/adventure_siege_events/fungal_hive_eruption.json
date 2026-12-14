@@ -5,6 +5,12 @@
     {
       "type": "tension_full",
       "min_tension": 100.0
+    },
+    {
+      "type": "suppressor_active"
+    },
+    {
+      "type": "anchor_destroyed"
     }
   ],
   "probes": [
@@ -77,5 +83,6 @@
       ],
       "auto_aggro": true
     }
-  ]
+  ],
+  "source_type": "suppressor_pos"
 }

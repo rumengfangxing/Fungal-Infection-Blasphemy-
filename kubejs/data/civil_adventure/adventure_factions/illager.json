@@ -34,7 +34,9 @@
     "goety:dark_manor",
     "dungeons_arise:heavenly_conqueror",
     "goety:final_terminal",
-    "fibstructure:polar_goety_outpost"
+    "fibstructure:polar_goety_outpost",
+    "minecraft:pillager_outpost",
+    "minecraft:mansion"
   ],
   "structure_scores": {
     "fibstructure:polar_goety_outpost": 900.0,
@@ -68,7 +70,9 @@
     "goety:sorcerous_keep": 720.0,
     "goety:dark_manor": 780.0,
     "dungeons_arise:heavenly_conqueror": 800.0,
-    "goety:final_terminal": 850.0
+    "goety:final_terminal": 850.0,
+    "minecraft:pillager_outpost": 280.0,
+    "minecraft:mansion": 650.0
   },
   "structure_base_score": 350.0,
   "entity_whitelist": {
@@ -144,5 +148,283 @@
     "title": "§c【该地区已易主】",
     "slogan": "§6战旗更替：该区域已落入【灾厄诡厄派系】控制之下",
     "sound": "minecraft:event.raid.horn"
+  },
+  "entity_buff_rules": [
+    {
+      "id": "goety_minister_command",
+      "entity": "goety:minister",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": 0.3,
+          "operation": 2
+        }
+      ],
+      "effects": [
+        {
+          "effect": "minecraft:resistance",
+          "duration": 160,
+          "amplifier": 0
+        }
+      ],
+      "grant_tags": [
+        "civil_adventure:goety_commander"
+      ]
+    },
+    {
+      "id": "goety_cryologer_focus",
+      "entity": "goety:cryologer",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": 0.2,
+          "operation": 2
+        }
+      ],
+      "grant_tags": [
+        "civil_adventure:goety_caster"
+      ]
+    },
+    {
+      "id": "goety_storm_caster_focus",
+      "entity": "goety:storm_caster",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": 0.2,
+          "operation": 2
+        }
+      ],
+      "grant_tags": [
+        "civil_adventure:goety_caster"
+      ]
+    },
+    {
+      "id": "goety_crusher_vanguard",
+      "entity": "goety:crusher",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "amount": 0.3,
+          "operation": 0
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "amount": 0.2,
+          "operation": 2
+        }
+      ],
+      "grant_tags": [
+        "civil_adventure:goety_vanguard"
+      ]
+    }
+  ],
+  "anchors": {
+    "blocks": [
+      "goety:dark_altar",
+      "goety:cursed_cage",
+      "minecraft:spawner",
+      "minecraft:bell"
+    ],
+    "entities": [
+      "goety:minister",
+      "goety:cryologer",
+      "goety:storm_caster",
+      "minecraft:evoker"
+    ],
+    "scoreboard_tags": [
+      "civil_adventure:town_anchor"
+    ],
+    "scan_radius": 36
+  },
+  "town_tiers": [
+    0.0,
+    400.0,
+    1200.0,
+    2500.0
+  ],
+  "town_directions": [
+    {
+      "id": "occult_coven",
+      "name": "诡厄秘仪",
+      "weight": 1.0,
+      "buffs": [
+        {
+          "id": "occult_ward",
+          "name": "秘仪结界（生命与护甲提升）",
+          "min_tier": 1,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "minecraft:generic.max_health",
+              "amount": 0.22,
+              "operation": 2
+            },
+            {
+              "attribute": "minecraft:generic.armor",
+              "amount": 4.0,
+              "operation": 0
+            }
+          ],
+          "cost_item": "minecraft:amethyst_shard",
+          "cost_count": 4
+        },
+        {
+          "id": "occult_surge",
+          "name": "暗影涌动（抗性与力量提升）",
+          "min_tier": 2,
+          "target": "whitelisted",
+          "effects": [
+            {
+              "effect": "minecraft:resistance",
+              "duration": 180,
+              "amplifier": 0
+            },
+            {
+              "effect": "minecraft:strength",
+              "duration": 180,
+              "amplifier": 0
+            }
+          ],
+          "grant_tags": [
+            "civil_adventure:goety_coven"
+          ],
+          "cost_item": "minecraft:amethyst_shard",
+          "cost_count": 8
+        }
+      ],
+      "events": [
+        "civil_adventure:illager_retaliation_raid"
+      ]
+    },
+    {
+      "id": "iron_crusade",
+      "name": "铁血远征",
+      "weight": 1.0,
+      "buffs": [
+        {
+          "id": "crusade_march",
+          "name": "掠夺行军（攻击与移速提升）",
+          "min_tier": 1,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "minecraft:generic.attack_damage",
+              "amount": 0.2,
+              "operation": 2
+            },
+            {
+              "attribute": "minecraft:generic.movement_speed",
+              "amount": 0.12,
+              "operation": 2
+            }
+          ],
+          "cost_item": "minecraft:amethyst_shard",
+          "cost_count": 4
+        },
+        {
+          "id": "crusade_bulwark",
+          "name": "远征铁壁（护甲与防火）",
+          "min_tier": 2,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "minecraft:generic.armor",
+              "amount": 5.0,
+              "operation": 0
+            }
+          ],
+          "effects": [
+            {
+              "effect": "minecraft:fire_resistance",
+              "duration": 180,
+              "amplifier": 0
+            }
+          ],
+          "grant_tags": [
+            "civil_adventure:goety_crusade"
+          ],
+          "cost_item": "minecraft:amethyst_shard",
+          "cost_count": 8
+        }
+      ],
+      "events": [
+        "civil_adventure:illager_retaliation_raid"
+      ]
+    }
+  ],
+  "town_score_triggers": [
+    {
+      "entity": "minecraft:villager",
+      "op": "+",
+      "value": 60.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "minecraft:iron_golem",
+      "op": "+",
+      "value": 120.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "minecraft:player",
+      "op": "+",
+      "value": 150.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "goety:minister",
+      "op": "-",
+      "value": 180.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "goety:cryologer",
+      "op": "-",
+      "value": 120.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "goety:storm_caster",
+      "op": "-",
+      "value": 120.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "minecraft:evoker",
+      "op": "-",
+      "value": 100.0,
+      "radius": 128.0
+    }
+  ],
+  "town_notifications": {
+    "api_structure": {
+      "title": "§c【诡厄据点落成】{town_name}",
+      "subtitle": "§6灾厄诡厄前哨已构筑完成 · 发展方向：{direction}",
+      "color": "#D96B43",
+      "sound": "minecraft:event.raid.horn",
+      "duration_ticks": 120
+    },
+    "natural_structure": {
+      "title": "§c【发现诡厄据点】{town_name}",
+      "subtitle": "§6侦测到灾厄诡厄敌对城镇 · 发展方向：{direction}",
+      "color": "#D96B43",
+      "sound": "minecraft:event.raid.horn",
+      "duration_ticks": 100
+    },
+    "direct_api": {
+      "title": "§4【灾厄战旗升起】{town_name}",
+      "subtitle": "§6敌对城镇已在此地确立 · 发展方向：{direction}",
+      "color": "#B83B2A",
+      "sound": "minecraft:event.raid.horn",
+      "duration_ticks": 110
+    },
+    "collapsed": {
+      "title": "§a【诡厄据点瓦解】{town_name}",
+      "subtitle": "§7所有核心锚点已被拔除，灾厄势力溃散",
+      "color": "#4CAF50",
+      "sound": "minecraft:ui.toast.challenge_complete",
+      "duration_ticks": 100
+    }
   }
 }

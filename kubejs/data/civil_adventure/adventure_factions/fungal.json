@@ -475,5 +475,269 @@
         "amplifier": 2
       }
     ]
+  },
+  "entity_buff_rules": [
+    {
+      "id": "fungal_calamity_boss_fortify",
+      "entity": "spore:proto",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": 0.3,
+          "operation": 2
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "amount": 0.35,
+          "operation": 0
+        }
+      ],
+      "grant_tags": [
+        "civil_adventure:fungal_hivemind"
+      ]
+    },
+    {
+      "id": "fungal_sieger_juggernaut",
+      "entity": "spore:sieger",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "amount": 4.0,
+          "operation": 0
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "amount": 0.2,
+          "operation": 2
+        }
+      ],
+      "grant_tags": [
+        "civil_adventure:fungal_calamity"
+      ]
+    },
+    {
+      "id": "fungal_gazenbreacher_hunter",
+      "entity": "spore:gazenbreacher",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "amount": 0.12,
+          "operation": 2
+        }
+      ],
+      "grant_tags": [
+        "civil_adventure:fungal_calamity"
+      ]
+    }
+  ],
+  "anchors": {
+    "blocks": [
+      "spore:hive_spawn",
+      "spore:overgrown_spawner",
+      "spore:brain_remnants"
+    ],
+    "entities": [
+      "spore:proto",
+      "spore:mound",
+      "spore:hivetumor"
+    ],
+    "scoreboard_tags": [
+      "civil_adventure:town_anchor",
+      "fib_edge_node"
+    ],
+    "scan_radius": 40
+  },
+  "town_tiers": [
+    0.0,
+    450.0,
+    1200.0,
+    2600.0
+  ],
+  "town_directions": [
+    {
+      "id": "swarm_brood",
+      "name": "狂潮菌群",
+      "weight": 1.0,
+      "buffs": [
+        {
+          "id": "swarm_frenzy",
+          "name": "菌潮狂袭（攻击与移速提升）",
+          "min_tier": 1,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "minecraft:generic.attack_damage",
+              "amount": 0.18,
+              "operation": 2
+            },
+            {
+              "attribute": "minecraft:generic.movement_speed",
+              "amount": 0.14,
+              "operation": 2
+            }
+          ],
+          "cost_item": "minecraft:amethyst_shard",
+          "cost_count": 4
+        },
+        {
+          "id": "swarm_fervor",
+          "name": "孢子嗜血（力量与迅捷）",
+          "min_tier": 2,
+          "target": "whitelisted",
+          "effects": [
+            {
+              "effect": "minecraft:strength",
+              "duration": 180,
+              "amplifier": 0
+            },
+            {
+              "effect": "minecraft:speed",
+              "duration": 180,
+              "amplifier": 0
+            }
+          ],
+          "grant_tags": [
+            "civil_adventure:fungal_swarm"
+          ],
+          "cost_item": "minecraft:amethyst_shard",
+          "cost_count": 8
+        }
+      ],
+      "events": [
+        "civil_adventure:fungal_hive_eruption"
+      ]
+    },
+    {
+      "id": "hive_carapace",
+      "name": "甲壳母巢",
+      "weight": 1.0,
+      "buffs": [
+        {
+          "id": "carapace_shell",
+          "name": "硬壳增生（护甲、韧性与生命提升）",
+          "min_tier": 1,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "minecraft:generic.armor",
+              "amount": 6.0,
+              "operation": 0
+            },
+            {
+              "attribute": "minecraft:generic.armor_toughness",
+              "amount": 3.0,
+              "operation": 0
+            },
+            {
+              "attribute": "minecraft:generic.max_health",
+              "amount": 0.2,
+              "operation": 2
+            }
+          ],
+          "cost_item": "minecraft:amethyst_shard",
+          "cost_count": 4
+        },
+        {
+          "id": "carapace_regen",
+          "name": "母巢再生（抗性提升与生命恢复）",
+          "min_tier": 2,
+          "target": "whitelisted",
+          "effects": [
+            {
+              "effect": "minecraft:resistance",
+              "duration": 180,
+              "amplifier": 0
+            },
+            {
+              "effect": "minecraft:regeneration",
+              "duration": 180,
+              "amplifier": 1
+            }
+          ],
+          "grant_tags": [
+            "civil_adventure:fungal_carapace"
+          ],
+          "cost_item": "minecraft:amethyst_shard",
+          "cost_count": 8
+        }
+      ],
+      "events": [
+        "civil_adventure:fungal_hive_eruption"
+      ]
+    }
+  ],
+  "town_score_triggers": [
+    {
+      "entity": "minecraft:villager",
+      "op": "+",
+      "value": 80.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "minecraft:iron_golem",
+      "op": "+",
+      "value": 140.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "minecraft:player",
+      "op": "+",
+      "value": 180.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "spore:mound",
+      "op": "-",
+      "value": 120.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "spore:hivetumor",
+      "op": "-",
+      "value": 150.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "spore:sieger",
+      "op": "-",
+      "value": 200.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "spore:brute",
+      "op": "-",
+      "value": 60.0,
+      "radius": 128.0
+    }
+  ],
+  "town_notifications": {
+    "api_structure": {
+      "title": "§5【菌巢节点落成】{town_name}",
+      "subtitle": "§d孢子结构已扎根成形 · 演化方向：{direction}",
+      "color": "#7B1FA2",
+      "sound": "minecraft:entity.wither.spawn",
+      "duration_ticks": 120
+    },
+    "natural_structure": {
+      "title": "§5【发现感染母巢】{town_name}",
+      "subtitle": "§d侦测到高危真菌据点 · 演化方向：{direction}",
+      "color": "#7B1FA2",
+      "sound": "minecraft:entity.wither.ambient",
+      "duration_ticks": 100
+    },
+    "direct_api": {
+      "title": "§4【心智母巢苏醒】{town_name}",
+      "subtitle": "§d菌巢意志已锚定此地 · 演化方向：{direction}",
+      "color": "#9C27B0",
+      "sound": "minecraft:entity.wither.spawn",
+      "duration_ticks": 120
+    },
+    "collapsed": {
+      "title": "§a【感染母巢瓦解】{town_name}",
+      "subtitle": "§7所有核心菌巢锚点已被清除，该据点失去活性",
+      "color": "#4CAF50",
+      "sound": "minecraft:ui.toast.challenge_complete",
+      "duration_ticks": 100
+    }
   }
 }
