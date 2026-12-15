@@ -152,28 +152,76 @@
         entity.getPersistentData().putBoolean("protoDay10", true);
         lvl.addFreshEntity(entity);
 
-        // 同步在心智苏醒处确立独立敌对城镇，并将 spore:proto 绑定为实体核心锚点（击杀即坍塌）
-        try {
-            var town = AdventureAPI.createHostileTown(
-                lvl,
-                new BlockPos(tx, ty, tz),
-                new ResourceLocation("civil_adventure", "fungal"),
-                "心智母巢",
-                1200.0,
-                "hive_carapace",
-                false
-            );
-            if (town != null) {
-                AdventureAPI.addTownAnchor(lvl, town.id(), TownAnchor.entity(entity.getUUID(), new BlockPos(tx, ty, tz), "proto_core"));
-            }
-        } catch (townErr) {
-            console.warn("[第10天事件] 绑定心智母巢城镇锚点失败: " + townErr);
-        }
-
         protoWasAlive = true;
         console.log("[第10天事件] 在真菌领地 (" + tx + ", " + ty + ", " + tz + ") 唤醒 1 只 spore:proto");
         return 1;
     }
+
+
+    // ==================== 任意途径生成 spore:proto 时自动确立心智母巢据点 ====================
+    function ensureProtoHostileTown(entity) {
+        if (!entity || !entity.isAlive()) return;
+        var pdata = entity.getPersistentData();
+        if (pdata.getBoolean("ca_town_bound")) return;
+
+        var lvl = entity.level;
+        if (!lvl || lvl.isClientSide()) return;
+        var rawLevel = lvl.minecraftLevel || lvl;
+        var pos = entity.blockPosition();
+        var fungalId = new ResourceLocation("civil_adventure", "fungal");
+
+        try {
+            // 若当前位置尚未被真菌派系统治（如边缘/荒野/文明区交界），先补充一个小型真菌领地核心以压制文礼驱赶
+            if (!AdventureAPI.isFactionDominant(rawLevel, pos, "civil_adventure:fungal")) {
+                var cx = pos.getX() >> 4;
+                var cz = pos.getZ() >> 4;
+                AdventureAPI.createTown(rawLevel, pos, fungalId, "ProtoCore_" + cx + "_" + cz, 2, 200.0);
+            }
+
+            // 查找 64 格内是否已有真菌敌对城镇；有则追加锚点，无则确立新的“心智母巢”
+            var nearbyTown = AdventureAPI.getHostileTownAt(rawLevel, pos);
+            var targetTown = null;
+            if (nearbyTown != null && String(nearbyTown.factionId()) === "civil_adventure:fungal" &&
+                nearbyTown.epicenter().distSqr(pos) <= 64.0 * 64.0) {
+                targetTown = nearbyTown;
+            }
+
+            if (targetTown == null) {
+                targetTown = AdventureAPI.createHostileTown(
+                    rawLevel,
+                    pos,
+                    fungalId,
+                    "心智母巢",
+                    1200.0,
+                    "hive_carapace",
+                    false
+                );
+            }
+
+            if (targetTown != null) {
+                var alreadyAnchored = false;
+                var anchors = targetTown.anchors();
+                for (var i = 0; i < anchors.size(); i++) {
+                    var a = anchors.get(i);
+                    if (a.entityUuid() != null && a.entityUuid().equals(entity.getUUID())) {
+                        alreadyAnchored = true;
+                        break;
+                    }
+                }
+                if (!alreadyAnchored) {
+                    AdventureAPI.addTownAnchor(rawLevel, targetTown.id(), TownAnchor.entity(entity.getUUID(), pos, "proto_core"));
+                }
+                pdata.putBoolean("ca_town_bound", true);
+            }
+        } catch (err) {
+            console.warn("[心智据点] 绑定 spore:proto 据点锚点失败: " + err);
+        }
+    }
+
+    EntityEvents.spawned("spore:proto", function(event) {
+        if (!event.entity || event.level.isClientSide()) return;
+        ensureProtoHostileTown(event.entity);
+    });
 
     function hasAliveProto(ow) {
         var entities = ow.getEntities();
