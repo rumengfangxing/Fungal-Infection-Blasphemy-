@@ -5,7 +5,7 @@
     "item": "goety:slimy_focus"
   },
   "craftType": "adept_nether",
-  "research": "elemental_magic",
+  "research": "elemental_creation",
   "soulCost": 1,
   "duration": 10,
   "ingredients": [

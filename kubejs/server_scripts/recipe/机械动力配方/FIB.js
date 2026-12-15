@@ -4,10 +4,10 @@ ServerEvents.recipes(event =>{
 //压块
 //杂质气体压制液化
 create.compacting(
-  [Fluid.of('liquid_ammonia',50),
+  [Fluid.of('fib:liquid_ammonia',50),
    Fluid.of('createdieselgenerators:biodiesel',500),
    Fluid.water(250)],
-   Fluid.of('magazine_gas',500))
+   Fluid.of('fib:magazine_gas',500))
 //凝固汽油块
 create.compacting(
   Item.of('fib:napalm_lump',4),

@@ -7,7 +7,7 @@
   "craftType": "forge",
   "soulCost": 1,
   "duration": 10,
-  "research": "terminus",
+  "research": "forging_arts",
   "ingredients": [
     {
       "tag": "forge:obsidian"

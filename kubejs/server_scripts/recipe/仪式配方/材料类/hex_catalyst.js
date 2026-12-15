@@ -3,7 +3,7 @@ ServerEvents.recipes(event => {
         "type": "goety:ritual",
         "ritual_type": "goety:craft",
         "activation_item": {
-            "item": "goety:philosophers_stone"
+            "item": "goety:totem_of_souls"
         },
         "craftType": "magic",
         "research": "advanced_soul_knowledge",

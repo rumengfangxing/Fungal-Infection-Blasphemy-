@@ -77,7 +77,7 @@ ServerEvents.recipes(event => {
     // 6. 进阶灵魂知识（前置 soul_research）
     researchRitual('fib:advanced_soul_knowledge_scroll', { "item": "fib:soul_research_scroll" }, 'soul_research', 16, 40, [
         { "item": "goety:ectoplasm" },
-        { "item": "fib:hex_essence" },
+        { "item": "goety:cursed_ingot" },
         { "item": "minecraft:soul_lantern" },
         { "item": "minecraft:gold_ingot" }
     ])
