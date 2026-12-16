@@ -199,17 +199,21 @@
             }
 
             if (targetTown != null) {
+                var rawUuid = entity.uuid;
+                var entityUuid = rawUuid != null
+                    ? (typeof rawUuid === "string" ? UUID.fromString(rawUuid) : rawUuid)
+                    : UUID.fromString(String(entity.getStringUUID()));
                 var alreadyAnchored = false;
                 var anchors = targetTown.anchors();
                 for (var i = 0; i < anchors.size(); i++) {
                     var a = anchors.get(i);
-                    if (a.entityUuid() != null && a.entityUuid().equals(entity.getUUID())) {
+                    if (a.entityUuid() != null && a.entityUuid().equals(entityUuid)) {
                         alreadyAnchored = true;
                         break;
                     }
                 }
                 if (!alreadyAnchored) {
-                    AdventureAPI.addTownAnchor(rawLevel, targetTown.id(), TownAnchor.entity(entity.getUUID(), pos, "proto_core"));
+                    AdventureAPI.addTownAnchor(rawLevel, targetTown.id(), TownAnchor.entity(entityUuid, pos, "proto_core"));
                 }
                 pdata.putBoolean("ca_town_bound", true);
             }
