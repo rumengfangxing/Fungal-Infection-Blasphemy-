@@ -4,15 +4,12 @@
 	loot_size: 1
 	order_index: 6
 	rewards: [
-		{ item: "lightmanscurrency:coin_gold", weight: 30.0f }
-		{ count: 4, item: "lightmanscurrency:coin_gold", weight: 90.0f }
-		{ item: "lightmanscurrency:coin_emerald", weight: 10.0f }
-		{ count: 4, item: "lightmanscurrency:coin_emerald", weight: 8.0f }
-		{ item: "lightmanscurrency:coin_diamond", weight: 6.0f }
-		{ count: 4, item: "lightmanscurrency:coin_diamond", weight: 4.0f }
-		{ item: "lightmanscurrency:coin_netherite", weight: 2.0f }
-		{ item: "lightmanscurrency:coin_iron", weight: 30.0f }
-		{ count: 4, item: "lightmanscurrency:coin_iron", weight: 45.0f }
+		{ count: 4, item: "lightmanscurrency:coin_copper", weight: 30.0f }
+		{ item: "lightmanscurrency:coin_iron", weight: 45.0f }
+		{ count: 3, item: "lightmanscurrency:coin_iron", weight: 50.0f }
+		{ item: "lightmanscurrency:coin_gold", weight: 35.0f }
+		{ count: 2, item: "lightmanscurrency:coin_gold", weight: 20.0f }
+		{ item: "lightmanscurrency:coin_emerald", weight: 4.0f }
 	]
 	title: "随机钱币奖励"
 }

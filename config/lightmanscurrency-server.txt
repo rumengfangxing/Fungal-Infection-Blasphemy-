@@ -237,7 +237,7 @@
 	#Rate of 0.01 is equal to a 1% interest rate.
 	#Range: 0.0 -> 1.0
 	#Default: 0.0
-	interest=0.05
+	interest=0.01
 	#Whether interest applied to small amounts of money are guaranteed to give at least *some* money as long as there's money in the account.
 	#Example 1% interest applied to a bank account with only 1 copper coin will always give *at least* 1 copper coin.
 	#Default: true
@@ -262,7 +262,7 @@
 	#Example:
 	#Adding "coin;1-lightmanscurrency:coin_netherite" to this list will make it so that players will get no more than 1 netherite coin worth of interest even if they would normally get more.
 	#See the wiki for Money Value format: https://github.com/Lightman314/LightmansCurrency/wiki/Money-Value-Arguments
-	interestUpperLimits=[]
+	interestUpperLimits=["coin;1-lightmanscurrency:coin_emerald"]
 	#A list of Money Value unique ids that should not have interest applied to them.
 	#Example:
 	#Adding "lightmanscurrency:coins!chocolate_coins" will prevent chocolate coins from geting interest,
