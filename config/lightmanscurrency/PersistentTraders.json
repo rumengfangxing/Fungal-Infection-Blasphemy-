@@ -1750,23 +1750,6 @@
             "Value": [
               {
                 "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 1
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          },
-          "SellItem": {
-            "ID": "relics:solid_snowball",
-            "Count": 1
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
                 "Amount": 3
               }
             ],
@@ -1928,23 +1911,6 @@
           },
           "SellItem": {
             "ID": "relics:ice_breaker",
-            "Count": 1
-          }
-        },
-        {
-          "TradeType": "SALE",
-          "Price": {
-            "Value": [
-              {
-                "Coin": "lightmanscurrency:coin_gold",
-                "Amount": 4
-              }
-            ],
-            "Chain": "main",
-            "type": "lightmanscurrency:coins"
-          },
-          "SellItem": {
-            "ID": "relics:wool_mitten",
             "Count": 1
           }
         },
