@@ -223,7 +223,7 @@
     B:NefariousIngotEnabled=true
 
     # Whether or not Non-Euclidean Cube should be enabled. [default: true, synchronized: yes]
-    B:NonEuclideanCubeEnabled=true
+    B:NonEuclideanCubeEnabled=false
 
     # Whether or not Pact of Infinite Avarice should be enabled. [default: true, synchronized: yes]
     B:PactofInfiniteAvariceEnabled=true

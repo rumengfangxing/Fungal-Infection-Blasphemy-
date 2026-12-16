@@ -1,7 +1,10 @@
 // ============ 神秘遗物 / 附属：按卷轴主题归类的 Goety 仪式重铸 ============
 // 原则：
 //   - 原版仅靠工作台即可白嫖的高阶遗物/神器，移除原工作台配方并迁入对应卷轴的 Goety 仪式；
-//   - 保留物品原本的核心合成素材，按主题分配至 8 张对应卷轴，避免全堆在单一卷轴上。
+//   - 保留物品原本的核心合成素材，按主题与进度分层分配至对应卷轴：
+//     · 极恶 (absolute_evil) 定位为末地前七咒/神秘遗物；
+//     · 星辰 (stars) 定位为末地阶段（含非欧立方延后仪式）；
+//     · 天启 (apocalypse) 定位为末地后/深渊之心终局神器。
 
 ServerEvents.recipes(event => {
     function moveToRitual(resultId, activationItem, craftType, researchId, soulCost, duration, ingredients) {
@@ -43,7 +46,7 @@ ServerEvents.recipes(event => {
     ])
 
     // -------------------------------------------------------------------------
-    // 2. 星辰 (stars) —— 星辰、高天与鞘翅
+    // 2. 星辰 (stars) —— 末地阶段：星辰、高天、鞘翅与非欧立方
     // -------------------------------------------------------------------------
     moveToRitual('enigmaticaddons:astral_spear', 'enigmaticlegacy:etherium_sword', 'star', 'stars', 1200, 15, [
         'enigmaticlegacy:astral_dust', 'enigmaticlegacy:astral_dust', 'enigmaticlegacy:ender_rod', 'minecraft:dragon_breath'
@@ -55,9 +58,16 @@ ServerEvents.recipes(event => {
     moveToRitual('enigmaticlegacy:fabulous_scroll', 'enigmaticlegacy:heaven_scroll', 'star', 'stars', 1500, 15, [
         'enigmaticlegacy:etherium_ingot', 'enigmaticlegacy:astral_dust', 'minecraft:dragon_breath', 'minecraft:elytra'
     ])
+    // 非欧立方：原版工作台隐藏配方已由 enigmaticlegacy-common.omniconf (NonEuclideanCubeEnabled=false) 禁用，
+    // 延后至末地阶段星辰仪式，以源初立方（需集齐术石+大地之心）为激活物。
+    moveToRitual('enigmaticlegacy:the_cube', 'enigmaticaddons:primeval_cube', 'star', 'stars', 2000, 18, [
+        'enigmaticlegacy:cosmic_heart', 'enigmaticlegacy:etherium_ingot',
+        'enigmaticlegacy:astral_dust', 'minecraft:dragon_breath',
+        'goety:philosophers_stone', 'fib:hex_catalyst'
+    ])
 
     // -------------------------------------------------------------------------
-    // 3. 极恶 (absolute_evil) —— 七咒、深渊与邪恶契约
+    // 3. 极恶 (absolute_evil) —— 末地前七咒与神秘遗物核心
     // -------------------------------------------------------------------------
     moveToRitual('enigmaticaddons:evil_dagger', 'enigmaticlegacy:ender_rod', 'magic', 'absolute_evil', 800, 12, [
         'enigmaticlegacy:evil_ingot', 'enigmaticlegacy:evil_ingot', 'enigmaticlegacy:evil_essence'
@@ -65,16 +75,8 @@ ServerEvents.recipes(event => {
     moveToRitual('enigmaticaddons:disaster_sword', 'minecraft:netherite_sword', 'magic', 'absolute_evil', 1000, 12, [
         'minecraft:netherite_ingot', 'minecraft:totem_of_undying', 'enigmaticlegacy:evil_essence'
     ])
-    moveToRitual('enigmaticlegacy:desolation_ring', 'enigmaticlegacy:golden_ring', 'magic', 'absolute_evil', 2000, 15, [
-        'enigmaticlegacy:cosmic_heart', 'enigmaticlegacy:abyssal_heart',
-        'enigmaticlegacy:evil_essence', 'enigmaticlegacy:void_pearl', 'minecraft:netherite_ingot'
-    ])
     moveToRitual('enigmaticlegacy:cursed_scroll', 'enigmaticlegacy:darkest_scroll', 'magic', 'absolute_evil', 600, 10, [
         'enigmaticlegacy:twisted_heart', 'minecraft:phantom_membrane', 'minecraft:enchanted_book', 'minecraft:redstone'
-    ])
-    moveToRitual('enigmaticaddons:chaos_elytra', 'minecraft:elytra', 'magic', 'absolute_evil', 2500, 18, [
-        'enigmaticlegacy:cosmic_heart', 'enigmaticlegacy:abyssal_heart',
-        'enigmaticlegacy:evil_ingot', 'enigmaticlegacy:evil_essence', 'enigmaticlegacy:void_pearl'
     ])
 
     // -------------------------------------------------------------------------
@@ -113,5 +115,25 @@ ServerEvents.recipes(event => {
     // -------------------------------------------------------------------------
     moveToRitual('enigmaticlegacy:enchanter_pearl', 'minecraft:ender_pearl', 'magic', 'advanced_soul_knowledge', 300, 8, [
         'enigmaticlegacy:evil_essence', 'minecraft:crying_obsidian', 'minecraft:emerald', 'minecraft:blaze_powder'
+    ])
+
+    // -------------------------------------------------------------------------
+    // 9. 天启 (apocalypse) —— 末地后深渊之心终局神器
+    // -------------------------------------------------------------------------
+    moveToRitual('enigmaticlegacy:desolation_ring', 'enigmaticlegacy:golden_ring', 'star', 'apocalypse', 2000, 15, [
+        'enigmaticlegacy:cosmic_heart', 'enigmaticlegacy:abyssal_heart',
+        'enigmaticlegacy:evil_essence', 'enigmaticlegacy:void_pearl', 'minecraft:netherite_ingot'
+    ])
+    moveToRitual('enigmaticaddons:chaos_elytra', 'minecraft:elytra', 'star', 'apocalypse', 2500, 18, [
+        'enigmaticlegacy:cosmic_heart', 'enigmaticlegacy:abyssal_heart',
+        'enigmaticlegacy:evil_ingot', 'enigmaticlegacy:evil_essence', 'enigmaticlegacy:void_pearl'
+    ])
+    moveToRitual('enigmaticlegacy:the_infinitum', 'enigmaticlegacy:the_twist', 'star', 'apocalypse', 2500, 18, [
+        'enigmaticlegacy:abyssal_heart', 'enigmaticlegacy:cosmic_heart',
+        'enigmaticlegacy:enchanter_pearl', 'enigmaticlegacy:evil_essence', 'minecraft:netherite_ingot'
+    ])
+    moveToRitual('enigmaticlegacy:eldritch_pan', 'enigmaticlegacy:ender_rod', 'star', 'apocalypse', 2000, 15, [
+        'enigmaticlegacy:abyssal_heart', 'enigmaticlegacy:evil_ingot',
+        'enigmaticlegacy:evil_essence', 'enigmaticlegacy:void_stone', 'minecraft:ghast_tear'
     ])
 })

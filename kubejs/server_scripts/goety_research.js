@@ -136,7 +136,7 @@ GoetyEvents.registerResearch(event => {
         research.setScroll('fib:absolute_evil_scroll')
         research.setDisplayName('极恶')
         research.setConsumeScroll(CONSUME_RARE_SCROLLS)
-        research.setPrerequisites(['purgatory', 'consciousness_takeover'])
+        research.setPrerequisites(['advanced_soul_knowledge'])
     })
 
     event.create('stars', research => {
