@@ -1,0 +1,88 @@
+{
+  "size": "large",
+  "color": "#0f766e",
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "minecraft:enderman",
+          "count": 6
+        },
+        {
+          "entity": "goety:skull_lord",
+          "count": 1
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.6
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 600
+        }
+      ],
+      "max_wave_time": 2400,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        {
+          "entity": "minecraft:warden",
+          "count": 1
+        },
+        {
+          "entity": "goety:ender_keeper",
+          "count": 1
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.4
+        },
+        {
+          "attribute": "generic.attack_damage",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.25
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "item": "morerelics:converging_orb",
+            "count": 1
+          }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "item": "relics:relic_experience_bottle",
+            "count": 10
+          }
+        },
+        {
+          "type": "gateways:experience",
+          "experience": 2200
+        }
+      ],
+      "max_wave_time": 4800,
+      "setup_time": 140
+    }
+  ],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 4,
+      "fire": false,
+      "block_damage": false
+    }
+  ],
+  "spawn_algorithm": "gateways:inward_spiral"
+}

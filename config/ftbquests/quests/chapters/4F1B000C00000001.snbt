@@ -1,0 +1,222 @@
+{
+	autofocus_id: "4F1B0C1000000001"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4F1B000C00000001"
+	group: "21B93F40B013EE45"
+	icon: "morerelics:made_in_heaven"
+	id: "4F1B000C00000001"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&6[奇物饰品获取体系总览]&r"
+				"为平衡 Relics 升级成长与 MoreRelics 义体/进化体系，全包饰品已按满级上限拆分为四大获取渠道："
+				""
+				"1. &a【T2-T3】奇物饰品交易所（Lightman 终端）&r：收录 28 件满级不破平衡的生活、开采与轻机动饰品。"
+				"2. &b地下营地与宝箱怪惊喜&r：结构箱子自然刷屏已关闭，但保留地下营地与宝箱怪，前期探矿仍有机会开出惊喜。"
+				"3. &dGoety 主题仪式与献祭&r：65 件战斗、保命与义体饰品接入对应卷轴，需在&e高空/雷暴/寒霜/夜晚/末地&r祭坛打造，部分需&c献祭指定生物&r。"
+				"4. &c终局永恒之门试炼（B3）&r：四大毕业级饰品/进化胚子需通过星辰仪式直召试炼门击败波次后掉落。"
+				""
+				"{"text":"🔗 查看《百科 · 仪式与卷轴》","color":"aqua","underlined":true,"clickEvent":{"action":"change_page","value":"4F1B000800000001"},"hoverEvent":{"action":"show_text","contents":"点击跳转至：百科 · 仪式与卷轴"}}"
+			]
+			icon: "artifacts:power_glove"
+			id: "4F1B0C1000000001"
+			shape: "rsquare"
+			size: 1.3d
+			subtitle: "商店 · 宝箱怪 · 祭坛献祭 · 试炼之门"
+			tasks: [{
+				id: "4F1B0C1100000001"
+				title: "查阅获取体系总览"
+				type: "checkmark"
+			}]
+			title: "总览 · 奇物饰品重塑指南"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4F1B0C1000000001"]
+			description: [
+				"&e[Lightman 常驻商店 · 28 件]&r"
+				"前往随身终端或贸易站搜索 &a【T2-T3】奇物饰品交易所&r 即可直接购买："
+				""
+				"• &aA1 基础生活/探索（5 铁币 – 2 金币）&r：钓鱼佬帽、通气管、脚蹼、下沉护符、雪地鞋、水上漂鞋、生长之靴、夜视仪、金钩手、马笛、深海靴、两栖靴、溜冰鞋、冰固雪球。"
+				"• &bA2 实用工具/机动（3 金币 – 1 绿宝石币）&r：洋葱指环、冶矿手套、强力磁铁、掘地之爪、塑料/新型饮水帽、牢固鞋钉、跃兔鞋、轮滑靴、破冰靴、羊毛手套、弹射按钮、引力行者、枯竭线轴。"
+			]
+			icon: "lightmanscurrency:coin_gold"
+			id: "4F1B0C1000000002"
+			shape: "circle"
+			subtitle: "生活探索与轻机动直购"
+			tasks: [{
+				id: "4F1B0C1100000002"
+				title: "查阅商店池"
+				type: "checkmark"
+			}]
+			title: "商店池 · 28 件常驻奇物"
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4F1B0C1000000001"]
+			description: [
+				"&d[Goety 特色祭坛与生物献祭]&r"
+				"以下饰品需对应卷轴与特定环境祭坛/生物献祭（完整配方请用 JEI/EMI 查产物）："
+				""
+				"• &b天象与地形祭坛&r：&esky 高空&r（云朵瓶、氦气火烈鸟、雨伞、助推器）；&estorm 雷暴&r（雷击吊坠、水母项链）；&efrost 寒霜&r（溺尸腰带、蝾螈玉膏）；&enecroturgy 夜晚亡灵&r（隐身围巾、午夜斗篷、暗影飞刃、吸血手套）；&edeep 深暗&r（思乡花）；&eend 末地&r（末影之手、控颂器、空间传送器）。"
+				"• &c生物献祭仪式&r：猫咪拖鞋（&f猫&r）、村民草帽（&f村民&r）、持久牛肉（&f牛&r）、无限火腿（&f猪&r）、蝾螈玉膏（&f美西螈&r）、牛仔帽（&f马&r）、吸血手套（&f蝙蝠&r）、重锤护手（&f劫掠兽&r）、传说之冠（&f猪灵蛮兵&r）。"
+			]
+			icon: "goety:dark_altar"
+			id: "4F1B0C1000000003"
+			shape: "circle"
+			subtitle: "环境祭坛 × 跨模组材料 × 献祭"
+			tasks: [{
+				id: "4F1B0C1100000003"
+				title: "查阅仪式与献祭机制"
+				type: "checkmark"
+			}]
+			title: "仪式池 · 65 件主题配方"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4F1B0C1000000001"]
+			description: [
+				"&6[跨模组联动与高危提示]&r"
+				"• &e跨模组组装&r：赛博义体（仿生眼/生物关节/脊骨X/热震核心）需&6机械动力电容/马达 + 孢子电路板 + 血肉组织 + 传说生存吗啡&r；狂怒/烈火系接入&c辣条工艺&r高阶辣条；神圣吊坠/强力手套/蝾螈玉膏联动&b薪火化阳&r掉落。"
+				"• &c重要防坑提醒&r：&e思乡花（Homesick）&r放在背包里不佩戴会持续掉耐久直到彻底销毁！不想进化时请存箱子，佩戴时注意 -60% 最大生命上限的减益。"
+			]
+			icon: "morerelics:vertebrax"
+			id: "4F1B0C1000000004"
+			shape: "circle"
+			subtitle: "机械 × 孢子 × 血肉 × 辣条 × 薪火"
+			tasks: [{
+				id: "4F1B0C1100000004"
+				title: "查阅联动与避坑指南"
+				type: "checkmark"
+			}]
+			title: "联动 · 义体拼装与防坑提示"
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4F1B0C1000000003"]
+			description: [
+				"&c[B3 终局永恒之门 · 灾厄暴君处刑场]&r"
+				"研究前置：&c启示录（apocalypse）&r | 祭坛：&e星辰（star）&r"
+				"仪式完成将直接在祭坛上方开启传送门实体（无需珍珠右键），击败 2 波灾厄精英、劫掠兽与猪灵蛮兵。"
+				""
+				"• &6通关必掉&r：&c暴君面具&r + 大量遗物经验瓶"
+				"• &d进化条件&r：佩戴暴君面具（全属性 -20% 负重下）累计&e移动 15,000 格 + 击杀 300 生物 + 放置 1,200 方块&r → 进化为 &c绯红之王&r（处决 + 10 秒时空回溯）。"
+			]
+			icon: "morerelics:tyrant_mask"
+			id: "4F1B0C2000000001"
+			shape: "hexagon"
+			size: 1.15d
+			subtitle: "掉落：暴君面具 → 绯红之王"
+			tasks: [{
+				id: "4F1B0C2100000001"
+				item: "morerelics:tyrant_mask"
+				type: "item"
+			}]
+			title: "试炼门 · 灾厄暴君处刑场"
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4F1B0C1000000003"]
+			description: [
+				"&3[B3 终局永恒之门 · 深渊坍缩试炼]&r"
+				"研究前置：&c启示录（apocalypse）&r | 祭坛：&e星辰（star）&r"
+				"尾波包含&3监守者&r与&5末影守卫&r，击败后掉落核心胚子。"
+				""
+				"• &6通关必掉&r：&3聚变宝珠&r + 大量遗物经验瓶"
+				"• &d进化条件&r：佩戴聚变宝珠累计&e承受 400 点伤害&r激活终极试炼，随后&e承受一次监守者的音波攻击&r → 坍缩进化为 &3奇迹于你&r（全伤反弹 + 主动无敌）。"
+			]
+			icon: "morerelics:converging_orb"
+			id: "4F1B0C2000000002"
+			shape: "hexagon"
+			size: 1.15d
+			subtitle: "掉落：聚变宝珠 → 奇迹于你"
+			tasks: [{
+				id: "4F1B0C2100000002"
+				item: "morerelics:converging_orb"
+				type: "item"
+			}]
+			title: "试炼门 · 深渊坍缩试炼"
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4F1B0C1000000003"]
+			description: [
+				"&e[B3 终局永恒之门 · 星界升天之阶]&r"
+				"研究前置：&c启示录（apocalypse）&r | 祭坛：&e星辰（star）&r"
+				"击败炼狱火灵、潜影贝、末影守卫与恶魂精英波次。"
+				""
+				"• &6通关必掉&r：&e沉眠护符&r + 大量遗物经验瓶"
+				"• &d两段进化链&r："
+				"  1. 沉眠护符升至 &eLv10&r 后，主手吸收 &f2 颗下界之星&r → 进化为 &b低语护符&r。"
+				"  2. 佩戴低语护符前往其低语提示的&e主世界高空坐标（Y 300+）&r触发升天仪式 → 进化为毕业神器 &6天堂制造&r。"
+			]
+			icon: "morerelics:slumbering_amulet"
+			id: "4F1B0C2000000003"
+			shape: "hexagon"
+			size: 1.15d
+			subtitle: "掉落：沉眠护符 → 天堂制造"
+			tasks: [{
+				id: "4F1B0C2100000003"
+				item: "morerelics:slumbering_amulet"
+				type: "item"
+			}]
+			title: "试炼门 · 星界升天之阶"
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4F1B0C1000000003"]
+			description: [
+				"&4[B3 终局永恒之门 · 血肉角斗场]&r"
+				"研究前置：&e繁星（stars）&r | 祭坛：&e星辰（star）&r"
+				"击败巢母、凋灵与猪灵蛮兵组成的硬核混编波次。"
+				""
+				"• &6通关必掉&r：&6皮革腰带&r + 大量遗物经验瓶"
+				"• &a核心价值&r：直接提供大量&e额外护符饰品槽位&r，并使全身护符共享额外经验成长，是后期多饰品构筑的核心基石。"
+			]
+			icon: "relics:leather_belt"
+			id: "4F1B0C2000000004"
+			shape: "hexagon"
+			size: 1.15d
+			subtitle: "掉落：皮革腰带（多护符槽核心）"
+			tasks: [{
+				id: "4F1B0C2100000004"
+				item: "relics:leather_belt"
+				type: "item"
+			}]
+			title: "试炼门 · 血肉角斗场"
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4F1B0C1000000002", "4F1B0C1000000003"]
+			description: [
+				"&b[另外两条快捷进化链]&r"
+				"1. &e枯竭线轴（商店 A2 购得） → 织者线轴&r：佩戴时主手依次持有并消耗 &f300 根线&r 与 &d1 瓶生命恢复药水&r即可觉醒。"
+				"2. &d思乡花（B2 深暗仪式） → 归乡花&r：佩戴状态下造访其内置 &a5 个目标主世界生物群系&r后进化（进化后提供 &e36 格灵魂储物袋 + 死亡保留全部饰品 + 双维度传送锚点&r）。"
+			]
+			icon: "morerelics:weavers_spool"
+			id: "4F1B0C2000000005"
+			shape: "diamond"
+			subtitle: "织者线轴 & 归乡花觉醒指南"
+			tasks: [{
+				id: "4F1B0C2100000005"
+				title: "查阅进化条件"
+				type: "checkmark"
+			}]
+			title: "进化 · 丝绸线轴与归乡之花"
+			x: 0.0d
+			y: 2.3d
+		}
+	]
+	title: "图鉴 · 奇物饰品与试炼之门"
+}

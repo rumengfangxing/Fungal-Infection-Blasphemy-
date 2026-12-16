@@ -1,0 +1,92 @@
+{
+  "size": "large",
+  "color": "#facc15",
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "minecraft:blaze",
+          "count": 6
+        },
+        {
+          "entity": "goety:inferno",
+          "count": 2
+        },
+        {
+          "entity": "minecraft:shulker",
+          "count": 4
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.65
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 700
+        }
+      ],
+      "max_wave_time": 2800,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        {
+          "entity": "goety:ender_keeper",
+          "count": 2
+        },
+        {
+          "entity": "goety:malghast",
+          "count": 2
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.85
+        },
+        {
+          "attribute": "generic.attack_damage",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.45
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "item": "morerelics:slumbering_amulet",
+            "count": 1
+          }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "item": "relics:relic_experience_bottle",
+            "count": 10
+          }
+        },
+        {
+          "type": "gateways:experience",
+          "experience": 2200
+        }
+      ],
+      "max_wave_time": 4800,
+      "setup_time": 140
+    }
+  ],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 4,
+      "fire": false,
+      "block_damage": false
+    }
+  ],
+  "spawn_algorithm": "gateways:inward_spiral"
+}

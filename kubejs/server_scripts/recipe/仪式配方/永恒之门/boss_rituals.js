@@ -36,6 +36,71 @@
                 'minecraft:crying_obsidian',
                 'goety:magic_emerald'
             ]
+        },
+        // --- 终局 B3 饰品专属试炼之门 ---
+        {
+            category: 'relic',
+            name: 'tyrant_colosseum',
+            craftType: 'star',
+            research: 'apocalypse',
+            soulCost: 1200,
+            duration: 20,
+            yOffset: 1.5,
+            activation: 'enigmaticlegacy:abyssal_heart',
+            ingredients: [
+                'minecraft:nether_star',
+                'enigmaticlegacy:evil_ingot',
+                'enigmaticlegacy:evil_essence',
+                'minecraft:crying_obsidian'
+            ]
+        },
+        {
+            category: 'relic',
+            name: 'abyss_collapse',
+            craftType: 'star',
+            research: 'apocalypse',
+            soulCost: 1200,
+            duration: 20,
+            yOffset: 1.5,
+            activation: 'minecraft:echo_shard',
+            ingredients: [
+                'minecraft:nether_star',
+                'enigmaticlegacy:void_pearl',
+                'enigmaticlegacy:abyssal_heart',
+                'minecraft:sculk_catalyst'
+            ]
+        },
+        {
+            category: 'relic',
+            name: 'astral_ascension',
+            craftType: 'star',
+            research: 'apocalypse',
+            soulCost: 1200,
+            duration: 20,
+            yOffset: 1.5,
+            activation: 'enigmaticlegacy:cosmic_heart',
+            ingredients: [
+                'minecraft:nether_star',
+                'enigmaticlegacy:astral_dust',
+                'minecraft:dragon_breath',
+                'enigmaticlegacy:angel_blessing'
+            ]
+        },
+        {
+            category: 'relic',
+            name: 'flesh_arena',
+            craftType: 'star',
+            research: 'stars',
+            soulCost: 1000,
+            duration: 20,
+            yOffset: 1.5,
+            activation: 'minecraft:nether_star',
+            ingredients: [
+                'minecraft:leather',
+                'minecraft:netherite_ingot',
+                'enigmaticlegacy:astral_dust',
+                'biomancy:living_flesh'
+            ]
         }
     ];
 

@@ -1,0 +1,92 @@
+{
+  "size": "large",
+  "color": "#dc2626",
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "minecraft:pillager",
+          "count": 6
+        },
+        {
+          "entity": "minecraft:vindicator",
+          "count": 4
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.5
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 500
+        }
+      ],
+      "max_wave_time": 2400,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        {
+          "entity": "minecraft:evoker",
+          "count": 3
+        },
+        {
+          "entity": "minecraft:ravager",
+          "count": 2
+        },
+        {
+          "entity": "minecraft:piglin_brute",
+          "count": 3
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.8
+        },
+        {
+          "attribute": "generic.attack_damage",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "item": "morerelics:tyrant_mask",
+            "count": 1
+          }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "item": "relics:relic_experience_bottle",
+            "count": 8
+          }
+        },
+        {
+          "type": "gateways:experience",
+          "experience": 1600
+        }
+      ],
+      "max_wave_time": 4200,
+      "setup_time": 120
+    }
+  ],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 4,
+      "fire": false,
+      "block_damage": false
+    }
+  ],
+  "spawn_algorithm": "gateways:inward_spiral"
+}

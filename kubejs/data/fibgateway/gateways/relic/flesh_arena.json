@@ -1,0 +1,92 @@
+{
+  "size": "large",
+  "color": "#be123c",
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "goety:brood_mother",
+          "count": 2
+        },
+        {
+          "entity": "goety:bone_spider",
+          "count": 6
+        },
+        {
+          "entity": "minecraft:wither_skeleton",
+          "count": 5
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.6
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 600
+        }
+      ],
+      "max_wave_time": 2600,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        {
+          "entity": "minecraft:wither",
+          "count": 1
+        },
+        {
+          "entity": "minecraft:piglin_brute",
+          "count": 4
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.5
+        },
+        {
+          "attribute": "generic.armor",
+          "operation": "ADDITION",
+          "value": 4.0
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "item": "relics:leather_belt",
+            "count": 1
+          }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "item": "relics:relic_experience_bottle",
+            "count": 8
+          }
+        },
+        {
+          "type": "gateways:experience",
+          "experience": 1800
+        }
+      ],
+      "max_wave_time": 4200,
+      "setup_time": 120
+    }
+  ],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 4,
+      "fire": false,
+      "block_damage": false
+    }
+  ],
+  "spawn_algorithm": "gateways:inward_spiral"
+}
