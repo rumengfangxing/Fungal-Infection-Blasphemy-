@@ -465,23 +465,23 @@
 
 [diagnostics]
 	#收集 /sporeperformance metrics 使用的轻量计数器；默认关闭以减少额外开销。
-	metrics = true
+	metrics = false
 	#慢任务日志阈值（毫秒）；供诊断记录使用。
 	#Range: 1 ~ 10000
 	slowTaskMilliseconds = 25
 
 	[diagnostics.aiRefactor]
 		#收集 AI 重构的目标、LOS、群体、路径和阶段计数。
-		metrics = true
+		metrics = false
 		#影子比较新旧目标与路径决策；只记录差异，不改变游戏结果。
-		shadowComparison = true
+		shadowComparison = false
 		#记录单实体 AI 阶段慢调用的阈值（微秒）。
 		#Range: 50 ~ 100000
 		slowEntityMicros = 500
 
 	[diagnostics.debugTrace]
 		#启用独立结构化调试日志；默认关闭，测试时再开启。
-		enabled = true
+		enabled = false
 		#记录实体加入、离开、维度卸载及调试模块生命周期。
 		entityLifecycle = true
 		#记录共享感知查询、候选数量、缓存命中和最终目标。

@@ -192,7 +192,8 @@
     "org.z2six.ezactions.gui.editor.MenuEditorScreen": true,
     "com.fib.fib.gui.container.screen.CrateScreen": true,
     "com.github.tartaricacid.netmusic.client.gui.ComputerMenuScreen": true,
-    "com.tacz.guns.client.gui.AmmoStorageScreen": true
+    "com.tacz.guns.client.gui.AmmoStorageScreen": true,
+    "civil_adventure.client.gui.WorldTerminalScreen": true
   },
   "hideBackground": {
     "top.theillusivec4.curios.client.gui.CuriosScreenV2": true,
@@ -315,6 +316,7 @@
     "com.fib.fib.gui.container.screen.RadioScreen": true,
     "com.fib.fib.gui.container.screen.CrateScreen": true,
     "com.github.tartaricacid.netmusic.client.gui.ComputerMenuScreen": true,
-    "com.tacz.guns.client.gui.AmmoStorageScreen": true
+    "com.tacz.guns.client.gui.AmmoStorageScreen": true,
+    "civil_adventure.client.gui.WorldTerminalScreen": true
   }
 }

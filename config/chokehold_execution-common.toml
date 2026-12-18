@@ -38,8 +38,21 @@
 	#Maximum target/player bounding-box height ratio (exclusive upper bound).
 	#Range: 0.5 ~ 5.0
 	heightRatioMax = 1.85
-	#Allow executing any non-blacklisted monster/enemy Mob within the valid height ratio (enables out-of-the-box support for modded humanoid mobs such as Spore).
+	#Allow executing any non-blacklisted monster/enemy Mob within the valid height ratio.
 	allowAllQualifiedMobs = true
+	#Cooldown in ticks after a successful execution or heavy wound (default 80 = 4.0s).
+	#Range: 0 ~ 1200
+	successCooldownTicks = 80
+	#Require initiator to be either crouching or within the mob's rear blind spot for PvE stealth initiation.
+	requireSneakOrBackstabForPve = true
+	#Rear blind-spot cone angle in degrees for PvE execution when not crouching.
+	#Range: 30.0 ~ 180.0
+	pveBackstabAngleDegrees = 160.0
+	#Alert nearby hostile mobs within the weapon's noise radius when an execution finisher lands.
+	enableAlertNoise = true
+	#Global multiplier applied to weapon execution noise radius.
+	#Range: 0.0 ~ 3.0
+	alertNoiseScale = 1.0
 
 #State Machine Timings & Thresholds
 [state_machine]
@@ -79,6 +92,14 @@
 	#Multiplier converting external hit damage into balance shift.
 	#Range: 0.0 ~ 50.0
 	externalHitBalanceMultiplier = 6.0
+	#Damage reduction ratio while DASHING (0.50 = 50% damage reduction instead of full invulnerability).
+	#Range: 0.0 ~ 1.0
+	dashingDamageReduction = 0.5
+	#If true, initiator is completely invulnerable during EXECUTING. If false, executingDamageReduction applies.
+	executingInvulnerable = false
+	#Damage reduction ratio while EXECUTING when executingInvulnerable is false (default 0.80 = 80% reduction).
+	#Range: 0.0 ~ 1.0
+	executingDamageReduction = 0.8
 
 #Combat Formulas & Balance
 [combat]
@@ -118,7 +139,7 @@
 	#Volume ratio scale in divisor term.
 	#Range: 0.0 ~ 5.0
 	progressVolumeScale = 0.4
-	#Minimum grapple duration in ticks before EXECUTING can trigger.
+	#Base minimum grapple duration in ticks before EXECUTING can trigger (scaled by weapon style).
 	#Range: 0 ~ 200
 	minGrappleTicks = 38
 	#Base maximum balance threshold B_max.
@@ -142,27 +163,63 @@
 	#Ticks in advance to warn client before enemy switches struggle direction.
 	#Range: 0 ~ 40
 	enemyDirWarningTicks = 5
+	#Base target current-health threshold for instant lethal execution (trash-clear baseline).
+	#Range: 0.0 ~ 500.0
+	lethalCapBase = 14.0
+	#Multiplier on initiator attack damage added to the instant lethal execution threshold.
+	#Range: 0.0 ~ 50.0
+	lethalCapAttackScale = 2.8
+	#Direct damage multiplier applied on non-lethal heavy wound executions (no % max-HP scaling).
+	#Range: 0.5 ~ 20.0
+	woundDamageMultiplier = 2.2
+	#Base armor-penetration ratio for non-lethal heavy wound direct damage (0.50 = ignores 50% of armor mitigation).
+	#Range: 0.0 ~ 1.0
+	woundArmorPenetration = 0.5
+	#Duration in ticks of Slowness/Weakness stagger inflicted by a heavy wound execution (default 80 = 4.0s).
+	#Range: 0 ~ 600
+	woundDebuffTicks = 80
+	#Multiplier on weapon durability consumed upon landing an execution or heavy wound.
+	#Range: 0.0 ~ 5.0
+	durabilityCostScale = 1.0
 
 #Post-Execution Rewards (Survival & Disengagement)
 [rewards]
-	#Fraction of initiator max health healed on successful execution kill (default 0.20 = 20%).
+	#Fraction of initiator max health healed on successful lethal execution kill (default 0.10 = 10%).
 	#Range: 0.0 ~ 1.0
 	rewardHealMaxHealthRatio = 0.2
-	#Convert overflow healing above max health into temporary Absorption shield.
+	#Convert overflow healing above max health into temporary Absorption shield (default false for tighter balance).
 	rewardOverflowToShield = true
 	#Maximum temporary Absorption shield from overflow heal, as a fraction of max health.
 	#Range: 0.0 ~ 1.0
 	rewardShieldMaxHealthRatio = 0.2
-	#Duration in ticks of the temporary Absorption shield (default 100 = 5.0s).
+	#Duration in ticks of the temporary Absorption shield (default 60 = 3.0s).
 	#Range: 0 ~ 1200
 	rewardShieldDurationTicks = 100
-	#Duration in ticks of Resistance I after a successful execution kill (default 60 = 3.0s).
+	#Duration in ticks of Resistance I after a successful execution kill (default 40 = 2.0s).
 	#Range: 0 ~ 1200
 	rewardResistanceDurationTicks = 60
-	#Duration in ticks of Speed I after a successful execution kill (default 60 = 3.0s).
+	#Duration in ticks of Speed I after a successful execution kill (default 50 = 2.5s).
 	#Range: 0 ~ 1200
 	rewardSpeedDurationTicks = 60
-	#Food level refunded on successful execution kill (default 2).
+	#Food level refunded on successful execution kill (default 0 so food cost remains a real resource limiter).
 	#Range: 0 ~ 20
 	rewardFoodRefund = 2
+
+#Katana Iai Charge & Right-Click Mikiri-Issen Counter
+[katana]
+	#In-place stealth iai charge duration in ticks for katana weapons before releasing flash strike (default 24 = 1.2s).
+	#Range: 6 ~ 120
+	katanaChargeTicks = 24
+	#Active Mikiri-Issen counter window in ticks after pressing Katana Parry (default 6 = 0.30s).
+	#Range: 2 ~ 20
+	katanaParryWindowTicks = 6
+	#Long cooldown in ticks when a Katana Mikiri-Issen parry window expires without blocking a hit (default 120 = 6.0s).
+	#Range: 10 ~ 1200
+	katanaParryFailCooldownTicks = 120
+	#Cooldown in ticks after successfully landing a Katana Mikiri-Issen counter (default 60 = 3.0s).
+	#Range: 0 ~ 1200
+	katanaParrySuccessCooldownTicks = 60
+	#Brief recovery slowness ticks after a whiffed Katana parry window (default 8 = 0.4s).
+	#Range: 0 ~ 60
+	katanaParryFailSlowTicks = 8
 

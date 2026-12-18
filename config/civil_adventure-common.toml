@@ -22,18 +22,18 @@
 	#冒险区色 (hex RGB)
 	color = "CC1111"
 
-#Xaeros 透明度与大地图遮罩
+#Xaeros 透明度与大地图遮罩（默认柔和半透明，可自由调整）
 [xaeros_alpha]
-	#冒险区小地图不透明度 (0-255，默认半透明 115 保留地表可读性)
+	#冒险区小地图不透明度 (0-255, 默认 115 半透明)
 	#Range: 0 ~ 255
 	alpha = 115
-	#战术大地图 CoreShader 遮罩不透明度 (0.0-1.0，默认半透明 0.45)
+	#战术大地图遮罩不透明度 (0.0-1.0, 默认 0.45 半透明)
 	#Range: 0.0 ~ 1.0
 	map_overlay_opacity = 0.45
 
 #界面提示
 [hud]
-	#仅敌对城镇确立/坍塌时显示顶部提示（普通冒险区不再弹窗）
+	#启用敌对城镇确立/攻克 HUD 提示
 	enabled = true
 
 #实体强化扫描
@@ -48,40 +48,41 @@
 	#Range: 1 ~ 100
 	recalc_cooldown_ticks = 10
 
-#冒险区压制核心（战术干扰台）
+#冒险区战术压制器（按效果一次性消耗，时间仅为调谐启动过程）
 [suppressor]
-	#每次压制削减的百分比（0.01 = 1%）
+	#兼容保留：每次压制削减的百分比
 	#Range: 0.0 ~ 1.0
 	percent = 0.01
-	#每次压制削减的固定分数
+	#兼容保留：每次压制削减的固定分数
 	#Range: 0.0 ~ 1000.0
 	fixed = 3.0
-	#压制同步间隔（tick），20 tick = 1 秒
+	#压制器侦测与干扰场心跳间隔（tick）
 	#Range: 10 ~ 12000
 	interval_ticks = 60
-	#压制影响半径（区块）
+	#压制器侦测与战术干扰半径（区块），6 = 96 格
 	#Range: 1 ~ 32
 	radius_chunks = 6
-	#默认按效果结算的消耗品物品 ID
+	#压制器默认消耗品物品 ID（按自选镇压条目与封锁蔓延一次性结算）
 	cost_item = "minecraft:amethyst_shard"
-	#每项镇压增益条目的默认消耗数量（条目未自定义时回退此值）
+	#每自选镇压 1 条城镇增幅默认消耗的物品数量
 	#Range: 0 ~ 64
 	buff_cost_count = 4
-	#开启【封锁蔓延】时的默认额外消耗数量
+	#开启“封锁蔓延”默认消耗的物品数量
 	#Range: 0 ~ 64
 	spread_block_cost_count = 4
 	#压制器调谐启动过程时长（tick，20 tick = 1 秒；启动完成后持续维持，不再按时间耗材）
 	#Range: 10 ~ 2400
 	tuning_ticks = 200
-	#压制方块忽略的派系白名单（不压制这些派系，如特定友好生态）
+	#压制方块忽略的派系白名单
 	ignored_factions = []
 
-#大地图 CoreShader 战术覆层
+#大地图战术覆层
 [map_overlay]
-	#是否启用 Xaero 大地图 GPU 着色器覆层
+	#是否启用 Xaero 大地图战术覆层与敌对城镇图钉
 	enabled = true
 	#默认覆层主题预设 ID (如 civil_adventure:cyber_warning)
 	default_profile = "civil_adventure:cyber_warning"
 	#玩家走过时探明周围战争迷雾的半径（区块），4 = 9x9 区块探明范围
 	#Range: 1 ~ 16
 	scout_radius_chunks = 4
+

@@ -4,16 +4,22 @@
 	#Multiplier for camera trauma shake intensity (0.0 disables shake).
 	#Range: 0.0 ~ 2.0
 	cameraShakeIntensity = 1.0
-	#Enable dynamic Dutch-angle camera roll driven by grapple balance.
+	#Enable dynamic Dutch-angle camera roll driven by grapple balance and finisher torque.
 	enableCameraRoll = true
 	#Enable dynamic FOV push and kick effects during dash, grapple, and finisher.
 	enableCameraFovEffects = true
-	#Enable 3-tick client-side visual hitstop on finisher impact.
+	#Enable brief client-side visual hitstop on finisher impact.
 	enableFinisherHitstop = true
 	#Show a keybind prompt below the crosshair when an execution target is ready.
 	enableExecutePrompt = true
-	#Show a diamond lock-on marker on the best executable target.
+	#Show a tactical lock-on reticle on the best executable target.
 	enableExecuteTargetMarker = true
 	#Show a brief ActionBar reason when pressing the execute key cannot trigger.
 	enableExecuteFailHint = true
+	#Enable realistic dark-crimson blood mist, impact splatter, and blade-flick droplet particles during executions.
+	enableBloodParticles = true
+	#Enable subtle top/bottom cinematic letterbox bars during grapple and execution.
+	enableCinematicLetterbox = true
+	#Enable restrained 3D metallic slash glint and shockwave ring effects during finishers.
+	enableWorldSlashVfx = true
 
