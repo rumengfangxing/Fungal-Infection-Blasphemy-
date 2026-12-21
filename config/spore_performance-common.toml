@@ -234,7 +234,7 @@
 
 	[limits.fallingBlocks]
 		#限制 FallingBlockEntity 的生成、同区块密度和寿命，防止真菌地形转换积压数千实体。
-		enabled = true
+		enabled = false
 		#单个维度允许同时存在的 FallingBlockEntity 总数硬上限。
 		#Range: 16 ~ 100000
 		maxGlobal = 512
