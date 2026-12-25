@@ -100,5 +100,6 @@ StartupEvents.registry('item', event => {
 	event.create('fib:overworld_key').rarity('epic')
 	event.create('fib:the_end_key').rarity('epic')
 	event.create('fib:the_nether_key').rarity('epic')
+	event.create('fib:flesh_key').rarity('epic')
 })
 

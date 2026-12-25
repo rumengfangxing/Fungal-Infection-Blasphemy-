@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "fib_dimensions:flesh_wasteland_shallow",
+    "fib_dimensions:flesh_wasteland_deep"
+  ]
+}

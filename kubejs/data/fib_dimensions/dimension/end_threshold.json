@@ -1,0 +1,13 @@
+{
+  "type": "fib_dimensions:end_threshold",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "fib_dimensions:end_threshold",
+      "features": false,
+      "lakes": false,
+      "layers": [],
+      "structure_overrides": []
+    }
+  }
+}

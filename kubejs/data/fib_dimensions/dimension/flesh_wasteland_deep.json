@@ -1,0 +1,11 @@
+{
+  "type": "fib_dimensions:flesh_wasteland_deep",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "fib_dimensions:flesh_wasteland_deep"
+    },
+    "settings": "fib_dimensions:flesh_wasteland"
+  }
+}

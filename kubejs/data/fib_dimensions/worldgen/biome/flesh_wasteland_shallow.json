@@ -1,0 +1,65 @@
+{
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:canyon"
+    ]
+  },
+  "downfall": 0.4,
+  "effects": {
+    "fog_color": 8005936,
+    "particle": {
+      "options": {
+        "type": "minecraft:crimson_spore"
+      },
+      "probability": 0.015
+    },
+    "sky_color": 6037028,
+    "water_color": 5860139,
+    "water_fog_color": 3689235
+  },
+  "features": [
+    [],
+    [
+      "fib_dimensions:lake_bile",
+      "fib_dimensions:lake_acid",
+      "fib_dimensions:lake_lava_underground"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "fib_dimensions:fungal_growth_patch"
+    ],
+    []
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [
+      { "type": "spore:inf_human", "maxCount": 4, "minCount": 2, "weight": 80 },
+      { "type": "spore:inf_villager", "maxCount": 3, "minCount": 1, "weight": 55 },
+      { "type": "spore:inf_pillager", "maxCount": 3, "minCount": 1, "weight": 45 },
+      { "type": "spore:inf_husk", "maxCount": 3, "minCount": 1, "weight": 45 },
+      { "type": "spore:inf_hazmat", "maxCount": 2, "minCount": 1, "weight": 35 },
+      { "type": "spore:knight", "maxCount": 2, "minCount": 1, "weight": 35 },
+      { "type": "spore:griefer", "maxCount": 2, "minCount": 1, "weight": 30 },
+      { "type": "spore:braiomil", "maxCount": 2, "minCount": 1, "weight": 30 },
+      { "type": "spore:spitter", "maxCount": 2, "minCount": 1, "weight": 30 },
+      { "type": "spore:claw", "maxCount": 2, "minCount": 1, "weight": 25 },
+      { "type": "spore:scamper", "maxCount": 2, "minCount": 1, "weight": 20 }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 1.2
+}

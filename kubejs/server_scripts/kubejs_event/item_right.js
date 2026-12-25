@@ -35,6 +35,12 @@ const itemRightHandlers = {
         if (player.level.dimension == targetDim) return
         player.teleportTo(targetDim, player.x, player.y, player.z, 0, 0)
     },
+	'fib:flesh_key': function(event) {
+        const { player } = event
+        const targetDim = 'fib_dimensions:flesh_wasteland_deep'
+        if (player.level.dimension == targetDim) return
+        player.teleportTo(targetDim, player.x, Math.max(player.y, 72), player.z, 0, 0)
+    },
 	// 法棍大王
 	'fib:baguette_king': function(event) {
 		const { player, item } = event

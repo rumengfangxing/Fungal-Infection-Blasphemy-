@@ -11,7 +11,7 @@
 	quests: [
 		{
 			description: [
-				"离开初始安全屋后的第一步：领好&e便携存储终端&r，选定职业与落脚点。"
+				"离开初始安全屋后的第一步：领好&e便携终端&r，选定职业与落脚点。"
 				"本章按&a前期生存 → 前十日发育 → 中后期代步&r逐步展开。"
 			]
 			icon: "minecraft:minecart"
@@ -154,7 +154,10 @@
 			dependencies: [ "1279707426A5CEAB", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
-				"&6手持便携终端右键&r，把送的 &e1k 磁盘&r塞进右上角槽位即可当大容量移动仓库用。"
+				"&6手持便携终端右键&r，把送的 &e1k存储磁盘&r塞进右上角槽位即可当大容量移动仓库用。"
+				"{@pagebreak}"
+				"{image:ftbquests:textures/picture/act1_portable_grid.png width:130 height:132 align:center}"
+				"&7右上角磁盘槽位示意图：将 1k存储磁盘放入此格即可使用。&r"
 			]
 			hide_until_deps_complete: true
 			icon: {
@@ -181,7 +184,7 @@
 			x: 2.5d
 			y: 0.0d
 			shape: "circle"
-			title: "便携存储终端"
+			title: "便携终端"
 		}
 		{
 			dependencies: [ "0899FD63A2E65625", "4A6688F841FFDAEF" ]
@@ -191,6 +194,9 @@
 				"- 温度计可戴进 Curios 槽常驻 HUD；缝纫机可给盔甲缝入恒温内衬。"
 				""
 				"{\"text\":\"🔗 深入阅读 · LSO 躯体与 12 处生物接口\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0B0100000002\"}}"
+				"{@pagebreak}"
+				"{image:ftbquests:textures/picture/act1_body_health.png width:170 height:115 align:center}"
+				"&7医疗界面：实时查看各部位血量与伤势状态。&r"
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:campfire"
@@ -219,7 +225,7 @@
 			dependencies: [ "0899FD63A2E65625", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
-				"- &e文明探测器&r：扫描周边文明区与地块感染度。"
+				"- &e文明检测器&r：扫描周边文明区与地块感染度。"
 				"- &e探险家 / 自然指南针&r：分别定位指定结构与群系。"
 			]
 			hide_dependency_lines: false
@@ -293,10 +299,10 @@
 			dependencies: [ "6B3C7C86BDB80F2D", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
-				"- &e第 1~9 天&r为黄金窗口期；&4第 10 天正午&r雏生联合心智苏醒并开始扩张菌域。"
-				"- 优先沿死城沥青路转移，先清 &aT0/T1 地牢&r与厂房/超市/楼顶物资箱。"
+				"&e第 1~9 天&r是抢抓村民与备战的黄金窗口；&4第 10 天正午&r主脑苏醒扩张菌域。"
+				"实操推进（工程师台 → 口袋村民 → 农场繁殖所 → 囚徒刷矿）见主线《灾变纪年》第一幕。"
 				""
-				"{\"text\":\"🔗 进入五幕主线 · 灾变纪年\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"}}"
+				"{\"text\":\"🔗 进入主线 · 灾变纪年第一幕\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"}}"
 				"{\"text\":\"🔗 查看《世界与39地牢》百科\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B0A0100000001\"}}"
 			]
 			hide_until_deps_complete: true
@@ -327,7 +333,7 @@
 			dependencies: [ "4F1B001000000002", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
-				"- 见菌丝覆膜先拿&e孢子扫描仪&r侦测，别空手硬闯地下室。"
+				"- 见菌丝覆膜先拿&e扫描器&r侦测，别空手硬闯地下室。"
 				"- 拿到的&6亡灵大军宝藏袋&r先别急着撕，完整遗物能高价变现。"
 				"- 本包 Relics 已移除研究台，悬停遗物直接打开面板升级。"
 				""
@@ -359,11 +365,9 @@
 			dependencies: [ "4F1B001000000002", "4A6688F841FFDAEF" ]
 			dependency_requirement: "one_completed"
 			description: [
-				"打通护甲模组、军工与生化的两张核心工作台："
-				"1. &6工程师工作台&r（前期优先造，做火药与 T1 护甲模组）"
-				"2. &b科学家实验台&r（中期推进生化与高端专精模组）"
+				"速记：&6工程师工作台&r（前期主力）→ &b科学家实验台&r（中期生化/专精）。具体推进请直达主线："
 				""
-				"{\"text\":\"🔗 前往主线 · 建立首个工程据点\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000011\"}}"
+				"{\"text\":\"🔗 前往主线 · 据点雏形（工程师工作台）\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000011\"}}"
 				"{\"text\":\"🔗 前往《构筑》据点防线\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000400000001\"}}"
 			]
 			hide_until_deps_complete: true
@@ -590,7 +594,7 @@
 			dependency_requirement: "one_completed"
 			description: [
 				"优点：跑图极强；缺点：消耗燃料或饥饿值，合成较复杂。"
-				"&8（人力旋翼机是最容易入门的一款）&r"
+				"&8（固定旋翼机是最容易入门的一款）&r"
 			]
 			hide_until_deps_complete: true
 			id: "3AF89EBC8A3DE824"
@@ -713,7 +717,7 @@
 				"美观稳重，适合跨据点大宗运输（翻页查看锁链滑索与列车搭建步骤）。"
 				"{@pagebreak}"
 				"{image:ftbquests:textures/picture/007.png width:180 height:100 align:center}"
-				"扳手右键锁链传动箱之间的锁链即可挂索通行。"
+				"扳手右键锁链传动轮之间的锁链即可挂索通行。"
 				"{@pagebreak}"
 				"{image:ftbquests:textures/picture/008.png width:180 height:100 align:center}"
 				"手持列车车站右键铁轨绑定，再放置方块创建站点。"

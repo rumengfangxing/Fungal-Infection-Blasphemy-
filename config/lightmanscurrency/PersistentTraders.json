@@ -1514,6 +1514,23 @@
             "ID": "enigmaticlegacy:evil_essence",
             "Count": 4
           }
+        },
+        {
+          "TradeType": "SALE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "lightmanscurrency:coin_emerald",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "SellItem": {
+            "ID": "easy_villagers:villager",
+            "Count": 1
+          }
         }
       ]
     },

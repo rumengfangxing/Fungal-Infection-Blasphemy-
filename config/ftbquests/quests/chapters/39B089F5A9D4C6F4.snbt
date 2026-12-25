@@ -49,7 +49,7 @@
 				"- &a新手模式&r：领取 3 个补给袋，任务随探索逐步展开。"
 				"- &e老手模式&r：解除全书大部分线性前置，随时跳阶段自由游玩。"
 				""
-				"&c【七咒 99.5% 红线】&r若想走神秘遗物终局或救赎线，请&e第一天就戴上七咒之戒&r。"
+				"&c【七咒 99.5% 红线】&r本包开局已自动为你戴上七咒之戒；若想走神秘遗物终局或救赎线，请&e保持佩戴切勿中途摘除&r。"
 				"&8（随时可在《实用控制台》中切换新手/老手模式）&r"
 			]
 			icon: {
@@ -130,6 +130,12 @@
 				""
 				"&8若多人服初始结构已被搜空，可直接跳转下一章：&r"
 				"{\"text\":\"🔗 直达《荒野生存与出行》\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"1279707426A5CEAB\"}}"
+				"{@pagebreak}"
+				"{image:ftbquests:textures/picture/act1_garage_door.png width:180 height:95 align:center}"
+				"&7车库门正面与门旁阀门位置&r"
+				"{@pagebreak}"
+				"{image:ftbquests:textures/picture/act1_loot_barrel.png width:180 height:95 align:center}"
+				"&7一楼大厅右侧战利品木桶位置&r"
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:barrel"

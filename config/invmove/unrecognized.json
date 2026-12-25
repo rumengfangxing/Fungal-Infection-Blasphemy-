@@ -193,7 +193,9 @@
     "com.fib.fib.gui.container.screen.CrateScreen": true,
     "com.github.tartaricacid.netmusic.client.gui.ComputerMenuScreen": true,
     "com.tacz.guns.client.gui.AmmoStorageScreen": true,
-    "civil_adventure.client.gui.WorldTerminalScreen": true
+    "civil_adventure.client.gui.WorldTerminalScreen": true,
+    "de.maxhenkel.easyvillagers.gui.IncubatorScreen": true,
+    "de.maxhenkel.easyvillagers.gui.BreederScreen": true
   },
   "hideBackground": {
     "top.theillusivec4.curios.client.gui.CuriosScreenV2": true,
@@ -317,6 +319,8 @@
     "com.fib.fib.gui.container.screen.CrateScreen": true,
     "com.github.tartaricacid.netmusic.client.gui.ComputerMenuScreen": true,
     "com.tacz.guns.client.gui.AmmoStorageScreen": true,
-    "civil_adventure.client.gui.WorldTerminalScreen": true
+    "civil_adventure.client.gui.WorldTerminalScreen": true,
+    "de.maxhenkel.easyvillagers.gui.IncubatorScreen": true,
+    "de.maxhenkel.easyvillagers.gui.BreederScreen": true
   }
 }

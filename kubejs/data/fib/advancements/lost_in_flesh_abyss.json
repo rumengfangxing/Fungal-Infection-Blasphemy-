@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "biomancy:flesh"
+    },
+    "title": {
+      "text": "迷失于肉渊"
+    },
+    "description": {
+      "text": "未曾研读《古卷：炼狱》便踏入黑曜石门，被菌群吞噬的地脉抛入了表层肉渊。"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "entered_shallow_flesh": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "fib_dimensions:flesh_wasteland_shallow"
+      }
+    }
+  }
+}

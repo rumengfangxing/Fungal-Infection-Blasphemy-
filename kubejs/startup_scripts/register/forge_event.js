@@ -11,3 +11,9 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.living.MobEffectEvent$Appli
         global.ForgePlayerEffectApplicableEvent(event)
     }
 })
+
+ForgeEvents.onEvent('net.minecraftforge.event.entity.EntityTravelToDimensionEvent', event => {
+    if (event.getEntity() && !event.getEntity().getLevel().isClientSide() && global.ForgeEntityTravelToDimensionEvent) {
+        global.ForgeEntityTravelToDimensionEvent(event)
+    }
+})

@@ -1,0 +1,74 @@
+{
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:canyon"
+    ]
+  },
+  "downfall": 0.4,
+  "effects": {
+    "fog_color": 3998731,
+    "particle": {
+      "options": {
+        "type": "minecraft:crimson_spore"
+      },
+      "probability": 0.04
+    },
+    "sky_color": 2359301,
+    "water_color": 5048850,
+    "water_fog_color": 2622726
+  },
+  "features": [
+    [],
+    [
+      "fib_dimensions:lake_bile",
+      "fib_dimensions:lake_acid",
+      "fib_dimensions:lake_lava_underground"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "fib_dimensions:fungal_growth_patch"
+    ],
+    []
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [
+      { "type": "spore:stalker", "maxCount": 3, "minCount": 1, "weight": 50 },
+      { "type": "spore:brute", "maxCount": 3, "minCount": 1, "weight": 50 },
+      { "type": "spore:leaper", "maxCount": 3, "minCount": 1, "weight": 45 },
+      { "type": "spore:slasher", "maxCount": 3, "minCount": 1, "weight": 45 },
+      { "type": "spore:volatile", "maxCount": 2, "minCount": 1, "weight": 35 },
+      { "type": "spore:thorn", "maxCount": 2, "minCount": 1, "weight": 35 },
+      { "type": "spore:ogre", "maxCount": 2, "minCount": 1, "weight": 30 },
+      { "type": "spore:inquisitor", "maxCount": 2, "minCount": 1, "weight": 30 },
+      { "type": "spore:wendigo", "maxCount": 2, "minCount": 1, "weight": 25 },
+      { "type": "spore:reaper", "maxCount": 2, "minCount": 1, "weight": 25 },
+      { "type": "spore:brot", "maxCount": 2, "minCount": 1, "weight": 25 },
+      { "type": "spore:hvindicator", "maxCount": 2, "minCount": 1, "weight": 25 },
+      { "type": "spore:hevoker", "maxCount": 1, "minCount": 1, "weight": 20 },
+      { "type": "spore:delusioner", "maxCount": 1, "minCount": 1, "weight": 20 },
+      { "type": "spore:biobloob", "maxCount": 1, "minCount": 1, "weight": 15 },
+      { "type": "spore:gazenbreacher", "maxCount": 1, "minCount": 1, "weight": 12 },
+      { "type": "spore:sieger", "maxCount": 1, "minCount": 1, "weight": 10 },
+      { "type": "spore:hohlfresser", "maxCount": 1, "minCount": 1, "weight": 8 },
+      { "type": "spore:howitzer", "maxCount": 1, "minCount": 1, "weight": 8 },
+      { "type": "spore:nuclea", "maxCount": 1, "minCount": 1, "weight": 8 }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 1.6
+}

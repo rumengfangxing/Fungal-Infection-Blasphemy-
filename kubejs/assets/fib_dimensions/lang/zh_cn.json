@@ -1,3 +1,6 @@
 {
-  "generator.fib_dimensions.fib_city_world": "菌染废都 (FIB 死城世界)"
+  "generator.fib_dimensions.fib_city_world": "菌染废都 (FIB 死城世界)",
+  "biome.fib_dimensions.flesh_wasteland_shallow": "表层肉渊",
+  "biome.fib_dimensions.flesh_wasteland_deep": "猩红肉渊",
+  "biome.fib_dimensions.end_threshold": "星门前厅"
 }
