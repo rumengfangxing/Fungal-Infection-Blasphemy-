@@ -473,9 +473,9 @@
 			dependency_requirement: "one_completed"
 			description: [
 				"&f冻原不会因为你刚从死城逃出来就对你网开一面。"
-				"&7至少冻死比被菌丝从肺里撑开要体面一点。"
+				"&7至少冻死比被菌丝从肺里撑开要体面一点——这里低温锁住了地面菌潮，是整片废土最后几盏亮着的灯。"
 				""
-				"&a提示：配齐&eT1装备组件&a后，即可在活城接入商路与安全区，并顺手清剿 T1–T2 菌染地牢收割高阶卷轴。"
+				"&a提示：用缝纫机缝入保暖内衬、在 Curios 槽戴好温度计，并配齐&eT1装备组件&a后即可接入活城商路。"
 				"{\"text\": \"🔗 前往《经营》接入活城商路\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000500000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《经营》接入活城商路\"}}"
 				"{\"text\": \"🔗 查看《图鉴 · 夺命利器》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B0C0100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《图鉴 · 夺命利器》\"}}"
 			]
@@ -489,7 +489,7 @@
 					xp: 70
 				}
 			]
-			subtitle: "站稳冻原，接入商路与 T1–T2 地牢"
+			subtitle: "站稳极寒活城，防寒并配齐 T1装备组件"
 			tasks: [
 				{
 					id: "4F1B100100000003"
@@ -508,89 +508,85 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"&f既然冻原能冻住孢子，那就把冬天搬回自己家门口。"
-				"&f造出&e低温防御装置（CDU）&f，让主脑明白这里不再是它的自助餐厅。"
-				""
-				"&a提示：CDU 依赖液氨与冷却单元，需要《科学》与《构筑》产线协同供能。"
-				"{\"text\": \"🔗 前往《构筑》完善防线\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000400000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《构筑》完善防线\"}}"
-				"{\"text\": \"🔗 前往《科学》搭起冷链\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2279A6A6151917F2\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《科学》搭起冷链\"}}"
+				"&f冻原的缔造者&e寒冰隐士&f不会主动苏醒——唯有来自深暗的&e监守者之吼&f，能震碎他维持千年的寂静。"
+				"&f实操步骤："
+				"1. 深入极寒维度地底的深暗遗迹，采集&e幽匿尖啸体&f（默认放下无法召唤）。"
+				"2. 以&e冰霜仪式（frost，需元素魔导卷轴）&f灌注：激活物为&e幽匿尖啸体&f，材料为&e聚魂室 + 冰立方 + 蓝冰 + 诅咒金属锭&f。"
+				"3. 产出&b活化幽匿尖啸体&f——带去寒冰隐士遗迹放置并唤出监守者，即可触发觉醒演出（支持遗迹内复刷）。"
 			]
 			hide_until_deps_complete: true
-			icon: "spore:cdu"
-			id: "4F1B000100000016"
+			icon: "minecraft:sculk_shrieker"
+			id: "4F1B000100000041"
 			rewards: [
 				{
-					id: "4F1B200100000016"
+					id: "4F1B200100000041"
 					type: "xp"
 					xp: 80
 				}
 			]
-			shape: "hexagon"
-			size: 1.2d
-			subtitle: "以工业与液氨锁死真菌蔓延"
+			subtitle: "以聚魂室与冰霜仪式活化幽匿尖啸体"
 			tasks: [
 				{
-					id: "4F1B100100000016"
-					item: "spore:cdu"
+					id: "4F1B100100000041"
+					item: "minecraft:sculk_shrieker"
 					type: "item"
 				}
 			]
-			title: "&6第三幕 · CDU 低温防菌线"
+			title: "&b冰下尖啸 · 活化幽匿尖啸体"
 			x: -4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: [
-				"4F1B000100000016"
+				"4F1B000100000041"
 				"4A6688F841FFDAEF"
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"&f拿到&eT2装备组件&f，你才算真正拥有在废土掀桌子的资格。"
-				"&7接下来你要决定：做守住人类火种的战士，还是越过红线去撬动禁忌与血肉。"
+				"&f监守者破土嘶鸣的那一刻，穹顶垂落冰柱，将深暗的噪杂瞬间封入死寂。"
+				"&7「我以冰雪掩埋纪元，只为换取片刻安宁……来者，你又为何执意叩门？」"
 				""
-				"&a提示：此时非常适合去六维点亮你的核心个人维度，或去《佣兵》《魔法》接取高危 Boss 悬赏拿保底古卷。"
-				"{\"text\": \"🔗 查看《百科 · 六维与47原型》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B090100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 六维与47原型》\"}}"
-				"{\"text\": \"🔗 前往《佣兵》专精武装与悬赏\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》专精武装与悬赏\"}}"
+				"&a战斗提示：留意&b寒冰光柱预警&a，第一时间横向位移躲避；击败必掉&6《古卷：炼狱》&a。"
 			]
 			hide_until_deps_complete: true
-			icon: "fib:t2_equipment_module"
-			id: "4F1B000100000017"
+			icon: "goety:ice_cube"
+			id: "4F1B000100000042"
 			rewards: [
 				{
-					id: "4F1B200100000017"
+					id: "4F1B200100000042"
 					type: "xp"
-					xp: 90
+					xp: 120
 				}
 			]
-			subtitle: "武装成型，在六维中刻下你的身份"
+			subtitle: "惊醒冻原缔造者，夺取《古卷：炼狱》"
 			tasks: [
 				{
-					id: "4F1B100100000017"
-					item: "fib:t2_equipment_module"
-					type: "item"
+					entity: "revelationfix:ice_hermit"
+					id: "4F1B100100000042"
+					title: "击败寒冰隐士"
+					type: "kill"
+					value: 1L
 				}
 			]
-			title: "&e战力定型 · T2 模组与越界抉择"
+			title: "&b归于寂静 · 讨伐寒冰隐士"
 			x: -6.0d
 			y: 0.0d
 		}
 		{
 			dependencies: [
-				"4F1B000100000017"
+				"4F1B000100000042"
 				"4A6688F841FFDAEF"
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"&f极寒的答案已经翻完，剩下的线索埋在硫磺与岩浆里。"
-				"&f铸造&e下界之钥&f，准备直面炼狱深处的旧神遗存与使徒。"
+				"&f握住并研读&e《古卷：炼狱》&f，你终于读懂了炼狱的真名与坐标。"
+				"&a效果：主世界黑曜石地狱门的血肉截胡就此解除——不再迷失于&c表层肉渊&a，可直接通往真正的下界（也可通过仪式铸造《下界之钥》）。"
 				""
 				"&c警告：下界不仅高温致命，还游荡着诡厄使徒与高阶恶魔。"
-				"&a提示：击杀极寒 Boss 可稳定获取《炼狱》古卷作为前期跳板。"
-				"{\"text\": \"🔗 前往《魔法》查看使徒与寒冰悬赏\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》查看使徒与寒冰悬赏\"}}"
+				"{\"text\": \"🔗 前往《魔法》查看使徒与仪轨\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》查看使徒与仪轨\"}}"
 			]
 			hide_until_deps_complete: true
-			icon: "fib:the_nether_key"
+			icon: "fib:purgatory_scroll"
 			id: "4F1B000100000019"
 			rewards: [
 				{
@@ -601,15 +597,15 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
-			subtitle: "叩响炼狱废墟与旧神遗存"
+			subtitle: "研读《古卷：炼狱》，解除地狱门截胡"
 			tasks: [
 				{
 					id: "4F1B100100000019"
-					item: "fib:the_nether_key"
+					item: "fib:purgatory_scroll"
 					type: "item"
 				}
 			]
-			title: "&6第四幕 · 铸造下界之钥"
+			title: "&6第三幕 · 破封真下界"
 			x: -6.0d
 			y: 2.0d
 		}
@@ -620,10 +616,10 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"&f欢迎来到炼狱——空气闻起来像烧焦的电路板和未还清的业债。"
+				"&f欢迎来到真正的炼狱——空气闻起来像烧焦的电路板和未还清的业债。"
 				"&7在这里活下来的人，通常已经不在乎主世界那几只普通感染者了。"
 				""
-				"&a提示：下界废墟与使徒击杀悬赏是《恶魔之门》《星辰》古卷的核心来源。"
+				"&a提示：下界废墟与使徒是揭开灾变真相与获取《古卷：星辰》的核心。"
 				"{\"text\": \"🔗 查看《百科 · 世界与39地牢》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B0A0100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 世界与39地牢》\"}}"
 			]
 			hide_until_deps_complete: true
@@ -636,7 +632,7 @@
 					xp: 110
 				}
 			]
-			subtitle: "深入禁区，收割下界古卷与使徒战利品"
+			subtitle: "深入炼狱，追寻使徒与禁忌实验的源头"
 			tasks: [
 				{
 					dimension: "minecraft:the_nether"
@@ -656,48 +652,83 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"&f你清掉的每一个感染者都只是耗材，&e雏生联合心智&f才是这片废土的发令枪。"
-				"&c警告：靠近核心区会触发全频段增援与高强度菌染。"
-				"&a提示：带足火焰武器与撤离手段，拿到&e脑骸&a即算斩首成功——活人才能领赏。"
-				"{\"text\": \"🔗 前往《佣兵》领取主脑斩首古卷\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》领取主脑斩首古卷\"}}"
+				"&c【档案 · 真相 I：容器选材录】"
+				"&f使徒一直在寻找能以肉身复活&c亚波伦&f的容器。"
+				"&f他最终看上的，是肉体强度极高、且在灵魂能量约束下更易控制的&e孢子生物&f。"
+				""
+				"&7击败下界诡厄使徒，顺藤摸瓜寻找通往群星尽头的线索。"
 			]
 			hide_until_deps_complete: true
-			icon: "spore:brain_remnants"
-			id: "4F1B000100000020"
+			icon: "goety:unholy_blood"
+			id: "4F1B000100000043"
 			rewards: [
 				{
-					id: "4F1B200100000020"
+					id: "4F1B200100000043"
 					type: "xp"
-					xp: 150
+					xp: 130
 				}
 			]
-			subtitle: "摧毁菌群中枢，夺回废土的喘息"
+			subtitle: "击败诡厄使徒，揭开孢子容器实验"
 			tasks: [
 				{
-					id: "4F1B100100000020"
-					item: "spore:brain_remnants"
-					type: "item"
+					entity: "goety:apostle"
+					id: "4F1B100100000043"
+					title: "讨伐诡厄使徒"
+					type: "kill"
+					value: 1L
 				}
 			]
-			title: "&e斩首雏生联合心智 · 逆转菌潮"
+			title: "&c真相 I · 讨伐诡厄使徒"
 			x: -2.0d
 			y: 2.0d
 		}
 		{
 			dependencies: [
-				"4F1B000100000020"
+				"4F1B000100000043"
 				"4A6688F841FFDAEF"
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"&f主脑倒下了，但这场灾变的句号还没画完。"
-				"&f铸造&e末地之钥&f，去群星尽头见一见最后的守门人。"
-				""
-				"&c警告：末地盘踞着&e末影守望者&c，战前请确保 T3/天启级防护与回复拉满。"
-				"{\"text\": \"🔗 前往《魔法》查看末影守望者悬赏\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》查看末影守望者悬赏\"}}"
+				"&4极高危可选强敌（不卡主线）。"
+				"&f在炼狱深处直面完整的亚波伦仪式与十二使徒演出，见证神格陨落前的余威。"
+				"&7若选择跳过，可直接向右推进《古卷：星辰》。"
 			]
 			hide_until_deps_complete: true
-			icon: "fib:the_end_key"
+			icon: "minecraft:nether_star"
+			id: "4F1B000100000044"
+			rewards: [
+				{
+					id: "4F1B200100000044"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			subtitle: "下界高危可选挑战，不卡主线"
+			tasks: [
+				{
+					id: "4F1B100100000044"
+					title: "已了解亚波伦可选挑战"
+					type: "checkmark"
+				}
+			]
+			title: "&4可选强敌 · 亚波伦"
+			x: -2.0d
+			y: 3.3d
+		}
+		{
+			dependencies: [
+				"4F1B000100000043"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f取得并研读&e《古卷：星辰》&f，解锁原版末地传送门与&e《末地之钥》&f。"
+				"&7注：若未研读便强行踏入主世界末地门，将被送入极限安全的&5「星门前厅」&7，击败永恒之门末影守望者方可破格领悟《星辰》。"
+				"{\"text\": \"🔗 前往《魔法》查看星辰与终局仪轨\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》查看星辰与终局仪轨\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "fib:stars_scroll"
 			id: "4F1B000100000021"
 			rewards: [
 				{
@@ -708,15 +739,15 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
-			subtitle: "以深渊之心叩开终末之门"
+			subtitle: "研读《古卷：星辰》，叩响终末星海"
 			tasks: [
 				{
 					id: "4F1B100100000021"
-					item: "fib:the_end_key"
+					item: "fib:stars_scroll"
 					type: "item"
 				}
 			]
-			title: "&6第五幕 · 铸造末地之钥"
+			title: "&6第四幕 · 终末之门与星辰"
 			x: 0.0d
 			y: 2.0d
 		}
@@ -728,10 +759,8 @@
 			dependency_requirement: "one_completed"
 			description: [
 				"&f脚下是虚空，头顶是死寂的星海。"
-				"&7无论你选的是《人之光辉》还是《爱，机械，血肉》，这一趟都值回票价了。"
-				""
-				"&a提示：击败末影守望者可稳拿《天启》古卷；备好终局理念后即可前往右侧清算旅程。"
-				"{\"text\": \"🔗 查看《百科 · 仪式与卷轴》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B081000000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 仪式与卷轴》\"}}"
+				"&f击败&e末影龙&f后，留意主岛龙池边生成的&d折跃门&f——它已开始渗出猩红的危险孢子。"
+				"&c踏入那扇被菌群侵蚀的折跃门，将被直接送往终局战场【猩红肉渊】（无回弹）。"
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:end_stone"
@@ -740,10 +769,10 @@
 				{
 					id: "4F1B200100000005"
 					type: "xp"
-					xp: 200
+					xp: 180
 				}
 			]
-			subtitle: "踏入末地，站在重写文明的临界点"
+			subtitle: "踏入末地斩落巨龙，直面渗血的折跃门"
 			tasks: [
 				{
 					dimension: "minecraft:the_end"
@@ -752,17 +781,229 @@
 					type: "dimension"
 				}
 			]
-			title: "&e星辰祭坛 · 抵达终末"
+			title: "&e星辰祭坛 · 斩落末影龙"
 			x: 2.0d
 			y: 2.0d
 		}
 		{
-			dependencies: ["4F1B000100000005"]
+			dependencies: [
+				"4F1B000100000005"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f踏入猩红肉渊之前，先把家里的低温防线与终局武装备齐。"
+				"&f造出&eCDU&f锁死据点感染，配齐 T2/T3 装备与充足补给——前方等着你的是进化体与 2.2.1a 奇诡变体的狂潮。"
+				"{\"text\": \"🔗 前往《构筑》完善防线\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000400000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《构筑》完善防线\"}}"
+				"{\"text\": \"🔗 前往《科学》搭起冷链\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2279A6A6151917F2\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《科学》搭起冷链\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "spore:cdu"
+			id: "4F1B000100000016"
+			rewards: [
+				{
+					id: "4F1B200100000016"
+					type: "xp"
+					xp: 120
+				}
+			]
+			subtitle: "以工业与液氨筑牢后方，准备踏入肉渊"
+			tasks: [
+				{
+					id: "4F1B100100000016"
+					item: "spore:cdu"
+					type: "item"
+				}
+			]
+			title: "&e防线定型 · CDU 与终局整备"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000016"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&c【档案 · 真相 II：巫术畸变实验】"
+				"&f这片猩红天空下肆虐的进化体、狂战士、冲锋者与翼掠兽，并非自然演化的尽头。"
+				"&f它们附带的巫术与奇诡异变，全是使徒强行嫁接灵魂能量与孢子的实验副产物。"
+				""
+				"&a进入方式：穿过末地主岛龙池折跃门，或通过仪式铸造&4《肉渊之钥》&a（fib:flesh_key）。"
+			]
+			hide_until_deps_complete: true
+			icon: "fib:flesh_key"
+			id: "4F1B000100000017"
+			rewards: [
+				{
+					id: "4F1B200100000017"
+					type: "xp"
+					xp: 160
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "穿过龙池折跃门或持《肉渊之钥》降临"
+			tasks: [
+				{
+					dimension: "fib_dimensions:flesh_wasteland_deep"
+					id: "4F1B100100000017"
+					title: "踏入猩红肉渊"
+					type: "dimension"
+				}
+			]
+			title: "&6第五幕 · 猩红肉渊与真相 II"
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000017"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f你清掉的每一个感染者都只是耗材，&e雏型蜂巢思维&f才是菌潮扩张的发令枪。"
+				"&c警告：靠近核心区会触发全频段增援与高强度菌染。"
+				"&a提示：带足火焰武器与撤离手段，拿到&e脑组织残块&a即算拔除成功。"
+				"{\"text\": \"🔗 前往《佣兵》查看高阶武装\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》查看高阶武装\"}}"
+			]
+			hide_until_deps_complete: true
+			icon: "spore:brain_remnants"
+			id: "4F1B000100000020"
+			rewards: [
+				{
+					id: "4F1B200100000020"
+					type: "xp"
+					xp: 180
+				}
+			]
+			subtitle: "摧毁菌群发令中枢，获取脑组织残块"
+			tasks: [
+				{
+					id: "4F1B100100000020"
+					item: "spore:brain_remnants"
+					type: "item"
+				}
+			]
+			title: "&e拔除中枢 · 雏型蜂巢思维"
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000020"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&4【档案 · 真相 III：菌染亵渎】"
+				"&f当使徒将标准使徒之躯铸成的孢子肉身进献给亚波伦之时——容器反噬了神明，&c掠夺了部分神格&f。"
+				"&f由此诞出的，是一尊真正隶属孢子的&4伪神 / 真神&f。"
+				""
+				"&e直面并拔除母皇（spore:matriarch）后，当你启动 TCP 净化世界之时，祂必将亲自插手！"
+			]
+			hide_until_deps_complete: true
+			icon: "spore:matriarch_neocortex_fragment"
+			id: "4F1B000100000045"
+			rewards: [
+				{
+					id: "4F1B200100000045"
+					type: "xp"
+					xp: 250
+				}
+			]
+			subtitle: "拔除母皇，揭开亵渎真神诞生的真相"
+			tasks: [
+				{
+					advancement: "spore:matriarch"
+					criterion: ""
+					id: "4F1B100100000045"
+					title: "直面并讨伐母皇"
+					type: "advancement"
+				}
+			]
+			title: "&4真相 III · 讨伐母皇"
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000045"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f拔除母皇只是清除了表层的巢穴。现在，去准备启动&e TCP 终局净化器&f。"
+				"&c注意：前置进度未齐时强行启动 TCP，设备将被直接拦截并强拆！"
+				"&4进度齐备后启用 TCP，窃取神格的孢子真神会将你拉入猩红肉渊展开最终决战——战胜祂，即可达成常规结局。"
+				"&7（注：TCP 终局拦截与最终 Boss 战斗即将接入。）"
+			]
+			hide_until_deps_complete: true
+			icon: "spore:cdu"
+			id: "4F1B000100000046"
+			rewards: [
+				{
+					id: "4F1B200100000046"
+					type: "xp"
+					xp: 300
+				}
+			]
+			subtitle: "启用 TCP，迎战插手的窃神真神"
+			tasks: [
+				{
+					id: "4F1B100100000046"
+					title: "知晓 TCP 终局与窃神决战"
+					type: "checkmark"
+				}
+			]
+			title: "&4终局净化 · TCP 与窃神之战"
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"4F1B000100000046"
+				"4A6688F841FFDAEF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&f凡人之躯可以斩落神躯，却无法彻底抹去神格的腐朽。"
+				"&6唯有通过启示录模组铸就&e终末之环&6、登临&e「终末神明」&6位格（goety_revelation:end），方能彻底镇压祂——令 TCP 真正净化整个世界！"
+			]
+			hide_until_deps_complete: true
+			icon: "goety_revelation:halo_of_the_end"
+			id: "4F1B000100000047"
+			rewards: [
+				{
+					id: "4F1B200100000047"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "以终末之环成神，镇压窃神净化世界"
+			tasks: [
+				{
+					advancement: "goety_revelation:end"
+					criterion: ""
+					id: "4F1B100100000047"
+					title: "达成「终末神明」进度"
+					type: "advancement"
+				}
+			]
+			title: "&6真结局 · 登临终末神明"
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4F1B000100000046"]
 			description: [
 				"&f世界不会为任何一条道路鼓掌，但你走过的每一步都刻在了废土的年轮里。"
-				"&7本节点保留硬前置（不跳过），抵达末地后即可结算你的六维原型与终局评分。"
+				"&a达成【TCP 与窃神之战】即可结算常规结局；点亮右侧【终末神明】则为世界净化的真结局！"
 				""
-				"&a提示：建议先在《构筑》或《该隐》点亮你的终极理念，再点击清算。"
 				"{\"text\": \"🔗 查看《百科 · 六维与47原型》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B090100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 六维与47原型》\"}}"
 				"{\"text\": \"🔗 前往《构筑》人之光辉\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000400000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《构筑》人之光辉\"}}"
 				"{\"text\": \"🔗 前往《该隐》爱，机械，血肉\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000700000011\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《该隐》爱，机械，血肉\"}}"
@@ -788,8 +1029,67 @@
 				}
 			]
 			title: "&6终末清算 · 旅程结算"
-			x: 4.0d
-			y: 2.0d
+			x: -6.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"&7你在搏动的血肉与孢子之中迷失了方向……"
+				"&f未曾研读《古卷：炼狱》便踏入黑曜石门，被菌群吞噬的地脉抛入了&c表层肉渊&f。"
+				"&a提示：表层肉渊仍保留 1:8 坐标缩放与对门；研读《古卷：炼狱》后原版地狱门将恢复直通真下界。"
+			]
+			icon: "biomancy:flesh"
+			id: "4F1B000100000048"
+			invisible: true
+			rewards: [
+				{
+					id: "4F1B200100000048"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "circle"
+			subtitle: "隐藏成就 · 未读《炼狱》误入表层肉渊"
+			tasks: [
+				{
+					advancement: "fib:lost_in_flesh_abyss"
+					criterion: ""
+					id: "4F1B100100000048"
+					title: "达成「迷失于肉渊」"
+					type: "advancement"
+				}
+			]
+			title: "&c隐藏 · 迷失于肉渊"
+			x: -6.0d
+			y: 6.8d
+		}
+		{
+			description: [
+				"&7未曾研读《古卷：星辰》，你却以勇气叩响了终末的门扉。"
+				"&f在「星门前厅」击败永恒之门的末影守望者，亦可破格领悟《星辰》直通真末地！"
+			]
+			icon: "minecraft:end_rod"
+			id: "4F1B000100000049"
+			invisible: true
+			rewards: [
+				{
+					id: "4F1B200100000049"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			subtitle: "隐藏 · 星门前厅试炼"
+			tasks: [
+				{
+					id: "4F1B100100000049"
+					item: "fib:stars_scroll"
+					type: "item"
+				}
+			]
+			title: "&5隐藏 · 星门破格者"
+			x: -4.0d
+			y: 6.8d
 		}
 	]
 	title: "&6灾变纪年"

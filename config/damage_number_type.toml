@@ -3071,6 +3071,20 @@
 			format = ""
 			append = ""
 
+	[type.organ_damage]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.organ_damage.icon]
+			item = ""
+			tex = ""
+
+		[type.organ_damage.format]
+			prepend = ""
+			format = ""
+			append = ""
+
 	[type."attributeslib:current_hp_damage"]
 		#Color of the damage number. [NO-VALUE] to use default color.
 		color = "#DC143C"

@@ -1,0 +1,20 @@
+
+[matriarch]
+	#If true, overrides Spore's static matriarch_damage_cap with a percentage of Matriarch's current max health.
+	dynamicDamageCapEnabled = true
+	#Maximum percentage of Matriarch's current max health that a single hit can deal (default: 5.0 = 5%).
+	#Range: 0.5 ~ 100.0
+	damageCapPercent = 5.0
+	#Ultra-low-end / integrated-GPU 'Potato Mode': replaces Matriarch's 8,200+ decorative cubes with ~225 simplified flesh-textured proxy segments in a single draw call (97% polygon reduction) while keeping all body weakpoints, cooling tendrils, and offensive tentacles clearly visible.
+	potatoMode = false
+	#Segment merge stride for Matriarch's 12 cooling tendrils (1 = full smooth vanilla 349 segments, 2 = 2x merged for ultra-low-end GPUs).
+	#Range: 1 ~ 4
+	coolingTendrilRenderStride = 1
+	#Disables Matriarch's 12-block radius entity shadow to avoid ~1,250 block-shape lookups per frame.
+	disableMatriarchShadow = true
+	#Legacy CPU-to-VBO cache for vanilla-only low-end setups without entity batching mods. Default false because it bypasses GPU entity accelerators (AcceleratedRendering / ImmediatelyFast) and causes glBufferData stalls; automatically bypassed whenever AcceleratedRendering, ImmediatelyFast, or Oculus shaders are present.
+	enableMatriarchVboCache = false
+	#How many game ticks between GPU VBO animation updates for Matriarch (1 = 20 Hz full native IK smoothness, 2 = 10 Hz for extra FPS on low-end CPUs).
+	#Range: 1 ~ 4
+	vboRebuildIntervalTicks = 1
+

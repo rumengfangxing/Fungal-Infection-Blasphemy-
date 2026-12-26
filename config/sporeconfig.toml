@@ -2,6 +2,7 @@
 ["Despawning system"]
 	"Maximum number of hyper infected" = 15
 	"Maximum number of organoids" = 25
+	"Maximum number of fungoids" = 20
 	"Maximum number of scents" = 20
 	"Maximum number of regular infected" = 40
 	"Maximum number of evolved infected" = 25
@@ -124,13 +125,6 @@
 	"Turn off the system?" = false
 	#Default true
 	"Should we play songs in the minecraft menu?" = false
-
-["Mob Roles, decides some of the interactions between the infected mobs"]
-	Disposable = ["spore:inf_human", "spore:inf_villager", "spore:inf_wanderer", "spore:knight", "spore:griefer", "spore:slasher", "spore:volatile", "spore:inf_vindicator", "minecraft:creeper"]
-	Ranged = ["spore:spitter", "spore:inf_pillager", "spore:braiomil", "spore:inf_evoker"]
-	Support = ["spore:inf_witch", "spore:braiomil", "spore:howler", "spore:busser"]
-	"Basic Infecteds" = ["spore:inf_human", "spore:inf_villager", "spore:inf_wanderer", "spore:inf_witch", "spore:inf_pillager", "spore:inf_player"]
-	"Evolved Infecteds" = ["spore:braiomil", "spore:knight", "spore:griefer", "spore:busser", "spore:spitter", "spore:leaper", "spore:slasher", "spore:howler", "spore:stalker", "spore:brute", "spore:inf_evoker", "spore:inf_vindicator"]
 
 ["Living Upgraded Chestplate"]
 
@@ -532,6 +526,17 @@
 		"How much biomass does it get from consuming infected" = 2
 		"Mobs that are summoned for water support" = ["spore:gazenbreacher", "spore:kraken", "spore:leviathan"]
 		"Mobs that are summoned for ground support" = ["spore:sieger", "spore:howitzer", "spore:stahl"]
+
+	[Mobs.Berserker]
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Berserker Damage" = 20.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Berserker Armor" = 10.0
+		#Default 110
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Berserker Max health" = 110.0
 
 	[Mobs.Gorgon]
 		#Default 10
@@ -1007,6 +1012,17 @@
 		#Range: 1.0 ~ 1.7976931348623157E308
 		"Sets Howitzer Ranged Damage" = 10.0
 
+	[Mobs.Charger]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Charger Armor" = 6.0
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Charger Damage" = 8.0
+		#Default 55
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Charger Max health" = 55.0
+
 	[Mobs.Groberfub]
 		#Default 8
 		#Range: 1.0 ~ 1.7976931348623157E308
@@ -1094,6 +1110,19 @@
 		#Default 8
 		#Range: 0.0 ~ 1.7976931348623157E308
 		"Sets Specter Armor" = 8.0
+
+	[Mobs.Uberdosis]
+		"Effects the Uberdosis cannot steal" = ["spore:symbiosis", "spore:frostbite"]
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Uberdosis Armor" = 3.0
+		#Default 80
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Uberdosis Max health" = 80.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Uberdosis Damage" = 10.0
+		"Buffs the Uberdosis might give to its patient" = ["minecraft:regeneration|300|1", "minecraft:resistance|400|1", "minecraft:speed|200|1"]
 
 	[Mobs."Infected Evoker"]
 		#Default 7
@@ -1219,6 +1248,20 @@
 		#Default 10
 		#Range: 1.0 ~ 1.7976931348623157E308
 		"Sets Hivetumor Armor" = 10.0
+
+	[Mobs.Pterovore]
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Pterovore Ranged Damage" = 5.0
+		#Default 75
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Pterovore Max health" = 75.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Pterovore Armor" = 5.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Pterovore Damage" = 10.0
 
 	[Mobs.Leviathan]
 		#Default values: minecraft:mining_fatigue|600|0, spore:mycelium|600|1, minecraft:hunger|600|1
@@ -1513,6 +1556,10 @@
 		#Range: > 1
 		Damage = 16
 
+	["Weapons and Tools OwO".Masks]
+		"Gas masks" = ["spore:gas_mask", "spore:inf_up_helmet"]
+		"Mental Protection" = ["spore:inf_up_helmet"]
+
 	["Weapons and Tools OwO".Halberd]
 		#Default 750
 		Durability = 1500
@@ -1606,9 +1653,6 @@
 		#Default 10
 		#Range: > 1
 		Damage = 20
-
-	["Weapons and Tools OwO"."Gas Masks"]
-		"Gas masks" = ["spore:gas_mask", "spore:inf_up_helmet"]
 
 	["Weapons and Tools OwO".Spear]
 		#Default 600

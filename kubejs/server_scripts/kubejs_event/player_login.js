@@ -11,6 +11,7 @@ PlayerEvents.loggedIn(event => {
 			player.inventory.clear()
 			player.give(Item.of('goety:iron_ice_axe'))
 			player.give(Item.of('enigmaticlegacy:unwitnessed_amulet'))
+			player.give(Item.of('enigmaticlegacy:enigmatic_eye'))
 			player.give(Item.of('goety:totem_of_roots'))
 			player.give(Item.of('touhou_little_maid:smart_slab_init', '{InitMaidOwner:[]}'))
 			player.give(Item.of('goeticlegacy:old_world_echo', '{OneUse:1b,Rarity:"common",SourceType:"starter",State:1,TemplateName:"starter_house",display:{Lore:[\'{"italic":false,"color":"white","extra":[{"text":""},{"color":"white","text":"丑陋的临时据点"}],"text":""}\']}}'))

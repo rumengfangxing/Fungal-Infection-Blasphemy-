@@ -1,0 +1,16 @@
+
+[disorientation]
+	#Overall visual strength multiplier for [迷乱] (Disorientation) distortion & haze (0.0 = off, 1.0 = default).
+	#Range: 0.0 ~ 1.0
+	visualIntensity = 1.0
+	#If true, [迷乱] periodically splices your camera into the eyes of nearby infected or disoriented entities.
+	enableHostCameraSplice = true
+	#Photosensitivity accessibility: suppresses bright overexposure bloom spikes during [迷乱] pulses.
+	reduceFlashing = false
+	#Rotational reprojection ratio for frozen jelly frames (0.0 = screen-locked, 0.70 = world-stabilized with gentle trail to reduce motion sickness).
+	#Range: 0.0 ~ 1.0
+	reprojectionStrength = 0.7
+	#Relative volume multiplier for [迷乱] view-splice neural freeze audio (played on the Players sound channel).
+	#Range: 0.0 ~ 1.0
+	soundVolume = 0.85
+

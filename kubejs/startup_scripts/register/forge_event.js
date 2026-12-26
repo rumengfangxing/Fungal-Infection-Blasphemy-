@@ -17,3 +17,9 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.EntityTravelToDimensionEven
         global.ForgeEntityTravelToDimensionEvent(event)
     }
 })
+
+ForgeEvents.onEvent('top.theillusivec4.curios.api.event.CurioChangeEvent', event => {
+    if (event.getEntity() && !event.getEntity().getLevel().isClientSide() && global.ForgeCurioChangeEvent) {
+        global.ForgeCurioChangeEvent(event)
+    }
+})

@@ -1,0 +1,135 @@
+
+[Others]
+	#Default true
+	"Should the Matriarch generate an arena ?" = true
+	#Default 30%
+	#Range: 0.0 ~ 1.7976931348623157E308
+	"The Chance for a Specter or Vanguard to send a signal to the Matriarch" = 35.0
+	#Default true
+	"Should the Matriarch Make Sinkers ?" = true
+	#Default true
+	"Should the Matriarch Deal Mental Damage ?" = true
+	#Default 1000
+	#Range: > 0
+	"The amount of biomass a proto needs to evolve into a Matriarch" = 1000
+	"Matriarch Drops" = ["spore:mutated_fiber|100|64|350", "spore:organoid_membrane|100|64|128", "spore:mutated_heart|100|32|64", "spore:armor_fragment|100|64|128", "spore:cerebrum|100|32|64", "spore:tendons|100|32|64", "spore:matriarch_neocortex_fragment|100|8|16", "spore:matriarch_neocortex_fragment|100|8|16", "spore:fang|100|32|64", "spore:tumor|100|32|64", "legendarysurvivaloverhaul:heart_fragment|100|9|9"]
+	#Default 25%
+	#Range: 0.0 ~ 1.7976931348623157E308
+	"The Chance for a hyper to send a signal to the Matriarch" = 25.0
+	#Default 100%
+	#Range: 0.0 ~ 1.7976931348623157E308
+	"The Chance for a Calamity to send a signal to the Matriarch" = 100.0
+	#Default 100%
+	#Range: 0.0 ~ 1.7976931348623157E308
+	"The Chance for a Proto to send a signal to the Matriarch" = 100.0
+
+["Hivemind World Modifier Effects"]
+	#Default true
+	"Should Weapon Using Infected have them Enchanted ?" = true
+	#Default true
+	"Should the Calamities get their Adaptations on Spawn ?" = true
+	#Default 30
+	#Range: > 0
+	"The Chance for Infected and Evolved to instantly evolve on spawn" = 30
+
+[Placenta]
+	#Default 10
+	#Range: 1.0 ~ 1.7976931348623157E308
+	"The Health Value of the Placenta" = 10.0
+	#Default 1
+	#Range: 1.0 ~ 1.7976931348623157E308
+	"The Armor Value of the Placenta" = 1.0
+
+[Cradle]
+	#Default 80
+	#Range: 1.0 ~ 1.7976931348623157E308
+	"The Health Value of the Cradle" = 80.0
+	#Default 20
+	#Range: > 0
+	"The Default Amount of Biomass a Placenta need to Form" = 20
+	#Default 5
+	#Range: > 0
+	"The Default Amount of Biomass Harvested from Infected" = 5
+	#Default 20
+	#Range: > 0
+	"The Default Amount of Biomass Harvested from Hyper Infected" = 20
+	#Default 5
+	#Range: 1.0 ~ 1.7976931348623157E308
+	"The Armor Value of the Cradle" = 5.0
+	#Default 10
+	#Range: > 0
+	"The Default Amount of Biomass Harvested from Evolved Infected" = 10
+
+[Attributes]
+	#Default 30
+	#Range: 0.0 ~ 1.7976931348623157E308
+	"The Damage Cap of the Matriarch" = 30.0
+	#Default 750
+	#Range: 1.0 ~ 1.7976931348623157E308
+	"The Health Value of the Matriarch" = 750.0
+	#Default 10
+	#Range: 1.0 ~ 1.7976931348623157E308
+	"The Armor Value of the Matriarch" = 10.0
+	#Default 15
+	#Range: 1.0 ~ 1.7976931348623157E308
+	"The Default Damage Value of the Matriarch's tentacles with no modifiers" = 15.0
+	#Default true
+	"Matriarch Battle Music ?" = true
+
+["The Lists for Mobs and their variants that the Matriarch will use"]
+	"Support units" = ["spore:braurei|0|4", "spore:inf_witch|-1|3", "spore:inebriater|-1|5", "spore:howler|0|6", "spore:naiad|2|4", "spore:uber|-1|10"]
+	"Advanced units" = ["spore:knight|-1|3", "spore:inf_vindicator|-1|6", "spore:inf_evoker|-1|7", "spore:leaper|-1|4", "spore:stalker|-1|4", "spore:protector|0|3", "spore:protector|1|4", "spore:protector|2|3", "spore:protector|3|4", "spore:protector|4|4", "spore:inebriater|-1|5", "spore:saugling|-1|2", "spore:griefer|0|3", "spore:griefer|1|4", "spore:griefer|2|3", "spore:griefer|3|3", "spore:griefer|4|4", "spore:braiomil|-1|3", "spore:charger|-1|4", "spore:slasher|0|3", "spore:slasher|1|5", "spore:slasher|2|4", "spore:slasher|3|4", "spore:slasher|4|5", "spore:spitter|0|3", "spore:spitter|1|3", "spore:spitter|2|4", "spore:spitter|3|5", "spore:spitter|4|5", "spore:thorn|0|4", "spore:thorn|1|6", "spore:thorn|2|5", "spore:thorn|3|4", "spore:thorn|4|4", "spore:mephitic|-1|4", "spore:jagd|-1|3", "spore:scavenger|-1|4", "spore:bloater|-1|4", "spore:nuclea|-1|6", "spore:scamper|-1|5", "spore:plagued|-1|7", "spore:lacerator|-1|7", "spore:biobloob|-1|8", "spore:gorgon|-1|5", "spore:volatile|-1|8", "spore:howler|0|6", "spore:howler|1|7", "spore:howler|2|7", "spore:howler|3|5", "spore:howler|4|6", "spore:brute|-1|4", "spore:busser|0|7", "spore:busser|1|8", "spore:busser|2|6", "spore:busser|3|7", "spore:busser|4|7", "spore:chemist|0|6", "spore:chemist|1|7", "spore:chemist|2|7", "spore:chemist|3|8", "spore:chemist|4|7", "spore:conductor|0|7", "spore:conductor|1|7", "spore:conductor|2|7", "spore:conductor|3|7", "spore:conductor|4|7", "spore:gargoyle|0|5", "spore:gargoyle|1|6", "spore:gargoyle|2|7", "spore:gargoyle|3|6", "spore:gargoyle|4|7", "spore:naiad|0|3", "spore:naiad|1|4", "spore:naiad|2|4", "spore:naiad|3|4", "spore:naiad|4|4", "spore:mephitic|-1|8", "spore:gorgon|-1|7"]
+	"Ranged Attack Using units" = ["spore:inf_pillager|0|2", "spore:inf_pillager|1|2", "spore:chemist|1|7", "spore:chemist|2|7", "spore:chemist|3|8", "spore:chemist|4|7", "spore:conductor|-1|7", "spore:usurper|0|4", "spore:usurper|1|4", "spore:usurper|2|4", "spore:spitter|0|3", "spore:spitter|1|3", "spore:spitter|2|4", "spore:spitter|3|5", "spore:spitter|4|5", "spore:busser|3|7", "spore:vanguard|-1|12", "spore:conductor|3|7", "spore:conductor|4|7"]
+	"Fire Using units" = ["spore:griefer|1|4", "spore:chemist|0|6", "spore:chemist|1|7", "spore:chemist|2|7", "spore:chemist|3|8", "spore:chemist|4|7", "spore:conductor|0|7", "spore:conductor|1|7", "spore:conductor|2|7", "spore:umarmed|1|2", "spore:usurper|0|4", "spore:usurper|1|4"]
+	#mob:id|variant|biomass_cost
+	"Basic units" = ["spore:inf_human|-1|1", "spore:inf_husk|-1|2", "spore:inf_player|-1|3", "spore:inf_villager|-1|1", "spore:inf_diseased_villager|-1|2", "spore:inf_wanderer|-1|3", "spore:inf_witch|-1|3", "spore:inf_pillager|0|2", "spore:inf_pillager|1|2", "spore:inf_hazmat|0|1", "spore:inf_hazmat|1|2", "spore:inf_hazmat|2|1", "spore:bairn|-1|1", "spore:inf_drowned|-1|1"]
+	"Abnormal units" = ["spore:inf_contruct|-1|8", "spore:vanguard|-1|12", "spore:specter|-1|10", "spore:reaper|-1|8", "spore:gastgaber|-1|6"]
+	"Debuffs units" = ["spore:braurei|1|4", "spore:inf_diseased_villager|-1|2", "spore:griefer|1|4", "spore:griefer|2|3", "spore:griefer|3|3", "spore:braiomil|-1|3", "spore:biobloob|-1|8", "spore:gargoyle|1|6", "spore:gargoyle|4|7", "spore:volatile|-1|8", "spore:thorn|1|6", "spore:brot|-1|8", "spore:reaper|-1|8", "spore:plagued|-1|7", "spore:mephitic|-1|4", "spore:howler|0|6", "spore:howler|1|7", "spore:howler|2|7", "spore:howler|3|5", "spore:howler|4|6", "spore:busser|3|7", "spore:gastgaber|-1|6", "spore:conductor|2|7", "spore:mephitic|-1|8", "spore:mephitic|-1|8", "spore:gorgon|-1|7"]
+	"Unusual abilities units" = ["spore:lacerator|-1|7", "spore:slasher|4|5", "spore:biobloob|-1|8", "spore:protector|0|3", "spore:protector|1|4", "spore:protector|2|3", "spore:protector|3|4", "spore:protector|4|4", "spore:howler|2|7"]
+	"Organoid units" = ["spore:delusioner|0|5", "spore:delusioner|1|8", "spore:umarmed|0|1", "spore:umarmed|1|2", "spore:umarmed|2|2", "spore:umarmed|3|2", "spore:usurper|0|4", "spore:usurper|1|4", "spore:usurper|2|4", "spore:braurei|0|4", "spore:braurei|1|4"]
+	"Extreme units" = ["spore:wendigo|-1|8", "spore:inquisitor|-1|12", "spore:hollen|-1|6", "spore:grober|-1|12", "spore:berserker|-1|16", "spore:hevoker|-1|20", "spore:brot|-1|8", "spore:ogre|-1|10", "spore:hvindicator|-1|14", "spore:ptero|-1|12", "spore:uber|-1|10"]
+	"Airborne units" = ["spore:scavenger|-1|4", "spore:ptero|-1|12", "spore:busser|0|7", "spore:busser|1|8", "spore:busser|2|6", "spore:busser|3|7", "spore:busser|4|7", "spore:gargoyle|0|5", "spore:gargoyle|1|6", "spore:gargoyle|2|7", "spore:gargoyle|3|6", "spore:gargoyle|4|7"]
+	"Water units" = ["spore:inf_drowned|-1|1", "spore:bloater|-1|4", "spore:naiad|0|3", "spore:naiad|1|4", "spore:naiad|2|4", "spore:naiad|3|4", "spore:naiad|4|4"]
+
+[Sinker]
+	#Default 10
+	#Range: 1.0 ~ 1.7976931348623157E308
+	"The Damage Value of the Sinker" = 10.0
+	#Default 5
+	#Range: 1.0 ~ 1.7976931348623157E308
+	"The Armor Value of the Sinker" = 5.0
+	#Default 5
+	#Range: > 0
+	"The Explosion Value of the Sinker" = 5
+	#Default 15
+	#Range: 1.0 ~ 1.7976931348623157E308
+	"The Health Value of the Sinker" = 15.0
+
+[Fungoids]
+
+	[Fungoids.Worker]
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The Damage value for a Worker level 3" = 20.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The General Armor value for a Worker" = 5.0
+		#Default 12
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The Damage value for a Worker level 2" = 12.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The Damage value for a Worker level 1" = 5.0
+		#Default 20%
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The General Damage reduction of the keratin of a level 3 Worker" = 20.0
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The Health value for a Worker level 1" = 35.0
+		#Default 120
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The Health value for a Worker level 3" = 120.0
+		#Default 75
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The Health value for a Worker level 2" = 75.0
+

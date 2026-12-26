@@ -1,0 +1,30 @@
+
+[effects]
+	#Multiplier applied to ingredient mob-effect expected duration (default 2.0 = 200%).
+	#Range: 0.1 ~ 10.0
+	effectExpectedMultiplier = 2.0
+	#Minimum share (by weight) required for undying_benediction-like effects to trigger.
+	#Range: 0.0 ~ 1.0
+	undyingShareThreshold = 0.99
+	#Minimum share (by weight) of toxic_bile ingredients needed for neutralization bonus.
+	#Range: 0.0 ~ 1.0
+	toxicNeutralizeThreshold = 0.25
+	#Give dishes retaining special ingredient traits an EPIC rarity tooltip border.
+	enableEpicRarityForSpecial = true
+
+[softCompat]
+	#Enable optional reflection-based Diet integration when Diet is installed.
+	enableDietSoftCompat = true
+	#Enable optional reflection-based Legendary Survival Overhaul temperature integration.
+	enableLsoSoftCompat = true
+	#Enable optional reflection-based Goety soul energy / lich integration (no hard API dependency).
+	enableGoetySoftCompat = true
+	#Enable sandboxed probabilistic finishUsingItem replay for special edible ingredients.
+	enableSandboxEatReplay = true
+
+[filters]
+	#Exact item IDs (namespace:path) blocked from dynamic ingredient derivation.
+	blacklistedItems = []
+	#Exact item IDs excluded from sandboxed finishUsingItem replay.
+	noSimulateItems = []
+

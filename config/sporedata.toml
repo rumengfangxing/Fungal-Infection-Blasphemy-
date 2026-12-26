@@ -79,6 +79,12 @@
 	Verfalldrache = ["spore:mutated_fiber|100|33|75", "spore:amalgamated_heart|50|1|1", "spore:armor_fragment|100|5|20", "spore:mutated_heart|70|3|7", "spore:tumor|100|2|5", "spore:cerebrum|70|2|7", "spore:spine_fragment|56|8|17", "spore:wing_membrane|100|12|35", "legendarysurvivaloverhaul:heart_fragment|100|9|9"]
 	"Verfalldrache Head loot" = ["spore:mutated_fiber|100|5|15", "spore:armor_fragment|100|3|14", "spore:tendons|70|6|12", "spore:fang|100|3|12", "legendarysurvivaloverhaul:heart_fragment|100|9|9"]
 	HollenHound = ["spore:mutated_fiber|70|3|12", "minecraft:bone|70|3|6", "spore:armor_fragment|80|4|9", "spore:mutated_heart|10|1|1", "spore:claw_fragment|80|6|16", "legendarysurvivaloverhaul:heart_fragment|100|1|1"]
+	Charger = ["spore:mutated_fiber|70|1|5", "spore:armor_fragment|80|4|9", "spore:mutated_heart|10|1|1", "spore:claw_fragment|80|6|9", "legendarysurvivaloverhaul:heart_fragment|100|1|1"]
+	Cradle = ["spore:mutated_fiber|100|4|12", "spore:corrosive_sack|100|1|1", "spore:organoid_membrane|80|1|5", "legendarysurvivaloverhaul:heart_fragment|100|3|3"]
+	Sinker = ["spore:mutated_fiber|70|2|8", "spore:organoid_membrane|80|1|5", "legendarysurvivaloverhaul:heart_fragment|100|1|1"]
+	Berserker = ["spore:mutated_fiber|70|5|16", "spore:armor_fragment|80|6|12", "spore:mutated_heart|50|1|1", "spore:claw_fragment|80|5|15", "spore:spine_fragment|15|1|3", "legendarysurvivaloverhaul:heart_fragment|100|3|3"]
+	Pterovore = ["spore:mutated_fiber|80|3|12", "minecraft:bone|70|3|13", "spore:armor_fragment|50|2|5", "spore:claw_fragment|80|2|7", "spore:mutated_heart|10|1|1", "spore:wing_membrane|60|4|12", "legendarysurvivaloverhaul:heart_fragment|100|3|3"]
+	Uberdosis = ["spore:mutated_fiber|80|3|6", "spore:mutated_heart|10|1|1", "spore:tumor|100|4|16", "legendarysurvivaloverhaul:heart_fragment|100|3|3"]
 
 [Others]
 	"Infected Player possible names" = ["The_Harbinger69", "ABucketOfFriedChicken", "LoneGuy", "cheesepuff", "Sire_AwfulThe1st", "Azami", "Deyvid", "Dany_Why", "Technoblade", "Ike", "Hypnotizd", "That_Insane_Guy", "JhonOK22", "Tabcaps", "WhisperFire26", "ButtonHatBoy", "Gistique", "BigXplosion", "Atomiclbomb", "Mad_Dog", "Ripley", "gregTheTyrant", "Joker_de_Coeur", "xXFuryXx", "Nova69", "Belladonna", "Entity", "Keymind", "Whisper", "Helldwin", "ExeedingSky74", "Flash62724", "Hank_o", "JWT114", "DawnsSlayers", "Dr_Pilot_MOO", "NexouuZ", "Mr_Door12323", "PedroHenrry", "TVGuy", "ThatGardener", "TheCaramelGuy", "TokenOni420", "lightigivhi", "CODATOWER", "mrlambert6", "SyrCrypt", "KaratFeng", "Toasteroni", "UnmeiHa", "AllToAshes", "0dna"]

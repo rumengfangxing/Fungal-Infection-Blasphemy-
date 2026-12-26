@@ -64,7 +64,11 @@
       { "type": "spore:sieger", "maxCount": 1, "minCount": 1, "weight": 10 },
       { "type": "spore:hohlfresser", "maxCount": 1, "minCount": 1, "weight": 8 },
       { "type": "spore:howitzer", "maxCount": 1, "minCount": 1, "weight": 8 },
-      { "type": "spore:nuclea", "maxCount": 1, "minCount": 1, "weight": 8 }
+      { "type": "spore:nuclea", "maxCount": 1, "minCount": 1, "weight": 8 },
+      { "type": "spore:charger", "maxCount": 2, "minCount": 1, "weight": 35 },
+      { "type": "spore:uber", "maxCount": 2, "minCount": 1, "weight": 25 },
+      { "type": "spore:ptero", "maxCount": 2, "minCount": 1, "weight": 22 },
+      { "type": "spore:berserker", "maxCount": 1, "minCount": 1, "weight": 18 }
     ],
     "underground_water_creature": [],
     "water_ambient": [],
