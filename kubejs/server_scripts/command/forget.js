@@ -17,19 +17,19 @@ ServerEvents.commandRegistry(function (event) {
                 var source = context.source
                 var server = source.getServer()
 
-                // 清除冒险区域追踪器保存的长期数据
-                server.persistentData.remove('adventure_zones')
-
-                // 重置全局统计数据
-                global.adventureZoneSummary = {
-                    count: 0,
-                    totalScore: 0,
-                    stage: 0
-                }
-
-                // 防止其他脚本继续读取旧的区域列表
-                global.getAdventureZones = function () {
-                    return []
+                if (global.resetAdventureZones) {
+                    global.resetAdventureZones(server)
+                } else {
+                    server.persistentData.remove('adventure_zones')
+                    global.adventureZoneSummary = {
+                        count: 0,
+                        totalScore: 0,
+                        rawTotalScore: 0,
+                        stage: 0
+                    }
+                    global.getAdventureZones = function () {
+                        return []
+                    }
                 }
 
                 source.sendSuccess(
@@ -37,7 +37,7 @@ ServerEvents.commandRegistry(function (event) {
                     true
                 )
 
-                console.log('[区域追踪] 已通过独立指令清除 adventure_zones 数据')
+                console.log('[区域追踪] 已通过 /world_forget 清除内存与持久化 adventure_zones 数据')
                 return 1
             })
     )

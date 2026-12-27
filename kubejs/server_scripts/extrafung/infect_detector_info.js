@@ -1,6 +1,15 @@
 (function () {
     const $AdventureAPI = Java.loadClass('civil_adventure.api.AdventureAPI');
 
+    function calcAssessedScore(rawScore, chunkCount) {
+        if (global.calcFungalAssessmentScore) {
+            return global.calcFungalAssessmentScore(rawScore, chunkCount);
+        }
+        let r = Math.max(0, Number(rawScore) || 0);
+        let c = Math.max(1, Number(chunkCount) || 1);
+        return r > 0 ? Math.round(Math.sqrt(r) * 6.0 + Math.sqrt(c) * 12.0) : 0;
+    }
+
     ItemEvents.rightClicked('civil:civil_detector', event => {
         const { player, level } = event;
         if (!player || player.isFake() || level.isClientSide()) return;
@@ -13,22 +22,32 @@
 
             let domFaction = $AdventureAPI.getDominantFaction(level, pos);
             let factionText = '§7[荒野/无统治]';
+            let isCiv = false;
             if (domFaction != null) {
+                isCiv = domFaction.isCivilization();
                 let translatedName = Text.translate(domFaction.nameTranslationKey()).string;
-                let colorPrefix = domFaction.isCivilization() ? '§9' : (domFaction.id().getPath() === 'fungal' ? '§c' : '§6');
+                let path = String(domFaction.id().getPath());
+                let colorPrefix = isCiv ? '§9'
+                    : (path === 'fungal' ? '§c'
+                    : (path === 'polar_sanctum' ? '§b' : '§6'));
                 factionText = `${colorPrefix}[${translatedName}]`;
             }
 
             let buffedCount = $AdventureAPI.getBuffedEntityUUIDs().size();
             let zoneSize = $AdventureAPI.getZoneSize(level, pos);
             let rawScore = Math.round($AdventureAPI.getRawScoreAt(level, pos));
+            let assessedScore = isCiv ? 0 : calcAssessedScore(rawScore, zoneSize);
             let center = $AdventureAPI.getZoneCenter(level, pos);
             let town = $AdventureAPI.getHostileTownAt(level, pos);
             let spreadBlocked = $AdventureAPI.isSpreadBlocked(level, pos);
 
             player.tell(`§e领地派系: ${factionText}`);
             player.tell(`§e威胁强度: ${isAdventure ? '§c■ 危险区' : '§7□ 安全区'} §f${pct}%`);
-            player.tell(`§c危险评估分: §f${rawScore} §7(覆盖 ${zoneSize} 个区块)`);
+            if (isCiv) {
+                player.tell(`§9文明建设分: §f${rawScore} §7(覆盖 ${zoneSize} 个区块 · 不计入感染广播)`);
+            } else {
+                player.tell(`§c危险评估分: §f${assessedScore} §7(原始聚落分 ${rawScore} · 覆盖 ${zoneSize} 个区块)`);
+            }
             player.tell(`§e参考区域中心坐标: §f${center.getX()}, ${center.getY()}, ${center.getZ()}`);
             if (town != null) {
                 let anchorInfo = town.anchorlessManaged() ? 'API托管' : `剩余锚点 ${town.anchors().size()}`;
