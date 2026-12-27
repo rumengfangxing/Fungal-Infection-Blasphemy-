@@ -133,7 +133,7 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "name": "fibloot:gameplay/special/scrolls/tier3_ancient_dungeon"
+          "name": "fibloot:gameplay/special/scrolls/tier2_bridge"
         }
       ]
     }

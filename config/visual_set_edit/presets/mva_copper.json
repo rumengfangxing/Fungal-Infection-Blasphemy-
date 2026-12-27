@@ -1,0 +1,142 @@
+{
+  "id": "mva_copper",
+  "fallbackName": "导电机工甲",
+  "tooltipColor": 13924930,
+  "phases": [
+    {
+      "fallbackName": "巧手拆解 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "morevanillaarmor:copper_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "morevanillaarmor:copper_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "morevanillaarmor:copper_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "morevanillaarmor:copper_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "SELF",
+          "mobEffectId": "minecraft:haste",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "caa417da-3c63-5eed-a857-25a7e053a186",
+          "type": "potion",
+          "customDisplayText": "常驻急迫 I",
+          "customColor": "gold",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "超频工装 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "morevanillaarmor:copper_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "morevanillaarmor:copper_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "morevanillaarmor:copper_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "morevanillaarmor:copper_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "SELF",
+          "mobEffectId": "minecraft:haste",
+          "amplifier": 1,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "d16b91f0-61df-59f1-afac-e5d556175629",
+          "type": "potion",
+          "customDisplayText": "常驻急迫 II",
+          "customColor": "gold",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.movement_speed",
+          "amount": 0.08,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "d822dc91-6092-5c75-8ed1-3a3a0e2949ae",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "移速 +8%",
+          "customColor": "gold",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ],
+  "showTooltip": true,
+  "customTooltipLines": [],
+  "backgroundStoryLines": [
+    "§8氧化铜板铆接的工坊护具，深受机械师与拆楼拾荒者喜爱"
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "mva_prismarine",
+  "fallbackName": "深海海晶甲",
+  "tooltipColor": 5421224,
+  "phases": [
+    {
+      "fallbackName": "深潜闭气 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "morevanillaarmor:prismarine_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "morevanillaarmor:prismarine_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "morevanillaarmor:prismarine_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "morevanillaarmor:prismarine_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "SELF",
+          "mobEffectId": "minecraft:water_breathing",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "998b7b20-1ed9-53f0-af7a-3dcce99717b3",
+          "type": "potion",
+          "customDisplayText": "常驻水下呼吸",
+          "customColor": "aqua",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "潮涌加护 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "morevanillaarmor:prismarine_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "morevanillaarmor:prismarine_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "morevanillaarmor:prismarine_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "morevanillaarmor:prismarine_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "SELF",
+          "mobEffectId": "minecraft:conduit_power",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "1cf2bb1d-c2f3-51cf-a192-a9427ac4375b",
+          "type": "potion",
+          "customDisplayText": "常驻潮涌能量",
+          "customColor": "aqua",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ],
+  "showTooltip": true,
+  "customTooltipLines": [],
+  "backgroundStoryLines": [
+    "§8浸润海晶之力的潜水护甲，专为冻洋与淹水下水道探索打造"
+  ]
+}

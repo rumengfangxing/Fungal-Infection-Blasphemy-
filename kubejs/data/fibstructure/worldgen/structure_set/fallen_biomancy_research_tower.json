@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "fibstructure:fallen_biomancy_research_tower",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 54,
+    "separation": 24,
+    "salt": 77483219
+  }
+}

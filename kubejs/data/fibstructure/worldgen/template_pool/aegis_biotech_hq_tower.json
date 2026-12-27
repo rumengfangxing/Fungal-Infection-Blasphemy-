@@ -1,0 +1,15 @@
+{
+  "name": "fibstructure:aegis_biotech_hq_tower",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "fibstructure:aegis_biotech_hq_tower",
+        "projection": "rigid",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}

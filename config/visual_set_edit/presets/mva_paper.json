@@ -1,0 +1,141 @@
+{
+  "id": "mva_paper",
+  "fallbackName": "轻羽纸甲",
+  "tooltipColor": 15132390,
+  "phases": [
+    {
+      "fallbackName": "轻若鸿毛 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "morevanillaarmor:paper_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "morevanillaarmor:paper_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "morevanillaarmor:paper_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "morevanillaarmor:paper_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "minecraft:generic.movement_speed",
+          "amount": 0.1,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "bbe73458-a7d1-505b-8c2f-901b3ce622b9",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "移速 +10%",
+          "customColor": "white",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "疾行脱身 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "morevanillaarmor:paper_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "morevanillaarmor:paper_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "morevanillaarmor:paper_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "morevanillaarmor:paper_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "minecraft:generic.movement_speed",
+          "amount": 0.18,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "0f58d3c5-7c8a-5b71-af6a-5cadecef1a1f",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "移速 +18%",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "SELF",
+          "mobEffectId": "minecraft:jump_boost",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "0dec87f4-9864-5a3f-9678-e4e812ac34a7",
+          "type": "potion",
+          "customDisplayText": "常驻跳跃提升 I",
+          "customColor": "white",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ],
+  "showTooltip": true,
+  "customTooltipLines": [],
+  "backgroundStoryLines": [
+    "§8脆弱如纸，却能让摸金者在死城街巷间疾步如风"
+  ]
+}

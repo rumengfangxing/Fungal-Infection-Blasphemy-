@@ -1,0 +1,290 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+      },
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "fibloot:gameplay/food",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "legendarysurvivaloverhaul:purified_water_bottle",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "legendarysurvivaloverhaul:plaster",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "legendarysurvivaloverhaul:bandage",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:torch",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 12
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:string",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_pickaxe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stone_axe",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lightmanscurrency:coin_copper",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 9
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lightmanscurrency:coin_iron",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lightmanscurrency:coin_gold",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 85
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:wood_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:wood_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:wood_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:wood_boots",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:paper_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:paper_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:paper_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:paper_boots",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:bone_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:bone_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:bone_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:bone_boots",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:stone_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:stone_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:stone_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:stone_boots",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:coal_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:coal_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:coal_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:coal_boots",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:copper_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:copper_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:copper_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:copper_boots",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:slime_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:slime_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:slime_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:slime_boots",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

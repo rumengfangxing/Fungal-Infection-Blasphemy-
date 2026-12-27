@@ -1,0 +1,154 @@
+{
+  "id": "mva_emerald",
+  "fallbackName": "黑市商贾甲",
+  "tooltipColor": 2941035,
+  "phases": [
+    {
+      "fallbackName": "商路通达 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "morevanillaarmor:emerald_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "morevanillaarmor:emerald_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "morevanillaarmor:emerald_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "morevanillaarmor:emerald_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "SELF",
+          "mobEffectId": "minecraft:hero_of_the_village",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "52b655d2-a59a-57ee-9ef7-e15d5afa7e0a",
+          "type": "potion",
+          "customDisplayText": "常驻村庄英雄 I",
+          "customColor": "green",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "翡翠豪商 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "morevanillaarmor:emerald_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "morevanillaarmor:emerald_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "morevanillaarmor:emerald_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "morevanillaarmor:emerald_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "SELF",
+          "mobEffectId": "minecraft:hero_of_the_village",
+          "amplifier": 1,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "721bc8ec-8820-5a43-9ee2-714b2a473558",
+          "type": "potion",
+          "customDisplayText": "常驻村庄英雄 II",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.luck",
+          "amount": 2.0,
+          "operation": "ADDITION",
+          "uniqueId": "642cde79-64ee-5472-9c1d-395042289576",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "幸运 +2",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.max_health",
+          "amount": 4.0,
+          "operation": "ADDITION",
+          "uniqueId": "b6512cb9-8f89-5f8d-9e94-050abbc97ecc",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "生命上限 +4",
+          "customColor": "green",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ],
+  "showTooltip": true,
+  "customTooltipLines": [],
+  "backgroundStoryLines": [
+    "§8镶嵌绿宝石的体面行头，走进活城与交易所时总能拿到更好价码"
+  ]
+}

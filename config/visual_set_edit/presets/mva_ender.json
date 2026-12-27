@@ -1,0 +1,153 @@
+{
+  "id": "mva_ender",
+  "fallbackName": "星海末影甲",
+  "tooltipColor": 9388776,
+  "phases": [
+    {
+      "fallbackName": "虚空轻步 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "morevanillaarmor:ender_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "morevanillaarmor:ender_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "morevanillaarmor:ender_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "morevanillaarmor:ender_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "minecraft:generic.movement_speed",
+          "amount": 0.1,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "f4fe0520-a12a-50a5-9b9f-ee552b67c217",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "移速 +10%",
+          "customColor": "light_purple",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "星海行者 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "morevanillaarmor:ender_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "morevanillaarmor:ender_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "morevanillaarmor:ender_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "morevanillaarmor:ender_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "minecraft:levitation",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "c8a96292-8397-5089-a4c2-cda65d03b21c",
+          "type": "potion",
+          "customDisplayText": "免疫漂浮（无惧潜影贝）",
+          "customColor": "light_purple",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.armor_toughness",
+          "amount": 2.0,
+          "operation": "ADDITION",
+          "uniqueId": "a2729ea7-2ad8-52e3-aebe-24cb9ba76a97",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "护甲韧性 +2",
+          "customColor": "light_purple",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.movement_speed",
+          "amount": 0.12,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "c839ca16-a69c-5a03-aaf0-fe4488efc1c0",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "移速 +12%",
+          "customColor": "light_purple",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ],
+  "showTooltip": true,
+  "customTooltipLines": [],
+  "backgroundStoryLines": [
+    "§8浸染末影微粒的轻盈战甲，专为星门前厅与末地群星探索而生"
+  ]
+}

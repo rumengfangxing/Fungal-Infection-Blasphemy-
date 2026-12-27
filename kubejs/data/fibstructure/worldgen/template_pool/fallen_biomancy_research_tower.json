@@ -1,0 +1,15 @@
+{
+  "name": "fibstructure:fallen_biomancy_research_tower",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "fibstructure:fallen_biomancy_research_tower",
+        "projection": "rigid",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}

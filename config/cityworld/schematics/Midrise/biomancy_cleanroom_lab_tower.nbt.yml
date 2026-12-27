@@ -1,0 +1,9 @@
+# CityWorld Schematic Config — biomancy_cleanroom_lab_tower (Intact Cleanroom Bio-Lab)
+GroundLevelY: 4
+OddsOfAppearance: 0.16
+FlipableX: false
+FlipableZ: false
+Decayable: true
+PristineChance: 0.35
+BroadcastLocation: false
+Biome: !snowy, !frozen, !ice, !grove, !jagged_peaks

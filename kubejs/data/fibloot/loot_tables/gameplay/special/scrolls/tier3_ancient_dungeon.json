@@ -33,17 +33,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "fib:purgatory_scroll",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": 1.0
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "fib:absolute_evil_scroll",
           "weight": 3,
           "functions": [

@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "fibstructure:ice_hermit_sanctum",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 88,
+    "separation": 52,
+    "salt": 70112099
+  }
+}

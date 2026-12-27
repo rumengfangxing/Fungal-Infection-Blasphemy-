@@ -16,7 +16,8 @@
   },
   "world": {
     "maxBuildingFloors": 25,
-    "wildDecoration": "VANILLA"
+    "wildDecoration": "VANILLA",
+    "schematics": "only"
   },
   "overgrowth": {
     "enabled": false,
@@ -62,6 +63,29 @@
     "rivers": true
   },
   "roads": {
-    "skybridges": true
+    "skybridges": true,
+    "kinds": {
+      "highways": {
+        "enabled": true,
+        "mainRoads": false,
+        "longestGap": 960,
+        "longestBridge": 480,
+        "townReach": 3,
+        "giveWay": false
+      },
+      "railways": {
+        "enabled": true,
+        "every": 6,
+        "stationEvery": 4,
+        "longestRun": 16,
+        "longestViaduct": 480,
+        "doubleTrack": 5,
+        "poweredEvery": 24,
+        "northSouth": true,
+        "gates": true,
+        "joinSubway": 0.5,
+        "oneBuilding": 0.5
+      }
+    }
   }
 }

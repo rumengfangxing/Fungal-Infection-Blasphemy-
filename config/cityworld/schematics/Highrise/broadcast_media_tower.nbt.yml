@@ -1,0 +1,9 @@
+# CityWorld Schematic Config — broadcast_media_tower
+GroundLevelY: 4
+OddsOfAppearance: 0.22
+FlipableX: false
+FlipableZ: false
+Decayable: true
+PristineChance: 0.15
+BroadcastLocation: false
+Biome: !snowy, !frozen, !ice, !grove, !jagged_peaks

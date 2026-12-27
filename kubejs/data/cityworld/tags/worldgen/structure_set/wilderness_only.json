@@ -44,6 +44,10 @@
     { "id": "fibstructure:infested_armored_convoy", "required": false },
     { "id": "fibstructure:highway_bunker_checkpoint", "required": false },
     { "id": "fibstructure:dead_city_rtg_plant", "required": false },
-    { "id": "fibstructure:polar_goety_outpost", "required": false }
+    { "id": "fibstructure:polar_goety_outpost", "required": false },
+    { "id": "fibstructure:ice_hermit_sanctum", "required": false },
+    { "id": "fibstructure:bio_containment_research_center", "required": false },
+    { "id": "fibstructure:aegis_biotech_hq_tower", "required": false },
+    { "id": "fibstructure:fallen_biomancy_research_tower", "required": false }
   ]
 }

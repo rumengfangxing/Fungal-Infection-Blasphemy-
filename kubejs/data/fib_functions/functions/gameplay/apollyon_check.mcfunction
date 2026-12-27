@@ -1,5 +1,6 @@
 # ============ 阿波利昂演出:单只检查(每只下界阿波利昂,as @s) ============
 # 1) 转阶段瞬间 settingSecondPhase 0->1 触发第 1 波 (3 名使徒)
+scoreboard players add @s fib_prev 0
 execute store result score @s fib_setting run data get entity @s settingSecondPhase
 execute if score @s fib_setting matches 1 if score @s fib_prev matches 0 unless entity @s[tag=fib_apollyon_triggered] run scoreboard players set @s fib_wave 1
 execute if score @s fib_setting matches 1 if score @s fib_prev matches 0 unless entity @s[tag=fib_apollyon_triggered] run function fib_functions:gameplay/apollyon_trigger

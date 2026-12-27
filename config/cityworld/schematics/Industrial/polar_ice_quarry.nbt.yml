@@ -1,0 +1,8 @@
+Title: 'Polar Ice Quarry'
+GroundLevelY: 4
+OddsOfAppearance: 0.65
+FlipableX: true
+FlipableZ: true
+Decayable: false
+PristineChance: 1.0
+Biome: snowy, frozen, ice, grove, jagged_peaks

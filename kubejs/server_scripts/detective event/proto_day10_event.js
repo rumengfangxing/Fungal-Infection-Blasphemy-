@@ -86,10 +86,9 @@
         var level = overworld(server);
         if (level) level.runCommandSilent("playsound spore:calamity_incoming voice @a");
         server.scheduleInTicks(100, function() {
-            if (!global.playEnigmaticEyeVoice) return;
             var players = server.players;
             for (var i = 0; i < players.size(); i++) {
-                global.playEnigmaticEyeVoice(players.get(i), 'eye_09_day10');
+                server.runCommandSilent("fib_eye_quote play " + players.get(i).username + " eye_09_day10");
             }
         });
     }

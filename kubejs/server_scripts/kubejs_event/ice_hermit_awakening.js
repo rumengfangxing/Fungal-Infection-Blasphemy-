@@ -9,8 +9,13 @@
     var AABB = Java.loadClass('net.minecraft.world.phys.AABB')
 
     var FROZEN_DIM = 'fib_dimensions:frozen_land_dimension'
-    // 遗迹改好后，把此处改为寒冰隐士遗迹的结构 ID（如 'fib_structures:ice_hermit_sanctum'），即可限定仅在遗迹内触发
-    var REQUIRED_STRUCTURE_ID = null
+    var ResourceKey = Java.loadClass('net.minecraft.resources.ResourceKey')
+    var ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+    var Registries = Java.loadClass('net.minecraft.core.registries.Registries')
+
+    // 已绑定至 96x48x96 巨型寒冰隐士冰封大教堂，仅在圣殿范围内唤出监守者时触发唤醒处决演出
+    var REQUIRED_STRUCTURE_ID = 'fibstructure:ice_hermit_sanctum'
+    var REQUIRED_STRUCTURE_KEY = ResourceKey.create(Registries.STRUCTURE, new ResourceLocation(REQUIRED_STRUCTURE_ID))
 
     var _handledWardens = {}
 
@@ -19,8 +24,8 @@
         try {
             var sm = lvl.structureManager()
             if (!sm) return false
-            // 留作结构完成后绑定精确 StructureKey 检查
-            return true
+            var start = sm.getStructureWithPieceAt(bp, REQUIRED_STRUCTURE_KEY)
+            return !!(start && start.isValid())
         } catch (err) {
             console.warn('[FIB IceHermit] Structure check failed: ' + err)
             return false

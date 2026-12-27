@@ -1,0 +1,164 @@
+{
+  "id": "mva_obsidian",
+  "fallbackName": "黑曜重盾甲",
+  "tooltipColor": 4007513,
+  "phases": [
+    {
+      "fallbackName": "黑曜固守 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "morevanillaarmor:obsidian_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "morevanillaarmor:obsidian_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "morevanillaarmor:obsidian_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "morevanillaarmor:obsidian_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "minecraft:generic.knockback_resistance",
+          "amount": 0.4,
+          "operation": "ADDITION",
+          "uniqueId": "a0eb9c87-c7f6-57ef-931a-90132d4c03a3",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "击退抗性 +40%",
+          "customColor": "dark_purple",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.armor_toughness",
+          "amount": 2.0,
+          "operation": "ADDITION",
+          "uniqueId": "485c899f-1e14-57c2-b79e-1c1bf146e3fc",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "护甲韧性 +2",
+          "customColor": "dark_purple",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "不动明王 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "morevanillaarmor:obsidian_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "morevanillaarmor:obsidian_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "morevanillaarmor:obsidian_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "morevanillaarmor:obsidian_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "goety_revelation:resistance",
+          "amount": 0.1,
+          "operation": "ADDITION",
+          "uniqueId": "7db37249-77f1-55fe-a267-ef26655a7359",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "伤害抗性 +10%",
+          "customColor": "dark_purple",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.knockback_resistance",
+          "amount": 0.8,
+          "operation": "ADDITION",
+          "uniqueId": "bc286608-8b9a-5ad1-a54b-ccacff3dda87",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "击退抗性 +80%",
+          "customColor": "dark_purple",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.movement_speed",
+          "amount": -0.12,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "8806c9fc-7c12-5a1b-91e7-4ed5bf293048",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "移速 -12%",
+          "customColor": "red",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ],
+  "showTooltip": true,
+  "customTooltipLines": [],
+  "backgroundStoryLines": [
+    "§8以牺牲机动换取极端生存容错的重型黑曜石壁垒"
+  ]
+}

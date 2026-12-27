@@ -1,0 +1,251 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 3,
+        "max": 4
+      },
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:ice_cube",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:cursed_ingot",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ectoplasm",
+          "weight": 7,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:shadow_essence",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:spirit_fabric",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:dark_ingot",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lightmanscurrency:coin_gold",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lightmanscurrency:coin_emerald",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:book",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "min": 22,
+                "max": 30
+              },
+              "treasure": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 18
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fib:t2_equipment_module",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fib:t1_equipment_module",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 25
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:obsidian_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:obsidian_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:obsidian_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:obsidian_boots",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:emerald_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:emerald_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:emerald_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:emerald_boots",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:prismarine_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:prismarine_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:prismarine_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "morevanillaarmor:prismarine_boots",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

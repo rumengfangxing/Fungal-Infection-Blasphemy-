@@ -38,7 +38,8 @@
   "overgrowth": {
     "enabled": false,
     "intensity": 2.0,
-    "capVines": false
+    "capVines": false,
+    "moss": 1.0
   },
   "shops": {
     "enabled": true,
@@ -62,7 +63,12 @@
     "nameVillagers": true,
     "showVillagersNames": true,
     "wildAnimals": true,
-    "cityAnimals": false
+    "cityAnimals": false,
+    "residents": {
+      "streets": 0.25,
+      "floors": 0.015625,
+      "places": 0.5
+    }
   },
   "treasures": {
     "treasuresInMines": true,
@@ -104,7 +110,8 @@
     "biomeScale": 1.5,
     "moddedBiomeShare": 0.35,
     "packPreset": "minecraft:normal",
-    "moddedBiomeGrain": 64
+    "moddedBiomeGrain": 64,
+    "look": ""
   },
   "radius": {
     "centerPointOfChunkRadiusX": 0,
@@ -169,7 +176,10 @@
     "levelRange": 40,
     "maxWater": 0.35,
     "minNear": 0.75,
-    "rivers": true
+    "rivers": true,
+    "lots": {
+      "streetAirships": 0.04
+    }
   },
   "roads": {
     "driveOnLeft": false,

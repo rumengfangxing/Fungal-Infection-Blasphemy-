@@ -30,17 +30,6 @@
               "count": 1.0
             }
           ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "fib:stars_scroll",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": 1.0
-            }
-          ]
         }
       ]
     }

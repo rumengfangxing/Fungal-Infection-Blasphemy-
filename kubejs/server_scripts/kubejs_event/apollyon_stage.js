@@ -15,6 +15,7 @@ const NTCompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag');
 const LevelClass = Java.loadClass('net.minecraft.world.level.Level');
 
 const TAG_TRANSFER_RANGE = 128;   // 标签转移搜索半径
+const POSSESS_RANGE_SQ = 256 * 256; // 致死拦截夺舍搜索半径(256格,与 apollyon_possess_check 一致)
 
 // 读取实体 NBT 并取 byte 字段(缺省 0)
 function nbtByte(entity, key) {
@@ -22,7 +23,34 @@ function nbtByte(entity, key) {
     return tag.contains(key) ? tag.getByte(key) : 0;
 }
 
-// 阿波利昂周围使徒死亡 → 标签转移
+// 寻找 256 格内最近的一具存活普通使徒作为夺舍躯壳
+function findNearestApostleVessel(netherLv, apollyon) {
+    const ents = netherLv.getEntities();
+    let best = null;
+    let bestDistSq = POSSESS_RANGE_SQ;
+    const ax = apollyon.x;
+    const ay = apollyon.y;
+    const az = apollyon.z;
+    for (let i = 0; i < ents.size(); i++) {
+        const e = ents.get(i);
+        if (!e || e === apollyon || !e.isAlive() || e.isRemoved()) continue;
+        if (e.getEncodeId() !== 'goety:apostle') continue;
+        if (nbtByte(e, 'isApollyon') === 1) continue;
+        if (e.getTags().contains('fib_possessed')) continue;
+        const dx = e.x - ax;
+        const dy = e.y - ay;
+        const dz = e.z - az;
+        const d2 = dx * dx + dy * dy + dz * dz;
+        if (d2 <= bestDistSq) {
+            bestDistSq = d2;
+            best = e;
+        }
+    }
+    return best;
+}
+
+// 1) 阿波利昂致死拦截夺舍(防高爆发直接秒杀绕过 20t 血量轮询)
+// 2) 阿波利昂周围使徒死亡 → 标签转移
 // 夺舍场景:apollyon_possess.mcfunction 在 kill 前打 fib_possessed 信号 tag,
 // 本事件据检测该场景:标签同样合并给亚波伦,但不再发普通死亡提示(夺舍提示由数据包发)。
 EntityEvents.death(event => {
@@ -33,7 +61,20 @@ EntityEvents.death(event => {
     if (server == null) return;
     const netherLv = server.getLevel(LevelClass.NETHER.location());
     if (netherLv == null || entity.level !== netherLv) return;
-    if (nbtByte(entity, 'isApollyon') === 1) return;  // 阿波利昂本体死亡不处理
+
+    if (nbtByte(entity, 'isApollyon') === 1) {
+        // 亚波伦本体受到致死伤害：若 256 格内仍有存活普通使徒，取消死亡并立即触发夺舍（不重置阶段）
+        const vessel = findNearestApostleVessel(netherLv, entity);
+        if (vessel != null) {
+            event.cancel();
+            entity.setHealth(Math.max(entity.getMaxHealth(), 1.0));
+            const commands = server.getCommands();
+            const source = server.createCommandSourceStack();
+            commands.performPrefixedCommand(source,
+                `execute in minecraft:the_nether as ${vessel.uuid} at @s run function fib_functions:gameplay/apollyon_possess`);
+        }
+        return;
+    }
 
     const possessed = entity.getTags().contains('fib_possessed');  // 夺舍场景
 

@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "fibstructure:bio_containment_research_center",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 48,
+    "separation": 22,
+    "salt": 48364821
+  }
+}

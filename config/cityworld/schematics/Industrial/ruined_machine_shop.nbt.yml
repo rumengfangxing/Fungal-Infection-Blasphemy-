@@ -1,0 +1,9 @@
+# CityWorld Schematic Config — ruined_machine_shop
+GroundLevelY: 4
+OddsOfAppearance: 0.18
+FlipableX: false
+FlipableZ: false
+Decayable: true
+PristineChance: 0.15
+BroadcastLocation: false
+Biome: !snowy, !frozen, !ice, !grove, !jagged_peaks

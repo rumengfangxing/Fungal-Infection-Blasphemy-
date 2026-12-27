@@ -14,15 +14,15 @@
   "cryoRocket": {
     "enabled": true,
     "applySporeFrostbite": true,
-    "frostbiteBaseAmplifier": 2,
+    "frostbiteBaseAmplifier": 0,
     "frostbiteStackBonus": 1,
-    "frostbiteMaxAmplifier": 5,
-    "frostbiteDurationTicks": 400,
+    "frostbiteMaxAmplifier": 2,
+    "frostbiteDurationTicks": 160,
     "cryoZoneEnabled": true,
     "cryoZoneRadiusMultiplier": 2.0,
-    "cryoZoneDurationTicks": 300,
-    "cryoZoneTempDrop": -15.0,
-    "freezingEffectTempDrop": -8.0
+    "cryoZoneDurationTicks": 160,
+    "cryoZoneTempDrop": -8.0,
+    "freezingEffectTempDrop": -3.0
   },
   "tierThresholds": {
     "infected": 5.0,
@@ -32,5 +32,9 @@
     "hyper": -5.0,
     "calamity": -10.0
   },
-  "entityThresholds": {}
+  "entityThresholds": {},
+  "lsoColdBlacklist": [
+    "fib_heresy:shadow_host",
+    "fib_heresy:shadow_stalker"
+  ]
 }
