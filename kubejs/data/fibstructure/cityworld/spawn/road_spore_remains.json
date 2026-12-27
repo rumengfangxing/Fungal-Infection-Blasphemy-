@@ -1,0 +1,16 @@
+{
+  "lots": [
+    "road",
+    "roundabout"
+  ],
+  "environments": [
+    "normal"
+  ],
+  "land": "vanilla",
+  "at": "outdoors",
+  "requires_mod": "spore",
+  "block": "spore:remains",
+  "odds": 0.4,
+  "count": 1,
+  "count_max": 2
+}

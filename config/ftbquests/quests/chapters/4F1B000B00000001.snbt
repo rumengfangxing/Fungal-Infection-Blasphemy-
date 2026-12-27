@@ -35,11 +35,11 @@
 			y: -1.5d
 		}
 		{
-			description: [ "- 局部肢体血量与体温机制全程开启，严寒与酷暑需依靠衣物、热食与温控设施应对。", "- `lsobodymod` 提供 12 处可替换身体接口；&c该隐阶位（0–5 阶）决定安全生物接口上限：1 / 2 / 4 / 6 / 9 / 12 处&r。", "- 所有生物器官主动技统一通过 `IBiomassBridge` 消耗 `fib_mod` 生物质池。", "", "{\"text\":\"🔗 返回新手引导 · 体温与部位血量\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000003\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回新手引导 · 体温与部位血量\"}}", "{\"text\":\"🔗 前往《该隐》生物接口协同\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》生物接口协同\"}}" ]
+			description: [ "- 局部肢体血量与体温机制全程开启，严寒与酷暑需依靠衣物、热食与温控设施应对。", "&e⚠ [WIP 开发中] `lsobodymod` 身体改造（12 处生物接口与器官主动技）仍在持续开发完善中。&r", "- `lsobodymod` 提供 12 处可替换身体接口；&c该隐阶位（0–5 阶）决定安全生物接口上限：1 / 2 / 4 / 6 / 9 / 12 处&r。", "- 所有生物器官主动技统一通过 `IBiomassBridge` 消耗 `fib_mod` 生物质池。", "", "{\"text\":\"🔗 返回新手引导 · 体温与部位血量\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000003\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回新手引导 · 体温与部位血量\"}}", "{\"text\":\"🔗 前往《该隐》生物接口协同\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000700000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《该隐》生物接口协同\"}}" ]
 			icon: "biomancy:bio_lab"
 			id: "4F1B0B0100000002"
 			shape: "gear"
-			subtitle: "核心机制速查"
+			subtitle: "核心机制速查（身体改造 WIP）"
 			tasks: [
 				{
 					id: "4F1B0B1000000002"
@@ -47,7 +47,7 @@
 					type: "checkmark"
 				}
 			]
-			title: "LSO 躯体健康、体温与 12 处接口"
+			title: "LSO 躯体健康、体温与 12 处接口 &e[身体改造 WIP]"
 			x: -1.5d
 			y: -1.5d
 		}

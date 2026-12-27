@@ -908,6 +908,7 @@
 				"&f由此诞出的，是一尊真正隶属孢子的&4伪神 / 真神&f。"
 				""
 				"&e直面并拔除母皇（spore:matriarch）后，当你启动 TCP 净化世界之时，祂必将亲自插手！"
+				"&8（[WIP] 菌神最终决战与 TCP 拦截机制仍在后续版本开发中。）"
 			]
 			hide_until_deps_complete: true
 			icon: "spore:matriarch_neocortex_fragment"
@@ -940,10 +941,11 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
+				"&e⚠ [WIP 开发中] 菌神最终决战、TCP 终局拦截与莫测之眼异变为「亵渎之瞳」仍在制作中，当前版本可勾选此任务继续体验后续结算。"
+				""
 				"&f拔除母皇只是清除了表层的巢穴。现在，去准备启动&e TCP 终局净化器&f。"
 				"&c注意：前置进度未齐时强行启动 TCP，设备将被直接拦截并强拆！"
 				"&4进度齐备后启用 TCP，一直借&5莫测之眼&4冷眼旁观的窃神真神将彻底撕下伪装——将你强行拉入猩红肉渊、令莫测之眼原地异变为&c亵渎之瞳&4并展开最终决战。战胜祂，即可达成常规结局。"
-				"&7（注：TCP 终局拦截与最终 Boss 战斗即将接入。）"
 			]
 			hide_until_deps_complete: true
 			icon: "spore:cdu"
@@ -955,15 +957,15 @@
 					xp: 300
 				}
 			]
-			subtitle: "启用 TCP，迎战插手的窃神真神"
+			subtitle: "[WIP] 启用 TCP，迎战插手的窃神真神（开发中）"
 			tasks: [
 				{
 					id: "4F1B100100000046"
-					title: "知晓 TCP 终局与窃神决战"
+					title: "知晓 TCP 终局与窃神决战 [WIP]"
 					type: "checkmark"
 				}
 			]
-			title: "&4终局净化 · TCP 与窃神之战"
+			title: "&e[WIP] &4终局净化 · TCP 与窃神之战"
 			x: -2.0d
 			y: 5.0d
 		}

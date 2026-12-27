@@ -743,5 +743,12 @@
   "fib.eye.quote.eye_19_end_threshold": "星门前厅。跨过去，你就正式站上这张牌桌了——希望你别让我失望。",
   "fib.eye.quote.eye_19b_matriarch": "母体倒下了。菌网里最后一道杂音也清干净了——半神，去启动你的机器吧。",
   "fib.eye.quote.eye_20_reveal": "演够了，半神。那位原初观察者早就被我请出去了——从你戴上这只眼开始，替我清掉母体、走到这里的人，一直都是你。",
-  "fib.eye.quote.eye_21_apollyon_pre": "亚波伦倒下了。别太得意，半神——你砍倒的，本就不是完整的他。"
+  "fib.eye.quote.eye_21_apollyon_pre": "亚波伦倒下了。别太得意，半神——你砍倒的，本就不是完整的他。",
+  "item.spore.gas_mask.tooltip.shift.3": "§d【FIB 增强】支持头盔槽及 Curios 头部/身体槽佩戴，同时免疫「菌丝感染」与「迷乱」。",
+  "item.enigmaticlegacy.enigmatic_eye.tooltip.1": "§5【FIB】佩戴瞬间将自动附加绑定诅咒（生存模式不可摘下），并持续低语指引你的旅程。",
+  "item.enigmaticlegacy.enigmatic_eye.tooltip.2": "§7默认内置英文配音+中文字幕；可在资源包中启用「FIB 莫测之眼中文语音包」切换中文配音。",
+  "item.minecraft.sculk_shrieker.tooltip.1": "§b【FIB 极寒主线】直接放置无法召唤监守者；需在冰霜仪式中以聚魂室等材料活化。",
+  "item.minecraft.sculk_shrieker.tooltip.2": "§7将活化幽匿尖啸体带往极寒荒野的「寒冰隐士冰封大教堂」触发，即可唤醒寒冰隐士。",
+  "item.goety_revelation.halo_of_the_end.tooltip.1": "§6【FIB 真结局】登临「终末神明」位格、镇压窃神并净化世界的核心神器。",
+  "item.goety_revelation.halo_of_the_end.tooltip.2": "§8……若想从终末的绑定枷锁中挣脱，或许唯有以「七咒」与「救赎」的禁忌冲突去撼动它。"
 }

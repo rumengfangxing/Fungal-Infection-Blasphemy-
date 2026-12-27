@@ -10,7 +10,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [ "&e维度 ID&r：`minecraft:overworld`（`cityworld:dead_overworld`）", "- 路灯熄灭的现代废墟，沥青路网尚可通行；出生点 190 格内为荒野缓冲带。", "- &c第 10 天正午&r在距出生点 300 格外刷出 1 只 `spore:proto`，每 3 分钟铺设菌缘节点扩区，直至全部主脑被击杀。", "", "{\"text\":\"🔗 返回主线 · 第一幕死城余烬\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 第一幕死城余烬\"}}", "{\"text\":\"🔗 查阅《荒野》死城搜刮法则\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《荒野》死城搜刮法则\"}}" ]
+			description: [ "&e维度 ID&r：`minecraft:overworld`（`cityworld:dead_overworld`）", "- 路灯熄灭的现代废墟，沥青路网尚可通行；出生点 190 格内为荒野缓冲带。", "- 城内与荒野散布&e生物防控中心、神盾生物总部、洁净/沦陷血肉实验楼&r等大型现代 POI。", "- &c第 10 天正午&r在距出生点 300 格外刷出 1 只 `spore:proto`，每 3 分钟铺设菌缘节点扩区，直至全部主脑被击杀。", "", "{\"text\":\"🔗 返回主线 · 第一幕死城余烬\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 第一幕死城余烬\"}}", "{\"text\":\"🔗 查阅《荒野》死城搜刮法则\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B001000000007\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：查阅《荒野》死城搜刮法则\"}}" ]
 			icon: "fib:overworld_key"
 			id: "4F1B0A0100000001"
 			shape: "rsquare"
@@ -28,7 +28,7 @@
 			y: -1.5d
 		}
 		{
-			description: [ "&b维度 ID&r：`fib_dimensions:frozen_land_dimension`（`cityworld:living_frozen`）", "- 稀疏的活体人类都市，拥有照明、地铁、太阳能/RTG 与 Civillis HIGH 恒温安全区。", "- 城外荒野零星散布诡厄仆从镇；&c3+ 阶该隐踏入活城会触发排斥与敌对&r，且低温使生物质代谢翻倍。", "", "{\"text\":\"🔗 返回主线 · 铸造冰封之钥\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000013\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 铸造冰封之钥\"}}", "{\"text\":\"🔗 前往《经营》极寒商路\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《经营》极寒商路\"}}" ]
+			description: [ "&b维度 ID&r：`fib_dimensions:frozen_land_dimension`（`cityworld:living_frozen`）", "- 稀疏的活体人类都市（含地热广场、市政供暖中心、T1 工坊、露天采冰场、地铁枢纽等），拥有照明与 Civillis HIGH 恒温安全区。", "- 城外雪原/冰峰荒野矗立着 96×48×96 巨型&b寒冰隐士冰封大教堂&r（`fibstructure:ice_hermit_sanctum`）及极地诡厄哨站；地底深暗之域可采集幽匿尖啸体。", "- &c3+ 阶该隐踏入活城会触发排斥与敌对&r，且低温使生物质代谢翻倍。", "", "{\"text\":\"🔗 返回主线 · 铸造冰封之钥\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000013\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 铸造冰封之钥\"}}", "{\"text\":\"🔗 前往《经营》极寒商路\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000500000001\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《经营》极寒商路\"}}" ]
 			icon: "fib:frozen_key"
 			id: "4F1B0A0100000002"
 			shape: "rsquare"
@@ -64,7 +64,7 @@
 			y: -1.5d
 		}
 		{
-			description: [ "&e维度 ID&r：`minecraft:the_end`", "- 保留原版末地地形，投放 `goety_revelation` 天启锭、残破/飞升光环、终末谜题与以太矿。", "- 完成《灾变纪年》第五幕与天启清算后开启最终旅程结算页。", "", "{\"text\":\"🔗 返回主线 · 铸造末地之钥\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000021\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 铸造末地之钥\"}}" ]
+			description: [ "&e维度 ID&r：`minecraft:the_end`", "- 保留原版末地地形，投放 `goety_revelation` 天启锭、残破/飞升光环、终末谜题与以太矿。", "- 击杀末影龙后，主岛龙池渗血的&d折跃门&r会直接通往终局战场&4猩红肉渊&r（无回弹）。", "", "{\"text\":\"🔗 返回主线 · 铸造末地之钥\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000021\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 铸造末地之钥\"}}" ]
 			icon: "fib:the_end_key"
 			id: "4F1B0A0100000004"
 			shape: "rsquare"
@@ -79,6 +79,24 @@
 			]
 			title: "维度四 · 末地天启"
 			x: 4.5d
+			y: -1.5d
+		}
+		{
+			description: [ "&4维度 ID&r：`fib_dimensions:flesh_wasteland_deep`", "- 猩红天空盒下的终局血肉荒原，遍布胆汁湖、胃酸湖与 Spore 2.2.1a 进化体及以上狂潮，也是讨伐母皇与菌神终局决战（&e[WIP]&r）的舞台。", "- 进入方式：穿过末地主岛龙池折跃门，或仪式铸造&4《肉渊之钥》&r。", "- &7附注（跳关围栏）：未读《古卷：炼狱》进地狱门会误入表层肉渊；未读《古卷：星辰》进末地门会进入星门前厅试炼。&r", "", "{\"text\":\"🔗 返回主线 · 猩红肉渊\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000100000017\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：返回主线 · 猩红肉渊\"}}" ]
+			icon: "fib:flesh_key"
+			id: "4F1B0A0100000005"
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "维度生态档案"
+			tasks: [
+				{
+					id: "4F1B0A1000000005"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "维度五 · 猩红肉渊"
+			x: 7.5d
 			y: -1.5d
 		}
 		{

@@ -324,6 +324,7 @@
 		}
 		{
 			description: [
+				"&e⚠ [WIP 开发中] 身体改造（lsobodymod 12 处生物接口与器官替换）仍在持续开发完善中，当前阶段以注射器与基础真菌化机制为主。"
 				"&f真菌化后可高效驱动多种变异注射器（狂暴/焦化/溺水等），把常驻增益叠成移动堡垒。"
 				"{\"text\": \"🔗 查看《百科 · 生态与真菌化》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B0B0100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 生态与真菌化》\"}}"
 			]
@@ -336,7 +337,7 @@
 					xp: 40
 				}
 			]
-			subtitle: "12 槽位注射器与器官搭配"
+			subtitle: "[WIP] 12 槽位注射器与器官搭配（身体改造开发中）"
 			tasks: [
 				{
 					id: "4F1B100700000009"
@@ -344,7 +345,7 @@
 					type: "checkmark"
 				}
 			]
-			title: "&e生物接口协同"
+			title: "&e[WIP] 生物接口协同"
 			x: -6.0d
 			y: 4.5d
 		}

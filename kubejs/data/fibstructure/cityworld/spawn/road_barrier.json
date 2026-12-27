@@ -1,0 +1,16 @@
+{
+  "lots": [
+    "road",
+    "roundabout"
+  ],
+  "environments": [
+    "normal"
+  ],
+  "land": "vanilla",
+  "at": "outdoors",
+  "requires_mod": "fib_mod",
+  "block": "fib_mod:concrete_barrier[facing=*]",
+  "odds": 0.35,
+  "count": 1,
+  "count_max": 2
+}

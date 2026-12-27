@@ -1173,9 +1173,9 @@
 		}
 		{
 			description: [
-				"&f[诡厄启示录] 固定刷新在&e霜眠之庭&f中央，不走路只靠瞬移，满冷冻值直接触发&e100 伤冰川处决&f。"
-				"&c警告：50% 血无敌召 4 根 150 HP 冰柱（30 秒内全拆打断并晕 3 秒，否则回血至 75%）；25% 血三阶段无限绝对零度外推禁近战。"
-				"&a提示：穿&e冰霜长袍&a免疫持续冷冻，中远程稳定输出最优。"
+				"&f[诡厄启示录 · FIB 魔改] &e不会自然生成&f！需先用聚魂室与冰霜仪式合成&b活化幽匿尖啸体&f，前往极寒荒野 96×48×96 的&b寒冰隐士冰封大教堂&f（`fibstructure:ice_hermit_sanctum`）内唤出监守者，即可触发处决过场并惊醒冻原缔造者（支持复刷）。"
+				"&c警告：不走路只靠瞬移，满冷冻值直接触发&e100 伤冰川处决&c；50% 血无敌召 4 根 150 HP 冰柱（30 秒内全拆打断并晕 3 秒，否则回血至 75%）；25% 血三阶段无限绝对零度外推禁近战。"
+				"&a提示：穿&e冰霜长袍&a免疫持续冷冻，中远程稳定输出最优；击败必掉&6《古卷：炼狱》&a（解除主世界地狱门截胡）。"
 				"{\"text\": \"🔗 前往《魔法》寒冰隐士悬赏（奖《极恶》）\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000021\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》寒冰隐士悬赏（奖《极恶》）\"}}"
 			]
 			icon: "fib:absolute_evil_scroll"
@@ -1187,7 +1187,7 @@
 					xp: 25
 				}
 			]
-			subtitle: "268 HP · 20 伤上限 · 霜眠之庭"
+			subtitle: "268 HP · 20 伤上限 · 冰封大教堂唤醒"
 			tasks: [
 				{
 					entity: "revelationfix:ice_hermit"
@@ -1204,7 +1204,9 @@
 		{
 			description: [
 				"&f[诡厄巫法] 下界仪式召唤，下界自带 50% 减伤与单伤上限；火龙卷会&e剥抗火+破盾&f，黑曜石方尖碑保无敌。"
-				"&a提示：&e亡灵杀手&a可断使徒回血，&e风爆法术&a吹散火龙卷，效率镐秒拆方尖碑；若触发启示录&e亚波伦&a（2s 绝对无敌帧+34 格死亡结界），攻速放缓至 2 秒一击，结界蓄力 3 秒立刻撤出。"
+				"&c[FIB 亚波伦魔改（仅下界触发）]&f：亚波伦转阶段后将分 &e4 波召唤天启十二使徒&f（每波 3 名）；每击杀一名使徒，其称号印记会转移给亚波伦并触发对应&e标签套装强化&f！"
+				"&4[夺舍机制]&f：亚波伦濒死（≤10% 血）或受到致死一击时，只要场上 256 格内仍有存活使徒，会直接&d撕碎一具使徒夺舍满血重生（不重置阶段）&f——务必优先清光使徒再斩杀本体！"
+				"&a提示：&e亡灵杀手&a可断使徒回血，&e风爆法术&a吹散火龙卷，效率镐秒拆方尖碑；面对亚波伦（2s 绝对无敌帧+34 格死亡结界），攻速放缓至 2 秒一击，结界蓄力 3 秒立刻撤出。"
 				"{\"text\": \"🔗 前往《魔法》使徒悬赏（奖《恶魔之门》+《星辰》）\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000022\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》使徒悬赏（奖《恶魔之门》+《星辰》）\"}}"
 			]
 			icon: "fib:demon_gate_scroll"
@@ -1462,6 +1464,35 @@
 			title: "&6极寒 · 爱国者"
 			x: 7.5d
 			y: 9.0d
+		}
+		{
+			description: [
+				"&f[Spore 2.2.1a 终局前置] 猩红肉渊与高阶菌潮的顶点母体，击杀掉落&e母皇新皮层碎片&f（`spore:matriarch_neocortex_fragment`）。"
+				"&c机制定位&f：拔除母皇是启用终局净化器 TCP 的核心前置；启用 TCP 后将引出真正的幕后黑手——窃取神格的孢子真神（&e[WIP 开发中]&f）。"
+				"{\"text\": \"🔗 返回主线 · 讨伐母皇\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000100000045\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：返回主线 · 讨伐母皇\"}}"
+			]
+			icon: "spore:matriarch_neocortex_fragment"
+			id: "4F1B0E0000000034"
+			rewards: [
+				{
+					id: "4F1B2E0000000034"
+					type: "xp"
+					xp: 40
+				}
+			]
+			subtitle: "Spore 2.2.1a · TCP 终局前置强敌"
+			tasks: [
+				{
+					advancement: "spore:matriarch"
+					criterion: ""
+					id: "4F1B1E0000000034"
+					title: "讨伐记录：母皇"
+					type: "advancement"
+				}
+			]
+			title: "&4肉渊 · 母皇（Matriarch）"
+			x: -6.0d
+			y: 10.5d
 		}
 	]
 	title: "图鉴 · 寄染与维度强敌"

@@ -1,0 +1,16 @@
+{
+  "lots": [
+    "road",
+    "roundabout"
+  ],
+  "environments": [
+    "normal"
+  ],
+  "land": "vanilla",
+  "at": "outdoors",
+  "requires_mod": "fib_mod",
+  "block": "fib_mod:corpse_2[facing=*,skin=*]{LootTable:\"fibloot:gameplay/buildings/survivor_supply\"}",
+  "odds": 0.3,
+  "count": 1,
+  "count_max": 1
+}

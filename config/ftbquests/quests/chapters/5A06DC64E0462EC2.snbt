@@ -91,7 +91,7 @@
 			y: -1.5d
 		}
 		{
-			description: [ "- 产自 T4 菌染核心箱（`fungal/endgame`），衔接&e《爱，机械，血肉》&r与 `lsobodymod` 顶阶生物接口。", "- 为该隐路线与混合流派提供高额生物质协同与抗性特化。" ]
+			description: [ "- 产自 T4 菌染核心箱（`fungal/endgame`），衔接&e《爱，机械，血肉》&r与 `lsobodymod` 顶阶生物接口。", "- 为该隐路线与混合流派提供高额生物质协同与抗性特化。", "&e⚠ [WIP] 其中身体改造（lsobodymod）顶阶接口联动仍在开发中。" ]
 			icon: "fib:bio_equipment_module"
 			id: "4F1B0C0100000005"
 			shape: "hexagon"
@@ -168,6 +168,31 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
+		}
+		{
+			description: [
+				"本包整合了&e更多原版盔甲（MoreVanillaArmor）全 17 套功能护甲&r，均已配置专属&6可视化套装效果（2 件 / 4 件两阶段）&r，并&a全部支持工作台 T1 与机械手 T2 装备组件改装（改装后保留套装效果）&r："
+				"&7• 开荒过渡&r：木甲（保底）、纸甲（高机动跑图）、骨甲（战技微增）、石甲（重甲抗击退）、&b煤甲（廉价御寒防失温）&r。"
+				"&7• 功能专精&r：铜甲（急迫工装）、红石甲（高频攻速）、青金石甲（法强+幸运）、&a史莱姆甲（跳楼缓降跑酷）&r、&e萤石甲（夜视+免疫黑暗，下深暗之域神器）&r、海晶甲（潮涌潜行）。"
+				"&7• 维度对策&r：&a绿宝石甲（村庄英雄 II，配交易所打折）&r、石英甲（暴伤输出）、下界砖甲（高抗暑+防火）、&c烈焰甲（焚菌火攻）&r、黑曜石甲（极限重坦）、末影甲（免疫漂浮）。"
+				""
+				"&b附：防毒面具（spore:gas_mask）&r支持头盔槽与 Curios 头部/身体槽佩戴，可同时&a免疫菌丝感染与迷乱&r。"
+			]
+			icon: "morevanillaarmor:emerald_chestplate"
+			id: "4F1B0C0100000009"
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "2+4 套装效果 · 全套支持 T1/T2 改装"
+			tasks: [
+				{
+					id: "4F1B0C1000000009"
+					title: "查阅 / 确认"
+					type: "checkmark"
+				}
+			]
+			title: "&a原版拓展 17 套功能护甲与改装"
+			x: 0.0d
+			y: 3.5d
 		}
 	]
 	title: "图鉴 · 夺命利器"
