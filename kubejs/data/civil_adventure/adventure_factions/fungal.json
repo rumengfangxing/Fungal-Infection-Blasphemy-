@@ -38,7 +38,10 @@
     "spore:cathedral",
     "fibstructure:flesh_hatchery_cluster",
     "fibstructure:infested_armored_convoy",
-    "fibstructure:dead_city_rtg_plant"
+    "fibstructure:dead_city_rtg_plant",
+    "fibstructure:fallen_biomancy_research_tower",
+    "fibstructure:bio_containment_research_center",
+    "fibstructure:aegis_biotech_hq_tower"
   ],
   "structure_scores": {
     "fibstructure:flesh_hatchery_cluster": 380.0,
@@ -76,7 +79,10 @@
     "spore:prison": 750.0,
     "dungeons_arise:plague_asylum": 750.0,
     "cityworld:dead_city_bunker": 800.0,
-    "spore:cathedral": 850.0
+    "spore:cathedral": 850.0,
+    "fibstructure:fallen_biomancy_research_tower": 680.0,
+    "fibstructure:bio_containment_research_center": 520.0,
+    "fibstructure:aegis_biotech_hq_tower": 600.0
   },
   "structure_base_score": 350.0,
   "entity_whitelist": {
@@ -160,7 +166,23 @@
       "spore:verva",
       "spore:vigil",
       "spore:volatele",
-      "spore:wendigo"
+      "spore:wendigo",
+      "spore:matriarch",
+      "spore:berserker",
+      "spore:charger",
+      "spore:ptero",
+      "spore:uber",
+      "spore:cradle",
+      "spore:worker",
+      "spore:sinker",
+      "spore:echo",
+      "spore:nuclea",
+      "spore:ogre",
+      "spore:volatile",
+      "spore:inf_construct",
+      "fib_heresy:muzzle_hound",
+      "fib_heresy:shadow_host",
+      "fib_heresy:shadow_stalker"
     ]
   },
   "blocks": [
@@ -528,6 +550,88 @@
       "grant_tags": [
         "civil_adventure:fungal_calamity"
       ]
+    },
+    {
+      "id": "fungal_matriarch_sovereign",
+      "entity": "spore:matriarch",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": 0.35,
+          "operation": 2
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "amount": 6.0,
+          "operation": 0
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "amount": 0.5,
+          "operation": 0
+        }
+      ],
+      "grant_tags": [
+        "civil_adventure:fungal_matriarch",
+        "civil_adventure:fungal_hivemind"
+      ]
+    },
+    {
+      "id": "fungal_berserker_frenzy",
+      "entity": "spore:berserker",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "amount": 0.22,
+          "operation": 2
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "amount": 0.12,
+          "operation": 2
+        }
+      ],
+      "grant_tags": [
+        "civil_adventure:fungal_elite"
+      ]
+    },
+    {
+      "id": "fungal_charger_ram",
+      "entity": "spore:charger",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "amount": 4.0,
+          "operation": 0
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "amount": 0.35,
+          "operation": 0
+        }
+      ],
+      "grant_tags": [
+        "civil_adventure:fungal_elite"
+      ]
+    },
+    {
+      "id": "fungal_uber_apex",
+      "entity": "spore:uber",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": 0.25,
+          "operation": 2
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "amount": 0.18,
+          "operation": 2
+        }
+      ],
+      "grant_tags": [
+        "civil_adventure:fungal_calamity"
+      ]
     }
   ],
   "anchors": {
@@ -537,6 +641,7 @@
       "spore:brain_remnants"
     ],
     "entities": [
+      "spore:matriarch",
       "spore:proto",
       "spore:mound",
       "spore:hivetumor"
@@ -576,8 +681,8 @@
               "operation": 2
             }
           ],
-          "cost_item": "minecraft:amethyst_shard",
-          "cost_count": 4
+          "cost_item": "fib:concentrated_biomass",
+          "cost_count": 2
         },
         {
           "id": "swarm_fervor",
@@ -599,8 +704,8 @@
           "grant_tags": [
             "civil_adventure:fungal_swarm"
           ],
-          "cost_item": "minecraft:amethyst_shard",
-          "cost_count": 8
+          "cost_item": "fib:concentrated_biomass",
+          "cost_count": 4
         }
       ],
       "events": [
@@ -634,8 +739,8 @@
               "operation": 2
             }
           ],
-          "cost_item": "minecraft:amethyst_shard",
-          "cost_count": 4
+          "cost_item": "fib:concentrated_biomass",
+          "cost_count": 2
         },
         {
           "id": "carapace_regen",
@@ -657,8 +762,8 @@
           "grant_tags": [
             "civil_adventure:fungal_carapace"
           ],
-          "cost_item": "minecraft:amethyst_shard",
-          "cost_count": 8
+          "cost_item": "fib:concentrated_biomass",
+          "cost_count": 4
         }
       ],
       "events": [
@@ -707,6 +812,24 @@
       "entity": "spore:brute",
       "op": "-",
       "value": 60.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "spore:matriarch",
+      "op": "-",
+      "value": 400.0,
+      "radius": 160.0
+    },
+    {
+      "entity": "spore:uber",
+      "op": "-",
+      "value": 160.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "spore:nuclea",
+      "op": "-",
+      "value": 140.0,
       "radius": 128.0
     }
   ],

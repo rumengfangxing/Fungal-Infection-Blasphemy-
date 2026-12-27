@@ -1,0 +1,317 @@
+{
+  "name": "civil_adventure.faction.polar_sanctum.name",
+  "color": "#4FC3F7",
+  "min_dominance_score": 38.0,
+  "structures": [
+    "fibstructure:ice_hermit_sanctum",
+    "fibstructure:polar_goety_outpost"
+  ],
+  "structure_scores": {
+    "fibstructure:ice_hermit_sanctum": 950.0,
+    "fibstructure:polar_goety_outpost": 900.0
+  },
+  "structure_base_score": 450.0,
+  "entity_whitelist": {
+    "tags": [
+      "#minecraft:raiders"
+    ],
+    "entities": [
+      "goety:cryologer",
+      "goety:minister",
+      "goety:storm_caster",
+      "goety:crusher",
+      "goety:conquillager",
+      "goety:inquillager",
+      "goety:piker",
+      "goety:heretic",
+      "minecraft:evoker",
+      "minecraft:vindicator",
+      "minecraft:pillager",
+      "minecraft:stray"
+    ]
+  },
+  "blocks": [
+    {
+      "block": "goety:dark_altar",
+      "weight": 4.5
+    },
+    {
+      "block": "goety:cursed_cage",
+      "weight": 3.5
+    },
+    {
+      "block": "minecraft:spawner",
+      "weight": 4.0
+    },
+    {
+      "block": "goety:cobbled_ominous_stone",
+      "weight": 0.35
+    },
+    {
+      "block": "goety:chiseled_ominous_stone_bricks",
+      "weight": 0.35
+    },
+    {
+      "block": "goety:crypt_stone",
+      "weight": 0.3
+    }
+  ],
+  "tags": {
+    "is_tag": "civil_adventure:is_polar_sanctum",
+    "not_tag": "civil_adventure:not_polar_sanctum"
+  },
+  "dominant_buffs": {
+    "attributes": [
+      {
+        "attribute": "minecraft:generic.armor",
+        "amount": 0.2,
+        "operation": 2
+      },
+      {
+        "attribute": "minecraft:generic.attack_damage",
+        "amount": 0.15,
+        "operation": 2
+      }
+    ],
+    "effects": [
+      {
+        "effect": "fib:frost_resistance",
+        "duration": 600,
+        "amplifier": 2
+      }
+    ]
+  },
+  "dominance_broadcast": {
+    "title": "§b【极寒圣所领域】",
+    "slogan": "§3寒霜低语回荡：该区域已被【冰封诡厄圣所】封锁",
+    "sound": "minecraft:block.beacon.ambient"
+  },
+  "entity_buff_rules": [
+    {
+      "id": "polar_cryologer_archon",
+      "entity": "goety:cryologer",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": 0.3,
+          "operation": 2
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "amount": 4.0,
+          "operation": 0
+        }
+      ],
+      "effects": [
+        {
+          "effect": "minecraft:resistance",
+          "duration": 180,
+          "amplifier": 0
+        }
+      ],
+      "grant_tags": [
+        "civil_adventure:polar_archon"
+      ]
+    },
+    {
+      "id": "polar_minister_prelate",
+      "entity": "goety:minister",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": 0.35,
+          "operation": 2
+        }
+      ],
+      "grant_tags": [
+        "civil_adventure:polar_commander"
+      ]
+    }
+  ],
+  "anchors": {
+    "blocks": [
+      "goety:dark_altar",
+      "goety:cursed_cage",
+      "minecraft:spawner"
+    ],
+    "entities": [
+      "goety:cryologer",
+      "goety:minister",
+      "goety:storm_caster"
+    ],
+    "scoreboard_tags": [
+      "civil_adventure:town_anchor"
+    ],
+    "scan_radius": 44
+  },
+  "town_tiers": [
+    0.0,
+    500.0,
+    1400.0,
+    2800.0
+  ],
+  "town_directions": [
+    {
+      "id": "glacial_liturgy",
+      "name": "霜仪圣咏",
+      "weight": 1.0,
+      "buffs": [
+        {
+          "id": "glacial_shroud",
+          "name": "冰霜帷幕（护甲与生命提升）",
+          "min_tier": 1,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "minecraft:generic.max_health",
+              "amount": 0.22,
+              "operation": 2
+            },
+            {
+              "attribute": "minecraft:generic.armor",
+              "amount": 5.0,
+              "operation": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 4
+        },
+        {
+          "id": "glacial_choir",
+          "name": "凛冬咏唱（抗性与力量提升）",
+          "min_tier": 2,
+          "target": "whitelisted",
+          "effects": [
+            {
+              "effect": "minecraft:resistance",
+              "duration": 180,
+              "amplifier": 0
+            },
+            {
+              "effect": "minecraft:strength",
+              "duration": 180,
+              "amplifier": 0
+            }
+          ],
+          "grant_tags": [
+            "civil_adventure:polar_liturgy"
+          ],
+          "cost_item": "goety:cursed_ingot",
+          "cost_count": 2
+        }
+      ],
+      "events": [
+        "civil_adventure:polar_sanctum_retaliation"
+      ]
+    },
+    {
+      "id": "frostguard_bastion",
+      "name": "寒铁壁垒",
+      "weight": 1.0,
+      "buffs": [
+        {
+          "id": "frostguard_spears",
+          "name": "冰原戟阵（攻击与移速提升）",
+          "min_tier": 1,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "minecraft:generic.attack_damage",
+              "amount": 0.2,
+              "operation": 2
+            },
+            {
+              "attribute": "minecraft:generic.movement_speed",
+              "amount": 0.12,
+              "operation": 2
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 4
+        },
+        {
+          "id": "frostguard_bulwark",
+          "name": "极地重甲（韧性与抗击退）",
+          "min_tier": 2,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "minecraft:generic.armor_toughness",
+              "amount": 4.0,
+              "operation": 0
+            },
+            {
+              "attribute": "minecraft:generic.knockback_resistance",
+              "amount": 0.35,
+              "operation": 0
+            }
+          ],
+          "grant_tags": [
+            "civil_adventure:polar_bastion"
+          ],
+          "cost_item": "goety:cursed_ingot",
+          "cost_count": 2
+        }
+      ],
+      "events": [
+        "civil_adventure:polar_sanctum_retaliation"
+      ]
+    }
+  ],
+  "town_score_triggers": [
+    {
+      "entity": "minecraft:player",
+      "op": "+",
+      "value": 160.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "goety:cryologer",
+      "op": "-",
+      "value": 180.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "goety:minister",
+      "op": "-",
+      "value": 200.0,
+      "radius": 128.0
+    },
+    {
+      "entity": "goety:storm_caster",
+      "op": "-",
+      "value": 140.0,
+      "radius": 128.0
+    }
+  ],
+  "town_notifications": {
+    "api_structure": {
+      "title": "§b【极寒圣所落成】{town_name}",
+      "subtitle": "§3冰封诡厄防线已构筑完成 · 发展方向：{direction}",
+      "color": "#4FC3F7",
+      "sound": "minecraft:block.beacon.activate",
+      "duration_ticks": 120
+    },
+    "natural_structure": {
+      "title": "§b【发现冰封圣所】{town_name}",
+      "subtitle": "§3侦测到极寒诡厄高危据点 · 发展方向：{direction}",
+      "color": "#4FC3F7",
+      "sound": "minecraft:block.beacon.ambient",
+      "duration_ticks": 100
+    },
+    "direct_api": {
+      "title": "§b【寒霜结界升起】{town_name}",
+      "subtitle": "§3极地诡厄据点已锚定 · 发展方向：{direction}",
+      "color": "#29B6F6",
+      "sound": "minecraft:block.beacon.activate",
+      "duration_ticks": 110
+    },
+    "collapsed": {
+      "title": "§a【冰封圣所瓦解】{town_name}",
+      "subtitle": "§7极寒诡厄锚点已全部拔除，风雪趋于平息",
+      "color": "#4CAF50",
+      "sound": "minecraft:ui.toast.challenge_complete",
+      "duration_ticks": 100
+    }
+  }
+}

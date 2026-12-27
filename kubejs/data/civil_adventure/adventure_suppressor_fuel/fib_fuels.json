@@ -6,6 +6,10 @@
       "ticks": 2400
     },
     {
+      "item": "goety:cursed_ingot",
+      "ticks": 4800
+    },
+    {
       "item": "goety:soul_emerald",
       "ticks": 6000
     },

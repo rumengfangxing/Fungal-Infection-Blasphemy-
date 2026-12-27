@@ -1,0 +1,68 @@
+{
+  "id": "civil_adventure:polar_sanctum_retaliation",
+  "faction": "civil_adventure:polar_sanctum",
+  "triggers": [
+    {
+      "type": "tension_full",
+      "min_tension": 100.0
+    },
+    {
+      "type": "suppressor_active"
+    },
+    {
+      "type": "anchor_destroyed"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "cooldown",
+      "cooldown_ticks": 6000
+    },
+    {
+      "type": "player_present",
+      "radius": 64
+    }
+  ],
+  "actions": [
+    {
+      "type": "sound",
+      "sound": "minecraft:block.glass.break",
+      "target": "all_players",
+      "volume": 1.4,
+      "pitch": 0.6
+    },
+    {
+      "type": "title",
+      "title": "§b[霜仪警报] 冰封圣所守卫发起反扑！",
+      "subtitle": "§3极寒诡厄结界正在召唤凛冬卫队...",
+      "fadeIn": 10,
+      "stay": 70,
+      "fadeOut": 20
+    },
+    {
+      "type": "spawn_mobs",
+      "location": "perimeter",
+      "radius": 16,
+      "entities": [
+        {
+          "entity": "goety:cryologer",
+          "count": "1..2"
+        },
+        {
+          "entity": "goety:inquillager",
+          "count": "1..2"
+        },
+        {
+          "entity": "goety:piker",
+          "count": 2
+        },
+        {
+          "entity": "minecraft:stray",
+          "count": "2..3"
+        }
+      ],
+      "auto_aggro": true
+    }
+  ],
+  "source_type": "suppressor_pos"
+}

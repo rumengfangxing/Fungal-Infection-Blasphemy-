@@ -1,3 +1,6 @@
 {
-  "civil_adventure.faction.illager.name": "Illager & Dark Cult"
+  "civil_adventure.faction.illager.name": "Illager & Dark Cult",
+  "civil_adventure.faction.fungal.name": "Crimson Fungal Hive",
+  "civil_adventure.faction.nether_ruins.name": "Scorched Nether Ruins",
+  "civil_adventure.faction.polar_sanctum.name": "Polar Sanctum Cult"
 }

@@ -70,7 +70,7 @@
       "entities": [
         {
           "entity": "spore:inf_human",
-          "count": "3..5"
+          "count": "2..4"
         },
         {
           "entity": "spore:scavenger",
@@ -79,10 +79,21 @@
         {
           "entity": "spore:brute",
           "count": 1
+        },
+        {
+          "entity": "spore:charger",
+          "count": "1..2"
+        },
+        {
+          "entity": "spore:berserker",
+          "count": 1
         }
       ],
       "auto_aggro": true
     }
   ],
-  "source_type": "suppressor_pos"
+  "source_type": "suppressor_pos",
+  "excluded_dimensions": [
+    "fib_dimensions:flesh_wasteland_shallow"
+  ]
 }

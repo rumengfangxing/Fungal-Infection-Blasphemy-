@@ -118,8 +118,8 @@
               "amplifier": 0
             }
           ],
-          "cost_item": "minecraft:amethyst_shard",
-          "cost_count": 4
+          "cost_item": "goety:cursed_ingot",
+          "cost_count": 2
         },
         {
           "id": "ashen_charge",
@@ -141,8 +141,8 @@
           "grant_tags": [
             "civil_adventure:nether_ashen"
           ],
-          "cost_item": "minecraft:amethyst_shard",
-          "cost_count": 8
+          "cost_item": "goety:soul_emerald",
+          "cost_count": 2
         }
       ],
       "events": [
@@ -171,8 +171,8 @@
               "operation": 2
             }
           ],
-          "cost_item": "minecraft:amethyst_shard",
-          "cost_count": 4
+          "cost_item": "goety:cursed_ingot",
+          "cost_count": 2
         },
         {
           "id": "cinder_ward",
@@ -194,8 +194,8 @@
           "grant_tags": [
             "civil_adventure:nether_sanctum"
           ],
-          "cost_item": "minecraft:amethyst_shard",
-          "cost_count": 8
+          "cost_item": "goety:soul_emerald",
+          "cost_count": 2
         }
       ],
       "events": [

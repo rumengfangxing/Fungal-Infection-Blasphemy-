@@ -63,13 +63,13 @@
 	#Range: 1 ~ 32
 	radius_chunks = 6
 	#压制器默认消耗品物品 ID（按自选镇压条目与封锁蔓延一次性结算）
-	cost_item = "minecraft:amethyst_shard"
+	cost_item = "fib:concentrated_biomass"
 	#每自选镇压 1 条城镇增幅默认消耗的物品数量
 	#Range: 0 ~ 64
-	buff_cost_count = 4
+	buff_cost_count = 2
 	#开启“封锁蔓延”默认消耗的物品数量
 	#Range: 0 ~ 64
-	spread_block_cost_count = 4
+	spread_block_cost_count = 3
 	#压制器调谐启动过程时长（tick，20 tick = 1 秒；启动完成后持续维持，不再按时间耗材）
 	#Range: 10 ~ 2400
 	tuning_ticks = 200
@@ -86,3 +86,11 @@
 	#Range: 1 ~ 16
 	scout_radius_chunks = 4
 
+#维度级规则（排除扫描、压制器维度消耗与半径倍率）
+[dimensions]
+	#完全排除文礼冒险扫描、聚类、实体打标与攻城/城镇事件的维度 ID 列表（如 ["fib_dimensions:end_threshold"]）
+	excluded_dimensions = ["fib_dimensions:end_threshold"]
+	#按维度缩放压制器耗材倍率，格式 "dim_id=multiplier"（范围 0.1~10.0）
+	suppressor_cost_scale = ["fib_dimensions:flesh_wasteland_deep=2.0"]
+	#按维度缩放压制器干扰半径倍率，格式 "dim_id=multiplier"（范围 0.1~4.0）
+	suppressor_radius_scale = ["fib_dimensions:flesh_wasteland_deep=0.6"]

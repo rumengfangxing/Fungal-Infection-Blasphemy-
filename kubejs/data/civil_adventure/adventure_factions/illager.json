@@ -34,12 +34,10 @@
     "goety:dark_manor",
     "dungeons_arise:heavenly_conqueror",
     "goety:final_terminal",
-    "fibstructure:polar_goety_outpost",
     "minecraft:pillager_outpost",
     "minecraft:mansion"
   ],
   "structure_scores": {
-    "fibstructure:polar_goety_outpost": 900.0,
     "goety:blighted_shack": 180.0,
     "goety:secluded_igloo": 180.0,
     "goetydelight:abandoned_camp": 180.0,
@@ -266,7 +264,7 @@
               "operation": 0
             }
           ],
-          "cost_item": "minecraft:amethyst_shard",
+          "cost_item": "goety:ectoplasm",
           "cost_count": 4
         },
         {
@@ -289,8 +287,8 @@
           "grant_tags": [
             "civil_adventure:goety_coven"
           ],
-          "cost_item": "minecraft:amethyst_shard",
-          "cost_count": 8
+          "cost_item": "goety:cursed_ingot",
+          "cost_count": 2
         }
       ],
       "events": [
@@ -319,7 +317,7 @@
               "operation": 2
             }
           ],
-          "cost_item": "minecraft:amethyst_shard",
+          "cost_item": "goety:ectoplasm",
           "cost_count": 4
         },
         {
@@ -344,8 +342,8 @@
           "grant_tags": [
             "civil_adventure:goety_crusade"
           ],
-          "cost_item": "minecraft:amethyst_shard",
-          "cost_count": 8
+          "cost_item": "goety:cursed_ingot",
+          "cost_count": 2
         }
       ],
       "events": [
