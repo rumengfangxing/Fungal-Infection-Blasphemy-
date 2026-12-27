@@ -17,6 +17,7 @@
   "world": {
     "maxBuildingFloors": 25,
     "wildDecoration": "VANILLA",
+    "look": "living_frozen",
     "schematics": "only"
   },
   "overgrowth": {
@@ -31,6 +32,7 @@
     "goodies": [
       "minecraft:villager",
       "minecraft:iron_golem",
+      "fib_mod:cryo_cleaner",
       "goety:vindicator_servant",
       "goety:blackguard_servant"
     ],
@@ -55,7 +57,8 @@
     ],
     "vagrants": [
       "minecraft:villager",
-      "minecraft:iron_golem"
+      "minecraft:iron_golem",
+      "fib_mod:cryo_cleaner"
     ],
     "append": false
   },

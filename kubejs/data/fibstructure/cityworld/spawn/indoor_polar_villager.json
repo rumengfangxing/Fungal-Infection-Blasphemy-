@@ -1,0 +1,21 @@
+{
+  "entity": "minecraft:villager",
+  "lots": [
+    "structure"
+  ],
+  "districts": [
+    "neighborhood",
+    "lowrise",
+    "midrise",
+    "municipal"
+  ],
+  "environments": [
+    "normal"
+  ],
+  "land": "cityworld",
+  "at": "indoors",
+  "odds": 0.55,
+  "count": 1,
+  "count_max": 2,
+  "persistent": true
+}

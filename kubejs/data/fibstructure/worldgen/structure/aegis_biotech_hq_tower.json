@@ -9,7 +9,43 @@
     "minecraft:meadow"
   ],
   "step": "surface_structures",
-  "spawn_overrides": {},
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "piece",
+      "spawns": [
+        {
+          "type": "spore:inf_hazmat",
+          "weight": 12,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "type": "spore:knight",
+          "weight": 8,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "type": "spore:stalker",
+          "weight": 6,
+          "minCount": 1,
+          "maxCount": 1
+        },
+        {
+          "type": "spore:spitter",
+          "weight": 6,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "type": "spore:inf_vindicator",
+          "weight": 5,
+          "minCount": 1,
+          "maxCount": 2
+        }
+      ]
+    }
+  },
   "terrain_adaptation": "beard_thin",
   "start_pool": "fibstructure:aegis_biotech_hq_tower",
   "size": 1,

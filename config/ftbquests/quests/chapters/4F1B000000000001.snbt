@@ -475,10 +475,11 @@
 				"&f冻原不会因为你刚从死城逃出来就对你网开一面。"
 				"&7至少冻死比被菌丝从肺里撑开要体面一点——这里低温锁住了地面菌潮，是整片废土最后几盏亮着的灯。"
 				""
-				"&a活城探索指引："
+				"&a活城探索与整备指引："
 				"&7• 城内配有&e地热广场、市政供暖中心、温暖酒馆&7与&e地铁枢纽&7，可借热源稳住体温。"
 				"&7• 优先搜刮&e极地 T1 工坊&7与&e露天蓝冰采冰场&7，补齐&eT1装备组件&7、蓝冰及防寒整备；荒野中还可找到&e极地诡厄哨站&7。"
-				"&a提示：用缝纫机缝入保暖内衬、在 Curios 槽戴好温度计，并配齐&eT1装备组件&a后即可接入活城商路。"
+				"&7• 实用过渡甲：&e煤甲&7自带御寒、&e萤石甲&7常驻夜视且&a免疫黑暗&7（下深暗之域挖尖啸体神装），原版拓展 17 套护甲均支持工作台 T1 改装且保留套装效果。"
+				"&a提示：用缝纫机缝入保暖内衬、戴好温度计，配齐&eT1装备组件&a后即可接入活城商路。"
 				"{\"text\": \"🔗 前往《经营》接入活城商路\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000500000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《经营》接入活城商路\"}}"
 				"{\"text\": \"🔗 查看《图鉴 · 夺命利器》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B0C0100000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《图鉴 · 夺命利器》\"}}"
 			]
@@ -490,6 +491,18 @@
 					id: "4F1B200100000003"
 					type: "xp"
 					xp: 70
+				}
+				{
+					count: 2
+					id: "4F1B200100000103"
+					item: "lightmanscurrency:coin_emerald"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4F1B200100000203"
+					item: "legendarysurvivaloverhaul:medkit"
+					type: "item"
 				}
 			]
 			subtitle: "站稳极寒活城，防寒并配齐 T1装备组件"
@@ -511,11 +524,11 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"&f冻原的缔造者&e寒冰隐士&f不会主动苏醒——唯有来自深暗的&e监守者之吼&f，能震碎他维持千年的寂静。"
+				"&f冻原的缔造者&e寒冰隐士&f不会自然生成——唯有来自深暗的&e监守者之吼&f，能震碎他维持千年的寂静。"
 				"&f实操步骤："
-				"1. 深入极寒维度地底的深暗之域，采集&e幽匿尖啸体&f（直接放置默认无法召唤）。"
+				"1. 深入极寒维度地底的深暗之域，采集&e幽匿尖啸体&f（直接放置默认无法召唤监守者；穿&e萤石甲&f可免疫黑暗大幅降低翻车风险）。"
 				"2. 以&e冰霜仪式（frost，需元素魔导卷轴）&f灌注：激活物为&e幽匿尖啸体&f，材料为&e聚魂室 + 冰立方 + 蓝冰 + 诅咒金属锭&f。"
-				"3. 产出&b活化幽匿尖啸体&f——前往极寒荒野中的巨型&b寒冰隐士冰封大教堂&f（`fibstructure:ice_hermit_sanctum`，雪原/冰刺/冰峰荒野生成），在圣殿范围内放置并唤出监守者，即可触发唤醒演出（支持复刷）。"
+				"3. 产出&b活化幽匿尖啸体&f——用&b探险家指南针&f搜索极寒荒野中的巨型&b寒冰隐士冰封大教堂&f（`fibstructure:ice_hermit_sanctum`），在圣殿范围内放置并唤出监守者，即可触发唤醒演出（支持复刷）。"
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:sculk_shrieker"
@@ -525,6 +538,18 @@
 					id: "4F1B200100000041"
 					type: "xp"
 					xp: 80
+				}
+				{
+					count: 2
+					id: "4F1B200100000141"
+					item: "goety:ice_cube"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4F1B200100000241"
+					item: "goety:cursed_ingot"
+					type: "item"
 				}
 			]
 			subtitle: "以聚魂室与冰霜仪式活化幽匿尖啸体"
@@ -560,6 +585,17 @@
 					type: "xp"
 					xp: 120
 				}
+				{
+					count: 4
+					id: "4F1B200100000142"
+					item: "lightmanscurrency:coin_emerald"
+					type: "item"
+				}
+				{
+					id: "4F1B200100000242"
+					item: "fib:t1_equipment_module"
+					type: "item"
+				}
 			]
 			subtitle: "惊醒冻原缔造者，夺取《古卷：炼狱》"
 			tasks: [
@@ -585,7 +621,7 @@
 				"&f握住并研读&e《古卷：炼狱》&f，你终于读懂了炼狱的真名与坐标。"
 				"&a效果：主世界黑曜石地狱门的血肉截胡就此解除——不再迷失于&c表层肉渊&a，可直接通往真正的下界（也可通过仪式铸造《下界之钥》）。"
 				""
-				"&c警告：下界不仅高温致命，还游荡着诡厄使徒与高阶恶魔。"
+				"&c警告：下界不仅高温致命，还游荡着诡厄使徒与高阶恶魔；出发前建议备齐防火药水、散热内衬或&e下界砖甲 / 烈焰甲&c（高抗暑+防火）。"
 				"{\"text\": \"🔗 前往《魔法》查看使徒与仪轨\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》查看使徒与仪轨\"}}"
 			]
 			hide_until_deps_complete: true
@@ -596,6 +632,12 @@
 					id: "4F1B200100000019"
 					type: "xp"
 					xp: 100
+				}
+				{
+					count: 3
+					id: "4F1B200100000119"
+					item: "lightmanscurrency:coin_emerald"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -659,6 +701,7 @@
 				"&f使徒一直在寻找能以肉身复活&c亚波伦&f的容器。"
 				"&f他最终看上的，是肉体强度极高、且在灵魂能量约束下更易控制的&e孢子生物&f。"
 				""
+				"&a实战提示：&e亡灵杀手&a可断使徒回血，&e风爆法术&a可吹散剥抗火的火龙卷，效率镐第一时间秒拆黑曜石方尖碑。"
 				"&7击败下界诡厄使徒，顺藤摸瓜寻找通往群星尽头的线索。"
 			]
 			hide_until_deps_complete: true
@@ -669,6 +712,12 @@
 					id: "4F1B200100000043"
 					type: "xp"
 					xp: 130
+				}
+				{
+					count: 1
+					id: "4F1B200100000143"
+					item: "lightmanscurrency:coin_diamond"
+					type: "item"
 				}
 			]
 			subtitle: "击败诡厄使徒，揭开孢子容器实验"
@@ -693,7 +742,9 @@
 			dependency_requirement: "one_completed"
 			description: [
 				"&4极高危可选强敌（不卡主线）。"
-				"&f在炼狱深处直面完整的亚波伦仪式与十二使徒演出，见证神格陨落前的余威。"
+				"&f在下界直面亚波伦与天启十二使徒演出，见证神格陨落前的余威："
+				"&7• 转阶段后分 &e4 波召唤十二使徒&7（每波 3 名）；使徒阵亡后其称号印记会转移给亚波伦并触发对应&e标签套装强化&7。"
+				"&7• &c夺舍机制&7：亚波伦濒死或受致死一击时，只要场上仍有存活使徒，会直接撕碎一具使徒&d夺舍满血重生（不重置阶段）&7——务必先清光使徒再斩本体！"
 				"&7若选择跳过，可直接向右推进《古卷：星辰》。"
 			]
 			hide_until_deps_complete: true
@@ -704,6 +755,17 @@
 					id: "4F1B200100000044"
 					type: "xp"
 					xp: 200
+				}
+				{
+					count: 3
+					id: "4F1B200100000144"
+					item: "lightmanscurrency:coin_diamond"
+					type: "item"
+				}
+				{
+					id: "4F1B200100000244"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
 				}
 			]
 			shape: "diamond"
@@ -741,6 +803,12 @@
 					type: "xp"
 					xp: 150
 				}
+				{
+					count: 1
+					id: "4F1B200100000121"
+					item: "lightmanscurrency:coin_diamond"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -776,6 +844,12 @@
 					type: "xp"
 					xp: 180
 				}
+				{
+					count: 2
+					id: "4F1B200100000105"
+					item: "lightmanscurrency:coin_diamond"
+					type: "item"
+				}
 			]
 			subtitle: "踏入末地斩落巨龙，直面渗血的折跃门"
 			tasks: [
@@ -798,7 +872,10 @@
 			dependency_requirement: "one_completed"
 			description: [
 				"&f踏入猩红肉渊之前，先把家里的低温防线与终局武装备齐。"
-				"&f造出&eCDU&f锁死据点感染，配齐 T2/T3 装备与充足补给——前方等着你的是进化体与 2.2.1a 奇诡变体的狂潮。"
+				"&f实操整备清单："
+				"&7• 造出&eCDU&7锁死据点感染，搭好液氨冷链；"
+				"&7• 用机械手 + &eT2装备组件&7完成主力护甲装配（原版及 17 套拓展护甲全支持 T2 改装并保留套装）；"
+				"&7• 戴好&a防毒面具&7（支持 Curios 槽，同时免疫&e菌丝感染与迷乱&7），备足火焰武器与医疗包。"
 				"{\"text\": \"🔗 前往《构筑》完善防线\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000400000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《构筑》完善防线\"}}"
 				"{\"text\": \"🔗 前往《科学》搭起冷链\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2279A6A6151917F2\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《科学》搭起冷链\"}}"
 			]
@@ -810,6 +887,12 @@
 					id: "4F1B200100000016"
 					type: "xp"
 					xp: 120
+				}
+				{
+					count: 2
+					id: "4F1B200100000116"
+					item: "fib:t2_equipment_module"
+					type: "item"
 				}
 			]
 			subtitle: "以工业与液氨筑牢后方，准备踏入肉渊"
@@ -846,6 +929,12 @@
 					type: "xp"
 					xp: 160
 				}
+				{
+					count: 2
+					id: "4F1B200100000117"
+					item: "lightmanscurrency:coin_diamond"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -871,7 +960,7 @@
 			description: [
 				"&f你清掉的每一个感染者都只是耗材，&e雏型蜂巢思维&f才是菌潮扩张的发令枪。"
 				"&c警告：靠近核心区会触发全频段增援与高强度菌染。"
-				"&a提示：带足火焰武器与撤离手段，拿到&e脑组织残块&a即算拔除成功。"
+				"&a逃课与实战提示：主脑只能在硬度 <4 的连续地面召唤器官——在&e黑曜石平台或高空&a作战可直接废掉其器官召唤；善用火焰/冰冻双克制，击杀后务必清干净&e脑组织残块&a防止再生！"
 				"{\"text\": \"🔗 前往《佣兵》查看高阶武装\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000600000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《佣兵》查看高阶武装\"}}"
 			]
 			hide_until_deps_complete: true
@@ -882,6 +971,12 @@
 					id: "4F1B200100000020"
 					type: "xp"
 					xp: 180
+				}
+				{
+					count: 4
+					id: "4F1B200100000120"
+					item: "fib:concentrated_biomass"
+					type: "item"
 				}
 			]
 			subtitle: "摧毁菌群发令中枢，获取脑组织残块"
@@ -918,6 +1013,17 @@
 					id: "4F1B200100000045"
 					type: "xp"
 					xp: 250
+				}
+				{
+					count: 1
+					id: "4F1B200100000145"
+					item: "lightmanscurrency:coin_netherite"
+					type: "item"
+				}
+				{
+					id: "4F1B200100000245"
+					item: "minecraft:totem_of_undying"
+					type: "item"
 				}
 			]
 			subtitle: "拔除母皇，揭开亵渎真神诞生的真相"
@@ -989,6 +1095,12 @@
 					id: "4F1B200100000047"
 					type: "xp"
 					xp: 500
+				}
+				{
+					count: 2
+					id: "4F1B200100000147"
+					item: "lightmanscurrency:coin_netherite"
+					type: "item"
 				}
 			]
 			shape: "diamond"

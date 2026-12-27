@@ -15,6 +15,7 @@
     "maxBuildingFloors": 40,
     "wildDecoration": "VANILLA",
     "ruralnessLevel": 0.25,
+    "look": "dead_overworld",
     "schematics": "only"
   },
   "overgrowth": {

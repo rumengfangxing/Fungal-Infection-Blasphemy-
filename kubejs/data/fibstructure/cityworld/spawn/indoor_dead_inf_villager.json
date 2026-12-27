@@ -1,0 +1,21 @@
+{
+  "requires_mod": "spore",
+  "entity": "spore:inf_villager",
+  "lots": [
+    "structure"
+  ],
+  "districts": [
+    "neighborhood",
+    "lowrise",
+    "midrise"
+  ],
+  "environments": [
+    "normal"
+  ],
+  "land": "vanilla",
+  "at": "indoors",
+  "odds": 0.45,
+  "count": 1,
+  "count_max": 2,
+  "persistent": false
+}

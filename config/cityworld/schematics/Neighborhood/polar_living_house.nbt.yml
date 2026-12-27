@@ -5,4 +5,4 @@ FlipableX: true
 FlipableZ: true
 Decayable: false
 PristineChance: 1.0
-Biome: snowy, frozen, ice, grove, jagged_peaks
+Look: living_frozen

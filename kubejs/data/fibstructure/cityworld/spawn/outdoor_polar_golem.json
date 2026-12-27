@@ -1,0 +1,22 @@
+{
+  "entity": "minecraft:iron_golem",
+  "lots": [
+    "road",
+    "roundabout",
+    "structure"
+  ],
+  "districts": [
+    "municipal",
+    "park",
+    "lowrise"
+  ],
+  "environments": [
+    "normal"
+  ],
+  "land": "cityworld",
+  "at": "outdoors",
+  "odds": 0.15,
+  "count": 1,
+  "count_max": 1,
+  "persistent": true
+}

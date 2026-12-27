@@ -1,0 +1,16 @@
+{
+  "requires_mod": "spore",
+  "entity": "spore:inf_human",
+  "lots": [
+    "structure"
+  ],
+  "environments": [
+    "normal"
+  ],
+  "land": "vanilla",
+  "at": "indoors",
+  "odds": 0.55,
+  "count": 1,
+  "count_max": 2,
+  "persistent": false
+}

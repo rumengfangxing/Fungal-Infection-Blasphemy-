@@ -1,0 +1,107 @@
+
+[debug]
+	#是否输出详细调试日志，正式游玩建议关闭
+	debugLogging = false
+
+[editor]
+	#控制终端节点图操作方式：true = 左键拖拽平移、右键框选/选择（默认）；false = 左键框选/选择、右键平移
+	leftDragPansRightSelects = true
+	#将常数节点拖拽到二元运算节点上时是否自动融合（如 X+Y 变为 X+3）
+	autoFuseConstant = true
+	#多条连线发生重叠时是否自动为重叠线切换区分颜色
+	overlapWireAutoColor = true
+	#逻辑节点接收数学输入时的处理方式：0=黄框提醒并转0/1（默认），1=静默转0/1（无黄框），2=严格布尔（非0/1按0并黄框警告）
+	#Range: 0 ~ 2
+	logicMathInputMode = 0
+	#是否在激活连线上显示从输出端流向输入端的信号小方块
+	signalFlowPulses = true
+	#选中节点时是否高亮上下游关联节点与连线
+	relationHighlight = true
+	#上下游关联高亮最大层数：0=不限（全部），1~12=显示指定层数
+	#Range: 0 ~ 12
+	relationHighlightDepth = 0
+	#节点替换时接口不足的处理模式：0=二次确认（默认），1=强制替换并提醒（多余连线变为未连接线），2=只提醒不替换
+	#Range: 0 ~ 2
+	replaceMismatchMode = 0
+	#右键菜单中是否将标签框/便签的缩放改名等操作折叠为单个二级菜单项（默认开启）
+	collapseBoxContextMenu = true
+	#右键菜单中被玩家隐藏的功能项键名列表（英文逗号分隔）
+	contextMenuHiddenItems = ""
+	#控制终端左侧节点分类栏的自定义顺序（枚举名英文逗号分隔）
+	categoryOrder = ""
+
+[wireless]
+	#无线网络终端单跳最大有效通信半径（格）
+	#Range: 8 ~ 512
+	wirelessTerminalRange = 64
+	#中继站单跳覆盖与接力半径（格）
+	#Range: 8 ~ 512
+	wirelessRelayRange = 64
+	#高级网络无线终端单跳最大有效通信半径（格）
+	#Range: 16 ~ 1024
+	wirelessAdvancedRange = 128
+	#电波中枢（计算机网络收发基站）的无线覆盖与设备扫描半径（格）
+	#Range: 16 ~ 512
+	radioHubRange = 96
+
+[machines]
+	#机器每 tick 的基础能耗 (FE/tick)
+	#Range: 0 ~ 100000
+	defaultEnergyUsage = 20
+
+[computer]
+	#单台大型机集群允许连接的最大机柜方块数量
+	#Range: 4 ~ 256
+	maxClusterBlocks = 64
+	#主机启动自检耗时 (ticks, 20 ticks = 1 秒)
+	#Range: 1 ~ 600
+	bootDurationTicks = 40
+	#单个机柜供电器的内置储电上限 (FE)
+	#Range: 1000 ~ 10000000
+	powerSupplyCapacity = 100000
+	#单个机柜供电器的最大输入功率 (FE/tick)
+	#Range: 100 ~ 1000000
+	powerSupplyMaxReceive = 4000
+	#大型机运行时的基础能耗 (FE/tick)
+	#Range: 0 ~ 10000
+	rackBaseEnergyPerTick = 20
+	#每个普通电子管增加的能耗 (FE/tick)
+	#Range: 0 ~ 10000
+	energyPerElectronTube = 4
+	#每个紫水晶晶体管增加的能耗 (FE/tick)
+	#Range: 0 ~ 10000
+	energyPerAmethystTransistor = 8
+	#每个普通电子管提供的节点算力上限
+	#Range: 1 ~ 256
+	nodesPerElectronTube = 8
+	#每个紫水晶晶体管提供的节点算力上限
+	#Range: 1 ~ 256
+	nodesPerAmethystTransistor = 4
+	#大型机基础求值周期 (ticks)，每插 1 个紫水晶晶体管缩短 1 tick，最低 1 tick (20Hz)
+	#Range: 1 ~ 100
+	baseMainframeTickInterval = 5
+	#每个储存器架提供的常驻程序容量
+	#Range: 1 ~ 64
+	programsPerStorageRack = 4
+	#每个储存器架提供的频段挂载上限
+	#Range: 1 ~ 512
+	channelsPerStorageRack = 16
+	#每个储存器架提供的持久变量槽位数
+	#Range: 1 ~ 1024
+	memorySlotsPerStorageRack = 32
+	#控制终端独立运行时（迷你模式）的最大节点数
+	#Range: 1 ~ 64
+	miniMaxNodes = 8
+	#控制终端独立运行时（迷你模式）的最大频段数
+	#Range: 1 ~ 32
+	miniMaxChannels = 2
+	#控制终端独立运行时（迷你模式）的求值周期 (ticks)
+	#Range: 1 ~ 100
+	miniTickInterval = 10
+	#控制终端独立运行时内置缓冲电量 (FE)
+	#Range: 100 ~ 1000000
+	miniEnergyCapacity = 8000
+	#控制终端独立运行时的基础能耗 (FE/tick)，设为 0 可免电测试
+	#Range: 0 ~ 10000
+	miniEnergyPerTick = 4
+

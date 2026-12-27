@@ -1,0 +1,16 @@
+{
+  "requires_mod": "spore",
+  "entity": "spore:scamper",
+  "lots": [
+    "structure"
+  ],
+  "environments": [
+    "normal"
+  ],
+  "land": "vanilla",
+  "at": "indoors",
+  "odds": 0.35,
+  "count": 1,
+  "count_max": 2,
+  "persistent": false
+}

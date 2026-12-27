@@ -1,0 +1,21 @@
+{
+  "requires_mod": "spore",
+  "entity": "spore:spitter",
+  "lots": [
+    "structure"
+  ],
+  "districts": [
+    "highrise",
+    "industrial",
+    "municipal"
+  ],
+  "environments": [
+    "normal"
+  ],
+  "land": "vanilla",
+  "at": "indoors",
+  "odds": 0.3,
+  "count": 1,
+  "count_max": 1,
+  "persistent": false
+}

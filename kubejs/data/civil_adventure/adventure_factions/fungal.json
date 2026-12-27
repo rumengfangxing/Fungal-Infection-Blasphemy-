@@ -1,7 +1,7 @@
 {
   "name": "civil_adventure.faction.fungal.name",
   "color": "#7B1FA2",
-  "min_dominance_score": 32.0,
+  "min_dominance_score": 80.0,
   "structures": [
     "dungeons_arise:giant_mushroom",
     "dungeons_arise:mushroom_house",
@@ -61,7 +61,7 @@
     "dungeons_arise:scorched_mines": 340.0,
     "dungeons_arise:mushroom_village": 360.0,
     "dungeons_arise:aviary": 360.0,
-    "cityworld:dead_city_district": 360.0,
+    "cityworld:dead_city_district": 120.0,
     "spore:lab": 380.0,
     "spore:church": 380.0,
     "dungeons_arise:monastery": 380.0,

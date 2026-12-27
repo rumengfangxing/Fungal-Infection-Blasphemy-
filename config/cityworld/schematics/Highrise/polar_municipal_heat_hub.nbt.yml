@@ -1,0 +1,8 @@
+Title: 'Polar Municipal Heat Hub'
+GroundLevelY: 4
+OddsOfAppearance: 0.5
+FlipableX: true
+FlipableZ: true
+Decayable: false
+PristineChance: 1.0
+Look: living_frozen

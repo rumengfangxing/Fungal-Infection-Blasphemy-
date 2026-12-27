@@ -1,17 +1,5 @@
 {
-  "_comment": "玩家减益",
-  "attributes": [
-  ],
-  "effects": [
-    {
-      "effect": "spore:marker",
-      "duration": 2400,
-      "amplifier": 1
-    },
-    {
-      "effect": "spore:madness",
-      "duration": 1200,
-      "amplifier": 1
-    }
-  ]
+  "_comment": "玩家侵蚀减益已迁至 kubejs/server_scripts/extrafung/civil_adventure_compat.js 按出生点豁免与高危阈值精细控制，避免普通街区与出生点频繁疯狂",
+  "attributes": [],
+  "effects": []
 }

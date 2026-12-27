@@ -9,10 +9,10 @@
 [scoring]
 	#归一化除数（仿文礼 normalizationFactor），原始分 ÷ 此值 = 归一化分
 	#Range: 0.1 ~ 1000.0
-	normalization_divisor = 35.0
+	normalization_divisor = 65.0
 	#冒险区触发阈值（归一化分 ≥ 此值即视为冒险区）
 	#Range: 0.01 ~ 1.0
-	zone_threshold = 0.5
+	zone_threshold = 0.65
 	#覆盖文礼文明区的阈值（归一化分），0=任何方块存在即覆盖
 	#Range: 0.0 ~ 1.0
 	civ_override_threshold = 0.9
@@ -90,7 +90,8 @@
 [dimensions]
 	#完全排除文礼冒险扫描、聚类、实体打标与攻城/城镇事件的维度 ID 列表（如 ["fib_dimensions:end_threshold"]）
 	excluded_dimensions = ["fib_dimensions:end_threshold"]
-	#按维度缩放压制器耗材倍率，格式 "dim_id=multiplier"（范围 0.1~10.0）
+	#按维度缩放压制器耗材倍率，格式 "dim_id=multiplier"（范围 0.1~10.0，如 "fib_dimensions:flesh_wasteland_deep=2.0"）
 	suppressor_cost_scale = ["fib_dimensions:flesh_wasteland_deep=2.0"]
-	#按维度缩放压制器干扰半径倍率，格式 "dim_id=multiplier"（范围 0.1~4.0）
+	#按维度缩放压制器干扰半径倍率，格式 "dim_id=multiplier"（范围 0.1~4.0，如 "fib_dimensions:flesh_wasteland_deep=0.6"）
 	suppressor_radius_scale = ["fib_dimensions:flesh_wasteland_deep=0.6"]
+

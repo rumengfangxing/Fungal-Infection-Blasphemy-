@@ -1,0 +1,21 @@
+{
+  "requires_mod": "spore",
+  "entity": "spore:knight",
+  "lots": [
+    "structure"
+  ],
+  "districts": [
+    "highrise",
+    "midrise",
+    "municipal"
+  ],
+  "environments": [
+    "normal"
+  ],
+  "land": "vanilla",
+  "at": "indoors",
+  "odds": 0.3,
+  "count": 1,
+  "count_max": 1,
+  "persistent": false
+}
