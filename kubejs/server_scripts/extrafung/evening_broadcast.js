@@ -165,6 +165,16 @@ var TIPS_POOL = [
         if (stage === undefined) stage = 0;
 
         server.tell(Text.of("§c[数据终端] " + getDataBroadcast()));
+        if (global.getFungalGlobalScaling) {
+            var sc = global.getFungalGlobalScaling("minecraft:overworld");
+            if (sc && sc.stage > 0) {
+                server.tell(Text.of("§d[菌群活性] §7全球感染体动态强化(Stage " + sc.stage + ")：生命 §c+" + Math.round(sc.hp * 100)
+                    + "%§7 / 攻击 §c+" + Math.round(sc.atk * 100)
+                    + "%§7 / 破甲 §c+" + sc.armorPierce
+                    + (sc.armorShred > 0 ? ("§7 / 碎甲 §c+" + Math.round(sc.armorShred * 100) + "%") : "")
+                    + (sc.frostResistAmp >= 0 ? ("§7 / 冻抗 §b" + (sc.frostResistAmp + 1) + "级") : "")));
+            }
+        }
 
         var sound = getSoundForStage(stage);
         if (sound) {

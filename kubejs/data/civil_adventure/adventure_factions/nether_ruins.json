@@ -96,53 +96,99 @@
   "town_directions": [
     {
       "id": "ashen_legion",
-      "name": "灰烬军团",
+      "name": "熔核狂暴",
       "weight": 1.0,
       "buffs": [
         {
-          "id": "ashen_wrath",
-          "name": "灰烬狂怒（攻击与防火）",
+          "id": "ashen_flame_1",
+          "name": "余烬武装（火焰伤害+2.0 / 烈焰之手 I）",
           "min_tier": 1,
           "target": "whitelisted",
           "attributes": [
             {
-              "attribute": "minecraft:generic.attack_damage",
-              "amount": 0.22,
-              "operation": 2
+              "attribute": "attributeslib:fire_damage",
+              "amount": 2.0,
+              "operation": 0
             }
           ],
           "effects": [
             {
-              "effect": "minecraft:fire_resistance",
-              "duration": 180,
+              "effect": "goety:flame_hands",
+              "duration": 200,
               "amplifier": 0
             }
           ],
-          "cost_item": "goety:cursed_ingot",
-          "cost_count": 2
+          "cost_item": "minecraft:blaze_powder",
+          "cost_count": 4
         },
         {
-          "id": "ashen_charge",
-          "name": "焦土冲锋（力量与迅捷）",
+          "id": "ashen_molten_2",
+          "name": "熔心战意（烈焰之力 I / 熔火之心 I / 火焰伤害+3.5）",
           "min_tier": 2,
           "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:fire_damage",
+              "amount": 3.5,
+              "operation": 0
+            }
+          ],
           "effects": [
             {
-              "effect": "minecraft:strength",
-              "duration": 180,
+              "effect": "enigmaticlegacy:blazing_strength",
+              "duration": 200,
               "amplifier": 0
             },
             {
-              "effect": "minecraft:speed",
-              "duration": 180,
+              "effect": "enigmaticlegacy:molten_heart",
+              "duration": 200,
               "amplifier": 0
             }
           ],
-          "grant_tags": [
-            "civil_adventure:nether_ashen"
+          "cost_item": "minecraft:blaze_powder",
+          "cost_count": 6
+        },
+        {
+          "id": "ashen_inferno_3",
+          "name": "焚世狂怒（烈焰之力 II / 烈焰光环 I / 暴击伤害+35%）",
+          "min_tier": 3,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:crit_damage",
+              "amount": 0.35,
+              "operation": 0
+            }
           ],
-          "cost_item": "goety:soul_emerald",
-          "cost_count": 2
+          "effects": [
+            {
+              "effect": "enigmaticlegacy:blazing_strength",
+              "duration": 220,
+              "amplifier": 1
+            },
+            {
+              "effect": "goety:fiery_aura",
+              "duration": 220,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "minecraft:blaze_powder",
+          "cost_count": 8
+        },
+        {
+          "id": "ashen_grievous_3",
+          "name": "焦灼创口（入侵者重伤减疗 I）",
+          "min_tier": 3,
+          "target": "non_whitelisted",
+          "effects": [
+            {
+              "effect": "attributeslib:grievous",
+              "duration": 160,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "minecraft:blaze_powder",
+          "cost_count": 8
         }
       ],
       "events": [
@@ -151,56 +197,200 @@
     },
     {
       "id": "cinder_sanctum",
-      "name": "余烬圣殿",
+      "name": "焚魂灼咒",
       "weight": 1.0,
       "buffs": [
         {
-          "id": "cinder_plating",
-          "name": "余烬重甲（护甲与生命提升）",
+          "id": "cinder_potency_1",
+          "name": "狱炎圣咏（下界法强+1 / 灼烧增幅+1）",
           "min_tier": 1,
           "target": "whitelisted",
           "attributes": [
             {
-              "attribute": "minecraft:generic.armor",
-              "amount": 5.0,
+              "attribute": "goety:nether_potency",
+              "amount": 1.0,
               "operation": 0
             },
             {
-              "attribute": "minecraft:generic.max_health",
-              "amount": 0.22,
-              "operation": 2
+              "attribute": "goety:spell_burning",
+              "amount": 1.0,
+              "operation": 0
             }
           ],
-          "cost_item": "goety:cursed_ingot",
-          "cost_count": 2
+          "cost_item": "minecraft:blaze_powder",
+          "cost_count": 4
         },
         {
-          "id": "cinder_ward",
-          "name": "古殿护佑（抗性提升与防火）",
+          "id": "cinder_cast_2",
+          "name": "急燃法阵（下界法强+2 / 施法速度+15%）",
           "min_tier": 2,
           "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "goety:nether_potency",
+              "amount": 2.0,
+              "operation": 0
+            },
+            {
+              "attribute": "goety:casting_speed",
+              "amount": 0.15,
+              "operation": 1
+            }
+          ],
+          "cost_item": "minecraft:blaze_powder",
+          "cost_count": 6
+        },
+        {
+          "id": "cinder_soulburn_2",
+          "name": "魂火灼蚀（入侵者魂火 I，灼烧并消耗灵魂能量）",
+          "min_tier": 2,
+          "target": "non_whitelisted",
           "effects": [
             {
-              "effect": "minecraft:resistance",
-              "duration": 180,
+              "effect": "goety:soul_burn",
+              "duration": 140,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "minecraft:blaze_powder",
+          "cost_count": 6
+        },
+        {
+          "id": "cinder_apex_spell",
+          "name": "炼狱法主（下界法强+3 / 灼烧增幅+2）",
+          "min_tier": 3,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "goety:nether_potency",
+              "amount": 3.0,
+              "operation": 0
+            },
+            {
+              "attribute": "goety:spell_burning",
+              "amount": 2.0,
+              "operation": 0
+            }
+          ],
+          "cost_item": "minecraft:blaze_powder",
+          "cost_count": 8
+        },
+        {
+          "id": "cinder_ichor_3",
+          "name": "焚甲蚀魂（入侵者魂火 II / 灵液腐蚀 I / 易伤 I）",
+          "min_tier": 3,
+          "target": "non_whitelisted",
+          "effects": [
+            {
+              "effect": "goety:soul_burn",
+              "duration": 160,
+              "amplifier": 1
+            },
+            {
+              "effect": "enigmaticaddons:ichor_corrosion",
+              "duration": 160,
               "amplifier": 0
             },
             {
-              "effect": "minecraft:fire_resistance",
-              "duration": 180,
+              "effect": "goety:sapped",
+              "duration": 160,
               "amplifier": 0
             }
           ],
-          "grant_tags": [
-            "civil_adventure:nether_sanctum"
-          ],
-          "cost_item": "goety:soul_emerald",
-          "cost_count": 2
+          "cost_item": "minecraft:blaze_powder",
+          "cost_count": 8
         }
       ],
       "events": [
         "civil_adventure:nether_ruins_retaliation"
       ]
+    },
+    {
+      "id": "infernal_heatwave",
+      "name": "炎狱热浪",
+      "weight": 0.85,
+      "buffs": [
+        {
+          "id": "heatwave_temp_1",
+          "name": "热浪蒸腾（入侵者体表温度+2）",
+          "min_tier": 1,
+          "target": "non_whitelisted",
+          "attributes": [
+            {
+              "attribute": "legendarysurvivaloverhaul:heating_temperature",
+              "amount": 2.0,
+              "operation": 0
+            }
+          ],
+          "cost_item": "minecraft:blaze_powder",
+          "cost_count": 4
+        },
+        {
+          "id": "heatwave_thirst_2",
+          "name": "焦渴旱风（入侵者体表温度+4 / 高温脱水 I）",
+          "min_tier": 2,
+          "target": "non_whitelisted",
+          "attributes": [
+            {
+              "attribute": "legendarysurvivaloverhaul:heating_temperature",
+              "amount": 4.0,
+              "operation": 0
+            }
+          ],
+          "effects": [
+            {
+              "effect": "legendarysurvivaloverhaul:heat_thirst",
+              "duration": 160,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "minecraft:blaze_powder",
+          "cost_count": 6
+        },
+        {
+          "id": "heatwave_scale_3",
+          "name": "烈焰增幅（友军最终伤害+12%）",
+          "min_tier": 3,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "newnew_attributes:damage_scale",
+              "amount": 0.12,
+              "operation": 2
+            }
+          ],
+          "cost_item": "minecraft:blaze_powder",
+          "cost_count": 8
+        },
+        {
+          "id": "heatwave_stroke_3",
+          "name": "熔炉炙烤（入侵者体表温度+6 / 中暑 I / 受疗-25%）",
+          "min_tier": 3,
+          "target": "non_whitelisted",
+          "attributes": [
+            {
+              "attribute": "legendarysurvivaloverhaul:heating_temperature",
+              "amount": 6.0,
+              "operation": 0
+            },
+            {
+              "attribute": "attributeslib:healing_received",
+              "amount": -0.25,
+              "operation": 1
+            }
+          ],
+          "effects": [
+            {
+              "effect": "legendarysurvivaloverhaul:heat_stroke",
+              "duration": 160,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "minecraft:blaze_powder",
+          "cost_count": 8
+        }
+      ],
+      "events": []
     }
   ],
   "town_score_triggers": [

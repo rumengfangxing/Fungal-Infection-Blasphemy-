@@ -58,6 +58,14 @@
                 player.tell('§b[压制场生效] §7当前区域已开启蔓延封锁');
             }
             player.tell(`§e全局受危险区影响的生物总数: §f${buffedCount} 个`);
+            if (global.getFungalGlobalScaling) {
+                let sc = global.getFungalGlobalScaling(String(level.getDimension()));
+                if (sc && sc.stage > 0) {
+                    player.tell(`§d全局菌群动态强度: §fStage ${sc.stage} §7(生命 +${Math.round(sc.hp * 100)}% / 攻击 +${Math.round(sc.atk * 100)}% / 破甲 +${sc.armorPierce}${sc.armorShred > 0 ? ` / 碎甲 +${Math.round(sc.armorShred * 100)}%` : ''}${sc.frostResistAmp >= 0 ? ` / 冻抗 ${sc.frostResistAmp + 1}级` : ''} / 心智·母皇体型 ${(1 + (sc.bossSizeAdd || 0)).toFixed(2)}x)`);
+                } else {
+                    player.tell('§d全局菌群动态强度: §aStage 0 §7(未激活)');
+                }
+            }
             player.tell('§6========================');
         } catch (err) {
             player.tell(`§c探测器异常: ${err}`);

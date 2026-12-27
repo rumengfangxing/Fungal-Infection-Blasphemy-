@@ -1,5 +1,5 @@
 {
-  "_comment": "!母皇 (Spore 2.2.1a Boss)!",
+  "_comment": "!母皇 (Spore 2.2.1a Boss) — 免疫药水效果，仅保留纯属性面板（体型与动态破甲由 fungal_dynamic_scaling.js 托管）!",
   "attributes": [
     {
       "attribute": "minecraft:generic.attack_damage",
@@ -20,43 +20,7 @@
       "attribute": "minecraft:generic.max_health",
       "modifier": 0.3,
       "operation": 2
-    },
-    {
-      "attribute": "goety_revelation:resistance",
-      "modifier": 0.3,
-      "operation": 0
     }
   ],
-  "effects": [
-    {
-      "effect": "fib:frost_resistance",
-      "duration": 600,
-      "amplifier": 3
-    },
-    {
-      "effect": "minecraft:jump_boost",
-      "duration": 300,
-      "amplifier": 3
-    },
-    {
-      "effect": "minecraft:regeneration",
-      "duration": 300,
-      "amplifier": 3
-    },
-    {
-      "effect": "minecraft:speed",
-      "duration": 300,
-      "amplifier": 1
-    },
-    {
-      "effect": "attributeslib:vitality",
-      "duration": 300,
-      "amplifier": 3
-    },
-    {
-      "effect": "goetydelight:the_pale_messenger",
-      "duration": 120,
-      "amplifier": 0
-    }
-  ]
+  "effects": []
 }

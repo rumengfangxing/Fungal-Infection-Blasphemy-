@@ -1,5 +1,5 @@
 {
-  "_comment": "!雏生心智!",
+  "_comment": "!雏生心智 — 体型缩放移交 fungal_dynamic_scaling.js 按阶段成长（上限 3.0x），清理未注册属性!",
   "attributes": [
     {
       "attribute": "minecraft:generic.attack_damage",
@@ -20,16 +20,6 @@
       "attribute": "minecraft:generic.max_health",
       "modifier": 0.3,
       "operation": 2
-    },
-    {
-      "attribute": "goety_revelation:resistance",
-      "modifier": 0.3,
-      "operation": 0
-    },
-    {
-      "attribute": "enigmaticdice:size_scale",
-      "modifier": 1.5,
-      "operation": 0
     }
   ],
   "effects": [

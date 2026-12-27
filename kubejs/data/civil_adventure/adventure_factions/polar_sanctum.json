@@ -152,52 +152,93 @@
   ],
   "town_directions": [
     {
-      "id": "glacial_liturgy",
-      "name": "霜仪圣咏",
+      "id": "frostguard_bastion",
+      "name": "永冬冰铠",
       "weight": 1.0,
       "buffs": [
         {
-          "id": "glacial_shroud",
-          "name": "冰霜帷幕（护甲与生命提升）",
+          "id": "polar_chill_hide_1",
+          "name": "霜甲护体（寒冰之肤 I / 冻伤抗性 II）",
           "min_tier": 1,
           "target": "whitelisted",
-          "attributes": [
+          "effects": [
             {
-              "attribute": "minecraft:generic.max_health",
-              "amount": 0.22,
-              "operation": 2
+              "effect": "goety:chill_hide",
+              "duration": 220,
+              "amplifier": 0
             },
             {
-              "attribute": "minecraft:generic.armor",
-              "amount": 5.0,
-              "operation": 0
+              "effect": "fib:frost_resistance",
+              "duration": 240,
+              "amplifier": 1
             }
           ],
           "cost_item": "goety:ectoplasm",
           "cost_count": 4
         },
         {
-          "id": "glacial_choir",
-          "name": "凛冬咏唱（抗性与力量提升）",
+          "id": "polar_chill_hide_2",
+          "name": "冰锋重装（寒冰之肤 II / 冰霜伤害+2.5）",
           "min_tier": 2,
           "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:cold_damage",
+              "amount": 2.5,
+              "operation": 0
+            }
+          ],
           "effects": [
             {
-              "effect": "minecraft:resistance",
-              "duration": 180,
-              "amplifier": 0
-            },
+              "effect": "goety:chill_hide",
+              "duration": 220,
+              "amplifier": 1
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 6
+        },
+        {
+          "id": "polar_wane_aura",
+          "name": "寒风衰弱（入侵者萎靡 I，降移速与近战输出）",
+          "min_tier": 2,
+          "target": "non_whitelisted",
+          "effects": [
             {
-              "effect": "minecraft:strength",
-              "duration": 180,
+              "effect": "goety:wane",
+              "duration": 160,
               "amplifier": 0
             }
           ],
-          "grant_tags": [
-            "civil_adventure:polar_liturgy"
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 6
+        },
+        {
+          "id": "polar_guerrilla_apex",
+          "name": "冻原战歌（游击队之歌 I / 霜寒光环 I / 冰霜伤害+4.0）",
+          "min_tier": 3,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:cold_damage",
+              "amount": 4.0,
+              "operation": 0
+            }
           ],
-          "cost_item": "goety:cursed_ingot",
-          "cost_count": 2
+          "effects": [
+            {
+              "effect": "torchesbecomesunlight:song_of_guerrilla",
+              "duration": 220,
+              "amplifier": 0
+            },
+            {
+              "effect": "goety:frosty_aura",
+              "duration": 220,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 8
         }
       ],
       "events": [
@@ -205,57 +246,203 @@
       ]
     },
     {
-      "id": "frostguard_bastion",
-      "name": "寒铁壁垒",
+      "id": "glacial_liturgy",
+      "name": "寒渊秘术",
       "weight": 1.0,
       "buffs": [
         {
-          "id": "frostguard_spears",
-          "name": "冰原戟阵（攻击与移速提升）",
+          "id": "glacial_potency_1",
+          "name": "霜仪圣咏（冰霜法强+1 / 法术范围+0.5）",
           "min_tier": 1,
           "target": "whitelisted",
           "attributes": [
             {
-              "attribute": "minecraft:generic.attack_damage",
-              "amount": 0.2,
-              "operation": 2
+              "attribute": "goety:frost_potency",
+              "amount": 1.0,
+              "operation": 0
             },
             {
-              "attribute": "minecraft:generic.movement_speed",
-              "amount": 0.12,
-              "operation": 2
+              "attribute": "goety:spell_radius",
+              "amount": 0.5,
+              "operation": 0
             }
           ],
           "cost_item": "goety:ectoplasm",
           "cost_count": 4
         },
         {
-          "id": "frostguard_bulwark",
-          "name": "极地重甲（韧性与抗击退）",
+          "id": "glacial_deflect_2",
+          "name": "冰晶折射（冰霜法强+2 / 偏转弹射物 I）",
           "min_tier": 2,
           "target": "whitelisted",
           "attributes": [
             {
-              "attribute": "minecraft:generic.armor_toughness",
-              "amount": 4.0,
-              "operation": 0
-            },
-            {
-              "attribute": "minecraft:generic.knockback_resistance",
-              "amount": 0.35,
+              "attribute": "goety:frost_potency",
+              "amount": 2.0,
               "operation": 0
             }
           ],
-          "grant_tags": [
-            "civil_adventure:polar_bastion"
+          "effects": [
+            {
+              "effect": "goety:deflective",
+              "duration": 200,
+              "amplifier": 0
+            }
           ],
-          "cost_item": "goety:cursed_ingot",
-          "cost_count": 2
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 6
+        },
+        {
+          "id": "glacial_sundering",
+          "name": "冻脆破甲（入侵者破甲脆化 I）",
+          "min_tier": 2,
+          "target": "non_whitelisted",
+          "effects": [
+            {
+              "effect": "attributeslib:sundering",
+              "duration": 160,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 6
+        },
+        {
+          "id": "glacial_apex_spell",
+          "name": "绝对零度仪（冰霜法强+3 / 法术持续+2）",
+          "min_tier": 3,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "goety:frost_potency",
+              "amount": 3.0,
+              "operation": 0
+            },
+            {
+              "attribute": "goety:spell_duration",
+              "amount": 2.0,
+              "operation": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 8
+        },
+        {
+          "id": "glacial_ichor_freeze",
+          "name": "冰髓蚀骨（入侵者灵液腐蚀 I / 寒冻 I）",
+          "min_tier": 3,
+          "target": "non_whitelisted",
+          "effects": [
+            {
+              "effect": "enigmaticaddons:ichor_corrosion",
+              "duration": 160,
+              "amplifier": 0
+            },
+            {
+              "effect": "fib_mod:freezing",
+              "duration": 120,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 8
         }
       ],
       "events": [
         "civil_adventure:polar_sanctum_retaliation"
       ]
+    },
+    {
+      "id": "hypothermic_gale",
+      "name": "失温寒潮",
+      "weight": 0.85,
+      "buffs": [
+        {
+          "id": "gale_chill_1",
+          "name": "刺骨寒风（入侵者体表温度-2）",
+          "min_tier": 1,
+          "target": "non_whitelisted",
+          "attributes": [
+            {
+              "attribute": "legendarysurvivaloverhaul:heating_temperature",
+              "amount": -2.0,
+              "operation": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 4
+        },
+        {
+          "id": "gale_chill_2",
+          "name": "暴雪饥寒（入侵者体表温度-4 / 寒冻饥饿 I / 冰冻 I）",
+          "min_tier": 2,
+          "target": "non_whitelisted",
+          "attributes": [
+            {
+              "attribute": "legendarysurvivaloverhaul:heating_temperature",
+              "amount": -4.0,
+              "operation": 0
+            }
+          ],
+          "effects": [
+            {
+              "effect": "legendarysurvivaloverhaul:cold_hunger",
+              "duration": 160,
+              "amplifier": 0
+            },
+            {
+              "effect": "goety:freezing",
+              "duration": 140,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 6
+        },
+        {
+          "id": "gale_pierce_3",
+          "name": "冰锥穿甲（友军破甲+4）",
+          "min_tier": 3,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:armor_pierce",
+              "amount": 4.0,
+              "operation": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 8
+        },
+        {
+          "id": "gale_hypothermia_3",
+          "name": "极地失温（入侵者体表温度-6 / 失温冻伤 I / 碎心抗性-25%）",
+          "min_tier": 3,
+          "target": "non_whitelisted",
+          "attributes": [
+            {
+              "attribute": "legendarysurvivaloverhaul:heating_temperature",
+              "amount": -6.0,
+              "operation": 0
+            },
+            {
+              "attribute": "legendarysurvivaloverhaul:broken_heart_resilience",
+              "amount": -0.25,
+              "operation": 0
+            }
+          ],
+          "effects": [
+            {
+              "effect": "legendarysurvivaloverhaul:frostbite",
+              "duration": 140,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 8
+        }
+      ],
+      "events": []
     }
   ],
   "town_score_triggers": [

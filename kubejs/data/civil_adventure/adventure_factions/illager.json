@@ -243,52 +243,104 @@
   ],
   "town_directions": [
     {
-      "id": "occult_coven",
-      "name": "诡厄秘仪",
+      "id": "iron_crusade",
+      "name": "铁壁军阵",
       "weight": 1.0,
       "buffs": [
         {
-          "id": "occult_ward",
-          "name": "秘仪结界（生命与护甲提升）",
+          "id": "crusade_iron_rally",
+          "name": "铁甲号角（铁肤 I / 集结增伤 I）",
           "min_tier": 1,
           "target": "whitelisted",
-          "attributes": [
+          "effects": [
             {
-              "attribute": "minecraft:generic.max_health",
-              "amount": 0.22,
-              "operation": 2
+              "effect": "goety:iron_hide",
+              "duration": 200,
+              "amplifier": 0
             },
             {
-              "attribute": "minecraft:generic.armor",
-              "amount": 4.0,
-              "operation": 0
+              "effect": "goety:rallying",
+              "duration": 200,
+              "amplifier": 0
             }
           ],
           "cost_item": "goety:ectoplasm",
           "cost_count": 4
         },
         {
-          "id": "occult_surge",
-          "name": "暗影涌动（抗性与力量提升）",
+          "id": "crusade_deflect_wall",
+          "name": "偏转盾阵（护盾光环 I / 偏转弹射物 I）",
           "min_tier": 2,
           "target": "whitelisted",
           "effects": [
             {
-              "effect": "minecraft:resistance",
-              "duration": 180,
+              "effect": "goety:shielding",
+              "duration": 200,
               "amplifier": 0
             },
             {
-              "effect": "minecraft:strength",
-              "duration": 180,
+              "effect": "goety:deflective",
+              "duration": 200,
               "amplifier": 0
             }
           ],
-          "grant_tags": [
-            "civil_adventure:goety_coven"
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 6
+        },
+        {
+          "id": "crusade_crit_suppress",
+          "name": "纪律压制（入侵者暴击率-12%）",
+          "min_tier": 2,
+          "target": "non_whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:crit_chance",
+              "amount": -0.12,
+              "operation": 0
+            }
           ],
-          "cost_item": "goety:cursed_ingot",
-          "cost_count": 2
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 6
+        },
+        {
+          "id": "crusade_radiant_phalanx",
+          "name": "铁血圣阵（铁肤 II / 辉光疗阵 I / 偏转 II）",
+          "min_tier": 3,
+          "target": "whitelisted",
+          "effects": [
+            {
+              "effect": "goety:iron_hide",
+              "duration": 220,
+              "amplifier": 1
+            },
+            {
+              "effect": "goety:radiance",
+              "duration": 220,
+              "amplifier": 0
+            },
+            {
+              "effect": "goety:deflective",
+              "duration": 220,
+              "amplifier": 1
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 8
+        },
+        {
+          "id": "crusade_crit_dmg_suppress",
+          "name": "重甲卸力（入侵者暴击伤害-30%）",
+          "min_tier": 3,
+          "target": "non_whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:crit_damage",
+              "amount": -0.3,
+              "operation": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 8
         }
       ],
       "events": [
@@ -296,54 +348,233 @@
       ]
     },
     {
-      "id": "iron_crusade",
-      "name": "铁血远征",
+      "id": "occult_coven",
+      "name": "诡厄秘仪",
       "weight": 1.0,
       "buffs": [
         {
-          "id": "crusade_march",
-          "name": "掠夺行军（攻击与移速提升）",
+          "id": "occult_potency_1",
+          "name": "暗仪增幅（法术强度+1 / 施法速度+15%）",
           "min_tier": 1,
           "target": "whitelisted",
           "attributes": [
             {
-              "attribute": "minecraft:generic.attack_damage",
-              "amount": 0.2,
-              "operation": 2
+              "attribute": "goety:spell_potency",
+              "amount": 1.0,
+              "operation": 0
             },
             {
-              "attribute": "minecraft:generic.movement_speed",
-              "amount": 0.12,
-              "operation": 2
+              "attribute": "goety:casting_speed",
+              "amount": 0.15,
+              "operation": 1
             }
           ],
           "cost_item": "goety:ectoplasm",
           "cost_count": 4
         },
         {
-          "id": "crusade_bulwark",
-          "name": "远征铁壁（护甲与防火）",
+          "id": "occult_necro_2",
+          "name": "死灵共鸣（法术强度+2 / 死灵法强+2）",
           "min_tier": 2,
           "target": "whitelisted",
           "attributes": [
             {
-              "attribute": "minecraft:generic.armor",
-              "amount": 5.0,
+              "attribute": "goety:spell_potency",
+              "amount": 2.0,
+              "operation": 0
+            },
+            {
+              "attribute": "goety:necromancy_potency",
+              "amount": 2.0,
+              "operation": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 6
+        },
+        {
+          "id": "occult_sapped_aura",
+          "name": "厄咒易伤（入侵者虚弱易伤 I / 召唤压制 I）",
+          "min_tier": 2,
+          "target": "non_whitelisted",
+          "effects": [
+            {
+              "effect": "goety:sapped",
+              "duration": 160,
+              "amplifier": 0
+            },
+            {
+              "effect": "goety:summon_down",
+              "duration": 160,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 6
+        },
+        {
+          "id": "occult_apex_spell",
+          "name": "秘仪宗师（法术强度+3 / 冷却缩减+22%）",
+          "min_tier": 3,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "goety:spell_potency",
+              "amount": 3.0,
+              "operation": 0
+            },
+            {
+              "attribute": "goety:cooldown_discount",
+              "amount": 0.22,
+              "operation": 1
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 8
+        },
+        {
+          "id": "occult_illague_aura",
+          "name": "灾厄瘟咒（入侵者灾厄瘟疫 I / 重伤减疗 I / 灵魂饥渴 I）",
+          "min_tier": 3,
+          "target": "non_whitelisted",
+          "effects": [
+            {
+              "effect": "goety:illague",
+              "duration": 160,
+              "amplifier": 0
+            },
+            {
+              "effect": "attributeslib:grievous",
+              "duration": 160,
+              "amplifier": 0
+            },
+            {
+              "effect": "goety:soul_hunger",
+              "duration": 160,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 8
+        }
+      ],
+      "events": [
+        "civil_adventure:illager_retaliation_raid"
+      ]
+    },
+    {
+      "id": "soul_inquisition",
+      "name": "灵魂封锁",
+      "weight": 0.9,
+      "buffs": [
+        {
+          "id": "inquisition_slow_hands",
+          "name": "凝滞力场（入侵者挖掘速度-20% / 施法速度-15%）",
+          "min_tier": 1,
+          "target": "non_whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:mining_speed",
+              "amount": -0.2,
+              "operation": 1
+            },
+            {
+              "attribute": "goety:casting_speed",
+              "amount": -0.15,
+              "operation": 1
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 4
+        },
+        {
+          "id": "inquisition_prot_pierce",
+          "name": "破魔审判（保护穿透+4）",
+          "min_tier": 2,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:prot_pierce",
+              "amount": 4.0,
+              "operation": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 6
+        },
+        {
+          "id": "inquisition_ground_jam",
+          "name": "禁跃扰弹（入侵者禁传送 I / 换弹时间+20%）",
+          "min_tier": 2,
+          "target": "non_whitelisted",
+          "attributes": [
+            {
+              "attribute": "taa:reload_time",
+              "amount": 0.2,
               "operation": 0
             }
           ],
           "effects": [
             {
-              "effect": "minecraft:fire_resistance",
+              "effect": "goety:ender_ground",
+              "duration": 160,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 6
+        },
+        {
+          "id": "inquisition_prot_shred",
+          "name": "碎魔圣裁（保护碎裂+18%）",
+          "min_tier": 3,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:prot_shred",
+              "amount": 0.18,
+              "operation": 0
+            }
+          ],
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 8
+        },
+        {
+          "id": "inquisition_heavy_jam",
+          "name": "全方位滞碍（入侵者禁传送 / 挖速-35% / 换弹+30% / 后坐力+20% / 冷却-20%）",
+          "min_tier": 3,
+          "target": "non_whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:mining_speed",
+              "amount": -0.35,
+              "operation": 1
+            },
+            {
+              "attribute": "taa:reload_time",
+              "amount": 0.3,
+              "operation": 0
+            },
+            {
+              "attribute": "taa:recoil",
+              "amount": 0.2,
+              "operation": 0
+            },
+            {
+              "attribute": "goety:cooldown_discount",
+              "amount": -0.2,
+              "operation": 1
+            }
+          ],
+          "effects": [
+            {
+              "effect": "goety:ender_ground",
               "duration": 180,
               "amplifier": 0
             }
           ],
-          "grant_tags": [
-            "civil_adventure:goety_crusade"
-          ],
-          "cost_item": "goety:cursed_ingot",
-          "cost_count": 2
+          "cost_item": "goety:ectoplasm",
+          "cost_count": 8
         }
       ],
       "events": [

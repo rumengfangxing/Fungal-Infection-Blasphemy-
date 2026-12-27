@@ -660,43 +660,169 @@
   ],
   "town_directions": [
     {
-      "id": "swarm_brood",
-      "name": "狂潮菌群",
+      "id": "hive_carapace",
+      "name": "菌毯增殖",
       "weight": 1.0,
       "buffs": [
         {
-          "id": "swarm_frenzy",
-          "name": "菌潮狂袭（攻击与移速提升）",
+          "id": "hive_frost_adapt_1",
+          "name": "耐寒菌毯（冻伤抗性 II / 活力 I / 护甲+4）",
           "min_tier": 1,
           "target": "whitelisted",
           "attributes": [
             {
-              "attribute": "minecraft:generic.attack_damage",
-              "amount": 0.18,
-              "operation": 2
+              "attribute": "minecraft:generic.armor",
+              "amount": 4.0,
+              "operation": 0
+            }
+          ],
+          "effects": [
+            {
+              "effect": "fib:frost_resistance",
+              "duration": 240,
+              "amplifier": 1
             },
             {
-              "attribute": "minecraft:generic.movement_speed",
-              "amount": 0.14,
-              "operation": 2
+              "effect": "attributeslib:vitality",
+              "duration": 200,
+              "amplifier": 0
             }
           ],
           "cost_item": "fib:concentrated_biomass",
           "cost_count": 2
         },
         {
-          "id": "swarm_fervor",
-          "name": "孢子嗜血（力量与迅捷）",
+          "id": "hive_frost_adapt_2",
+          "name": "深层菌巢（冻伤抗性 III / 再生 I / 抗击退+15%）",
           "min_tier": 2,
           "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "minecraft:generic.knockback_resistance",
+              "amount": 0.15,
+              "operation": 0
+            }
+          ],
           "effects": [
             {
-              "effect": "minecraft:strength",
+              "effect": "fib:frost_resistance",
+              "duration": 240,
+              "amplifier": 2
+            },
+            {
+              "effect": "minecraft:regeneration",
               "duration": 180,
+              "amplifier": 0
+            }
+          ],
+          "grant_tags": [
+            "civil_adventure:fungal_carapace"
+          ],
+          "cost_item": "fib:concentrated_biomass",
+          "cost_count": 4
+        },
+        {
+          "id": "hive_grievous_aura",
+          "name": "腐化抑疗（入侵者重伤 I，受疗-40%）",
+          "min_tier": 2,
+          "target": "non_whitelisted",
+          "effects": [
+            {
+              "effect": "attributeslib:grievous",
+              "duration": 140,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "fib:concentrated_biomass",
+          "cost_count": 4
+        },
+        {
+          "id": "hive_symbiosis_apex",
+          "name": "极寒共生体（冻伤抗性 IV / 共生 I / 协同分摊 / 韧性+4）",
+          "min_tier": 3,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "minecraft:generic.armor_toughness",
+              "amount": 4.0,
+              "operation": 0
+            }
+          ],
+          "effects": [
+            {
+              "effect": "fib:frost_resistance",
+              "duration": 260,
+              "amplifier": 3
+            },
+            {
+              "effect": "spore:symbiosis",
+              "duration": 200,
               "amplifier": 0
             },
             {
-              "effect": "minecraft:speed",
+              "effect": "goety:mandate",
+              "duration": 200,
+              "amplifier": 0
+            }
+          ],
+          "grant_tags": [
+            "civil_adventure:fungal_carapace_apex"
+          ],
+          "cost_item": "fib:concentrated_biomass",
+          "cost_count": 6
+        }
+      ],
+      "events": [
+        "civil_adventure:fungal_hive_eruption"
+      ]
+    },
+    {
+      "id": "swarm_brood",
+      "name": "酸蚀狂潮",
+      "weight": 1.0,
+      "buffs": [
+        {
+          "id": "swarm_acid_pierce",
+          "name": "酸爪突袭（破甲+3 / 移速+10% / 毒手 I）",
+          "min_tier": 1,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:armor_pierce",
+              "amount": 3.0,
+              "operation": 0
+            },
+            {
+              "attribute": "minecraft:generic.movement_speed",
+              "amount": 0.1,
+              "operation": 1
+            }
+          ],
+          "effects": [
+            {
+              "effect": "goety:venomous_hands",
+              "duration": 200,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "fib:concentrated_biomass",
+          "cost_count": 2
+        },
+        {
+          "id": "swarm_frenzy_shred",
+          "name": "狂化碎甲（碎甲+16% / 生物质狂暴 I）",
+          "min_tier": 2,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:armor_shred",
+              "amount": 0.16,
+              "operation": 0
+            }
+          ],
+          "effects": [
+            {
+              "effect": "biomancy:frenzy",
               "duration": 180,
               "amplifier": 0
             }
@@ -706,6 +832,51 @@
           ],
           "cost_item": "fib:concentrated_biomass",
           "cost_count": 4
+        },
+        {
+          "id": "swarm_corrosion_mist",
+          "name": "蚀甲孢雾（入侵者腐蚀 I）",
+          "min_tier": 2,
+          "target": "non_whitelisted",
+          "effects": [
+            {
+              "effect": "spore:corrosion",
+              "duration": 140,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "fib:concentrated_biomass",
+          "cost_count": 4
+        },
+        {
+          "id": "swarm_apex_rend",
+          "name": "血肉撕裂（当前生命伤害+3.5% / 生物质狂暴 II / 苍白信使）",
+          "min_tier": 3,
+          "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:current_hp_damage",
+              "amount": 0.035,
+              "operation": 0
+            }
+          ],
+          "effects": [
+            {
+              "effect": "biomancy:frenzy",
+              "duration": 200,
+              "amplifier": 1
+            },
+            {
+              "effect": "goetydelight:the_pale_messenger",
+              "duration": 140,
+              "amplifier": 0
+            }
+          ],
+          "grant_tags": [
+            "civil_adventure:fungal_swarm_apex"
+          ],
+          "cost_item": "fib:concentrated_biomass",
+          "cost_count": 6
         }
       ],
       "events": [
@@ -713,57 +884,111 @@
       ]
     },
     {
-      "id": "hive_carapace",
-      "name": "甲壳母巢",
-      "weight": 1.0,
+      "id": "mycelial_miasma",
+      "name": "神经孢雾",
+      "weight": 0.9,
       "buffs": [
         {
-          "id": "carapace_shell",
-          "name": "硬壳增生（护甲、韧性与生命提升）",
+          "id": "miasma_marker_jam",
+          "name": "追踪孢雾（入侵者标记 I / 枪械散射+12%）",
           "min_tier": 1,
-          "target": "whitelisted",
+          "target": "non_whitelisted",
           "attributes": [
             {
-              "attribute": "minecraft:generic.armor",
-              "amount": 6.0,
+              "attribute": "taa:inaccuracy",
+              "amount": 0.12,
               "operation": 0
-            },
+            }
+          ],
+          "effects": [
             {
-              "attribute": "minecraft:generic.armor_toughness",
-              "amount": 3.0,
-              "operation": 0
-            },
-            {
-              "attribute": "minecraft:generic.max_health",
-              "amount": 0.2,
-              "operation": 2
+              "effect": "spore:marker",
+              "duration": 160,
+              "amplifier": 0
             }
           ],
           "cost_item": "fib:concentrated_biomass",
           "cost_count": 2
         },
         {
-          "id": "carapace_regen",
-          "name": "母巢再生（抗性提升与生命恢复）",
+          "id": "miasma_evasion",
+          "name": "迷雾闪避（闪避+10%）",
           "min_tier": 2,
           "target": "whitelisted",
+          "attributes": [
+            {
+              "attribute": "attributeslib:dodge_chance",
+              "amount": 0.1,
+              "operation": 0
+            }
+          ],
+          "grant_tags": [
+            "civil_adventure:fungal_miasma"
+          ],
+          "cost_item": "fib:concentrated_biomass",
+          "cost_count": 4
+        },
+        {
+          "id": "miasma_biled_pressure",
+          "name": "粘液围压（入侵者胆汁 I / 压迫 I / 换弹时间+18%）",
+          "min_tier": 2,
+          "target": "non_whitelisted",
+          "attributes": [
+            {
+              "attribute": "taa:reload_time",
+              "amount": 0.18,
+              "operation": 0
+            }
+          ],
           "effects": [
             {
-              "effect": "minecraft:resistance",
-              "duration": 180,
+              "effect": "spore:biled",
+              "duration": 140,
               "amplifier": 0
             },
             {
-              "effect": "minecraft:regeneration",
-              "duration": 180,
+              "effect": "goety:pressure",
+              "duration": 140,
+              "amplifier": 0
+            }
+          ],
+          "cost_item": "fib:concentrated_biomass",
+          "cost_count": 4
+        },
+        {
+          "id": "miasma_apex_jam",
+          "name": "心智扰频（入侵者疯狂 I / 压迫 II / 散射+22% / 后坐力+18%）",
+          "min_tier": 3,
+          "target": "non_whitelisted",
+          "attributes": [
+            {
+              "attribute": "taa:inaccuracy",
+              "amount": 0.22,
+              "operation": 0
+            },
+            {
+              "attribute": "taa:recoil",
+              "amount": 0.18,
+              "operation": 0
+            }
+          ],
+          "effects": [
+            {
+              "effect": "spore:madness",
+              "duration": 160,
+              "amplifier": 0
+            },
+            {
+              "effect": "goety:pressure",
+              "duration": 160,
               "amplifier": 1
             }
           ],
           "grant_tags": [
-            "civil_adventure:fungal_carapace"
+            "civil_adventure:fungal_miasma_apex"
           ],
           "cost_item": "fib:concentrated_biomass",
-          "cost_count": 4
+          "cost_count": 6
         }
       ],
       "events": [
