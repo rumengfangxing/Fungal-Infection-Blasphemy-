@@ -7,6 +7,6 @@ event.shaped(Item.of('fib_mod:solar_panel'),[
     A:'#forge:glass_panes/colorless',
     B:'fib:solar_module',
     C:'minecraft:iron_ingot',
-    D:'sporet:circuit_board',
+    D:'spore:circuit_board',
 })
 })
