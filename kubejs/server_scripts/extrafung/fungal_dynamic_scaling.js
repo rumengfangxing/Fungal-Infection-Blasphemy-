@@ -16,7 +16,7 @@
     var ATTR_CRIT       = 'attributeslib:crit_chance';
     var ATTR_LIFESTEAL  = 'attributeslib:life_steal';
     var ATTR_DMG_SCALE  = 'newnew_attributes:damage_scale';
-    var ATTR_SIZE_SCALE = 'enigmaticdice:size_scale';
+    var ATTR_SIZE_SCALE = 'fib_heresy:entity_scale';
 
     var MOD_HP         = 'fib_global_fungal_hp';
     var MOD_ATK        = 'fib_global_fungal_atk';
