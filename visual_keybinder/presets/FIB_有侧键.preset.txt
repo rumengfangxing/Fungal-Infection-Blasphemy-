@@ -276,7 +276,7 @@ create.keyinfo.toolmenu:key.keyboard.left.alt
 create.keyinfo.toolbelt:key.keyboard.left.alt
 create.keyinfo.rotate_menu:key.keyboard.left.control
 key.configured.open_mod_list:key.keyboard.unknown
-key.ezactions.open:key.keyboard.g:CONTROL
+key.ezactions.open:key.mouse.4
 key.ezactions.open_editor:key.keyboard.unknown
 key.you_two_fight_for_me.open:key.keyboard.unknown
 key.rsi.store_all:key.keyboard.f
@@ -364,8 +364,8 @@ key.goeticlegacy.night_cube_menu:key.keyboard.unknown
 key.goeticlegacy.night_cube_active:key.keyboard.j:SHIFT
 key.goeticlegacy.unholy_scrow_cast:key.keyboard.r
 key.goeticlegacy.unholy_scrow_cycle:key.keyboard.left.alt
-key.goeticlegacy.holy_dot_toggle:key.keyboard.h
-key.goeticlegacy.phylactery_projection:key.keyboard.g
+key.goeticlegacy.holy_dot_toggle:key.keyboard.unknown
+key.goeticlegacy.phylactery_projection:key.keyboard.j:ALT
 key.goeticlegacy.open_settings:key.keyboard.unknown
 key.goeticlegacy.tool_menu:key.keyboard.z
 key.goeticlegacy.tool_radial:key.keyboard.x
@@ -390,7 +390,6 @@ key.goety.mount.roar:key.keyboard.r
 key.goety.mount.freeRoam:key.keyboard.h
 key.goety.lich.lichForm:key.keyboard.n:SHIFT
 key.goety.lich.laugh:key.keyboard.unknown
-key.goety.activate_curio:key.keyboard.g
+key.goety.activate_curio:key.keyboard.k:ALT
 key.goety.dismiss:key.keyboard.keypad.decimal
 keybind.invmove.toggleMove:key.keyboard.unknown
-key.fib.smart_wheel:key.mouse.4

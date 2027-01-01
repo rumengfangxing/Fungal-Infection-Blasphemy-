@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "有些古怪的人",
-      "color": "dark_purple"
+      "text": "灾厄前哨",
+      "color": "light_purple"
     },
     "description": {
-      "text": "找到一处灾厄营地"
+      "text": "发现一处灾厄营地",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:crossbow"

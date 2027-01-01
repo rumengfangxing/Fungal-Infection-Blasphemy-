@@ -194,7 +194,11 @@
     "com.tacz.guns.client.gui.AmmoStorageScreen": true,
     "civil_adventure.client.gui.WorldTerminalScreen": true,
     "de.maxhenkel.easyvillagers.gui.IncubatorScreen": true,
-    "de.maxhenkel.easyvillagers.gui.BreederScreen": true
+    "de.maxhenkel.easyvillagers.gui.BreederScreen": true,
+    "rikka.lanserverproperties.ModifyLanScreen": true,
+    "com.fib.fib.gui.container.screen.CryoBombScreen": true,
+    "org.anti_ad.mc.ipnext.gui.ConfigScreen": true,
+    "com.Harbinger.Spore.Screens.GraftingScreen": true
   },
   "hideBackground": {
     "top.theillusivec4.curios.client.gui.CuriosScreenV2": true,
@@ -319,6 +323,8 @@
     "com.tacz.guns.client.gui.AmmoStorageScreen": true,
     "civil_adventure.client.gui.WorldTerminalScreen": true,
     "de.maxhenkel.easyvillagers.gui.IncubatorScreen": true,
-    "de.maxhenkel.easyvillagers.gui.BreederScreen": true
+    "de.maxhenkel.easyvillagers.gui.BreederScreen": true,
+    "com.fib.fib.gui.container.screen.CryoBombScreen": true,
+    "com.Harbinger.Spore.Screens.GraftingScreen": true
   }
 }

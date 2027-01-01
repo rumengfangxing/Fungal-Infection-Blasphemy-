@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "遥望于放逐之路",
-      "color": "dark_purple"
+      "text": "放逐风车",
+      "color": "light_purple"
     },
     "description": {
-      "text": "找到一处灾厄磨坊"
+      "text": "发现一处灾厄磨坊",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:iron_hoe"

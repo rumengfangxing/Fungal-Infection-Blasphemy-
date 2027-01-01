@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "铁处女",
-      "color": "dark_red"
+      "text": "熔铁巨炉",
+      "color": "gold"
     },
     "description": {
-      "text": "找到一座铸造厂"
+      "text": "发现一座废弃铸造厂",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:netherite_ingot"

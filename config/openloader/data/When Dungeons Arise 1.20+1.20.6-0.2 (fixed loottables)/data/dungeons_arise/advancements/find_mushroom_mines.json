@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "竿头日上",
-      "color": "dark_blue"
+      "text": "菌脉矿洞",
+      "color": "aqua"
     },
     "description": {
-      "text": "找到一座蘑菇矿山"
+      "text": "发现一座蘑菇矿山",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:iron_pickaxe"

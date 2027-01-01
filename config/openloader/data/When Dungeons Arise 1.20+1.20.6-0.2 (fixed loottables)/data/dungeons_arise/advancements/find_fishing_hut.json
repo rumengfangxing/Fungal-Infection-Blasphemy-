@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "垂钓于夜幕之中",
-      "color": "dark_blue"
+      "text": "水畔渔屋",
+      "color": "aqua"
     },
     "description": {
-      "text": "找到一间渔夫小屋"
+      "text": "发现一间渔夫小屋",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:fishing_rod"

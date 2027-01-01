@@ -20,6 +20,13 @@
     "look": "living_frozen",
     "schematics": "only"
   },
+  "spawns": {
+    "spawnBeings": 0.15,
+    "spawnVagrants": 0.08
+  },
+  "structures": {
+    "wildernessOnly": false
+  },
   "overgrowth": {
     "enabled": false,
     "intensity": 1.0,
@@ -32,7 +39,6 @@
     "goodies": [
       "minecraft:villager",
       "minecraft:iron_golem",
-      "fib_mod:cryo_cleaner",
       "goety:vindicator_servant",
       "goety:blackguard_servant"
     ],
@@ -57,8 +63,7 @@
     ],
     "vagrants": [
       "minecraft:villager",
-      "minecraft:iron_golem",
-      "fib_mod:cryo_cleaner"
+      "minecraft:iron_golem"
     ],
     "append": false
   },

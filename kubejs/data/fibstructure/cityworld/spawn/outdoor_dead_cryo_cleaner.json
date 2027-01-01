@@ -1,0 +1,23 @@
+{
+  "requires_mod": "fib_mod",
+  "entity": "fib_mod:cryo_cleaner",
+  "lots": [
+    "roundabout",
+    "road"
+  ],
+  "districts": [
+    "highrise",
+    "midrise",
+    "municipal",
+    "park"
+  ],
+  "environments": [
+    "normal"
+  ],
+  "land": "vanilla",
+  "at": "outdoors",
+  "odds": 0.06,
+  "count": 1,
+  "count_max": 2,
+  "persistent": false
+}

@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "黄泉路上",
-      "color": "dark_red"
+      "text": "焦黑矿井",
+      "color": "gold"
     },
     "description": {
-      "text": "找到一座焦黑矿井"
+      "text": "发现一座焦黑矿井",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:blaze_powder"

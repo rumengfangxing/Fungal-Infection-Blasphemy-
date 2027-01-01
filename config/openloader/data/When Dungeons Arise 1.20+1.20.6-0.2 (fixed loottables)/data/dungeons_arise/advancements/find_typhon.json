@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "《大白鲨》",
-      "color": "dark_aqua"
+      "text": "提丰巨骸",
+      "color": "aqua"
     },
     "description": {
-      "text": "找到一具提丰遗骸"
+      "text": "发现一具深海提丰遗骸",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:fire_coral"

@@ -4,10 +4,12 @@
       "item": "minecraft:filled_map"
     },
     "title": {
-      "text": "在路上了"
+      "text": "蚀楼寻踪",
+      "color": "white"
     },
     "description": {
-      "text": "发现蚀败之楼的地图"
+      "text": "获得指向蚀败之楼的地图",
+      "color": "gray"
     },
     "frame": "task",
     "show_toast": true,

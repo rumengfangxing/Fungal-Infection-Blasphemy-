@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "良善之地",
-      "color": "dark_aqua"
+      "text": "原野孤屋",
+      "color": "green"
     },
     "description": {
-      "text": "找到一间草原小屋"
+      "text": "发现一间草原小屋",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:furnace"

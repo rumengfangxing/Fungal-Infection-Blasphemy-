@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "debounceTicks": 2,
   "instantContexts": [
     "turret",
@@ -38,8 +38,7 @@
     "key.fullscreen",
     "key.ezactions.open",
     "key.sophisticatedbackpacks.open_backpack",
-    "key.raws_visual_keybinder.open_screen",
-    "key.fib.smart_wheel"
+    "key.raws_visual_keybinder.open_screen"
   ],
   "turretEntities": [
     "fib_mod:modular_turret",
@@ -54,31 +53,138 @@
     "fib_mod:wool_hook",
     "fib_mod:netherite_hook"
   ],
+  "psychicItem": "fib_mod:psychic_dominator",
   "nukeCallerItem": "fib_mod:nuke_caller",
   "gunItem": "tacz:modern_kinetic_gun",
   "goetyCastRegex": "^goety(_revelation|legacy)?:.*(_staff|_wand|_scroll)$",
-  "smartWheelBundles": {
-    "turret": "fib_turret",
-    "nuke_view": "fib_nuke",
-    "nuke_item": "fib_nuke",
-    "rts": "fib_rts",
-    "vehicle_goety": "fib_vehicle",
-    "vehicle_aircraft": "fib_vehicle",
-    "vehicle_maid": "fib_vehicle",
-    "vehicle_other": "fib_vehicle",
-    "gun": "fib_gun",
-    "hook": "fib_hook",
-    "goety_cast": "fib_goety",
-    "biomancy": "fib_main",
-    "fungified": "fib_fungified",
-    "default": "fib_main"
+  "wheelRequirements": {
+    "act_ender_ring": [
+      "enigmaticlegacy:ender_ring"
+    ],
+    "act_portable_terminal": [
+      "lightmanscurrency:portable_terminal",
+      "lightmanscurrency:portable_gem_terminal"
+    ],
+    "act_portable_atm": [
+      "lightmanscurrency:portable_atm"
+    ],
+    "act_wallet": [
+      "lightmanscurrency:wallet_*"
+    ],
+    "act_rs_grid": [
+      "refinedstorage:wireless_grid",
+      "refinedstorage:creative_wireless_grid"
+    ],
+    "act_rs_craft": [
+      "refinedstorageaddons:wireless_crafting_grid",
+      "refinedstorageaddons:creative_wireless_crafting_grid"
+    ],
+    "act_rts_toggle": [
+      "rtsbuilding:rts_control_core"
+    ],
+    "act_goety_bag": [
+      "goety:focus_bag"
+    ],
+    "act_goety_brew": [
+      "goety:brew_bag"
+    ],
+    "act_echoes_pack": [
+      "goeticlegacy:echoes_pack",
+      "goeticlegacy:unholy_scroll"
+    ],
+    "act_night_cube": [
+      "goeticlegacy:night_cube"
+    ],
+    "act_nv_goggles": [
+      "artifacts:night_vision_goggles"
+    ],
+    "act_magnet": [
+      "artifacts:universal_attractor"
+    ]
   },
+  "curioActiveSkills": [
+    {
+      "keyDesc": "key.spellstoneAbility",
+      "langKey": "key.fib_prompt.curio_spellstone",
+      "matchItems": [
+        "enigmaticlegacy:*_stone",
+        "enigmaticlegacy:blazing_core",
+        "enigmaticlegacy:golem_heart",
+        "enigmaticlegacy:angel_blessing",
+        "enigmaticlegacy:ocean_stone",
+        "enigmaticlegacy:void_pearl",
+        "enigmaticlegacy:eye_of_nebula",
+        "enigmaticlegacy:the_cube",
+        "enigmaticaddons:*"
+      ]
+    },
+    {
+      "keyDesc": "key.goeticlegacy.sculk_heart_active",
+      "langKey": "key.fib_prompt.curio_sculk",
+      "matchItems": [
+        "goeticlegacy:*sculk*"
+      ]
+    },
+    {
+      "keyDesc": "key.revelationfix.curios_skill",
+      "langKey": "key.fib_prompt.curio_rev_curio",
+      "matchItems": [
+        "goety_revelation:*"
+      ]
+    },
+    {
+      "keyDesc": "key.revelationfix.armor_skill",
+      "langKey": "key.fib_prompt.curio_rev_armor",
+      "matchItems": [
+        "goety_revelation:*"
+      ]
+    },
+    {
+      "keyDesc": "key.goety.activate_curio",
+      "langKey": "key.fib_prompt.curio_goety",
+      "matchItems": [
+        "goety:*"
+      ]
+    },
+    {
+      "keyDesc": "key.goeticlegacy.phylactery_projection",
+      "langKey": "key.fib_prompt.curio_phylactery",
+      "matchItems": [
+        "goeticlegacy:*phylactery*",
+        "goeticlegacy:*lantern*"
+      ]
+    },
+    {
+      "keyDesc": "key.goeticlegacy.night_cube_active",
+      "langKey": "key.fib_prompt.curio_night_cube",
+      "matchItems": [
+        "goeticlegacy:night_cube"
+      ]
+    },
+    {
+      "keyDesc": "key.xpScroll",
+      "langKey": "key.fib_prompt.curio_xp",
+      "matchItems": [
+        "enigmaticlegacy:xp_scroll"
+      ]
+    },
+    {
+      "keyDesc": "key.biomancy.equipped_armor_action",
+      "langKey": "key.fib_prompt.curio_bio_armor",
+      "matchItems": [
+        "biomancy:*"
+      ]
+    }
+  ],
   "routes": {
     "key.tacz.reload.desc": [
       "gun"
     ],
     "key.fib_mod.hook_mode_switch": [
       "hook"
+    ],
+    "key.fib_mod.psychic_mode_switch": [
+      "psychic"
     ],
     "key.fib_mod.turret_reload": [
       "turret"
@@ -164,6 +270,7 @@
       "default",
       "gun",
       "hook",
+      "psychic",
       "nuke_item",
       "goety_cast",
       "biomancy",
@@ -248,6 +355,7 @@
       "default",
       "gun",
       "hook",
+      "psychic",
       "nuke_item",
       "goety_cast",
       "biomancy",
@@ -263,6 +371,7 @@
       "default",
       "gun",
       "hook",
+      "psychic",
       "nuke_item",
       "nuke_view",
       "goety_cast",
@@ -279,6 +388,7 @@
       "default",
       "gun",
       "hook",
+      "psychic",
       "nuke_item",
       "nuke_view",
       "goety_cast",
@@ -295,6 +405,7 @@
       "default",
       "gun",
       "hook",
+      "psychic",
       "nuke_item",
       "nuke_view",
       "goety_cast",
@@ -308,6 +419,7 @@
       "default",
       "gun",
       "hook",
+      "psychic",
       "nuke_item",
       "nuke_view",
       "goety_cast",
@@ -321,6 +433,7 @@
       "default",
       "gun",
       "hook",
+      "psychic",
       "nuke_item",
       "nuke_view",
       "goety_cast",
@@ -334,6 +447,7 @@
       "default",
       "gun",
       "hook",
+      "psychic",
       "nuke_item",
       "nuke_view",
       "goety_cast",
@@ -347,6 +461,7 @@
       "default",
       "gun",
       "hook",
+      "psychic",
       "nuke_item",
       "nuke_view",
       "goety_cast",
@@ -387,32 +502,24 @@
         "key.fib_prompt.turret_box"
       ],
       [
-        "key.fib_mod.turret_exit_manual",
-        "key.fib_prompt.exit_manual"
+        "key.fib_mod.turret_night_vision",
+        "key.fib_prompt.turret_nv"
       ],
       [
-        "key.fib.smart_wheel",
-        "key.fib_prompt.ctx_wheel"
+        "key.fib_mod.turret_exit_manual",
+        "key.fib_prompt.exit_manual"
       ]
     ],
     "nuke_view": [
       [
         "key.fib_mod.nuke_topdown",
         "key.fib_prompt.nuke_exit_view"
-      ],
-      [
-        "key.fib.smart_wheel",
-        "key.fib_prompt.ctx_wheel"
       ]
     ],
     "nuke_item": [
       [
         "key.fib_mod.nuke_topdown",
         "key.fib_prompt.nuke_topdown"
-      ],
-      [
-        "key.fib.smart_wheel",
-        "key.fib_prompt.ctx_wheel"
       ]
     ],
     "rts": [
@@ -431,10 +538,6 @@
       [
         "key.rtsbuilding.blueprint_cancel",
         "key.fib_prompt.rts_cancel"
-      ],
-      [
-        "key.fib.smart_wheel",
-        "key.fib_prompt.ctx_wheel"
       ]
     ],
     "gun": [
@@ -453,10 +556,6 @@
       [
         "key.tacz.refit.desc",
         "key.fib_prompt.refit"
-      ],
-      [
-        "key.fib.smart_wheel",
-        "key.fib_prompt.ctx_wheel"
       ]
     ],
     "hook": [
@@ -475,10 +574,12 @@
       [
         "key.fib_mod.hook_climb",
         "key.fib_prompt.hook_climb"
-      ],
+      ]
+    ],
+    "psychic": [
       [
-        "key.fib.smart_wheel",
-        "key.fib_prompt.ctx_wheel"
+        "key.fib_mod.psychic_mode_switch",
+        "key.fib_prompt.psychic_mode"
       ]
     ],
     "goety_cast": [
@@ -497,10 +598,6 @@
       [
         "key.goety.focusCircle",
         "key.fib_prompt.goety_circle"
-      ],
-      [
-        "key.fib.smart_wheel",
-        "key.fib_prompt.ctx_wheel"
       ]
     ],
     "vehicle_goety": [
@@ -511,10 +608,6 @@
       [
         "key.goety.mount.freeRoam",
         "key.fib_prompt.mount_roam"
-      ],
-      [
-        "key.fib.smart_wheel",
-        "key.fib_prompt.ctx_wheel"
       ]
     ],
     "vehicle_aircraft": [
@@ -525,10 +618,6 @@
       [
         "key.immersive_aircraft.boost",
         "key.fib_prompt.boost"
-      ],
-      [
-        "key.fib.smart_wheel",
-        "key.fib_prompt.ctx_wheel"
       ]
     ],
     "vehicle_maid": [
@@ -539,26 +628,13 @@
       [
         "key.touhou_little_maid.stt_chat.desc",
         "key.fib_prompt.maid_chat"
-      ],
-      [
-        "key.fib.smart_wheel",
-        "key.fib_prompt.ctx_wheel"
       ]
     ],
-    "vehicle_other": [
-      [
-        "key.fib.smart_wheel",
-        "key.fib_prompt.ctx_wheel"
-      ]
-    ],
+    "vehicle_other": [],
     "biomancy": [
       [
         "key.biomancy.main_hand_item_action",
         "key.fib_prompt.biomancy_act"
-      ],
-      [
-        "key.fib.smart_wheel",
-        "key.fib_prompt.smart_wheel"
       ]
     ]
   }

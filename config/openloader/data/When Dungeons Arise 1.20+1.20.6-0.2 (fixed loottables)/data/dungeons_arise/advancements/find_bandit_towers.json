@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "拉斯维加斯遭遇了什么…？",
-      "color": "red"
+      "text": "荒原哨塔",
+      "color": "gold"
     },
     "description": {
-      "text": "找到一座疆盗塔楼"
+      "text": "发现一座疆盗塔楼",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:lantern"

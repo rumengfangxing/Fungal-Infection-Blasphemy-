@@ -176,6 +176,17 @@
         "value": 1
       }
     },
+    "fib_heresy:entity_scale": {
+      "enabled": false,
+      "min": {
+        "default": 0.25,
+        "value": 0.25
+      },
+      "max": {
+        "default": 4,
+        "value": 4
+      }
+    },
     "goeticlegacy:servant_final_damage_multiplier": {
       "enabled": false,
       "min": {

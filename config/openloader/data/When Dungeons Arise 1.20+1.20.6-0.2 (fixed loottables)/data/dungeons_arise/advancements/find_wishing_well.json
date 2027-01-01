@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "跳吧！",
-      "color": "dark_aqua"
+      "text": "荒野许愿井",
+      "color": "aqua"
     },
     "description": {
-      "text": "找到一口许愿井"
+      "text": "发现一口许愿井",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:melon_slice"

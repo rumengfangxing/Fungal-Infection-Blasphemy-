@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "女武神之骑",
-      "color": "dark_red"
+      "text": "天际骑士团",
+      "color": "gold"
     },
     "description": {
-      "text": "找到一艘天际骑士团战舰"
+      "text": "发现一艘天际骑士团战舰",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:saddle"

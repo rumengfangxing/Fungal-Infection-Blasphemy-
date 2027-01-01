@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "悉悉簌簌",
-      "color": "dark_red"
+      "text": "蚀败之楼",
+      "color": "light_purple"
     },
     "description": {
-      "text": "找到一栋蚀败之楼"
+      "text": "发现一栋被菌丝侵蚀的古楼",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:infested_stone_bricks"

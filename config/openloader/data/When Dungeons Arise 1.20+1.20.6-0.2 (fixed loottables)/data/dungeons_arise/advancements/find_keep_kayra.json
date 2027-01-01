@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "志向远方",
+      "text": "凯拉圣殿",
       "color": "gold"
     },
     "description": {
-      "text": "找到一座创世神殿"
+      "text": "发现一座凯拉创世神殿",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:lily_pad"

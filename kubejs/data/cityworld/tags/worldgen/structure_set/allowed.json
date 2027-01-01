@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "fibstructure:ice_hermit_sanctum", "required": false }
+  ]
+}

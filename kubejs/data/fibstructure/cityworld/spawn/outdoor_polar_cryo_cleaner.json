@@ -2,24 +2,20 @@
   "requires_mod": "fib_mod",
   "entity": "fib_mod:cryo_cleaner",
   "lots": [
-    "road",
     "roundabout",
-    "structure"
+    "road"
   ],
   "districts": [
     "municipal",
-    "park",
-    "lowrise",
-    "midrise",
-    "industrial"
+    "park"
   ],
   "environments": [
     "normal"
   ],
   "land": "cityworld",
   "at": "outdoors",
-  "odds": 0.28,
+  "odds": 0.06,
   "count": 1,
-  "count_max": 2,
-  "persistent": true
+  "count_max": 1,
+  "persistent": false
 }

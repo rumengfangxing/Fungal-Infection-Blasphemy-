@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "坠入梦乡",
+      "text": "繁花宫殿",
       "color": "gold"
     },
     "description": {
-      "text": "找到繁花之宫"
+      "text": "发现一座繁花之宫",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:totem_of_undying"

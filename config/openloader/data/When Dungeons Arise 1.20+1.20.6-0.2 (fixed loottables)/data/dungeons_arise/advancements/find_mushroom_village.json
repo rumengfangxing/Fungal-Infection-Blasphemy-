@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "甜蜜的梦",
+      "text": "蕈林村落",
       "color": "green"
     },
     "description": {
-      "text": "找到一处蘑菇村落"
+      "text": "发现一处蘑菇村落",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:crimson_fence"

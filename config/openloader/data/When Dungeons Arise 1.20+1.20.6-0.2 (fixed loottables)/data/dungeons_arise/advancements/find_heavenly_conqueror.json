@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "浮现于天际的幽灵骑士",
-      "color": "red"
+      "text": "天际征服者",
+      "color": "gold"
     },
     "description": {
-      "text": "找到一艘天际征服者战舰"
+      "text": "发现一艘天际征服者战舰",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:golden_chestplate"

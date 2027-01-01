@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "锈蚀之根",
-      "color": "dark_red"
+      "text": "锈蚀匪巢",
+      "color": "gold"
     },
     "description": {
-      "text": "找到一片疆盗村落"
+      "text": "发现一片疆盗村落",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:dead_bush"

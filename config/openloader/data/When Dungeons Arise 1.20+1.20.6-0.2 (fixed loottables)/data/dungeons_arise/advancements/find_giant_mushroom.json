@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "《一小碟秘密》",
-      "color": "dark_purple"
+      "text": "巨伞菌柱",
+      "color": "light_purple"
     },
     "description": {
-      "text": "找到一顶巨型蘑菇"
+      "text": "发现一株巨型蘑菇",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:red_mushroom_block"

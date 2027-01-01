@@ -32,58 +32,58 @@ ServerEvents.recipes(event => {
     }
 
     // -------------------------------------------------------------------------
-    // 第一层：基础研究（除 soul_research 外其余 7 张）
+    // 第一层：基础研究（除 soul_research 外其余 7 张；前 6 张压缩至 100 灵魂以内，根源图腾即可完成）
     // -------------------------------------------------------------------------
-    // 1. 科学研究（无前置，与 Create 学者线同步）
-    researchRitual('fib:scientific_scroll', BLACK_BOOK, null, 4, 30, [
+    // 1. 科学研究（无前置，与 Create 学者线同步；总计 40 灵魂）
+    researchRitual('fib:scientific_scroll', BLACK_BOOK, null, 2, 20, [
         { "item": "create:andesite_alloy" },
         { "item": "create:cogwheel" },
         { "item": "minecraft:redstone" },
         { "item": "minecraft:paper" }
     ])
 
-    // 2. 锻造之艺（无前置，与佣兵/构筑初阶同步）
-    researchRitual('fib:forging_arts_scroll', BLACK_BOOK, null, 4, 30, [
+    // 2. 锻造之艺（无前置，与佣兵/构筑初阶同步；总计 40 灵魂）
+    researchRitual('fib:forging_arts_scroll', BLACK_BOOK, null, 2, 20, [
         { "item": "minecraft:iron_ingot" },
         { "item": "minecraft:anvil" },
         { "item": "minecraft:coal_block" },
         { "item": "minecraft:paper" }
     ])
 
-    // 3. 魔法工具（前置 soul_research）
-    researchRitual('fib:magic_tools_scroll', { "item": "fib:soul_research_scroll" }, 'soul_research', 8, 30, [
+    // 3. 魔法工具（前置 soul_research；总计 60 灵魂）
+    researchRitual('fib:magic_tools_scroll', { "item": "fib:soul_research_scroll" }, 'soul_research', 3, 20, [
         { "item": "goety:cursed_ingot" },
         { "item": "minecraft:amethyst_shard" },
         { "item": "minecraft:lapis_lazuli" },
         { "item": "minecraft:paper" }
     ])
 
-    // 4. 唤魔（前置 soul_research）
-    researchRitual('fib:summoning_scroll', { "item": "fib:soul_research_scroll" }, 'soul_research', 10, 35, [
+    // 4. 唤魔（前置 soul_research；总计 75 灵魂）
+    researchRitual('fib:summoning_scroll', { "item": "fib:soul_research_scroll" }, 'soul_research', 3, 25, [
         { "item": "goety:ectoplasm" },
         { "item": "minecraft:bone_block" },
         { "item": "minecraft:rotten_flesh" },
         { "item": "minecraft:paper" }
     ])
 
-    // 5. 元素魔导（前置 soul_research，通向极寒之钥）
-    researchRitual('fib:elemental_magic_scroll', { "item": "fib:soul_research_scroll" }, 'soul_research', 12, 35, [
+    // 5. 元素魔导（前置 soul_research，通向极寒之钥；总计 80 灵魂）
+    researchRitual('fib:elemental_magic_scroll', { "item": "fib:soul_research_scroll" }, 'soul_research', 4, 20, [
         { "item": "minecraft:blaze_powder" },
         { "item": "minecraft:blue_ice" },
         { "item": "minecraft:prismarine_shard" },
         { "item": "minecraft:feather" }
     ])
 
-    // 6. 进阶灵魂知识（前置 soul_research）
-    researchRitual('fib:advanced_soul_knowledge_scroll', { "item": "fib:soul_research_scroll" }, 'soul_research', 16, 40, [
+    // 6. 进阶灵魂知识（前置 soul_research；总计 100 灵魂）
+    researchRitual('fib:advanced_soul_knowledge_scroll', { "item": "fib:soul_research_scroll" }, 'soul_research', 5, 20, [
         { "item": "goety:ectoplasm" },
         { "item": "goety:cursed_ingot" },
         { "item": "minecraft:soul_lantern" },
         { "item": "minecraft:gold_ingot" }
     ])
 
-    // 7. 元素创生（前置 elemental_magic）
-    researchRitual('fib:elemental_creation_scroll', { "item": "fib:elemental_magic_scroll" }, 'elemental_magic', 18, 40, [
+    // 7. 元素创生（前置 elemental_magic，灵魂图腾阶段过渡；总计 150 灵魂）
+    researchRitual('fib:elemental_creation_scroll', { "item": "fib:elemental_magic_scroll" }, 'elemental_magic', 6, 25, [
         { "item": "minecraft:amethyst_block" },
         { "item": "minecraft:moss_block" },
         { "item": "minecraft:quartz_block" },

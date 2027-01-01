@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "花园墙外",
-      "color": "dark_green"
+      "text": "菌帽小屋",
+      "color": "green"
     },
     "description": {
-      "text": "找到一间蘑菇小屋"
+      "text": "发现一间蘑菇小屋",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:warped_fungus"

@@ -14,3 +14,8 @@
 	#Range: 0.0 ~ 1.0
 	soundVolume = 0.85
 
+[cinderfresser]
+	#Camera earthquake shake multiplier when a Cinderfresser (烬噬魔) approaches underground (0.0 = off, 1.0 = default, 2.0 = intense).
+	#Range: 0.0 ~ 2.0
+	quakeIntensity = 1.0
+

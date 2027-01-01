@@ -4,11 +4,12 @@
       "item": "minecraft:barrel"
     },
     "title": {
-      "text": "《佩博军士的孤独之心俱乐部》",
+      "text": "绿荫酒馆",
       "color": "gold"
     },
     "description": {
-      "text": "找到一所绿荫酒吧"
+      "text": "发现一间绿荫酒馆",
+      "color": "gray"
     },
     "frame": "task",
     "show_toast": true,

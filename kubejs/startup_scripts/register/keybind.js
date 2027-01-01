@@ -1,24 +1,7 @@
-// FIB 客户端按键与调试指令注册 (Minecraft 1.20.1 Forge / KubeJS 6)
+// FIB 客户端调试指令注册 (Minecraft 1.20.1 Forge / KubeJS 6)
 if (Platform.isClientEnvironment()) {
-    var $KeyMapping = Java.loadClass('net.minecraft.client.KeyMapping');
-    var $InputConstants = Java.loadClass('com.mojang.blaze3d.platform.InputConstants');
-    var $KeyConflictContext = Java.loadClass('net.minecraftforge.client.settings.KeyConflictContext');
-    var $GLFW = Java.loadClass('org.lwjgl.glfw.GLFW');
     var $Commands = Java.loadClass('net.minecraft.commands.Commands');
     var $Component = Java.loadClass('net.minecraft.network.chat.Component');
-
-    var smartWheelKey = new $KeyMapping(
-        'key.fib.smart_wheel',
-        $KeyConflictContext.IN_GAME,
-        $InputConstants.Type.KEYSYM,
-        $GLFW.GLFW_KEY_Y,
-        'key.categories.fib'
-    );
-    global.FIB_SMART_WHEEL_KEY = smartWheelKey;
-
-    ForgeModEvents.onEvent('net.minecraftforge.client.event.RegisterKeyMappingsEvent', function (event) {
-        event.register(smartWheelKey);
-    });
 
     ForgeEvents.onEvent('net.minecraftforge.client.event.RegisterClientCommandsEvent', function (event) {
         var dispatcher = event.getDispatcher();

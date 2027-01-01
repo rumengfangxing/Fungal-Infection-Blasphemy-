@@ -2,6 +2,7 @@
   "type": "minecraft:jigsaw",
   "biomes": [
     "minecraft:snowy_plains",
+    "minecraft:snowy_beach",
     "minecraft:ice_spikes",
     "minecraft:snowy_taiga",
     "minecraft:grove",

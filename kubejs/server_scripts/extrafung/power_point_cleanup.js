@@ -40,12 +40,13 @@
     function hasPlayerNearby(level, x, y, z, radius) {
         const players = level.getPlayers();
         const r2 = radius * radius;
-        for (let i = 0; i < players.size(); i++) {
-            const p = players.get(i);
+        var p, dx, dy, dz;
+        for (var i = 0; i < players.size(); i++) {
+            p = players.get(i);
             if (!p || p.isRemoved() || p.isSpectator()) continue;
-            const dx = p.getX() - x;
-            const dy = p.getY() - y;
-            const dz = p.getZ() - z;
+            dx = p.getX() - x;
+            dy = p.getY() - y;
+            dz = p.getZ() - z;
             if (dx * dx + dy * dy + dz * dz <= r2) {
                 return true;
             }
@@ -76,16 +77,17 @@
         let closestDist2 = 1e18;
         let aliveCount = 0;
 
-        for (let i = 0; i < nearby.size(); i++) {
-            const other = nearby.get(i);
+        var other, odx, ody, odz, od2;
+        for (var i = 0; i < nearby.size(); i++) {
+            other = nearby.get(i);
             if (!other || other === entity || other.isRemoved()) continue;
             aliveCount++;
-            const dx = other.getX() - x;
-            const dy = other.getY() - y;
-            const dz = other.getZ() - z;
-            const d2 = dx * dx + dy * dy + dz * dz;
-            if (d2 < closestDist2) {
-                closestDist2 = d2;
+            odx = other.getX() - x;
+            ody = other.getY() - y;
+            odz = other.getZ() - z;
+            od2 = odx * odx + ody * ody + odz * odz;
+            if (od2 < closestDist2) {
+                closestDist2 = od2;
                 closest = other;
             }
         }
@@ -114,36 +116,38 @@
         if (tickCount % CLEAN_INTERVAL_TICKS !== 0) return;
 
         const players = server.getPlayers();
+        var player, level, px, py, pz, scanBox, list, mergeR2, kept;
+        var pp, ex, ey, ez, age, merged, j, target, dx, dy, dz;
         for (let pIdx = 0; pIdx < players.size(); pIdx++) {
-            const player = players.get(pIdx);
+            player = players.get(pIdx);
             if (!player || player.isRemoved()) continue;
-            const level = player.level;
+            level = player.level;
             if (!level || level.isClientSide()) continue;
 
-            const px = player.getX();
-            const py = player.getY();
-            const pz = player.getZ();
-            const scanBox = new AABB(
+            px = player.getX();
+            py = player.getY();
+            pz = player.getZ();
+            scanBox = new AABB(
                 px - SCAN_RADIUS_PLAYER, py - 64.0, pz - SCAN_RADIUS_PLAYER,
                 px + SCAN_RADIUS_PLAYER, py + 64.0, pz + SCAN_RADIUS_PLAYER
             );
 
-            const list = level.getEntitiesOfClass(EntityPowerPoint, scanBox);
+            list = level.getEntitiesOfClass(EntityPowerPoint, scanBox);
             if (!list || list.isEmpty()) continue;
 
-            const mergeR2 = MERGE_RADIUS_TICK * MERGE_RADIUS_TICK;
-            const kept = [];
+            mergeR2 = MERGE_RADIUS_TICK * MERGE_RADIUS_TICK;
+            kept = [];
 
             for (let i = 0; i < list.size(); i++) {
-                const pp = list.get(i);
+                pp = list.get(i);
                 if (!pp || pp.isRemoved()) continue;
 
-                const ex = pp.getX();
-                const ey = pp.getY();
-                const ez = pp.getZ();
+                ex = pp.getX();
+                ey = pp.getY();
+                ez = pp.getZ();
 
                 // 超过 60 秒且周围 16 格无玩家 -> 直接销毁
-                let age = 0;
+                age = 0;
                 try {
                     age = pp.age | 0;
                 } catch (e) {
@@ -155,12 +159,12 @@
                 }
 
                 // 与已保留的 6 格内 P 点合并
-                let merged = false;
-                for (let j = 0; j < kept.length; j++) {
-                    const target = kept[j];
-                    const dx = target.getX() - ex;
-                    const dy = target.getY() - ey;
-                    const dz = target.getZ() - ez;
+                merged = false;
+                for (j = 0; j < kept.length; j++) {
+                    target = kept[j];
+                    dx = target.getX() - ex;
+                    dy = target.getY() - ey;
+                    dz = target.getZ() - ez;
                     if (dx * dx + dy * dy + dz * dz <= mergeR2) {
                         addPPValue(target, getPPValue(pp));
                         pp.discard();

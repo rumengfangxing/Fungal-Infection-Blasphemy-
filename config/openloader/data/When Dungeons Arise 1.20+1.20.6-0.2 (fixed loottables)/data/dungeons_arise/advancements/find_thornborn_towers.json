@@ -5,10 +5,12 @@
       "color": "dark_aqua"
     },
     "title": {
-      "text": "枪炮玫瑰"
+      "text": "荆棘高塔",
+      "color": "gold"
     },
     "description": {
-      "text": "拜访一座荆棘城堡"
+      "text": "拜访一座荆棘城堡",
+      "color": "gray"
     },
     "frame": "task",
     "show_toast": true,

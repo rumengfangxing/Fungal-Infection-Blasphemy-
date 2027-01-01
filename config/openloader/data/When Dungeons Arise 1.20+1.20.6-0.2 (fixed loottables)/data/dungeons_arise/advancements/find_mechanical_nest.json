@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "欢迎来到机器",
-      "color": "red"
+      "text": "钢铁巢窟",
+      "color": "gold"
     },
     "description": {
-      "text": "找到一座机械巢穴"
+      "text": "发现一座被侵蚀的机械巢穴",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:observer"

@@ -14,7 +14,7 @@
                     "parameters": {
                         "continentalness": [-0.05, 0.8],
                         "depth": [-0.2, 0.4],
-                        "erosion": [0.05, 1.0],
+                        "erosion": [-0.05, 1.0],
                         "humidity": [-1.0, 0.2],
                         "offset": 0.0,
                         "temperature": [-1.0, 1.0],
@@ -36,9 +36,9 @@
                 {
                     "biome": "minecraft:snowy_beach",
                     "parameters": {
-                        "continentalness": [-0.2, -0.05],
+                        "continentalness": [-0.25, -0.08],
                         "depth": [-0.15, 0.3],
-                        "erosion": [0.0, 1.0],
+                        "erosion": [0.05, 1.0],
                         "humidity": [-1.0, 1.0],
                         "offset": 0.0,
                         "temperature": [-1.0, 1.0],

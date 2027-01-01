@@ -183,11 +183,10 @@
         if (!ent || String(ent.level.dimension.toString()) !== FROZEN_DIM) return
         if (String(ent.type) !== 'revelationfix:ice_hermit') return
 
-        ent.level.createEntity('minecraft:item').tap(function (ie) {
-            ie.item = Item.of('fib:purgatory_scroll', 1)
-            ie.setPosition(ent.x, ent.y + 0.5, ent.z)
-            ie.spawn()
-        })
+        var ie = ent.level.createEntity('minecraft:item')
+        ie.item = Item.of('fib:purgatory_scroll', 1)
+        ie.setPosition(ent.x, ent.y + 0.5, ent.z)
+        ie.spawn()
 
         var srv = ent.level.server
         if (srv) {

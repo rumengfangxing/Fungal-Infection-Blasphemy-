@@ -4,11 +4,12 @@
       "item": "minecraft:blast_furnace"
     },
     "title": {
-      "text": "无尽诅咒",
+      "text": "迷雾浴场",
       "color": "gold"
     },
     "description": {
-      "text": "找到一座祸水澡堂"
+      "text": "发现一座祸水澡堂",
+      "color": "gray"
     },
     "frame": "task",
     "show_toast": true,

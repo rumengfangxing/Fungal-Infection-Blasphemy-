@@ -1,12 +1,12 @@
 #Deadzone radius in pixels where no slice is selected.
 #Range: 0 ~ 90
-deadzone = 18
+deadzone = 20
 #Outer radius of the ring in pixels (UI scale 1.0).
 #Range: 24 ~ 512
-baseOuterRadius = 72
+baseOuterRadius = 86
 #Ring thickness in pixels.
 #Range: 6 ~ 256
-ringThickness = 28
+ringThickness = 36
 #Minimum item count before scaling down begins.
 #Range: 0 ~ 128
 scaleStartThreshold = 8

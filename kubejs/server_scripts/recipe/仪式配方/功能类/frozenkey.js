@@ -7,8 +7,8 @@ ServerEvents.recipes(event => {
         },
         "craftType": "frost",
         "research": "elemental_magic",
-        "soulCost": 8,
-        "duration": 30,
+        "soulCost": 3,
+        "duration": 25,
         "ingredients": [
             {
                 "item": "minecraft:ender_pearl"

@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "海上迷雾",
-      "color": "dark_purple"
+      "text": "幽灵海盗船",
+      "color": "light_purple"
     },
     "description": {
-      "text": "找到一艘幽灵海盗船"
+      "text": "发现一艘幽灵海盗船",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:gunpowder"

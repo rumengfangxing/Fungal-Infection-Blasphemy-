@@ -53,6 +53,9 @@
 	#Global multiplier applied to weapon execution noise radius.
 	#Range: 0.0 ~ 3.0
 	alertNoiseScale = 1.0
+	#Extra horizontal range grace in blocks on server validation to absorb network/chase latency.
+	#Range: 0.0 ~ 2.0
+	serverRangeGrace = 0.65
 
 #State Machine Timings & Thresholds
 [state_machine]
@@ -68,8 +71,8 @@
 	#Movement speed reduction factor during WHIFFED state.
 	#Range: 0.0 ~ 0.95
 	whiffedSlowFactor = 0.6
-	#Target displacement threshold in blocks at dash end to count as whiffed.
-	#Range: 0.1 ~ 5.0
+	#Extreme target warp/displacement threshold in blocks during dash to abort homing and count as whiffed.
+	#Range: 0.5 ~ 12.0
 	dashMissDistanceThreshold = 1.0
 	#Distance in blocks behind target where initiator is positioned during grapple.
 	#Range: 0.2 ~ 2.0
@@ -100,6 +103,9 @@
 	#Damage reduction ratio while EXECUTING when executingInvulnerable is false (default 0.80 = 80% reduction).
 	#Range: 0.0 ~ 1.0
 	executingDamageReduction = 0.8
+	#Horizontal distance in blocks within which execution skips DASHING and snaps instantly behind target into GRAPPLING.
+	#Range: 0.0 ~ 4.0
+	instantSnapDistance = 1.8
 
 #Combat Formulas & Balance
 [combat]

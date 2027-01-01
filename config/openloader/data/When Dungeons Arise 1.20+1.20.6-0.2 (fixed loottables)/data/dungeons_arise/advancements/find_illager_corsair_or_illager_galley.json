@@ -4,11 +4,12 @@
       "item": "minecraft:tropical_fish"
     },
     "title": {
-      "text": "你这个海盗！",
-      "color": "dark_aqua"
+      "text": "灾厄劫掠舰",
+      "color": "aqua"
     },
     "description": {
-      "text": "找到一艘灾厄海盗船或者灾厄桨帆船"
+      "text": "发现一艘灾厄海盗船或桨帆船",
+      "color": "gray"
     },
     "frame": "task",
     "show_toast": true,

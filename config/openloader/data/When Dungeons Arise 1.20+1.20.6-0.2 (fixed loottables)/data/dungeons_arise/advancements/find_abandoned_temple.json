@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "那些…未曾述说的故事",
+      "text": "尘封古刹",
       "color": "aqua"
     },
     "description": {
-      "text": "找到一座废弃寺庙"
+      "text": "发现一座废弃寺庙",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:cracked_stone_bricks"

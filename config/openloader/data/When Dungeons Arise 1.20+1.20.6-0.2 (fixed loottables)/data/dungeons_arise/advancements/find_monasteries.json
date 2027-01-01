@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "云窗月户",
-      "color": "blue"
+      "text": "山间修道院",
+      "color": "aqua"
     },
     "description": {
-      "text": "找到一座修道院"
+      "text": "发现一座隐修道院",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:feather"

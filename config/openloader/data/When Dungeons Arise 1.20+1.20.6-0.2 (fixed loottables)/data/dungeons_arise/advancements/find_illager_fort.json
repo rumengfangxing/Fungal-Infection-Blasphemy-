@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "《蛮荒故事》",
-      "color": "dark_purple"
+      "text": "灾厄要塞",
+      "color": "light_purple"
     },
     "description": {
-      "text": "找到一座灾厄要塞"
+      "text": "发现一座灾厄要塞",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:snowball"

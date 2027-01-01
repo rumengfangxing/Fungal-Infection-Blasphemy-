@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "庆祝时刻",
-      "color": "dark_green"
+      "text": "行商营地",
+      "color": "green"
     },
     "description": {
-      "text": "找到一处旅商营地"
+      "text": "发现一处旅商营地",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:emerald"

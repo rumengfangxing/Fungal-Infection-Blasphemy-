@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "三只小鸟",
+      "text": "云端鸟笼",
       "color": "gold"
     },
     "description": {
-      "text": "找到一座幻梦塔楼"
+      "text": "发现一座幻梦塔楼",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:phantom_membrane"

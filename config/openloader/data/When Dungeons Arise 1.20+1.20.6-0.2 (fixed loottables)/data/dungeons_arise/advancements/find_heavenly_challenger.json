@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "《帝国进行曲》",
+      "text": "天际挑战者",
       "color": "gold"
     },
     "description": {
-      "text": "找到一艘天际挑战者战舰"
+      "text": "发现一艘天际挑战者空艇",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:netherite_chestplate"

@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "弑鹿者何人？",
+      "text": "刻律涅巨骸",
       "color": "white"
     },
     "description": {
-      "text": "找到一具刻律涅牝鹿的尸骨"
+      "text": "发现一具刻律涅牝鹿的遗骸",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:bone"

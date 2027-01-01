@@ -5,7 +5,7 @@
 	#Maximum percentage of Matriarch's current max health that a single hit can deal (default: 5.0 = 5%).
 	#Range: 0.5 ~ 100.0
 	damageCapPercent = 5.0
-	#Ultra-low-end / integrated-GPU 'Potato Mode': replaces Matriarch's 8,200+ decorative cubes with ~225 simplified flesh-textured proxy segments in a single draw call (97% polygon reduction) while keeping all body weakpoints, cooling tendrils, and offensive tentacles clearly visible.
+	#Legacy toggle for Ultra-low-end / integrated-GPU 'Potato Mode' (also enabled when performanceProfile = POTATO): replaces Matriarch's 8,200+ decorative cubes with ~225 simplified flesh-textured proxy segments in a single draw call (97% polygon reduction) while keeping all body weakpoints, cooling tendrils, and offensive tentacles clearly visible.
 	potatoMode = false
 	#Segment merge stride for Matriarch's 12 cooling tendrils (1 = full smooth vanilla 349 segments, 2 = 2x merged for ultra-low-end GPUs).
 	#Range: 1 ~ 4
@@ -17,4 +17,9 @@
 	#How many game ticks between GPU VBO animation updates for Matriarch (1 = 20 Hz full native IK smoothness, 2 = 10 Hz for extra FPS on low-end CPUs).
 	#Range: 1 ~ 4
 	vboRebuildIntervalTicks = 1
+	#Matriarch optimization preset: NATIVE (full vanilla visual fidelity, disables remote IK throttling and distance cooling-tendril LOD), BALANCED (default: full 20 Hz combat IK & close-up fidelity with remote IK throttling and distance LOD), or POTATO (ultra-low-end simplified proxy rendering).
+	#Allowed Values: NATIVE, BALANCED, POTATO
+	performanceProfile = "BALANCED"
+	#Throttles idle Matriarch IK solver updates when no player is nearby (10 Hz at 64-96 blocks, 5 Hz beyond 96 blocks; always full 20 Hz within 64 blocks or during combat/spawning). Ignored when performanceProfile is NATIVE.
+	enableRemoteIkThrottling = true
 

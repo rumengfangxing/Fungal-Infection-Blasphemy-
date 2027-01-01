@@ -50,9 +50,8 @@
 			dependency_requirement: "one_completed"
 			description: [
 				"&f光靠木棍和祈祷活不到第十天。竖起&e工程师工作台&f，废土工业才算真正开机。"
-				"&7别忘了顺手把科学家实验台也安排上，两个台子凑齐才像个正经据点。"
+				"&7本节点为&b可选工业支线（不卡主线）&7；拿到关键工作台即自动完成软检测，不消耗物品。"
 				""
-				"&a提示：拿到关键工作台即自动完成软检测，不消耗物品。"
 				"{\"text\": \"🔗 前往《构筑》建立防线\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000400000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《构筑》建立防线\"}}"
 				"{\"text\": \"🔗 前往《科学》推进产线\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2279A6A6151917F2\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《科学》推进产线\"}}"
 			]
@@ -71,7 +70,8 @@
 					type: "item"
 				}
 			]
-			subtitle: "军工、护甲模组与机械产线的总入口"
+			shape: "diamond"
+			subtitle: "可选工业支线 · 军工、护甲模组与机械产线入口"
 			tasks: [
 				{
 					id: "4F1B100100000011"
@@ -79,19 +79,20 @@
 					type: "item"
 				}
 			]
-			title: "&e据点雏形 · 工程师工作台"
-			x: -4.0d
-			y: -2.0d
+			title: "&b可选工业 · 工程师工作台"
+			x: -6.0d
+			y: -4.0d
 		}
 		{
 			dependencies: [
-				"4F1B000100000011"
+				"4F1B000100000001"
 				"4A6688F841FFDAEF"
 			]
 			dependency_requirement: "one_completed"
 			description: [
 				"&f第十天主脑苏醒后，暴露在野外的村民会大批沦为寄染体。"
 				"&f看到活着的村民，立刻&eShift+右键&f把他们揣进口袋打包带回安全屋。"
+				"&7本条村民与囚徒后勤线为&b可选推荐支线（不卡主线进度）&7，可按玩法自由决定是否搭建。"
 				""
 				"&a兜底方案：实在找不到村庄或已被感染，可前往网店【T3】神秘与试炼黑市以 &e3 绿宝石币&a 购买一名村民。"
 			]
@@ -109,14 +110,9 @@
 					item: "minecraft:emerald"
 					type: "item"
 				}
-				{
-					count: 2
-					id: "4F1B200100000231"
-					item: "minecraft:feather"
-					type: "item"
-				}
 			]
-			subtitle: "第10天前把活人揣兜里，防野外全变寄染体"
+			shape: "diamond"
+			subtitle: "可选后勤 · 第10天前把活人揣兜里，防野外全变寄染体"
 			tasks: [
 				{
 					id: "4F1B100100000031"
@@ -124,9 +120,9 @@
 					type: "item"
 				}
 			]
-			title: "&e抢救幸存者 · 口袋村民"
-			x: -2.0d
-			y: -2.0d
+			title: "&b可选后勤 · 口袋村民"
+			x: -3.5d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -138,7 +134,7 @@
 				"&f抓回村民只是第一步，得让他们自己&e产粮、生娃、滚动扩张&f。"
 				"&f实操步骤：给&e农场&f塞入农民与作物（如胡萝卜/土豆/小麦），再用&e漏斗&f把产出食物直接导进&e繁殖所&f，放入两只村民即可全自动刷人口。"
 				""
-				"&a提示：富余粮食记得存下来——后面&e囚徒刷矿&a同样需要持续喂食。"
+				"&a提示：富余粮食记得存下来——后面&e囚徒刷矿&a同样需要持续喂食。（本支线不卡主线）"
 				"{@pagebreak}"
 				"{image:ftbquests:textures/picture/act1_villager_breeder.png width:180 height:95 align:center}"
 				"&7农场 → 漏斗 → 繁殖所 连接实景示意图。&r"
@@ -159,7 +155,8 @@
 					type: "item"
 				}
 			]
-			subtitle: "农场 + 漏斗直连繁殖所，实现产粮刷人闭环"
+			shape: "diamond"
+			subtitle: "可选后勤 · 农场 + 漏斗直连繁殖所，产粮刷人闭环"
 			tasks: [
 				{
 					id: "4F1B100100000032"
@@ -177,9 +174,9 @@
 					type: "item"
 				}
 			]
-			title: "&e人口自动化 · 农场与繁殖所"
-			x: 0.0d
-			y: -2.0d
+			title: "&b可选后勤 · 农场与繁殖所"
+			x: -1.5d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -191,7 +188,7 @@
 				"&f把繁殖所刷出的多余村民塞进&e村民交易所&f，配合原版或 &eMore Villagers&f 的职业工作台即可在室内安全刷货。"
 				"&7绿宝石、附魔书、前期补给全都能靠方块级交易稳定产出。"
 				""
-				"&a提示：上方两个&b可选后勤&a节点（转化所打折 / 铁农场）不卡主线，有余力顺手做了很赚。"
+				"&a提示：上方转化所打折 / 铁农场与右侧囚徒刷矿均为可选后勤，不卡主线。"
 				"{@pagebreak}"
 				"{image:ftbquests:textures/picture/act1_villager_trader.png width:180 height:95 align:center}"
 				"&7室内村民交易所 / 后勤区摆放参考图。&r"
@@ -208,11 +205,12 @@
 				{
 					count: 2
 					id: "4F1B200100000133"
-					item: "minecraft:prismarine_shard"
+					item: "minecraft:emerald"
 					type: "item"
 				}
 			]
-			subtitle: "把多余村民塞进村民交易所，稳拿绿宝石与附魔书"
+			shape: "diamond"
+			subtitle: "可选后勤 · 室内稳拿绿宝石与附魔书"
 			tasks: [
 				{
 					id: "4F1B100100000033"
@@ -220,9 +218,9 @@
 					type: "item"
 				}
 			]
-			title: "&e废土商站 · 村民交易所"
-			x: 2.0d
-			y: -2.0d
+			title: "&b可选后勤 · 村民交易所"
+			x: 0.5d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -249,6 +247,7 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
 			subtitle: "僵尸转化压低交易价"
 			tasks: [
 				{
@@ -258,8 +257,8 @@
 				}
 			]
 			title: "&b可选后勤 · 转化所打折"
-			x: 1.0d
-			y: -3.5d
+			x: -0.5d
+			y: -5.5d
 		}
 		{
 			dependencies: [
@@ -281,6 +280,7 @@
 					xp: 40
 				}
 			]
+			shape: "diamond"
 			subtitle: "前期稳产铁锭供军工与机械产线"
 			tasks: [
 				{
@@ -290,8 +290,8 @@
 				}
 			]
 			title: "&b可选后勤 · 铁农场"
-			x: 3.0d
-			y: -3.5d
+			x: 1.5d
+			y: -5.5d
 		}
 		{
 			dependencies: [
@@ -305,6 +305,7 @@
 				"- 用不祥镣铐拷住村民转化为&e囚徒&f，关进安全室内矿房（受伤且远离主人会挣脱）。"
 				"- 在囚徒 &e4 格视线内&f 摆放精准采集来的原矿，塞给它一把镐子即可开挖——&a原矿方块不会碎裂&f，每挥 5 下产出一次掉落（普通矿必出、钻石等稀有矿 1/10，吃急迫加速）。"
 				"- 每次挖矿有 &e50% 概率变饿&f 且消耗镐子耐久，记得用农场的余粮定期投喂并补镐子。"
+				"&7本节点为可选后勤支线，不卡主线进度。"
 				"{@pagebreak}"
 				"{image:ftbquests:textures/picture/act1_prisoner_mine.png width:180 height:95 align:center}"
 				"&7室内囚徒矿房实景参考：原矿放在 4 格视线内即可不碎矿无限采掘。&r"
@@ -324,7 +325,8 @@
 					type: "item"
 				}
 			]
-			subtitle: "工作台直合镣铐，不碎原矿无限采掘"
+			shape: "diamond"
+			subtitle: "可选后勤 · 工作台直合镣铐，不碎原矿无限采掘"
 			tasks: [
 				{
 					id: "4F1B100100000036"
@@ -332,13 +334,13 @@
 					type: "item"
 				}
 			]
-			title: "&e禁忌劳工 · 不祥镣铐与囚徒刷矿"
-			x: 4.0d
-			y: -2.0d
+			title: "&b可选后勤 · 不祥镣铐与囚徒刷矿"
+			x: 2.5d
+			y: -4.0d
 		}
 		{
 			dependencies: [
-				"4F1B000100000036"
+				"4F1B000100000001"
 				"4A6688F841FFDAEF"
 			]
 			dependency_requirement: "one_completed"
@@ -364,6 +366,12 @@
 					item: "minecraft:blue_ice"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "4F1B200100000202"
+					item: "minecraft:feather"
+					type: "item"
+				}
 			]
 			subtitle: "手握扫描器，直面边缘菌潮"
 			tasks: [
@@ -374,8 +382,8 @@
 				}
 			]
 			title: "&e第十日正午 · 主脑苏醒"
-			x: 4.0d
-			y: 0.0d
+			x: -3.5d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -388,7 +396,7 @@
 				"&f搭起黑暗祭坛，做出第一张&e初等灵魂知识&f，把旧世界的禁忌变成你的工具。"
 				""
 				"&a提示：卷轴推导树与四大祭坛摆放都在百科里，随时点下方跳转查表。"
-				"&a提示：铸造《冰封之钥》前需先阅读&e元素魔导卷轴&a；其 4 项仪式材料（羽毛 / 海晶碎片 / 蓝冰 / 烈焰粉）已分散在本幕前序奖励中送齐，激活物使用&e初等灵魂知识&a即可。"
+				"&a提示：铸造《冰封之钥》前需先阅读&e元素魔导卷轴&a；其 4 项仪式材料（羽毛 / 蓝冰 / 海晶碎片 / 烈焰粉）已直接由本节点与前序主线奖励送齐，激活物使用&e初等灵魂知识&a即可。"
 				"{\"text\": \"🔗 前往《魔法》开启仪轨线\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B000300000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：前往《魔法》开启仪轨线\"}}"
 				"{\"text\": \"🔗 查看《百科 · 仪式与卷轴》\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4F1B081000000001\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"点击跳转至：查看《百科 · 仪式与卷轴》\"}}"
 				"{@pagebreak}"
@@ -410,6 +418,12 @@
 					item: "minecraft:blaze_powder"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "4F1B200100000212"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
 			]
 			subtitle: "读懂第一张初等灵魂知识，撬开维度之门"
 			tasks: [
@@ -420,8 +434,8 @@
 				}
 			]
 			title: "&e初触仪轨 · 识文解字"
-			x: 2.0d
-			y: 0.0d
+			x: -1.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -895,7 +909,8 @@
 					type: "item"
 				}
 			]
-			subtitle: "以工业与液氨筑牢后方，准备踏入肉渊"
+			shape: "diamond"
+			subtitle: "可选整备 · 以工业与液氨筑牢后方，不卡第五幕"
 			tasks: [
 				{
 					id: "4F1B100100000016"
@@ -903,13 +918,13 @@
 					type: "item"
 				}
 			]
-			title: "&e防线定型 · CDU 与终局整备"
+			title: "&b可选整备 · CDU 与终局防线"
 			x: 4.0d
 			y: 2.0d
 		}
 		{
 			dependencies: [
-				"4F1B000100000016"
+				"4F1B000100000005"
 				"4A6688F841FFDAEF"
 			]
 			dependency_requirement: "one_completed"

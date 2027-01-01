@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "光之塔",
+      "text": "孤海灯塔",
       "color": "yellow"
     },
     "description": {
-      "text": "抵达一座灯塔"
+      "text": "抵达一座海岸灯塔",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:redstone_lamp"

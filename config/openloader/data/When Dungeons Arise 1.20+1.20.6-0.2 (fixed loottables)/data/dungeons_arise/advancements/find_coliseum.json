@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "英雄不朽",
-      "color": "dark_red"
+      "text": "残破角斗场",
+      "color": "gold"
     },
     "description": {
-      "text": "找到一座斗兽场"
+      "text": "发现一座斗兽场",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:shield"

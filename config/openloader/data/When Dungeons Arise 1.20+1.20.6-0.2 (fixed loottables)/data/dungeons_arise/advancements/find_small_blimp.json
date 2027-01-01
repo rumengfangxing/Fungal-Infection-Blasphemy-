@@ -1,11 +1,12 @@
 {
   "display": {
     "title": {
-      "text": "天高云淡",
-      "color": "red"
+      "text": "浮空气艇",
+      "color": "aqua"
     },
     "description": {
-      "text": "找到一艘小气艇"
+      "text": "发现一艘小型飞艇",
+      "color": "gray"
     },
     "icon": {
       "item": "minecraft:comparator"

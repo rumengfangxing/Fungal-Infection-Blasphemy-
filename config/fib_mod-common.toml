@@ -26,3 +26,14 @@
 	#Range: 0 ~ 1024
 	spawnSafeMobRadiusBlocks = 200
 
+[GeneticsDarwin]
+	#原型基因·达尔文受到同种武器/伤害类型时的伤害倍率曲线（默认 [1.0, 0.8, 0.5, 0.2, 0.0]，即第5次起完全免疫）
+	adaptationCurve = [1.0, 0.8, 0.5, 0.2, 0.0]
+	#达尔文基因是否同时适配并拦截 /kill、虚空与无视无敌帧的致死伤害
+	blockKillAndVoid = true
+	#达尔文基因是否拦截外部模组绕过 hurt() 直接调用 setHealth() 强行扣血的注入
+	blockSetHealthInjection = true
+	#单名生物最多同时记录的适应伤害类型上限
+	#Range: 8 ~ 512
+	maxTrackedDamageTypes = 64
+
