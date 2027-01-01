@@ -1,0 +1,84 @@
+{
+  "size": "large",
+  "color": "#ea580c",
+  "waves": [
+    {
+      "entities": [
+        { "entity": "spore:inf_human", "count": 8 },
+        { "entity": "spore:scavenger", "count": 4 },
+        { "entity": "spore:scamper", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 150 }
+      ],
+      "max_wave_time": 2800,
+      "setup_time": 80
+    },
+    {
+      "entities": [
+        { "entity": "spore:knight", "count": 6 },
+        { "entity": "spore:spitter", "count": 4 },
+        { "entity": "spore:inf_pillager", "count": 2 },
+        { "entity": "spore:chemist", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 200 }
+      ],
+      "max_wave_time": 3000,
+      "setup_time": 80
+    },
+    {
+      "entities": [
+        { "entity": "spore:slasher", "count": 5 },
+        { "entity": "spore:leaper", "count": 5 },
+        { "entity": "spore:braiomil", "count": 2 },
+        { "entity": "spore:thorn", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 260 }
+      ],
+      "max_wave_time": 3200,
+      "setup_time": 90
+    },
+    {
+      "entities": [
+        { "entity": "spore:knight", "count": 4 },
+        { "entity": "spore:stalker", "count": 4 },
+        { "entity": "spore:lacerator", "count": 3 },
+        { "entity": "spore:plagued", "count": 2 },
+        { "entity": "spore:howler", "count": 1 }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:command",
+          "command": "fib_rift_cleared t3",
+          "desc": "粉碎进化菌潮大压境，大幅压低水温"
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "fib:t2_equipment_module", "count": 1 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "spore:biomass_block", "count": 3 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "lightmanscurrency:coin_emerald", "count": 2 }
+        },
+        { "type": "gateways:experience", "experience": 500 }
+      ],
+      "max_wave_time": 3800,
+      "setup_time": 100
+    }
+  ],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 3,
+      "fire": false,
+      "block_damage": false
+    }
+  ],
+  "spawn_algorithm": "gateways:inward_spiral"
+}

@@ -1,0 +1,149 @@
+{
+  "id": "fib_majrusz_tattered",
+  "fallbackName": "死城拾荒者",
+  "tooltipColor": 11184810,
+  "phases": [
+    {
+      "fallbackName": "轻步搜刮 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "majruszsdifficulty:tattered_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "majruszsdifficulty:tattered_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "majruszsdifficulty:tattered_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "majruszsdifficulty:tattered_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "minecraft:generic.movement_speed",
+          "amount": 0.1,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "19950e0f-1ffe-5fd7-889a-6d9ea3dbab7a",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "移动速度 +10%",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.luck",
+          "amount": 1.5,
+          "operation": "ADDITION",
+          "uniqueId": "e1100208-fe25-517e-92cd-4140a9d9feed",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "幸运 +1.5",
+          "customColor": "green",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "匿迹荒城 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "majruszsdifficulty:tattered_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "majruszsdifficulty:tattered_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "majruszsdifficulty:tattered_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "majruszsdifficulty:tattered_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:marker",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "ad3bf254-1a26-5b92-9872-59ec0e5b4b94",
+          "type": "potion",
+          "customDisplayText": "免疫 菌群凝视",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:starvation",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "8a3c3ad7-e01d-56ee-ac54-97ed8706f08d",
+          "type": "potion",
+          "customDisplayText": "免疫 孢子饥饿",
+          "customColor": "green",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

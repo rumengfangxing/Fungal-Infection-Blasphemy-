@@ -1,0 +1,274 @@
+{
+  "id": "fib_goety_cursed_paladin",
+  "fallbackName": "诅咒圣骑士",
+  "tooltipColor": 11141290,
+  "phases": [
+    {
+      "fallbackName": "魂铁壁垒 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goety:cursed_paladin_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goety:cursed_paladin_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goety:cursed_paladin_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goety:cursed_paladin_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "minecraft:generic.max_health",
+          "amount": 8.0,
+          "operation": "ADDITION",
+          "uniqueId": "ecb8b096-87c5-5e79-adc1-f2ae08b018e7",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "最大生命 +8",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.armor_toughness",
+          "amount": 4.0,
+          "operation": "ADDITION",
+          "uniqueId": "d3d12355-06fd-5214-a37a-28adbacc9810",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "护甲韧性 +4",
+          "customColor": "light_purple",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "圣骑神御 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goety:cursed_paladin_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goety:cursed_paladin_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goety:cursed_paladin_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goety:cursed_paladin_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:madness",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "1e88fa6e-7c5e-5583-9729-64cbaf283b4d",
+          "type": "potion",
+          "customDisplayText": "免疫 疯狂",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:corrosion",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "520928ba-fc9c-5dbe-880d-1f8fe1b3958b",
+          "type": "potion",
+          "customDisplayText": "免疫 盔甲腐蚀",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "goety_revelation:resistance",
+          "amount": 0.12,
+          "operation": "ADDITION",
+          "uniqueId": "59ef47ba-1b1f-515e-a079-e30382424ca4",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "全伤减免 +12%",
+          "customColor": "gold",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "魂锻神兵共鸣 (5件)",
+      "requiredCount": 5,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goety:cursed_paladin_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goety:cursed_paladin_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goety:cursed_paladin_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goety:cursed_paladin_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "MAINHAND",
+          "itemId": "",
+          "tagId": "fib:set_weapons/cursed_paladin",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": "主手：堕落/冈格尼尔/虚无/以太等高阶武器"
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "minecraft:generic.attack_speed",
+          "amount": 0.15,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "3bf18f8f-325a-55f5-a803-4998560153a7",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "攻击速度 +15%",
+          "customColor": "yellow",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:armor_shred",
+          "amount": 0.25,
+          "operation": "ADDITION",
+          "uniqueId": "7e11c821-5472-5e94-9a16-2b2e83b3c17d",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "百分比碎甲 +25%",
+          "customColor": "gold",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:life_steal",
+          "amount": 0.08,
+          "operation": "ADDITION",
+          "uniqueId": "53925bde-0bdf-5d20-8254-1a7e3faf9b24",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "生命偷取 +8%",
+          "customColor": "dark_red",
+          "showPointer": true
+        },
+        {
+          "attributeId": "newnew_attributes:percentage_natural_healing",
+          "operation": "ADDITION",
+          "variableType": "HEALTH_PERCENT",
+          "formulaType": "LINEAR",
+          "coefficients": [
+            -0.00012,
+            0.012
+          ],
+          "base": 2.0,
+          "clipMinX": 0.0,
+          "clipMaxX": 100.0,
+          "uniqueId": "78821380-1d21-56d5-8d31-48b234452af4",
+          "sourceAttributeId": "",
+          "scoreboardObjective": "",
+          "sourcePotionId": "",
+          "type": "dynamic_attribute",
+          "customDisplayText": "残血百分比自然回血 (最高1.2%)",
+          "customColor": "light_purple",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

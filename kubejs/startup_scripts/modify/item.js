@@ -22,10 +22,10 @@ ItemEvents.modification(event => {
         ])
     })
 
-    // [T1-T2 收割] 血肉掠夺镰：14 伤，1.6 攻速 (~22.4 DPS，宽弧清杂与生物质收割)
+    // [功能剥骨工具] 血肉掠夺镰：下调至 7 伤 / 1.4 攻速 (~9.8 DPS)，回归抽筋剥骨专用工具位
     event.modify('biomancy:despoil_sickle', item => {
-        item.setAttackDamage(13)
-        item.setAttackSpeed(-2.4)
+        item.setAttackDamage(6)
+        item.setAttackSpeed(-2.6)
     })
 
     // [T2 均衡] 黑暗剑：13 伤，1.8 攻速 (~23.4 DPS，中期稳定万金油战剑)
@@ -62,4 +62,32 @@ ItemEvents.modification(event => {
         item.setAttackDamage(25)
         item.setAttackSpeed(-2.3)
     })
-})
+});
+
+// 血肉重铸非原版 SwordItem 子类武器（腐蚀枪刃 / 饥馑利爪）通过 Forge ItemAttributeModifierEvent 安全补强面板
+;(function () {
+    var EquipmentSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
+    var Attributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
+    var AttributeModifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+    var UUID = Java.loadClass('java.util.UUID')
+
+    var GUNBLADE_DMG_UUID  = UUID.fromString('f1b0a101-2b3c-4d5e-8001-000000000001')
+    var GUNBLADE_SPD_UUID  = UUID.fromString('f1b0a101-2b3c-4d5e-8001-000000000002')
+    var CLAWS_DMG_UUID     = UUID.fromString('f1b0a101-2b3c-4d5e-8002-000000000001')
+    var CLAWS_SPD_UUID     = UUID.fromString('f1b0a101-2b3c-4d5e-8002-000000000002')
+
+    ForgeEvents.onEvent('net.minecraftforge.event.ItemAttributeModifierEvent', function (event) {
+        if (event.slotType !== EquipmentSlot.MAINHAND) return
+        var stack = event.itemStack
+        if (!stack || stack.isEmpty()) return
+        var id = String(stack.id)
+
+        if (id === 'biomancy:caustic_gunblade') {
+            event.addModifier(Attributes.ATTACK_DAMAGE, new AttributeModifier(GUNBLADE_DMG_UUID, 'fib_gunblade_dmg', 6.0, AttributeModifier.Operation.ADDITION))
+            event.addModifier(Attributes.ATTACK_SPEED, new AttributeModifier(GUNBLADE_SPD_UUID, 'fib_gunblade_spd', 0.25, AttributeModifier.Operation.ADDITION))
+        } else if (id === 'biomancy:ravenous_claws') {
+            event.addModifier(Attributes.ATTACK_DAMAGE, new AttributeModifier(CLAWS_DMG_UUID, 'fib_claws_dmg', 5.0, AttributeModifier.Operation.ADDITION))
+            event.addModifier(Attributes.ATTACK_SPEED, new AttributeModifier(CLAWS_SPD_UUID, 'fib_claws_spd', 0.35, AttributeModifier.Operation.ADDITION))
+        }
+    })
+})()

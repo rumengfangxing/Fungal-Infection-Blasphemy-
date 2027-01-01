@@ -1,0 +1,354 @@
+{
+  "id": "fib_biomancy_alchemist",
+  "fallbackName": "生物炼金术师",
+  "tooltipColor": 5635925,
+  "phases": [
+    {
+      "fallbackName": "抗蚀菌膜 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "biomancy:acolyte_armor_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "biomancy:acolyte_armor_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "biomancy:acolyte_armor_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "biomancy:acolyte_armor_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:corrosion",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "117a4f26-f591-5644-9506-913f319b0454",
+          "type": "potion",
+          "customDisplayText": "免疫 盔甲腐蚀",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:biled",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "7ab5dde0-476f-565a-a492-0e5f851a2dfb",
+          "type": "potion",
+          "customDisplayText": "免疫 胆汁覆盖",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.max_health",
+          "amount": 6.0,
+          "operation": "ADDITION",
+          "uniqueId": "7801ce59-ce22-52a2-b98e-e8019b553ee1",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "最大生命 +6",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.movement_speed",
+          "amount": 0.08,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "7a8f05c8-e2bb-5fbb-8940-2dfa0e4f78d2",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "移动速度 +8%",
+          "customColor": "aqua",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "深层溶蚀 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "biomancy:acolyte_armor_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "biomancy:acolyte_armor_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "biomancy:acolyte_armor_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "biomancy:acolyte_armor_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:mycelium_ef",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "7a53e446-6f01-57c2-8d88-a1095c6c2a5c",
+          "type": "potion",
+          "customDisplayText": "免疫 菌丝感染",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:starvation",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "8fe9e458-8478-517e-a597-02ed1204a9a7",
+          "type": "potion",
+          "customDisplayText": "免疫 孢子饥饿",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "biomancy:withdrawal",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "e6e1ed75-dc5c-5895-9d43-2b626e062fb5",
+          "type": "potion",
+          "customDisplayText": "免疫 停药反应",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:armor_shred",
+          "amount": 0.35,
+          "operation": "ADDITION",
+          "uniqueId": "f7a60d41-8281-5706-8ecc-cacd4480ce8a",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "百分比碎甲 +35%",
+          "customColor": "gold",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:prot_shred",
+          "amount": 0.25,
+          "operation": "ADDITION",
+          "uniqueId": "3f0d71b6-c84f-52fc-b068-588caa02d4cb",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "百分比破保护 +25%",
+          "customColor": "gold",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:armor_pierce",
+          "amount": 8.0,
+          "operation": "ADDITION",
+          "uniqueId": "835b6e82-ea01-5a02-8726-029fd8a00f88",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "护甲穿透 +8",
+          "customColor": "gold",
+          "showPointer": true
+        },
+        {
+          "target": "ATTACK_TARGET",
+          "mobEffectId": "attributeslib:sundering",
+          "amplifier": 0,
+          "durationSeconds": 6,
+          "showParticles": true,
+          "cooldownSeconds": 2,
+          "uniqueId": "e7f680f6-cd83-5fb5-b937-2eb8904babf1",
+          "type": "potion",
+          "customDisplayText": "命中施加 易伤 I (6s)",
+          "customColor": "yellow",
+          "showPointer": true
+        },
+        {
+          "target": "ATTACK_TARGET",
+          "mobEffectId": "attributeslib:grievous",
+          "amplifier": 1,
+          "durationSeconds": 6,
+          "showParticles": true,
+          "cooldownSeconds": 2,
+          "uniqueId": "8321d937-a086-5f68-a3f7-bab5e1322d3c",
+          "type": "potion",
+          "customDisplayText": "命中施加 重伤 II (压制回血)",
+          "customColor": "red",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "溶血枪刃共鸣 (5件)",
+      "requiredCount": 5,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "biomancy:acolyte_armor_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "biomancy:acolyte_armor_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "biomancy:acolyte_armor_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "biomancy:acolyte_armor_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "MAINHAND",
+          "itemId": "",
+          "tagId": "fib:set_weapons/biomancy_alchemist",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": "主手：腐蚀枪刃 / 生物注射器"
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "attributeslib:current_hp_damage",
+          "amount": 0.06,
+          "operation": "ADDITION",
+          "uniqueId": "74b654e5-ca05-5da6-9093-761003c407ce",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "目标当前生命伤害 +6%",
+          "customColor": "dark_red",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:crit_chance",
+          "amount": 0.2,
+          "operation": "ADDITION",
+          "uniqueId": "ad7d8d84-0320-514d-9a57-ee5fec12d11e",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "暴击率 +20%",
+          "customColor": "gold",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.attack_damage",
+          "amount": 0.2,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "b9af4623-aee0-5928-aad9-f3e44ca4609c",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "攻击伤害 +20%",
+          "customColor": "red",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.attack_speed",
+          "amount": 0.15,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "377f1885-b957-54bd-80c8-a36ea1dac540",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "攻击速度 +15%",
+          "customColor": "yellow",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

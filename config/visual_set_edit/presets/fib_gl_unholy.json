@@ -1,0 +1,157 @@
+{
+  "id": "fib_gl_unholy",
+  "fallbackName": "不洁血契礼服",
+  "tooltipColor": 11141120,
+  "phases": [
+    {
+      "fallbackName": "亵渎耐受 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goeticlegacy:unholy_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goeticlegacy:unholy_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goeticlegacy:unholy_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goeticlegacy:unholy_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:uneasy",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "3b7b35e5-ccce-55bd-b0bd-4ce7c5dda997",
+          "type": "potion",
+          "customDisplayText": "免疫 不安",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:starvation",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "b536a35d-383e-5c07-8ce5-d92f260a0fb0",
+          "type": "potion",
+          "customDisplayText": "免疫 孢子饥饿",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:life_steal",
+          "amount": 0.1,
+          "operation": "ADDITION",
+          "uniqueId": "57920af3-9ac0-51f7-b5df-ab06425557c2",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "生命偷取 +10%",
+          "customColor": "red",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "血契反噬 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goeticlegacy:unholy_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goeticlegacy:unholy_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goeticlegacy:unholy_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goeticlegacy:unholy_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:ignitable",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "ddb54c0e-3069-5f5c-a06a-dafa9a55ccfb",
+          "type": "potion",
+          "customDisplayText": "免疫 易燃",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "tagName": "fib_set_unholy_pact",
+          "type": "tag",
+          "customDisplayText": "【血契反噬】受击将60%伤害(保底1.5×攻击)反伤6格敌人，并叠6秒血怒(下击附2×攻击范围爆裂+回15%血)",
+          "customColor": "red",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

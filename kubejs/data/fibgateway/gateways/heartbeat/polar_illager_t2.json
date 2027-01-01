@@ -1,0 +1,87 @@
+{
+  "size": "large",
+  "color": "#0284c7",
+  "waves": [
+    {
+      "entities": [
+        { "entity": "minecraft:pillager", "count": 6 },
+        { "entity": "goety:piker", "count": 4 },
+        { "entity": "goety:ripper", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 160 }
+      ],
+      "max_wave_time": 2800,
+      "setup_time": 80
+    },
+    {
+      "entities": [
+        { "entity": "minecraft:vindicator", "count": 4 },
+        { "entity": "goety:conquillager", "count": 3 },
+        { "entity": "goety:heretic", "count": 3 },
+        { "entity": "goety:piker", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 220 }
+      ],
+      "max_wave_time": 3000,
+      "setup_time": 80
+    },
+    {
+      "entities": [
+        { "entity": "minecraft:pillager", "count": 4 },
+        { "entity": "goety:piker", "count": 4 },
+        { "entity": "goety:warlock", "count": 2 },
+        { "entity": "goety:cairn_necromancer", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 280 }
+      ],
+      "max_wave_time": 3400,
+      "setup_time": 90
+    },
+    {
+      "entities": [
+        { "entity": "minecraft:vindicator", "count": 4 },
+        { "entity": "goety:conquillager", "count": 3 },
+        { "entity": "goety:ripper", "count": 2 },
+        { "entity": "goety:cryologer", "count": 1 }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:command",
+          "command": "fib_rift_cleared polar_t2",
+          "desc": "粉碎极寒灾厄围城大潮，重夺防线主动权"
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "fib:t2_equipment_module", "count": 1 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "goety:cursed_ingot", "count": 5 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "goety:ice_cube", "count": 4 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "lightmanscurrency:coin_emerald", "count": 2 }
+        },
+        { "type": "gateways:experience", "experience": 550 }
+      ],
+      "max_wave_time": 3800,
+      "setup_time": 100
+    }
+  ],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 3,
+      "fire": false,
+      "block_damage": false
+    }
+  ],
+  "spawn_algorithm": "gateways:inward_spiral"
+}

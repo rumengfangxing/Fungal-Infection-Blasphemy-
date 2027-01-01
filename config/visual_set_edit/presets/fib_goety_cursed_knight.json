@@ -1,0 +1,254 @@
+{
+  "id": "fib_goety_cursed_knight",
+  "fallbackName": "诅咒铁骑",
+  "tooltipColor": 5592575,
+  "phases": [
+    {
+      "fallbackName": "诅咒军势 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goety:cursed_knight_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goety:cursed_knight_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goety:cursed_knight_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goety:cursed_knight_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:uneasy",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "35ec76dd-c7e4-5afe-8979-edff98afbe7f",
+          "type": "potion",
+          "customDisplayText": "免疫 不安",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.attack_damage",
+          "amount": 0.1,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "0304d127-4195-5af6-9293-999b27485210",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "攻击伤害 +10%",
+          "customColor": "red",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "不屈铁骑 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goety:cursed_knight_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goety:cursed_knight_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goety:cursed_knight_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goety:cursed_knight_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:stunt",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "3e80fbaf-165f-56ec-bbd0-67922bc4209b",
+          "type": "potion",
+          "customDisplayText": "免疫 眩晕",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.armor",
+          "amount": 4.0,
+          "operation": "ADDITION",
+          "uniqueId": "f07a3080-d5d8-5043-a1d9-d673a98f1011",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "护甲 +4",
+          "customColor": "blue",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.knockback_resistance",
+          "amount": 0.25,
+          "operation": "ADDITION",
+          "uniqueId": "4c7a46a9-a459-50e1-bac4-4195adf62585",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "击退抗性 +25%",
+          "customColor": "gold",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "暗黑锋刃共鸣 (5件)",
+      "requiredCount": 5,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goety:cursed_knight_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goety:cursed_knight_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goety:cursed_knight_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goety:cursed_knight_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "MAINHAND",
+          "itemId": "",
+          "tagId": "fib:set_weapons/cursed_knight",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": "主手：黑暗/不祥/堕落/虚无系武器"
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "minecraft:generic.attack_damage",
+          "amount": 0.15,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "0dc5d046-fc54-571a-a0d6-35f801f065d8",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "额外攻击伤害 +15%",
+          "customColor": "red",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:armor_shred",
+          "amount": 0.2,
+          "operation": "ADDITION",
+          "uniqueId": "469e24f4-9079-5a07-8784-20f2daa4e370",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "百分比碎甲 +20%",
+          "customColor": "gold",
+          "showPointer": true
+        },
+        {
+          "target": "ATTACK_TARGET",
+          "mobEffectId": "minecraft:wither",
+          "amplifier": 1,
+          "durationSeconds": 4,
+          "showParticles": true,
+          "cooldownSeconds": 2,
+          "uniqueId": "36a64d2d-a699-5d46-9843-393dc823e927",
+          "type": "potion",
+          "customDisplayText": "命中施加 凋零 II (4s)",
+          "customColor": "dark_purple",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

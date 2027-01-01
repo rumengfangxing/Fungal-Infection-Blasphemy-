@@ -2,7 +2,7 @@
 // FIB 永恒之门特征 NBT 封装与 Goety 仪式直召传送门实体核心库（单一事实来源）
 (function () {
     const NAMESPACE = 'fibgateway';
-    const VALID_CATEGORIES = new Set(['boss', 'relic', 'collective', 'endless']);
+    const VALID_CATEGORIES = new Set(['boss', 'relic', 'collective', 'endless', 'heartbeat']);
     const DIRECT_SUMMON_KEY = 'fib_direct_summon';
     const Y_OFFSET_KEY = 'fib_summon_y_offset';
 

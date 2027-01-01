@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "10769A603E6964C4"
-	group: "3940671EEBB12B1A"
+	group: "4F1B0000000000F0"
 	icon: "fib:scientific_scroll"
 	id: "10769A603E6964C4"
-	order_index: 1
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{

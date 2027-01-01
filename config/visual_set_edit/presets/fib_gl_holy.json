@@ -1,0 +1,170 @@
+{
+  "id": "fib_gl_holy",
+  "fallbackName": "无瑕圣装",
+  "tooltipColor": 16776960,
+  "phases": [
+    {
+      "fallbackName": "圣洁加护 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goeticlegacy:holy_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goeticlegacy:holy_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goeticlegacy:holy_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goeticlegacy:holy_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:mycelium_ef",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "fd39242b-ebea-58ef-82bd-4ef8e9293331",
+          "type": "potion",
+          "customDisplayText": "免疫 菌丝感染",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:madness",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "445277f7-78f2-5f79-ab12-6f02aa2862a7",
+          "type": "potion",
+          "customDisplayText": "免疫 疯狂",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.max_health",
+          "amount": 10.0,
+          "operation": "ADDITION",
+          "uniqueId": "efe0daf2-f6dd-5af6-9901-d2fd2b74b7c9",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "最大生命 +10",
+          "customColor": "yellow",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "圣域净世 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goeticlegacy:holy_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goeticlegacy:holy_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goeticlegacy:holy_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goeticlegacy:holy_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:biled",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "09c09bb3-7b6a-58ac-b851-9269003023d2",
+          "type": "potion",
+          "customDisplayText": "免疫 胆汁覆盖",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:corrosion",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "f96c157c-3c00-5fde-88bf-98a049227780",
+          "type": "potion",
+          "customDisplayText": "免疫 盔甲腐蚀",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "tagName": "fib_set_holy_sanctuary",
+          "type": "tag",
+          "customDisplayText": "【圣域净世】每4秒净化8格队友孢子负面并灼烧孢子敌群；击杀孢子/亡灵获6点吸收护盾(上限24)",
+          "customColor": "gold",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

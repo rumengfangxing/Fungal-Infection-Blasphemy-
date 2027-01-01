@@ -1,0 +1,93 @@
+{
+  "id": "fib_gr_apollyon_lord",
+  "fallbackName": "猩红教主统御",
+  "tooltipColor": 14423100,
+  "phases": [
+    {
+      "fallbackName": "狱火统御 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goety_revelation:apollyon_hat",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goety_revelation:apollyon_robe",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:ignitable",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "a07fc3df-2db4-5596-991f-e2efcd9d941c",
+          "type": "potion",
+          "customDisplayText": "免疫 易燃",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:frostbite",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "141a9cf5-84d5-530a-9c00-1c9106243b70",
+          "type": "potion",
+          "customDisplayText": "免疫 冻伤",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:mycelium_ef",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "09881494-2a33-5a79-b636-7f1ab542fc93",
+          "type": "potion",
+          "customDisplayText": "免疫 菌丝感染",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "goety_revelation:spell_power",
+          "amount": 0.2,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "74928e9b-f327-5ecd-b5fa-53234e16ebd7",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "法术强度 +20%",
+          "customColor": "red",
+          "showPointer": true
+        },
+        {
+          "tagName": "fib_set_apollyon_lord",
+          "type": "tag",
+          "customDisplayText": "【狱火蔓延】对燃烧目标全伤+30%；命中燃烧目标45%概率向5格内溅射狱火并造成1.2×攻击火焰爆裂",
+          "customColor": "red",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

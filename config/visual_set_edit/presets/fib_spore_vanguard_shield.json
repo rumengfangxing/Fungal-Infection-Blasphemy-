@@ -1,0 +1,85 @@
+{
+  "id": "fib_spore_vanguard_shield",
+  "fallbackName": "孢子战盾阵",
+  "tooltipColor": 8912896,
+  "phases": [
+    {
+      "fallbackName": "血肉重盾阵 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "MAINHAND",
+          "itemId": "",
+          "tagId": "fib:set_weapons/spore_melee",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": "主手：菌染大剑 / 菌染巨镰 / 生物链锯剑"
+        },
+        {
+          "slot": "OFFHAND",
+          "itemId": "spore:shield",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:stunt",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "68504298-4b03-5816-b667-a134dbb3eb19",
+          "type": "potion",
+          "customDisplayText": "免疫 眩晕",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.knockback_resistance",
+          "amount": 0.3,
+          "operation": "ADDITION",
+          "uniqueId": "02cc90b0-a31b-5a09-829c-cf95f28dbc9a",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "击退抗性 +30%",
+          "customColor": "gold",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.attack_speed",
+          "amount": 0.1,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "a33a4750-b5fa-5f5f-addd-8c5349e7e398",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "攻击速度 +10%",
+          "customColor": "yellow",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:life_steal",
+          "amount": 0.06,
+          "operation": "ADDITION",
+          "uniqueId": "5cbf9403-3516-536a-8716-20c454cf7ccd",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "生命偷取 +6%",
+          "customColor": "dark_red",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

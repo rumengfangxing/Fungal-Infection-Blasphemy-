@@ -1,0 +1,254 @@
+{
+  "id": "fib_majrusz_enderium",
+  "fallbackName": "末影晶武装",
+  "tooltipColor": 6950317,
+  "phases": [
+    {
+      "fallbackName": "虚境心智 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "majruszsdifficulty:enderium_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "majruszsdifficulty:enderium_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "majruszsdifficulty:enderium_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "majruszsdifficulty:enderium_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:madness",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "c08448e1-f360-5754-b2ea-95a2c513ddb2",
+          "type": "potion",
+          "customDisplayText": "免疫 疯狂",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "fib_heresy:disorientation",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "08a958d2-c4c1-530a-8f66-493cb53b4dac",
+          "type": "potion",
+          "customDisplayText": "免疫 迷乱",
+          "customColor": "green",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "末影晶壳 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "majruszsdifficulty:enderium_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "majruszsdifficulty:enderium_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "majruszsdifficulty:enderium_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "majruszsdifficulty:enderium_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:corrosion",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "a1db0b6c-ccb7-5fcc-bd2c-7690c2566aee",
+          "type": "potion",
+          "customDisplayText": "免疫 盔甲腐蚀",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.attack_damage",
+          "amount": 0.15,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "29ce0b48-2879-5f5e-a528-4b2fc9597ae3",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "攻击伤害 +15%",
+          "customColor": "light_purple",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.armor_toughness",
+          "amount": 4.0,
+          "operation": "ADDITION",
+          "uniqueId": "83cd4eed-913b-5d25-8136-488b065c3c11",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "护甲韧性 +4",
+          "customColor": "dark_purple",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "末影锋芒共鸣 (5件)",
+      "requiredCount": 5,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "majruszsdifficulty:enderium_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "majruszsdifficulty:enderium_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "majruszsdifficulty:enderium_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "majruszsdifficulty:enderium_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "MAINHAND",
+          "itemId": "",
+          "tagId": "fib:set_weapons/ender",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": "主手：末影晶 / 末影之刃 / 末影守望者 / 以太武器"
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "minecraft:generic.attack_speed",
+          "amount": 0.15,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "1275060b-ca95-555c-82d8-e0cf4342a977",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "攻击速度 +15%",
+          "customColor": "yellow",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:armor_shred",
+          "amount": 0.25,
+          "operation": "ADDITION",
+          "uniqueId": "4c65c961-f25e-5aa6-9db6-981fdb251e41",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "百分比碎甲 +25%",
+          "customColor": "gold",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:crit_damage",
+          "amount": 0.25,
+          "operation": "ADDITION",
+          "uniqueId": "dc229502-51f8-5d03-b28d-54da0dc9fca5",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "暴击伤害 +25%",
+          "customColor": "light_purple",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

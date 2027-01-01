@@ -5,5 +5,14 @@
   "fibgateway.relic/tyrant_colosseum": "灾厄暴君处刑场",
   "fibgateway.relic/abyss_collapse": "深渊坍缩试炼之门",
   "fibgateway.relic/astral_ascension": "星界升天之阶",
-  "fibgateway.relic/flesh_arena": "血肉角斗场"
+  "fibgateway.relic/flesh_arena": "血肉角斗场",
+  "fibgateway.heartbeat/t1_vanguard_swarm": "心跳裂隙 · 先遣菌潮",
+  "fibgateway.heartbeat/t2_hive_tide": "心跳裂隙 · 蜂巢浪潮",
+  "fibgateway.heartbeat/t3_evolved_surge": "心跳裂隙 · 进化菌潮大压境",
+  "fibgateway.heartbeat/t4_crimson_flood": "心跳裂隙 · 猩红洪流",
+  "fibgateway.heartbeat/day10_proto_eval": "第十日 · 心智评估裂隙",
+  "fibgateway.heartbeat/polar_illager_t1": "极寒袭击 · 灾厄寒霜先遣",
+  "fibgateway.heartbeat/polar_illager_t2": "极寒袭击 · 灾厄围城大潮",
+  "fibgateway.heartbeat/flesh_abyss_t1": "肉渊终局 · 深渊灾厄先遣",
+  "fibgateway.heartbeat/flesh_abyss_t2": "肉渊终局 · 猩红灾厄狂潮"
 }

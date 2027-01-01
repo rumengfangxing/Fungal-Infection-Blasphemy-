@@ -1,0 +1,178 @@
+{
+  "id": "fib_tbs_patriot_legacy",
+  "fallbackName": "游击队不屈传承",
+  "tooltipColor": 10040115,
+  "phases": [
+    {
+      "fallbackName": "铁血残兵 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "torchesbecomesunlight:deer_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "MAINHAND",
+          "itemId": "",
+          "tagId": "fib:set_weapons/patriot_halberd",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": "主手：锈刃的巨戟 / 纯白的巨戟"
+        },
+        {
+          "slot": "OFFHAND",
+          "itemId": "torchesbecomesunlight:shield",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:mycelium_ef",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "6dc72286-6bae-5ffe-bd2e-8c394f2d2d4f",
+          "type": "potion",
+          "customDisplayText": "免疫 菌丝感染",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:madness",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "eb9d011d-7ca9-5449-a8f9-d9b54e57572d",
+          "type": "potion",
+          "customDisplayText": "免疫 疯狂",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.max_health",
+          "amount": 8.0,
+          "operation": "ADDITION",
+          "uniqueId": "ca8a0bda-4489-5294-ad1e-88b05834863c",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "最大生命 +8",
+          "customColor": "green",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "温迪戈之志 (3件)",
+      "requiredCount": 3,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "torchesbecomesunlight:deer_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "MAINHAND",
+          "itemId": "",
+          "tagId": "fib:set_weapons/patriot_halberd",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": "主手：锈刃的巨戟 / 纯白的巨戟"
+        },
+        {
+          "slot": "OFFHAND",
+          "itemId": "torchesbecomesunlight:shield",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "minecraft:generic.attack_damage",
+          "amount": 0.25,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "759bedcb-3519-5a82-9af2-7518c0937814",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "攻击伤害 +25%",
+          "customColor": "red",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.knockback_resistance",
+          "amount": 0.5,
+          "operation": "ADDITION",
+          "uniqueId": "d67ae53e-24ab-5c78-b4e3-d1befa5136d4",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "击退抗性 +50%",
+          "customColor": "gold",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:armor_shred",
+          "amount": 0.25,
+          "operation": "ADDITION",
+          "uniqueId": "b4ce140c-96a9-5fd3-8fdc-99b378be664b",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "百分比碎甲 +25%",
+          "customColor": "gold",
+          "showPointer": true
+        },
+        {
+          "attributeId": "goety_revelation:resistance",
+          "operation": "ADDITION",
+          "variableType": "HEALTH_PERCENT",
+          "formulaType": "LINEAR",
+          "coefficients": [
+            -0.002,
+            0.2
+          ],
+          "base": 2.0,
+          "clipMinX": 0.0,
+          "clipMaxX": 100.0,
+          "uniqueId": "992785e6-a340-59a5-8691-8ef515a7326a",
+          "sourceAttributeId": "",
+          "scoreboardObjective": "",
+          "sourcePotionId": "",
+          "type": "dynamic_attribute",
+          "customDisplayText": "残血不屈减伤 (最高 +20%)",
+          "customColor": "dark_red",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

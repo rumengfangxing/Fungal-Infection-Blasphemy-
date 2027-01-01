@@ -1,0 +1,262 @@
+{
+  "id": "fib_tbs_rhodes_op",
+  "fallbackName": "罗德岛战术干员",
+  "tooltipColor": 43690,
+  "phases": [
+    {
+      "fallbackName": "前哨机动 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "torchesbecomesunlight:preparation_op_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "torchesbecomesunlight:preparation_op_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "torchesbecomesunlight:preparation_op_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "torchesbecomesunlight:preparation_op_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:uneasy",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "4b176ca4-479e-545a-9d99-1c2e6fea5e7f",
+          "type": "potion",
+          "customDisplayText": "免疫 不安",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.movement_speed",
+          "amount": 0.1,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "399151d5-85d0-59d9-aeaf-638364802b20",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "移动速度 +10%",
+          "customColor": "aqua",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "战术潜行 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "torchesbecomesunlight:preparation_op_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "torchesbecomesunlight:preparation_op_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "torchesbecomesunlight:preparation_op_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "torchesbecomesunlight:preparation_op_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:marker",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "e5595182-d9d2-52d8-9897-198b28969919",
+          "type": "potion",
+          "customDisplayText": "免疫 菌群凝视",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.attack_speed",
+          "amount": 0.12,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "c8b74144-bd1d-5f21-8bbf-e066014e0742",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "攻击速度 +12%",
+          "customColor": "yellow",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.armor",
+          "amount": 4.0,
+          "operation": "ADDITION",
+          "uniqueId": "ea1525a6-1d72-575f-8b5c-71ad4e926eb7",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "护甲 +4",
+          "customColor": "aqua",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "制式刀盾满编 (6件)",
+      "requiredCount": 6,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "torchesbecomesunlight:preparation_op_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "torchesbecomesunlight:preparation_op_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "torchesbecomesunlight:preparation_op_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "torchesbecomesunlight:preparation_op_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "MAINHAND",
+          "itemId": "torchesbecomesunlight:rhodes_knife",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "OFFHAND",
+          "itemId": "torchesbecomesunlight:rhodes_shield",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:stunt",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "4f56d6e9-ed7d-5756-962f-e80941a4bbb5",
+          "type": "potion",
+          "customDisplayText": "免疫 眩晕",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.attack_damage",
+          "amount": 0.18,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "24a37213-892c-5f90-ab64-8699ae0d2aed",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "攻击伤害 +18%",
+          "customColor": "red",
+          "showPointer": true
+        },
+        {
+          "attributeId": "goety_revelation:resistance",
+          "amount": 0.1,
+          "operation": "ADDITION",
+          "uniqueId": "06bed67d-ac72-57bf-84e6-2c7798063c7a",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "全伤减免 +10%",
+          "customColor": "gold",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

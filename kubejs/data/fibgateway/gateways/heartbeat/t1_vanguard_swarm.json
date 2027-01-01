@@ -1,0 +1,67 @@
+{
+  "size": "medium",
+  "color": "#65a30d",
+  "waves": [
+    {
+      "entities": [
+        { "entity": "spore:inf_human", "count": 5 },
+        { "entity": "spore:scamper", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 60 }
+      ],
+      "max_wave_time": 2400,
+      "setup_time": 80
+    },
+    {
+      "entities": [
+        { "entity": "spore:inf_human", "count": 5 },
+        { "entity": "spore:inf_villager", "count": 2 },
+        { "entity": "spore:scavenger", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 90 }
+      ],
+      "max_wave_time": 2600,
+      "setup_time": 80
+    },
+    {
+      "entities": [
+        { "entity": "spore:inf_human", "count": 4 },
+        { "entity": "spore:inf_hazmat", "count": 2 },
+        { "entity": "spore:knight", "count": 2 }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:command",
+          "command": "fib_rift_cleared t1",
+          "desc": "击退先遣菌潮，安抚周边水温"
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "minecraft:soul_sand", "count": 4 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "goety:ectoplasm", "count": 2 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "lightmanscurrency:coin_gold", "count": 2 }
+        },
+        { "type": "gateways:experience", "experience": 180 }
+      ],
+      "max_wave_time": 3000,
+      "setup_time": 100
+    }
+  ],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 2,
+      "fire": false,
+      "block_damage": false
+    }
+  ],
+  "spawn_algorithm": "gateways:inward_spiral"
+}

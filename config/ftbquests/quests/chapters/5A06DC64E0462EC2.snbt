@@ -1,5 +1,5 @@
 {
-	autofocus_id: "4F1B0C0100000001"
+	autofocus_id: "4F1B0C0100000010"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "5A06DC64E0462EC2"
@@ -16,7 +16,84 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [ "- 开局初始建筑与死城军械箱可获 `tacz` 现代枪械与 `lrtactical` 战术近战武器。", "- 适合应对前期街道零星感染体与 T0/T1 级地牢；配合潜行处决模组可无伤秒杀落单目标。", "{\"text\":\"🔗 前往《佣兵》机械弹药流水线\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》机械弹药流水线\"}}" ]
+			description: [
+				"全包核心武装工作台之一，负责护甲模组改装与基础工程装配；旁配&b科学家实验台&r做样本与科研处理。"
+				"全部具体合成均可通过 JEI 搜索对应台子或成品直接查看。"
+			]
+			icon: "fib_mod:engineer_workbench"
+			id: "4F1B0C0100000010"
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "核心工作台 · 军工与改装"
+			tasks: [{
+				id: "4F1B0C1000000010"
+				title: "查阅工程师工作台"
+				type: "checkmark"
+			}]
+			title: "&6工作台 · 工程师工作台"
+			x: -4.5d
+			y: -3.5d
+		}
+		{
+			description: [
+				"诡厄巫法核心设施：&d黑暗祭坛&r用于仪式合成卷轴、法袍与神兵；&d诅咒注入器&r可把铁锭/绿宝石/沙子转化为诅咒锭、魔力绿宝石与灵魂沙。"
+			]
+			icon: "goety:dark_altar"
+			id: "4F1B0C0100000011"
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "核心工作台 · 仪式与注魂"
+			tasks: [{
+				id: "4F1B0C1000000011"
+				title: "查阅黑暗祭坛与诅咒注入器"
+				type: "checkmark"
+			}]
+			title: "&d工作台 · 黑暗祭坛与注入器"
+			x: -1.5d
+			y: -3.5d
+		}
+		{
+			description: [
+				"血肉重铸核心设施：先以&c原初摇篮&r培育血肉核心，再通过&c生物锻造台&r锻造血肉系武器与工具。"
+			]
+			icon: "biomancy:bio_forge"
+			id: "4F1B0C0100000012"
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "核心工作台 · 血肉锻造"
+			tasks: [{
+				id: "4F1B0C1000000012"
+				title: "查阅生物锻造台"
+				type: "checkmark"
+			}]
+			title: "&c工作台 · 生物锻造台"
+			x: 1.5d
+			y: -3.5d
+		}
+		{
+			description: [
+				"现代枪械核心台：制作全套枪械、瞄具配件与弹药；配&e铁弹药库&r集中存放大批量弹药，应对高密度怪海裂隙。"
+			]
+			icon: "tacz:gun_smith_table"
+			id: "4F1B0C0100000013"
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "核心工作台 · 枪械与弹药"
+			tasks: [{
+				id: "4F1B0C1000000013"
+				title: "查阅枪械工作台"
+				type: "checkmark"
+			}]
+			title: "&e工作台 · 枪械工作台"
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4F1B0C0100000013"]
+			description: [
+				"前期死城军械箱与&e枪械工作台&r可提供现代枪械与战术近战武器，清群怪与控场极稳。"
+				"{\"text\":\"🔗 前往《佣兵》查看弹药产线\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000009\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：佣兵弹药产线\"}}"
+			]
 			icon: {
 				Count: 1
 				id: "lrtactical:melee"
@@ -26,173 +103,228 @@
 				}
 			}
 			id: "4F1B0C0100000001"
-			shape: "circle"
-			subtitle: "军械与装备分级"
-			tasks: [
-				{
-					id: "4F1B0C1000000001"
-					title: "查阅 / 确认"
-					type: "checkmark"
-				}
-			]
-			title: "T0–T1 · 现代轻武装与战术近战"
-			x: -4.5d
-			y: -1.5d
+			shape: "rsquare"
+			subtitle: "TaCZ 枪械 · 战术近战 · 铁弹药库"
+			tasks: [{
+				id: "4F1B0C1000000001"
+				title: "查阅枪械与战术近战"
+				type: "checkmark"
+			}]
+			title: "T0–T1 · 现代枪械与战术近战"
+			x: 4.5d
+			y: -1.0d
 		}
 		{
-			description: [ "- 研读&c锻造之艺卷轴&r后，可通过锻造仪式打造暴击、穿透、重弓、暴虐与魔导弹匣等技巧饰品。", "- 同时开放基础诅咒金属武器与黑暗护甲组装（`t3.js` 黑暗套）。" ]
+			dependencies: ["4F1B0C0100000010"]
+			description: [
+				"整合包内 &eMoreVanillaArmor&r 全 17 套扩展护甲均有专属&62件/4件套装效果&r，且&a全部支持工作台 T1装备组件 与机械手 T2装备组件 改装（改装保留套装效果）&r。"
+				"推荐：煤甲（廉价防寒）、萤石甲（夜视免黑暗）、绿宝石甲（村庄英雄打折）、红石甲（攻速）、青金石甲（法强）、黑曜石/末影甲（高防重坦）。"
+				"另配&b防毒面具&r（支持头盔及 Curios 头部/身体槽），可同时&a免疫菌丝感染与迷乱&r。"
+			]
+			icon: "spore:gas_mask"
+			id: "4F1B0C0100000009"
+			shape: "rsquare"
+			subtitle: "17 套拓展护甲 · T1/T2 改装 · 防毒面具"
+			tasks: [{
+				id: "4F1B0C1000000009"
+				title: "查阅原版拓展护甲与防毒面具"
+				type: "checkmark"
+			}]
+			title: "&a拓展护甲 17 套与防毒面具"
+			x: -4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4F1B0C0100000010"]
+			description: [
+				"&a护甲梯度&r：血肉头盔套 → 活体头盔套 → &e活体头盔[重构]&r套 / &6菌壳头盔&r重甲套（可选用&7手术台&r辅助进行器官/生化改造）。"
+				"&c代表武器&r：菌染巨镰、菌染大剑、生物链锯剑、注射枪、菌染坚盾。"
+			]
+			icon: "spore:inf_up_helmet"
+			id: "4F1B0C0100000014"
+			shape: "rsquare"
+			subtitle: "活体/菌壳甲 · 巨镰/链锯剑 · 手术台"
+			tasks: [{
+				id: "4F1B0C1000000014"
+				title: "查阅孢子生态武装"
+				type: "checkmark"
+			}]
+			title: "&2孢子武装 · 活体甲与菌染武器"
+			x: -2.25d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4F1B0C0100000011"]
+			description: [
+				"&d核心法器&r：根之图腾（500 上限）→ 灵魂图腾；黑暗魔杖、死灵魔杖搭配各系聚晶。"
+				"&d五系长袍&r：黑暗长袍、冰霜长袍、下界长袍、风暴长袍、虚空长袍。"
+				"&c近战武装&r：霜冻之刃、黑暗剑、狂暴之斧、堕落之刃、不祥镰刀（均已重做平衡）。"
+			]
+			icon: "goety:dark_robe"
+			id: "4F1B0C0100000006"
+			shape: "rsquare"
+			subtitle: "图腾 · 魔杖 · 五系长袍 · 近战武器"
+			tasks: [{
+				id: "4F1B0C1000000006"
+				title: "查阅诡厄巫法武装"
+				type: "checkmark"
+			}]
+			title: "&d诡厄武装 · 长袍、魔杖与兵刃"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4F1B0C0100000012"]
+			description: [
+				"由&c生物锻造台&r打造的血肉重铸系专属兵刃，擅长高频续航与额外掠夺生物器官："
+				"• &c血肉掠夺镰&r（宽弧收割+器官掠夺）、&c饥馑利爪&r（高速撕裂）、&c腐蚀枪刃&r（斩击+腐蚀弹幕）。"
+			]
+			icon: "biomancy:despoil_sickle"
+			id: "4F1B0C0100000015"
+			shape: "rsquare"
+			subtitle: "血肉掠夺镰 · 饥馑利爪 · 腐蚀枪刃"
+			tasks: [{
+				id: "4F1B0C1000000015"
+				title: "查阅血肉重铸武装"
+				type: "checkmark"
+			}]
+			title: "&c血肉武装 · 生物锻造兵刃"
+			x: 2.25d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4F1B0C0100000009"]
+			description: [
+				"研读&c锻造之艺卷轴&r后开放锻造仪式，可打造全套技巧饰品与基础诅咒金属/黑暗护甲组件。"
+			]
 			icon: "fib:forging_arts_scroll"
 			id: "4F1B0C0100000002"
 			shape: "rsquare"
-			subtitle: "军械与装备分级"
-			tasks: [
-				{
-					id: "4F1B0C1000000002"
-					title: "查阅 / 确认"
-					type: "checkmark"
-				}
-			]
-			title: "T2 · 锻造之艺与技巧饰品"
-			x: -1.5d
-			y: -1.5d
-		}
-		{
-			description: [ "- 取得&6古神锻造残章&r与&b回响装备组件&r后，可强化组装：", "  • 神经蚀刻暗影法师套（`goety_revelation:spider_darkmage_*`）", "  • 渊魄暗影法师套（`goety_revelation:spectre_darkmage_*`）", "  • 圣洁重甲套（`goeticlegacy:holy_*`）" ]
-			icon: "fib:echo_equipment_module"
-			id: "4F1B0C0100000003"
-			shape: "gear"
-			subtitle: "军械与装备分级"
-			tasks: [
-				{
-					id: "4F1B0C1000000003"
-					title: "查阅 / 确认"
-					type: "checkmark"
-				}
-			]
-			title: "T3 · 回响模组与大师锻造套装"
-			x: 1.5d
-			y: -1.5d
-		}
-		{
-			description: [ "- 取得&6天启古卷&r与天启锭后，解锁全包顶阶装备组装：", "  • 天启重甲套（`goety_revelation:apocalyptium_*`）", "  • 末影守望者之剑、永恒之枪（`gungnir`）等终末神兵。", "{\"text\":\"🔗 前往《魔法》天启重甲仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000014\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》天启重甲仪式\"}}" ]
-			icon: "goety_revelation:apocalyptium_ingot"
-			id: "4F1B0C0100000004"
-			shape: "octagon"
-			subtitle: "军械与装备分级"
-			tasks: [
-				{
-					id: "4F1B0C1000000004"
-					title: "查阅 / 确认"
-					type: "checkmark"
-				}
-			]
-			title: "T4 · 天启神装与终末神器"
-			x: 4.5d
-			y: -1.5d
-		}
-		{
-			description: [ "- 产自 T4 菌染核心箱（`fungal/endgame`），衔接&e《爱，机械，血肉》&r与 `lsobodymod` 顶阶生物接口。", "- 为该隐路线与混合流派提供高额生物质协同与抗性特化。", "&e⚠ [WIP] 其中身体改造（lsobodymod）顶阶接口联动仍在开发中。" ]
-			icon: "fib:bio_equipment_module"
-			id: "4F1B0C0100000005"
-			shape: "hexagon"
-			subtitle: "军械与装备分级"
-			tasks: [
-				{
-					id: "4F1B0C1000000005"
-					title: "查阅 / 确认"
-					type: "checkmark"
-				}
-			]
-			title: "生化融合 · 生物装备组件"
+			subtitle: "锻造仪式 · 进阶护甲起点"
+			tasks: [{
+				id: "4F1B0C1000000002"
+				title: "查阅锻造之艺"
+				type: "checkmark"
+			}]
+			title: "T2 · 锻造之艺与进阶武装"
 			x: -4.5d
 			y: 1.5d
 		}
 		{
-			description: [ "- 从基础风霜雷火（`elemental_magic`）到高阶闪现/斩杀/吸血/撕裂（`advanced_soul_knowledge`），", "  魔法路线可与任意枪械/护甲混搭，构成「秘猎者」「秘猎研究员」等跨维流派。" ]
-			icon: "fib:elemental_magic_scroll"
-			id: "4F1B0C0100000006"
-			shape: "rsquare"
-			subtitle: "军械与装备分级"
-			tasks: [
-				{
-					id: "4F1B0C1000000006"
-					title: "查阅 / 确认"
-					type: "checkmark"
-				}
+			dependencies: ["4F1B0C0100000014"]
+			description: [
+				"高阶生化专精组件（`生化装备组件`），衔接血肉与孢子混合流派。"
+				"&e⚠ [WIP] 其中身体改造（lsobodymod）顶阶接口联动仍在开发中。&r"
 			]
-			title: "诡厄聚晶与元素魔导军械"
-			x: -1.5d
+			icon: "fib:bio_equipment_module"
+			id: "4F1B0C0100000005"
+			shape: "diamond"
+			subtitle: "生化装备组件 · 混合专精 [WIP]"
+			tasks: [{
+				id: "4F1B0C1000000005"
+				title: "查阅生化装备组件"
+				type: "checkmark"
+			}]
+			title: "专精 · 生化装备组件 [WIP]"
+			x: -2.25d
 			y: 1.5d
 		}
 		{
-			description: [ "- 面对失控的雏生联合心智扩张与大规模菌潮，构筑者与学者可联手部署防爆工事、自动哨戒与核威慑核心（`FIB_MOD` Nuke）。", "- &7提醒：核爆区对凡人致命，但 4–5 阶该隐可承受低中度辐射。&r" ]
+			dependencies: ["4F1B0C0100000006"]
+			description: [
+				"&e机械动力&r：铜潜水头盔 / 下界合金潜水头盔 + 下界合金背罐（抗岩浆/水下呼吸）、伸缩机械手、土豆加农炮。"
+				"&b神秘遗物与骰子&r：永冻冰核（冰伤控场）、以太头盔全套、以太阔剑（终局重剑）、星光破坏锤。"
+			]
+			icon: "enigmaticlegacy:etherium_sword"
+			id: "4F1B0C0100000016"
+			shape: "rsquare"
+			subtitle: "潜水背罐 · 永冻冰核 · 以太套与阔剑"
+			tasks: [{
+				id: "4F1B0C1000000016"
+				title: "查阅机械与神秘遗物装备"
+				type: "checkmark"
+			}]
+			title: "&b机械与遗物 · 以太重器"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4F1B0C0100000015"]
+			description: [
+				"面对高水温猩红洪流与失控菌巢，可依托保险库工事、防爆掩体与战略打击呼叫器构筑终局防线。"
+			]
 			icon: "fib_mod:vault_gate"
 			id: "4F1B0C0100000007"
 			shape: "diamond"
-			subtitle: "军械与装备分级"
-			tasks: [
-				{
-					id: "4F1B0C1000000007"
-					title: "查阅 / 确认"
-					type: "checkmark"
-				}
-			]
-			title: "战略威慑与极端防线"
-			x: 1.5d
+			subtitle: "保险库防线 · 战略威慑"
+			tasks: [{
+				id: "4F1B0C1000000007"
+				title: "查阅战略防线"
+				type: "checkmark"
+			}]
+			title: "防御 · 保险库与战略威慑"
+			x: 2.25d
 			y: 1.5d
 		}
 		{
+			dependencies: ["4F1B0C0100000001"]
+			description: [
+				"全 15 枚佩戴于技巧饰品槽（悬停按 &6Shift&r 查详细数值）："
+				"&a弓系&r：重弓 / 强力射击 / 连射；&c枪系&r：爆头 / 射手经验 / 魔导弹匣 / 死神之眼。"
+				"&e巫术&r：节魂 / 迅捷 / 强效 / 禁咒；&6通用&r：暴击 / 暴虐 / 穿甲 / 灵巧。"
+			]
+			icon: "fib:skill_magic_magazine"
 			id: "4F1B0C0100000008"
+			shape: "hexagon"
+			size: 1.15d
+			subtitle: "弓 / 枪 / 巫 / 通用四大毕业饰品"
+			tasks: [{
+				id: "4F1B360100000001"
+				title: "查阅 15 枚技巧饰品"
+				type: "checkmark"
+			}]
+			title: "&e全 15 枚技巧饰品全鉴"
 			x: 4.5d
 			y: 1.5d
-			title: "&e全 15 枚 Curios 技巧饰品全鉴"
-			subtitle: "弓 / 枪 / 巫 / 通用战四大流派毕业词条"
-			icon: "fib:skill_magic_magazine"
-			description: [
-				"全部佩戴于 `curios:skill` 槽位（悬停物品按 &6Shift&r 也可随时查具体数值）："
-				"&a【弓系 3 枚】&r重弓（+100%伤/速，拉弓-50%）、强力射击（+30%伤/速）、连射（+75%拉弓+自动连射）。"
-				"&c【枪械 4 枚】&r爆头（+100%爆头）、射手经验（全能-30%后坐/换弹/开镜+30%射速射程移速）、魔导弹匣（+100%弹容+75%穿甲+50%伤速）、死神之眼（-50%开镜+200%爆头）。"
-				"{@pagebreak}"
-				"&e【巫术 4 枚】&r节魂（灵魂三项+20%）、迅捷（缩冷却提施法）、强效（+50%射程+30%倍率）、禁咒（核爆级法强范围，吟唱+50%）。"
-				"&6【通用战 4 枚】&r暴击（+80%暴率）、暴虐（+75%暴伤+重伤II）、穿甲（+12甲穿/+8保穿+50%碎甲碎防）、灵巧（潜行/跨步/移速）。"
-				""
-				"{\"text\":\"🔗 前往《佣兵》战斗饰品搭配\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000600000002\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《佣兵》战斗饰品搭配\"}}"
-				"{\"text\":\"🔗 前往《魔法》巫术饰品搭配\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000010\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：前往《魔法》巫术饰品搭配\"}}"
-			]
-			tasks: [
-				{
-					id: "4F1B360100000001"
-					title: "收藏 15 枚技巧饰品图鉴"
-					type: "checkmark"
-				}
-			]
-			shape: "hexagon"
-			size: 1.2d
 		}
 		{
+			dependencies: ["4F1B0C0100000002"]
 			description: [
-				"本包整合了&e更多原版盔甲（MoreVanillaArmor）全 17 套功能护甲&r，均已配置专属&6可视化套装效果（2 件 / 4 件两阶段）&r，并&a全部支持工作台 T1 与机械手 T2 装备组件改装（改装后保留套装效果）&r："
-				"&7• 开荒过渡&r：木甲（保底）、纸甲（高机动跑图）、骨甲（战技微增）、石甲（重甲抗击退）、&b煤甲（廉价御寒防失温）&r。"
-				"&7• 功能专精&r：铜甲（急迫工装）、红石甲（高频攻速）、青金石甲（法强+幸运）、&a史莱姆甲（跳楼缓降跑酷）&r、&e萤石甲（夜视+免疫黑暗，下深暗之域神器）&r、海晶甲（潮涌潜行）。"
-				"&7• 维度对策&r：&a绿宝石甲（村庄英雄 II，配交易所打折）&r、石英甲（暴伤输出）、下界砖甲（高抗暑+防火）、&c烈焰甲（焚菌火攻）&r、黑曜石甲（极限重坦）、末影甲（免疫漂浮）。"
-				""
-				"&b附：防毒面具（spore:gas_mask）&r支持头盔槽与 Curios 头部/身体槽佩戴，可同时&a免疫菌丝感染与迷乱&r。"
+				"取得&6古神锻造残章&r与&b回响装备组件&r后解锁大师级套装（神经蚀刻暗影法师套、渊魄暗影法师套、圣洁重甲套），以及五大 T3 专精装备组件（生化/重装/特种/回响/魔翎）。"
 			]
-			icon: "morevanillaarmor:emerald_chestplate"
-			id: "4F1B0C0100000009"
-			shape: "rsquare"
+			icon: "fib:echo_equipment_module"
+			id: "4F1B0C0100000003"
+			shape: "gear"
 			size: 1.2d
-			subtitle: "2+4 套装效果 · 全套支持 T1/T2 改装"
-			tasks: [
-				{
-					id: "4F1B0C1000000009"
-					title: "查阅 / 确认"
-					type: "checkmark"
-				}
+			subtitle: "五大 T3 专精组件与大师套装"
+			tasks: [{
+				id: "4F1B0C1000000003"
+				title: "查阅 T3 大师套装"
+				type: "checkmark"
+			}]
+			title: "&bT3 · 回响组件与大师套装"
+			x: -1.5d
+			y: 3.8d
+		}
+		{
+			dependencies: ["4F1B0C0100000003"]
+			description: [
+				"取得&6天启古卷&r与天启锭后解锁全包顶阶终局神装：天启重甲套、末影守望者之剑、永恒之枪等。"
+				"{\"text\":\"🔗 前往《魔法》天启重甲仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4F1B000300000014\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"点击跳转至：魔法天启重甲仪式\"}}"
 			]
-			title: "&a原版拓展 17 套功能护甲与改装"
-			x: 0.0d
-			y: 3.5d
+			icon: "goety_revelation:apocalyptium_ingot"
+			id: "4F1B0C0100000004"
+			shape: "octagon"
+			size: 1.3d
+			subtitle: "天启重甲 · 永恒之枪"
+			tasks: [{
+				id: "4F1B0C1000000004"
+				title: "查阅 T4 天启神装"
+				type: "checkmark"
+			}]
+			title: "&6T4 · 天启神装与终末神器"
+			x: 1.5d
+			y: 3.8d
 		}
 	]
 	title: "图鉴 · 夺命利器"

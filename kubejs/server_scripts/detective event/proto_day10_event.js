@@ -90,6 +90,9 @@
             for (var i = 0; i < players.size(); i++) {
                 server.runCommandSilent("fib_eye_quote play " + players.get(i).username + " eye_09_day10");
             }
+            if (global.openDay10EvalRift) {
+                global.openDay10EvalRift(server);
+            }
         });
     }
 

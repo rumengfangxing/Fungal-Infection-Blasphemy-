@@ -1,0 +1,147 @@
+{
+  "id": "fib_goety_frost_master",
+  "fallbackName": "极霜宗师",
+  "tooltipColor": 5636095,
+  "phases": [
+    {
+      "fallbackName": "极寒加护 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goety:frost_crown",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goety:frost_robe",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:frostbite",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "9233af7c-7509-52e9-b105-2b284070a4a0",
+          "type": "potion",
+          "customDisplayText": "免疫 冻伤",
+          "customColor": "aqua",
+          "showPointer": true
+        },
+        {
+          "attributeId": "legendarysurvivaloverhaul:cold_resistance",
+          "amount": 4.0,
+          "operation": "ADDITION",
+          "uniqueId": "05d4ad0f-f2ae-50ef-9b9a-ef64812e7b5f",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "寒冷抗性 +4",
+          "customColor": "aqua",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "永冻冰锋共鸣 (3件)",
+      "requiredCount": 3,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goety:frost_crown",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goety:frost_robe",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "MAINHAND",
+          "itemId": "",
+          "tagId": "fib:set_weapons/frost",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": "主手：霜冻之刃 / 魔杖 / 寒寂之花 / 永冻冰核"
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "minecraft:generic.movement_speed",
+          "amount": 0.1,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "eb9b8d87-4223-5336-9a14-6d4cc6ace2ba",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "移动速度 +10%",
+          "customColor": "aqua",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:cold_damage",
+          "amount": 6.0,
+          "operation": "ADDITION",
+          "uniqueId": "f5934138-e008-55ca-95df-879de0308d4a",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "额外冰霜伤害 +6",
+          "customColor": "aqua",
+          "showPointer": true
+        },
+        {
+          "attributeId": "goety_revelation:spell_power",
+          "amount": 0.15,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "3b41c38a-240b-5afd-83bb-cd19fc5a930b",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "法术强度 +15%",
+          "customColor": "blue",
+          "showPointer": true
+        },
+        {
+          "target": "ATTACK_TARGET",
+          "mobEffectId": "minecraft:slowness",
+          "amplifier": 1,
+          "durationSeconds": 5,
+          "showParticles": true,
+          "cooldownSeconds": 2,
+          "uniqueId": "e3cb0f9d-8574-56f1-99cd-4abc24b50880",
+          "type": "potion",
+          "customDisplayText": "命中施加 缓慢 II (5s)",
+          "customColor": "aqua",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

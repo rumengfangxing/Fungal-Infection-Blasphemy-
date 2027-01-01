@@ -1,0 +1,232 @@
+{
+  "id": "fib_gl_nihil",
+  "fallbackName": "虚无湮灭武装",
+  "tooltipColor": 8388736,
+  "phases": [
+    {
+      "fallbackName": "虚境心壁 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goeticlegacy:nihil_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goeticlegacy:nihil_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goeticlegacy:nihil_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goeticlegacy:nihil_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:stunt",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "1a0e96d8-ef0b-5668-a358-7024a3169c15",
+          "type": "potion",
+          "customDisplayText": "免疫 眩晕",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "fib_heresy:disorientation",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "26eb0ed5-46ff-5bd2-b04c-35f6d7ca732e",
+          "type": "potion",
+          "customDisplayText": "免疫 迷乱",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:armor_shred",
+          "amount": 0.25,
+          "operation": "ADDITION",
+          "uniqueId": "0b797d13-46a8-5bbb-bf9a-5597064ef47b",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "百分比碎甲 +25%",
+          "customColor": "light_purple",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "虚无坍缩 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goeticlegacy:nihil_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goeticlegacy:nihil_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goeticlegacy:nihil_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goeticlegacy:nihil_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:corrosion",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "2d6e5bbe-060b-5afe-b406-b213684184e0",
+          "type": "potion",
+          "customDisplayText": "免疫 盔甲腐蚀",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "tagName": "fib_set_nihil_annihilate",
+          "type": "tag",
+          "customDisplayText": "【虚无坍缩】同目标每满4击引爆坍缩：造成(2.5×攻击+15%已损生命)虚无伤害并回12%已损血",
+          "customColor": "dark_purple",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "虚无处决共鸣 (5件)",
+      "requiredCount": 5,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goeticlegacy:nihil_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goeticlegacy:nihil_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goeticlegacy:nihil_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goeticlegacy:nihil_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "MAINHAND",
+          "itemId": "",
+          "tagId": "fib:set_weapons/nihil",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": "主手：虚无剑 / 虚无斧 / 虚无镰刀 / 虚无之矛"
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "minecraft:generic.attack_speed",
+          "amount": 0.2,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "a309ba10-0a9b-5226-8a25-d53f25cbd442",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "攻击速度 +20%",
+          "customColor": "light_purple",
+          "showPointer": true
+        },
+        {
+          "tagName": "fib_set_nihil_exec",
+          "type": "tag",
+          "customDisplayText": "【湮灭斩杀】坍缩门槛降至3击；血量低于18%的非Boss敌群直接处决湮灭",
+          "customColor": "dark_red",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

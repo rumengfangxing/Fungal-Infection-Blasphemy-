@@ -1,0 +1,87 @@
+{
+  "size": "large",
+  "color": "#991b1b",
+  "waves": [
+    {
+      "entities": [
+        { "entity": "spore:knight", "count": 6 },
+        { "entity": "spore:slasher", "count": 5 },
+        { "entity": "spore:leaper", "count": 4 },
+        { "entity": "spore:ptero", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 220 }
+      ],
+      "max_wave_time": 3200,
+      "setup_time": 80
+    },
+    {
+      "entities": [
+        { "entity": "spore:lacerator", "count": 5 },
+        { "entity": "spore:plagued", "count": 4 },
+        { "entity": "spore:uber", "count": 2 },
+        { "entity": "spore:hollen", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 280 }
+      ],
+      "max_wave_time": 3400,
+      "setup_time": 90
+    },
+    {
+      "entities": [
+        { "entity": "spore:berserker", "count": 2 },
+        { "entity": "spore:inquisitor", "count": 2 },
+        { "entity": "spore:wendigo", "count": 2 },
+        { "entity": "spore:stalker", "count": 4 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 360 }
+      ],
+      "max_wave_time": 3800,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        { "entity": "spore:gazenbreacher", "count": 1 },
+        { "entity": "spore:knight", "count": 4 },
+        { "entity": "spore:slasher", "count": 4 }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:command",
+          "command": "fib_rift_cleared flesh_t1",
+          "desc": "击溃肉渊灾厄先遣，赢取丰厚深渊补给"
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "fib:concentrated_biomass", "count": 4 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "fib:t2_equipment_module", "count": 2 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "lightmanscurrency:coin_diamond", "count": 2 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "relics:relic_experience_bottle", "count": 6 }
+        },
+        { "type": "gateways:experience", "experience": 1200 }
+      ],
+      "max_wave_time": 5400,
+      "setup_time": 120
+    }
+  ],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 4,
+      "fire": false,
+      "block_damage": false
+    }
+  ],
+  "spawn_algorithm": "gateways:inward_spiral"
+}

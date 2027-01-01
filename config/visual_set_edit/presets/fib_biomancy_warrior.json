@@ -1,0 +1,354 @@
+{
+  "id": "fib_biomancy_warrior",
+  "fallbackName": "血肉狂战士",
+  "tooltipColor": 13369344,
+  "phases": [
+    {
+      "fallbackName": "坚韧肌腱 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "biomancy:warrior_armor_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "biomancy:warrior_armor_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "biomancy:warrior_armor_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "biomancy:warrior_armor_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:stunt",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "72f1310d-8d24-5156-9424-5e900849b672",
+          "type": "potion",
+          "customDisplayText": "免疫 眩晕",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:uneasy",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "6bc06df2-e7e5-5f75-941c-d05ba970c154",
+          "type": "potion",
+          "customDisplayText": "免疫 不安",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.attack_damage",
+          "amount": 0.12,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "160c7fb3-cfb5-5a76-96f1-7bdfa766c1d8",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "攻击伤害 +12%",
+          "customColor": "red",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.knockback_resistance",
+          "amount": 0.3,
+          "operation": "ADDITION",
+          "uniqueId": "7453c953-17aa-56f5-b912-f9639836269a",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "击退抗性 +30%",
+          "customColor": "gold",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.max_health",
+          "amount": 6.0,
+          "operation": "ADDITION",
+          "uniqueId": "598c949d-bad3-5561-be7a-5c78c6cc856c",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "最大生命 +6",
+          "customColor": "green",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "血肉狂潮 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "biomancy:warrior_armor_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "biomancy:warrior_armor_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "biomancy:warrior_armor_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "biomancy:warrior_armor_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:madness",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "a9efcc34-d973-5b5e-bc90-d30194350d68",
+          "type": "potion",
+          "customDisplayText": "免疫 疯狂",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:corrosion",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "51d4b741-cff0-55b4-b20e-0939492ae756",
+          "type": "potion",
+          "customDisplayText": "免疫 盔甲腐蚀",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:life_steal",
+          "amount": 0.1,
+          "operation": "ADDITION",
+          "uniqueId": "2003e323-081c-5397-bd83-9f15bfd03bb9",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "生命偷取 +10%",
+          "customColor": "dark_red",
+          "showPointer": true
+        },
+        {
+          "attributeId": "minecraft:generic.attack_damage",
+          "operation": "MULTIPLY_BASE",
+          "variableType": "HEALTH_PERCENT",
+          "formulaType": "LINEAR",
+          "coefficients": [
+            -0.0025,
+            0.25
+          ],
+          "base": 2.0,
+          "clipMinX": 0.0,
+          "clipMaxX": 100.0,
+          "uniqueId": "ad476c84-15a0-5a2d-be6f-07089e23da78",
+          "sourceAttributeId": "",
+          "scoreboardObjective": "",
+          "sourcePotionId": "",
+          "type": "dynamic_attribute",
+          "customDisplayText": "血量越低，攻击最高额外 +25%",
+          "customColor": "red",
+          "showPointer": true
+        },
+        {
+          "attributeId": "goety_revelation:resistance",
+          "operation": "ADDITION",
+          "variableType": "HEALTH_PERCENT",
+          "formulaType": "LINEAR",
+          "coefficients": [
+            -0.0015,
+            0.15
+          ],
+          "base": 2.0,
+          "clipMinX": 0.0,
+          "clipMaxX": 100.0,
+          "uniqueId": "4afe2e96-6854-5b34-9f30-f2dad3ab8ad2",
+          "sourceAttributeId": "",
+          "scoreboardObjective": "",
+          "sourcePotionId": "",
+          "type": "dynamic_attribute",
+          "customDisplayText": "血量越低，减伤最高额外 +15%",
+          "customColor": "gold",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "嗜血利爪共鸣 (5件)",
+      "requiredCount": 5,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "biomancy:warrior_armor_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "biomancy:warrior_armor_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "biomancy:warrior_armor_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "biomancy:warrior_armor_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "MAINHAND",
+          "itemId": "",
+          "tagId": "fib:set_weapons/biomancy_warrior",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": "主手：饥馑利爪 / 腐蚀枪刃"
+        }
+      ],
+      "effects": [
+        {
+          "attributeId": "minecraft:generic.attack_speed",
+          "amount": 0.2,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "3a018ccb-e166-50ad-95f5-027ceacaab2f",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "攻击速度 +20%",
+          "customColor": "yellow",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:life_steal",
+          "amount": 0.12,
+          "operation": "ADDITION",
+          "uniqueId": "8c825ed6-4672-5bd6-b94a-7478c1c55345",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "额外生命偷取 +12% (总22%)",
+          "customColor": "dark_red",
+          "showPointer": true
+        },
+        {
+          "attributeId": "attributeslib:overheal",
+          "amount": 0.2,
+          "operation": "ADDITION",
+          "uniqueId": "719c9759-32a3-5db0-8fb4-145974d3a9a5",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "过量治疗转护盾 +20%",
+          "customColor": "gold",
+          "showPointer": true
+        },
+        {
+          "attributeId": "newnew_attributes:percentage_natural_healing",
+          "operation": "ADDITION",
+          "variableType": "HEALTH_PERCENT",
+          "formulaType": "LINEAR",
+          "coefficients": [
+            -0.00015,
+            0.015
+          ],
+          "base": 2.0,
+          "clipMinX": 0.0,
+          "clipMaxX": 100.0,
+          "uniqueId": "a4f0324d-ab48-564a-a81a-49d713707899",
+          "sourceAttributeId": "",
+          "scoreboardObjective": "",
+          "sourcePotionId": "",
+          "type": "dynamic_attribute",
+          "customDisplayText": "残血动态百分比自然回血 (最高1.5%)",
+          "customColor": "light_purple",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

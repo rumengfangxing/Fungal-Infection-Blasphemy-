@@ -1,0 +1,70 @@
+{
+  "size": "large",
+  "color": "#9f1239",
+  "waves": [
+    {
+      "entities": [
+        { "entity": "spore:inf_human", "count": 6 },
+        { "entity": "spore:inf_villager", "count": 3 },
+        { "entity": "spore:scavenger", "count": 3 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 120 }
+      ],
+      "max_wave_time": 2600,
+      "setup_time": 80
+    },
+    {
+      "entities": [
+        { "entity": "spore:knight", "count": 4 },
+        { "entity": "spore:spitter", "count": 3 },
+        { "entity": "spore:slasher", "count": 3 },
+        { "entity": "spore:inf_hazmat", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 180 }
+      ],
+      "max_wave_time": 3000,
+      "setup_time": 90
+    },
+    {
+      "entities": [
+        { "entity": "spore:knight", "count": 4 },
+        { "entity": "spore:leaper", "count": 3 },
+        { "entity": "spore:stalker", "count": 2 },
+        { "entity": "spore:howler", "count": 1 }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:command",
+          "command": "fib_rift_cleared day10",
+          "desc": "通过第十日心智评估，赢取冰封远征补给"
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "minecraft:blue_ice", "count": 2 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "goety:ice_cube", "count": 2 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "lightmanscurrency:coin_emerald", "count": 1 }
+        },
+        { "type": "gateways:experience", "experience": 400 }
+      ],
+      "max_wave_time": 3600,
+      "setup_time": 100
+    }
+  ],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 3,
+      "fire": false,
+      "block_damage": false
+    }
+  ],
+  "spawn_algorithm": "gateways:inward_spiral"
+}

@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "00FE3FAF138A7E5A"
-	group: "3940671EEBB12B1A"
+	group: "4F1B0000000000F0"
 	icon: "fib:fungified_potion"
 	id: "00FE3FAF138A7E5A"
-	order_index: 6
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{

@@ -1,0 +1,97 @@
+{
+  "size": "large",
+  "color": "#dc2626",
+  "waves": [
+    {
+      "entities": [
+        { "entity": "spore:inf_human", "count": 8 },
+        { "entity": "spore:scavenger", "count": 6 },
+        { "entity": "spore:scamper", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 180 }
+      ],
+      "max_wave_time": 2800,
+      "setup_time": 80
+    },
+    {
+      "entities": [
+        { "entity": "spore:knight", "count": 6 },
+        { "entity": "spore:slasher", "count": 5 },
+        { "entity": "spore:spitter", "count": 4 },
+        { "entity": "spore:chemist", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 240 }
+      ],
+      "max_wave_time": 3000,
+      "setup_time": 80
+    },
+    {
+      "entities": [
+        { "entity": "spore:leaper", "count": 6 },
+        { "entity": "spore:stalker", "count": 4 },
+        { "entity": "spore:braiomil", "count": 3 },
+        { "entity": "spore:inebriater", "count": 3 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 300 }
+      ],
+      "max_wave_time": 3400,
+      "setup_time": 90
+    },
+    {
+      "entities": [
+        { "entity": "spore:lacerator", "count": 5 },
+        { "entity": "spore:plagued", "count": 4 },
+        { "entity": "spore:knight", "count": 4 },
+        { "entity": "spore:thorn", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 380 }
+      ],
+      "max_wave_time": 3600,
+      "setup_time": 90
+    },
+    {
+      "entities": [
+        { "entity": "spore:knight", "count": 5 },
+        { "entity": "spore:slasher", "count": 4 },
+        { "entity": "spore:lacerator", "count": 3 },
+        { "entity": "spore:brute", "count": 1 },
+        { "entity": "spore:howler", "count": 1 }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:command",
+          "command": "fib_rift_cleared t4",
+          "desc": "荡平猩红洪流，强力压降周边水温"
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "fib:concentrated_biomass", "count": 2 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "fib:t2_equipment_module", "count": 1 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "lightmanscurrency:coin_diamond", "count": 1 }
+        },
+        { "type": "gateways:experience", "experience": 750 }
+      ],
+      "max_wave_time": 4200,
+      "setup_time": 100
+    }
+  ],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 3,
+      "fire": false,
+      "block_damage": false
+    }
+  ],
+  "spawn_algorithm": "gateways:inward_spiral"
+}

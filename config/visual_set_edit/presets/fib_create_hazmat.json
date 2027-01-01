@@ -1,0 +1,95 @@
+{
+  "id": "fib_create_hazmat",
+  "fallbackName": "重型化工防化服",
+  "tooltipColor": 16755200,
+  "phases": [
+    {
+      "fallbackName": "全封闭防化 (3件)",
+      "requiredCount": 3,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "create:netherite_diving_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "create:netherite_backtank",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "create:netherite_diving_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:biled",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "e5bad95b-da5d-5920-a834-8282f21c3919",
+          "type": "potion",
+          "customDisplayText": "免疫 胆汁覆盖",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:corrosion",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "7640e173-f6db-54df-b386-949fa5b7051c",
+          "type": "potion",
+          "customDisplayText": "免疫 盔甲腐蚀",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:ignitable",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "135c0bdc-904c-514c-8c2d-e1f0e9eb0e67",
+          "type": "potion",
+          "customDisplayText": "免疫 易燃",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "legendarysurvivaloverhaul:heat_resistance",
+          "amount": 4.0,
+          "operation": "ADDITION",
+          "uniqueId": "f51cfa81-90cf-5afd-9fa4-2515a559ff18",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "炎热抗性 +4",
+          "customColor": "gold",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

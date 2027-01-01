@@ -1,0 +1,157 @@
+{
+  "id": "fib_gr_spectre_darkmage",
+  "fallbackName": "渊魄灵界法师",
+  "tooltipColor": 39167,
+  "phases": [
+    {
+      "fallbackName": "渊魄明心 (2件)",
+      "requiredCount": 2,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goety_revelation:spectre_darkmage_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goety_revelation:spectre_darkmage_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goety_revelation:spectre_darkmage_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goety_revelation:spectre_darkmage_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:madness",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "79e0ce10-cde7-5db0-8bce-a9331307549d",
+          "type": "potion",
+          "customDisplayText": "免疫 疯狂",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "fib_heresy:disorientation",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "5993885d-d9b9-5786-8629-4221a1eb4022",
+          "type": "potion",
+          "customDisplayText": "免疫 迷乱",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "attributeId": "goety_revelation:spell_power",
+          "amount": 0.15,
+          "operation": "MULTIPLY_BASE",
+          "uniqueId": "f007d6b0-9f86-5791-8b4f-e33d61340d2a",
+          "durationSeconds": -1,
+          "cooldownSeconds": 0,
+          "type": "attribute",
+          "customDisplayText": "法术强度 +15%",
+          "customColor": "aqua",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "渊魄脉冲 (4件)",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "goety_revelation:spectre_darkmage_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "goety_revelation:spectre_darkmage_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "goety_revelation:spectre_darkmage_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "goety_revelation:spectre_darkmage_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "spore:biled",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "0808603d-e074-5852-8fb3-8f4b9f718dc7",
+          "type": "potion",
+          "customDisplayText": "免疫 胆汁覆盖",
+          "customColor": "green",
+          "showPointer": true
+        },
+        {
+          "tagName": "fib_set_spectre_phase",
+          "type": "tag",
+          "customDisplayText": "【灵界相位】受击触发5秒CD灵界脉冲：震退6格怪海、清减速/眩晕，获4秒灵界加速(移速+暴率+破甲)",
+          "customColor": "aqua",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ]
+}

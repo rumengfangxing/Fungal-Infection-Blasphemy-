@@ -1,0 +1,69 @@
+{
+  "size": "large",
+  "color": "#38bdf8",
+  "waves": [
+    {
+      "entities": [
+        { "entity": "minecraft:pillager", "count": 5 },
+        { "entity": "goety:piker", "count": 3 },
+        { "entity": "goety:ripper", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 120 }
+      ],
+      "max_wave_time": 2600,
+      "setup_time": 80
+    },
+    {
+      "entities": [
+        { "entity": "minecraft:pillager", "count": 4 },
+        { "entity": "minecraft:vindicator", "count": 3 },
+        { "entity": "goety:heretic", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 180 }
+      ],
+      "max_wave_time": 2800,
+      "setup_time": 80
+    },
+    {
+      "entities": [
+        { "entity": "goety:piker", "count": 4 },
+        { "entity": "minecraft:vindicator", "count": 3 },
+        { "entity": "goety:ripper", "count": 2 },
+        { "entity": "goety:cairn_necromancer", "count": 1 }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:command",
+          "command": "fib_rift_cleared polar_t1",
+          "desc": "击退极寒灾厄先遣队，稳住极寒前线"
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "goety:ice_cube", "count": 3 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "goety:cursed_ingot", "count": 3 }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": { "item": "lightmanscurrency:coin_emerald", "count": 1 }
+        },
+        { "type": "gateways:experience", "experience": 350 }
+      ],
+      "max_wave_time": 3400,
+      "setup_time": 100
+    }
+  ],
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "strength": 3,
+      "fire": false,
+      "block_damage": false
+    }
+  ],
+  "spawn_algorithm": "gateways:inward_spiral"
+}
